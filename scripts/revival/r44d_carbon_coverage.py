@@ -8,7 +8,8 @@ Scenario thresholds on a tool's firm-majority (share of firms marking): lower > 
 In force: the same threshold on status_in_force, decided per tool; all surveys of an in-force tool are then used.
 Tiers: national -> central government; regional/local -> sub-national. lower: tier-specific marks only. central:
 'unspecified' covers both tiers. upper: 'unspecified', 'sectoral' and 'supranational' cover both tiers.
-Layers: paper (tier marked mandatory or voluntary) > mandatory > env_required > numeric; A2 product-scope weighting
+Layers: paper (tier marked mandatory or voluntary) > mandatory > env_required > narrative (env_required and the firm's
+own narrative cites a provision obliging buyers, two blind coders, adjudicated) ; numeric reported alongside; A2 product-scope weighting
 for env_required and numeric (public_direct: V and B scopes add 0.5 each in central, 1 each in upper, capped at 1).
 Denominators: (i) world procurement emissions; (ii) assessed = CPM jurisdictions resolved in EXIOBASE with surveys
 (EU27 via EU and Member-State tools; JR jurisdictions; Russia counted as assessed with 0 tools listed);
@@ -24,6 +25,8 @@ from pathlib import Path
 import numpy as np, pandas as pd
 ZD = os.environ["ZD"]; RES = Path(__file__).resolve().parents[2]/"results"/"revival"
 S = pd.read_parquet(f"{ZD}/oxcpm/cpm_procurement_surveys.parquet")
+NC = pd.read_csv(RES/"r44_narrative_codes_adjudicated.csv")[["tool_id", "firm_n", "M"]]   # two blind coders, adjudicated
+S = S.merge(NC, on=["tool_id", "firm_n"], how="left"); S["narr_M"] = (S.env_required.eq(1) & S.M.eq(1)).astype(int)
 P = pd.read_csv(RES/"r44c_procurement_footprint.csv").set_index("region")
 sh = pd.read_csv(f"{ZD}/mrio/sng_shares.csv"); sh = sh[sh.SECTOR == "S13M"].set_index("REF_AREA")
 SC = pd.read_csv(RES/"r44_tool_scope_codes.csv").set_index("tool_id").scope
@@ -54,7 +57,7 @@ def tier_emissions(r, col, drop_public_direct=False, us_cap=None):
     return {"central": (gov*(1 - s_ic) + pub*(1 - s_iv))*scale, "sub": (gov*s_ic + pub*s_iv)*scale}, shares
 def tiers_covered(g, layer, scen):
     thr = THR[scen]; out = set()
-    flag = {"paper": None, "mandatory": None, "env_required": "env_required", "numeric": "numeric"}[layer]
+    flag = {"paper": None, "mandatory": None, "env_required": "env_required", "numeric": "numeric", "narrative": "narr_M"}[layer]
     if flag is not None and not thr(g[flag].mean()): return out
     want = ["mandatory", "voluntary"] if layer == "paper" else ["mandatory"]
     for t, tier in {"national": "central", "regional": "sub", "local": "sub"}.items():
@@ -84,13 +87,13 @@ def coverage(col="proc_lo_Mt", drop_public_direct=False, us_cap=None, only_tools
         scope = SC.get(tid, "BR")
         for scen in THR:
             if not THR[scen](g.status_in_force.mean()): continue          # in force decided per tool (review #1)
-            for layer in ["paper", "mandatory", "env_required", "numeric"]:
+            for layer in ["paper", "mandatory", "env_required", "narrative", "numeric"]:
                 tiers = tiers_covered(g, layer, scen)
                 for r in regions_of(jur):
                     for tier in tiers:
                         key = (r, tier if jur != "california" else "sub_CA", layer, scen)
                         cov_flag[key] = True
-                        if layer in ("env_required", "numeric"):
+                        if layer in ("env_required", "numeric", "narrative"):
                             cur = cov_w.setdefault(key, {"public_direct_add": 0.0, **dict.fromkeys(GR, 0.0)}); w = wts(scope, scen)
                             for k in GR:
                                 if k != "public_direct": cur[k] = max(cur[k], w[k])
@@ -101,8 +104,8 @@ def coverage(col="proc_lo_Mt", drop_public_direct=False, us_cap=None, only_tools
     world = tot(P.index); assessed = tot(ASSESSED)
     for scen in THR:
         res[scen] = {}
-        for layer in ["paper", "mandatory", "env_required", "numeric"]:
-            for weighted in ([False, True] if layer in ("env_required", "numeric") else [False]):
+        for layer in ["paper", "mandatory", "env_required", "narrative", "numeric"]:
+            for weighted in ([False, True] if layer in ("env_required", "numeric", "narrative") else [False]):
                 c = 0.0
                 for r in ASSESSED:
                     for tier in ["central", "sub"]:

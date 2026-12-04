@@ -833,3 +833,11 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
     construction-weighted upper bound.
 * Second MRIO: OECD ICIO downloads return HTTP 403 here, and GLORIA needs an IELab account. The RoW slice (12.7%)
   waits on the author.
+* **Narrative-confirmed layer** (design element; codebook `R44_NARRATIVE_CODEBOOK.md`):
+  * 93 in-force surveys that tick "Required", covering 65 tools, coded by two blind model coders (agreement 96.8%,
+    κ 0.94; model coders, disclosed).
+  * Adjudicated: M (obliges buyers) 63 (68%), U 11, A 10, P 9. So 32% of "Required" ticks rest on plans,
+    permissions or unclear text.
+  * Tools: 40–43 of 65 are confirmed.
+  * Carbon-weighted, scope-weighted narrative layer (lower / central / upper, % of assessed): **6.8 / 21.3 / 56.0**,
+    against 8.2 / 26.3 / 65.9 for the checkbox "required" layer.
