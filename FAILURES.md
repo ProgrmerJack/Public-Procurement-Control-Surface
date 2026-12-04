@@ -159,3 +159,18 @@ Rule: normalise weights to shares, treat cost as price-like, require one result/
 Tried: vessel register joined on coerced IMO; ferry endpoints mapped to municipalities by place-name votes (R24/R22).
 Failed: pandas matched NaN IMOs to one electric vessel (15 connections falsely electrified); ~11 endpoints mapped to same-named places elsewhere.
 Rule: drop NaN keys before merges; map locations by coordinates (point-in-polygon), never by name votes.
+
+## 2026-12-04 — Re-tested questions the record had already closed (ICT, CVD)
+Tried: R35/R38 re-ran California ICT (NTD) and EU CVD (Eurostat bus+coach) delivery tests after R21 and the CVD entry above had closed both.
+Failed: same limits as before: ICT MDE 28–66 pp; CVD sign flips with the comparison set (−15.5 to −0.9 pp). No new information.
+Rule: before any test, grep FAILURES.md and the R-ledger for the same data and question; a closed question needs new data of a different kind, not a re-slice.
+
+## 2026-12-04 — Pre-specified valve test returned a near-constant variable
+Tried: two blind coders coded legal "slack valves" (V1–V5) in 39 rules to test closed vs open valves (R35/R36).
+Failed: 38/39 OPEN; H2 untestable. The rule's V1 (buyer-judged qualifier) is in almost every procurement law.
+Rule: check the expected variance of a new coding variable on 5 cells before coding all; a near-universal property cannot discriminate.
+
+## 2026-12-04 — Reviewer-driven reframing loop
+Tried: seven headline framings in two days (v1 competition → v7 "often ask for what is already bought"), each patched to the last desk review using data already on disk.
+Failed: three fresh-context desk reviews stayed at 15–30%; each patch exposed a new gap; derived tests (withdrawal p=0.30) were leftovers of earlier ones.
+Rule: after three failed framings, stop and report (CLAUDE.md §8); reviewer suggestions pass the decidability and sentence filters before adoption.
