@@ -231,6 +231,20 @@ collapsed when it was revoked) are the closed-valve binding cases.
       −0.285 (0.071).
     * Electrified: TWFE −0.350; imputation −0.374; LP-DiD −0.400; stacked −0.367 (SEs 0.09–0.10).
     * Sun–Abraham leads flat (−0.03 / −0.02 at −3 / −2); lags −0.28 (yr 1) to −0.50 (yr 4).
+  * Callaway–Sant'Anna (R30b, moderndid, doubly robust):
+    * never-treated controls ATT −0.305 (SE 0.070); not-yet-treated −0.312 (0.070); dynamic −0.325 / −0.329;
+    * pre-period bands all cover 0;
+    * so all six estimators (TWFE, imputation, LP-DiD, stacked, Sun–Abraham, CS) give −0.27 to −0.31 log
+      (≈ −24% to −27%).
+  * Hardening (R30, `results/revival/r30_ferry_hardening.json`):
+    * randomisation inference with B = 9,999: ITT p = 0.0001 (studentised 0.0003); electrified p ≤ 0.0005.
+    * Mechanism (MarU car-ferry segment, ITT): AIS energy demand +0.09 log (SE 0.08, not down); battery share of
+      energy +20.1 pp (SE 3.7) from ~9.5% pre; CO₂e −0.60. The drop is delivered through electrification, not reduced
+      service.
+    * Electrification-factor sensitivity (car-ferry ITT): −33% (factor 0.70), −38% (0.80), −45% (0.95), −48% (1.00).
+    * Support regime: cohorts starting ≤2021 (Enova infrastructure support open) −0.30 (SE 0.08); ≥2022 (after
+      closure) −0.22 (SE 0.11). The estimand is the requirement plus available support; grant receipt is not
+      controlled (bad control).
   * Caveat for the MarU car-ferry segment: Sun–Abraham long leads trend upward (+0.19 to +0.45 at −5 to −7, late
     cohorts only). That segment fell before treatment for 2023–24 cohorts (shared-quay spillovers or MarU early-year
     artefact). It is secondary only; the pre-specified Miljødirektoratet outcome is the headline.

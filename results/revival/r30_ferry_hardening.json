@@ -1,0 +1,68 @@
+{
+ "ri_itt": {
+  "beta": -0.271,
+  "se_crv1": 0.0695,
+  "B": 9999,
+  "p_unstudentised": 0.0001,
+  "p_studentised": 0.0003
+ },
+ "ri_electrified": {
+  "beta": -0.3505,
+  "se_crv1": 0.091,
+  "B": 9999,
+  "p_unstudentised": 0.0001,
+  "p_studentised": 0.0005
+ },
+ "maru_decomposition": {
+  "itt": {
+   "lkwh": {
+    "beta": 0.0914,
+    "se": 0.0761
+   },
+   "bshare": {
+    "beta": 20.1113,
+    "se": 3.7084
+   },
+   "lco2": {
+    "beta": -0.6031,
+    "se": 0.1264
+   },
+   "pre_mean_battery_share_treated": 9.49
+  },
+  "electrified": {
+   "lkwh": {
+    "beta": 0.1646,
+    "se": 0.0862
+   },
+   "bshare": {
+    "beta": 27.2346,
+    "se": 4.7288
+   },
+   "lco2": {
+    "beta": -0.8814,
+    "se": 0.1646
+   },
+   "pre_mean_battery_share_treated": 11.06
+  },
+  "units": "lkwh, lco2: log points; bshare: percentage points"
+ },
+ "factor_sensitivity_itt_car_ferry": {
+  "factor_0.70": -33.4,
+  "factor_0.80": -38.1,
+  "factor_0.95": -45.3,
+  "factor_1.00": -47.7,
+  "note": "percent change in car-ferry-segment CO2e, linear rescaling of the electrified share's abatement"
+ },
+ "support_regime_heterogeneity_itt": {
+  "cohorts_le_2021": {
+   "treated": 61,
+   "beta": -0.3031,
+   "se": 0.0837
+  },
+  "cohorts_ge_2022": {
+   "treated": 19,
+   "beta": -0.2169,
+   "se": 0.1144
+  }
+ }
+}
