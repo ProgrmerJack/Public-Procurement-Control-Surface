@@ -119,3 +119,8 @@ Rule: compute the gate on exactly the treatment definition written in the plan; 
 Tried: GU annex lists of organic canteens by comune (2023: 211, 2024: 261 comuni parsed) × TED IT comune catering single bid (427 comuni).
 Failed: 2023→2024 only 54 comuni switch treatment, 5 of them on any list; est. ratio <0.5. Organic share is set in the catering contract (C1).
 Rule: Italian canteen outcomes are fixed by the tender spec; do not pursue as a delivered-outcome test.
+
+## 2026-12-04 — Environmental award criteria in Swedish municipal food notices (legacy TED): treatment not visible
+Tried: legacy green_crit flag on 2,244 mapped municipal food awards (2013–23) as a long-history H2 treatment.
+Failed: 14 awards, 11 municipalities; 95% of notices carry no criteria text (lowest-price awards; requirements sit in specs).
+Rule: Swedish criteria treatments only from eForms (2024+); H2 waits for Kolada 2026.
