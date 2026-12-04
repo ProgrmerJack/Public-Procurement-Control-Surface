@@ -1,0 +1,202 @@
+{
+ "unresolved_jurisdictions_RoW": [
+  "chile",
+  "colombia",
+  "costa-rica",
+  "egypt",
+  "ethiopia",
+  "kenya",
+  "philippines",
+  "saudi-arabia",
+  "singapore",
+  "united-arab-emirates",
+  "viet-nam"
+ ],
+ "unsurveyed": [
+  "china (1 tool listed; scoping form only)",
+  "turkiye (4 tools listed; no survey files)"
+ ],
+ "proc_lo_Mt": {
+  "lower": {
+   "paper": {
+    "Gt": 2.48,
+    "pct_of_world_procurement": 31.7
+   },
+   "mandatory": {
+    "Gt": 1.67,
+    "pct_of_world_procurement": 21.4
+   },
+   "env_required": {
+    "Gt": 1.6,
+    "pct_of_world_procurement": 20.5
+   },
+   "numeric": {
+    "Gt": 1.0,
+    "pct_of_world_procurement": 12.8
+   }
+  },
+  "central": {
+   "paper": {
+    "Gt": 2.97,
+    "pct_of_world_procurement": 38.0
+   },
+   "mandatory": {
+    "Gt": 1.84,
+    "pct_of_world_procurement": 23.5
+   },
+   "env_required": {
+    "Gt": 1.82,
+    "pct_of_world_procurement": 23.3
+   },
+   "numeric": {
+    "Gt": 1.41,
+    "pct_of_world_procurement": 18.0
+   }
+  },
+  "upper": {
+   "paper": {
+    "Gt": 2.97,
+    "pct_of_world_procurement": 38.0
+   },
+   "mandatory": {
+    "Gt": 2.23,
+    "pct_of_world_procurement": 28.5
+   },
+   "env_required": {
+    "Gt": 2.21,
+    "pct_of_world_procurement": 28.2
+   },
+   "numeric": {
+    "Gt": 1.79,
+    "pct_of_world_procurement": 22.9
+   }
+  },
+  "world_procurement_Gt": 7.82,
+  "china_pct": 45.6,
+  "RoW_regions_pct": 12.5
+ },
+ "proc_hiC_Mt": {
+  "lower": {
+   "paper": {
+    "Gt": 2.58,
+    "pct_of_world_procurement": 30.2
+   },
+   "mandatory": {
+    "Gt": 1.74,
+    "pct_of_world_procurement": 20.4
+   },
+   "env_required": {
+    "Gt": 1.67,
+    "pct_of_world_procurement": 19.6
+   },
+   "numeric": {
+    "Gt": 1.03,
+    "pct_of_world_procurement": 12.0
+   }
+  },
+  "central": {
+   "paper": {
+    "Gt": 3.12,
+    "pct_of_world_procurement": 36.4
+   },
+   "mandatory": {
+    "Gt": 1.92,
+    "pct_of_world_procurement": 22.5
+   },
+   "env_required": {
+    "Gt": 1.9,
+    "pct_of_world_procurement": 22.2
+   },
+   "numeric": {
+    "Gt": 1.46,
+    "pct_of_world_procurement": 17.1
+   }
+  },
+  "upper": {
+   "paper": {
+    "Gt": 3.12,
+    "pct_of_world_procurement": 36.4
+   },
+   "mandatory": {
+    "Gt": 2.35,
+    "pct_of_world_procurement": 27.5
+   },
+   "env_required": {
+    "Gt": 2.33,
+    "pct_of_world_procurement": 27.2
+   },
+   "numeric": {
+    "Gt": 1.89,
+    "pct_of_world_procurement": 22.0
+   }
+  },
+  "world_procurement_Gt": 8.56,
+  "china_pct": 47.4,
+  "RoW_regions_pct": 12.4
+ },
+ "Z_rule": "numeric-layer emissions minus those covered only through EU CVD (2019/1161) or EED (2023/1791), the numeric tools with a measured ex-ante baseline (atlas cells 6, 13-20)",
+ "numeric_tools_central": [
+  "Australian Government Fleet Vehicle Procurement Guidelines",
+  "The Canada Green Buildings Strategy (CGBS) and related funding initiatives",
+  "Law 1964 of 2019 \"By which the use of electric vehicles in Colombia is promoted ",
+  "Danish Regulation on Minimum Requirements for the Public Procurement of Greener ",
+  "Danish Regulation on Energy Efficiency in the Public Sector (Bekendtg\u00f8relse nr 1",
+  "Sovereign Sustainable Financing Framework Guideline",
+  "Ethiopia E-Mobility Strategy and Implementation Plan 2025\u20132030",
+  "Ethiopia Federal Public Procurement Regulatory Framework (Proclamation No. 1333/",
+  "Directive (EU) 2019/1161 amending Directive 2009/33/EC on the promotion of clean",
+  "Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 Sep",
+  "Public Procurement Code (as modified by Ordinance n\u00b0 2025-979 of 14 October 2025",
+  "National Plan for Sustainable Purchases (Plan national pour des achats durables ",
+  "Presidential Regulation No. 16 of 2018 on Government Procurement of Goods/Servic",
+  "Legislative Decree (\u201cDecreto legislativo\u201d) of 4 July 2014, no. 102",
+  "Standards for Environmental Conservation of Government Buildings (2025 Revision)",
+  "Public Sector Acquisitions, Leases and Services Law (Ley de Adquisiciones, Arren",
+  "Green Public Procurement (GPP) Roadmap and the Technical Specifications Annex",
+  "Instructions and Guidelines on Fuel Efficiency in the Government and Semi-Govern",
+  "PPN 006: Taking account of Carbon Reduction Plans in the procurement of major go",
+  "EPA and GSA Low Embodied Carbon Construction Materials Initiative",
+  "FAR Case No. 2022-006: Sustainable Procurement",
+  "Inflation Reduction Act",
+  "National Energy Conservation Policy Act",
+  "Decree No. 08/2022/ND-CP Detailing a Number of Articles of the Law on Environmen",
+  "National Green Growth Strategy for the 2021\u20132030 Period, with a Vision to 2050 ("
+ ],
+ "numeric_tools_with_measured_baseline": [
+  "Directive (EU) 2019/1161 amending Directive 2009/33/EC on the promotion of clean",
+  "Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 Sep"
+ ],
+ "scope_weighted_A2": {
+  "lower": {
+   "env_required": {
+    "Gt": 0.25,
+    "pct_of_world_procurement": 3.2
+   },
+   "numeric": {
+    "Gt": 0.15,
+    "pct_of_world_procurement": 1.9
+   }
+  },
+  "central": {
+   "env_required": {
+    "Gt": 0.64,
+    "pct_of_world_procurement": 8.1
+   },
+   "numeric": {
+    "Gt": 0.47,
+    "pct_of_world_procurement": 6.1
+   }
+  },
+  "upper": {
+   "env_required": {
+    "Gt": 1.91,
+    "pct_of_world_procurement": 24.4
+   },
+   "numeric": {
+    "Gt": 1.01,
+    "pct_of_world_procurement": 13.0
+   }
+  }
+ },
+ "scope_codes_note": "single coder (flagged); results/revival/r44_tool_scope_codes.csv; uncoded tools default BR"
+}

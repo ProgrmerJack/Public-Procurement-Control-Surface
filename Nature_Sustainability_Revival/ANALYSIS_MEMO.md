@@ -742,3 +742,42 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
     and P/N may include tenders with requirements in the documents.
 * Files: `scripts/revival/r43_green_text_audit.py`, `results/revival/r43_green_text_audit.json`,
   `r43_codes_{coder1,coder2,adjudicated}.csv`, `R43_GREEN_TEXT_CODEBOOK.md`.
+
+### R44 — Path 1 build: global carbon-weighted audit of climate-procurement rules (2026-12-04; design R44 + A1, A2)
+* **Stage 2, legal audit** (r44a/b): Oxford CPM surveys, 2025 and 2026 editions, 153 ZIPs.
+  * Each survey's jurisdiction is taken from its own Q2: multi-country firms' ZIPs appear on several jurisdiction
+    pages (e.g. DWF's French survey listed under Poland).
+  * Coverage: 185 procurement surveys, 113 tools (108 in force), 31 jurisdictions.
+  * Not covered:
+    * China: listed tool, but the ZIP holds only a scoping form;
+    * Türkiye: no files;
+    * Nigeria and Rwanda: legacy .doc;
+    * Argentina, Thailand, Tanzania, Russia: no procurement survey found.
+  * Inter-firm agreement (53 tools with ≥ 2 firms): α = 0.37 on required environmental content, 0.44 numeric,
+    0.40 mandatory application, 0.15 implementation evidence. Law firms disagree on what the same law requires.
+  * Of in-force tools: 74–80% apply mandatorily; 44–55% require any environmental content; 15–23% are numeric.
+  * **Checkbox inflation: 51% of mandatory-applying tools require no environmental content** (Germany's VgV type).
+* **Stage 1, denominator** (r44c, EXIOBASE 3.9.6 2022):
+  * Public procurement = government final consumption + public share of GFCF (IMF ICSD 2015–19).
+  * **7.82–7.90 Gt CO2e (16.2–16.4% of the 48.3 Gt global footprint); construction-weighted upper 8.56 Gt (17.7%).**
+    Consumption and production totals reconcile (48.28 vs 48.33 Gt).
+  * China = 45.6% of global procurement emissions.
+  * Product groups (exact first-tier decomposition): construction 35.5%, other 23.8%, public-sector direct 13.3%,
+    vehicles and fuel 8.9%, electricity and heat 7.4%, equipment 6.2%, food 4.8%.
+  * No F-gases or LULUCF. A second MRIO (GLORIA) needs an IELab account.
+* **Carbon-weighted coverage** (r44d; tier split from OECD SNG-WOFI shares; three scenarios):
+
+| Layer | Lower | Central | Upper |
+|---|---|---|---|
+| Any rule on paper | 31.7% | 38.0% | 38.0% |
+| Applies mandatorily | 21.4% | 23.5% | 28.5% |
+| Required environmental content, scope-weighted (A2) | 3.2% | **8.1%** | 24.4% |
+| Numeric requirement, scope-weighted (A2) | 1.9% | **6.1%** | 13.0% |
+| Tool-presence numeric (before A2; overstated) | 12.8% | 18.0% | 22.9% |
+
+  * Cannot tell:
+    * China 45.6% (rule listed; survey not in the dataset);
+    * jurisdictions inside EXIOBASE RoW regions 12.5% (11 CPM jurisdictions; GLORIA needed);
+    * among numeric coverage, only the EU CVD and EED have measured ex-ante baselines (atlas).
+  * Limits: the scope codes are a single coder's (flagged); the BR (broad) scope drives the lower–upper width;
+    California is weighted by an assumed 14% GDP share.
