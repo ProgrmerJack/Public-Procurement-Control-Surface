@@ -28,6 +28,16 @@ change, relative to other municipalities in the same year and to the same munici
     same construction from CPV 341* awards. Gate ratio 2.25. Justified because a bounded null (±2.2 pp) also changes the
     sentence.
   * (S2, mechanism) Kolada N15013, meal cost per pupil (kr, log), with the food treatment.
+* **Second hypothesis H2 (green criteria → delivered outcome):** among municipalities in Kolada U07514 with both 2024
+  and 2025 values, compare the change (2025 − 2024) in organic share for municipalities with ≥1 green-flagged eForms
+  food/catering award (BT-06 env-imp, BT-774 ≠ none, or BT-805 ≠ none; CPV 15/55; notice dispatched 2024) against all
+  others.
+  * Unit: municipality, linked by buyer org nr → kommunkod.
+  * Inference: placebo reassignment, 2,000 draws.
+  * Gate ratio 2.56 for 3 pp (placebo half-width 1.17 pp; 53 treated). Run despite falling between 2 and 3, because
+    either outcome changes a sentence: "green criteria raise delivered organic purchasing" vs "effects above ~1.2 pp
+    ruled out".
+  * Held-out replication: the 2026 notices (36 further municipalities) against Kolada 2026, when published.
 * **Placebo outcome (pre-specified):** a Kolada indicator unrelated to food procurement, to be chosen and named before
   the lock. Expected effect 0.
 

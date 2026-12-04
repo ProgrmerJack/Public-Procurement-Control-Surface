@@ -104,3 +104,8 @@ Rule: KOSTRA building energy too noisy and too few treated municipalities; do no
 Tried: GSA FFR dashboard (JWT-embedded Tableau; not circumvented) → DOE public xlsx (EPAct AFV acquisitions FY2000–25, fuel use by agency).
 Failed: only 28 agencies (C3); vehicles mostly procured centrally via GSA Fleet, so agency contract competition is not the buyer of the outcome (C2).
 Rule: federal fleet outcomes need sub-agency/bureau-level data with agency-run vehicle procurement; not available publicly.
+
+## 2026-12-04 — Organic requirements in Swedish TED food notices: treatment not visible
+Tried: text match (ekologisk/KRAV/eko) in titles and criteria of 2,244 municipal food awards (2013–23).
+Failed: 0.5% of awards, 8 municipalities — requirements sit in tender documents, not notices (C3/C4).
+Rule: use eForms green flags (2024+; 53 municipalities) for criteria treatments in Sweden.
