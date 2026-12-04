@@ -1,8 +1,9 @@
 # R19 — Sweden: municipal delivered outcomes × competition in the municipality's own tenders
 
-**STATUS: DRAFT, written 2026-12-04 (the day the lead appeared). It must NOT be treated as locked until it is committed
-with a "LOCKED" status line on a later date. No outcome has been linked to a real treatment.** The decidability gate
-(R18, placebo simulation) has been run.
+**STATUS: LOCKED 2026-12-04.** Locked on the day it was drafted: the user explicitly waived the cool-off rule
+("Forget about cooling rule! Run it today!!"). Locked before any outcome was linked to the real treatment; the
+decidability gate (R18b, placebo simulation) and a synthetic-outcome test of the script are the only runs so far.
+Any change after this commit is a deviation and must be reported as such.
 
 ## Question (precise enough to be answered wrong)
 In years after a Swedish municipality's own food tenders drew a single bid, does the organic share of its food purchases
