@@ -128,6 +128,11 @@
     * Lithuania: first stage +8 pp.
   * Pattern so far: binding cells show delivery (CVD registrations up sharply in DNK/FIN/ROU/LTU; ferries electrified;
     EGalim partial) and, where measured, cost (Lithuania +2–7 pp single bidding). Slack cells show neither.
+  * Binding on a label: US EPAct 1992 AFV mandate. Acquisitions were 1.0–2.6× the requirement in FY2003–20, but
+    alternative fuel stayed at 0.5–5.3% of federal fleet fuel (DOE FEMP), and petroleum use rose 271M → 319M GGE.
+    Compliance without delivery.
+  * Emerging typology: slack (no cost, no delivery) / binding on the delivered attribute (delivery; cost where
+    measured) / binding on a label (compliance, no delivery).
   * Descriptive; the cells are not yet comparable. Voluntary EU criteria await the pivotality test (R23: fetching
     BT-720 winning and BT-710 lowest tender values, 2024–26).
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
