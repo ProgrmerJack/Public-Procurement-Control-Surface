@@ -1,0 +1,279 @@
+{
+ "surveys": 185,
+ "tools": 118,
+ "jurisdictions": 31,
+ "inter_firm_agreement": {
+  "status_in_force": {
+   "tools": 53,
+   "pct_agree": 90.1,
+   "alpha": 0.166
+  },
+  "applies_mandatory": {
+   "tools": 53,
+   "pct_agree": 84.0,
+   "alpha": 0.428
+  },
+  "env_required": {
+   "tools": 53,
+   "pct_agree": 66.7,
+   "alpha": 0.366
+  },
+  "env_allowed_only": {
+   "tools": 53,
+   "pct_agree": 74.1,
+   "alpha": 0.427
+  },
+  "numeric": {
+   "tools": 53,
+   "pct_agree": 81.5,
+   "alpha": 0.399
+  },
+  "optout": {
+   "tools": 53,
+   "pct_agree": 92.6,
+   "alpha": 0.469
+  },
+  "sanction_any": {
+   "tools": 53,
+   "pct_agree": 84.0,
+   "alpha": 0.668
+  },
+  "implemented": {
+   "tools": 53,
+   "pct_agree": 60.5,
+   "alpha": 0.145
+  },
+  "enforced": {
+   "tools": 53,
+   "pct_agree": 72.8,
+   "alpha": 0.445
+  }
+ },
+ "tools_in_force": 113,
+ "share_tools_pct": {
+  "applies_mandatory": [
+   74.3,
+   79.6
+  ],
+  "env_required": [
+   45.1,
+   54.9
+  ],
+  "env_allowed_only": [
+   28.3,
+   35.4
+  ],
+  "numeric": [
+   15.0,
+   23.0
+  ],
+  "optout": [
+   7.1,
+   8.8
+  ],
+  "sanction_any": [
+   34.5,
+   40.7
+  ],
+  "implemented": [
+   46.9,
+   58.4
+  ],
+  "enforced": [
+   23.0,
+   31.9
+  ]
+ },
+ "checkbox_inflation": {
+  "mandatory_tools": 90,
+  "mandatory_without_required_env_content_pct": 50.0,
+  "mandatory_with_numeric_pct": 24.4
+ },
+ "jurisdictions_with": {
+  "any_mandatory": 29,
+  "any_env_required": 27,
+  "any_numeric": 18
+ },
+ "jurisdiction_table": {
+  "australia": {
+   "tools": 6,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "brazil": {
+   "tools": 3,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 0
+  },
+  "california": {
+   "tools": 3,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 0
+  },
+  "canada": {
+   "tools": 4,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "chile": {
+   "tools": 8,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 0
+  },
+  "colombia": {
+   "tools": 7,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "costa-rica": {
+   "tools": 3,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 0
+  },
+  "denmark": {
+   "tools": 3,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "egypt": {
+   "tools": 4,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "ethiopia": {
+   "tools": 2,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "european-union": {
+   "tools": 5,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "france": {
+   "tools": 6,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "germany": {
+   "tools": 6,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 0
+  },
+  "india": {
+   "tools": 3,
+   "any_mandatory": 0,
+   "any_env_required": 1,
+   "any_numeric": 0
+  },
+  "indonesia": {
+   "tools": 1,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "italy": {
+   "tools": 4,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "japan": {
+   "tools": 3,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "kenya": {
+   "tools": 2,
+   "any_mandatory": 1,
+   "any_env_required": 0,
+   "any_numeric": 0
+  },
+  "mexico": {
+   "tools": 5,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "netherlands": {
+   "tools": 2,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 0
+  },
+  "philippines": {
+   "tools": 3,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "poland": {
+   "tools": 6,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "republic-of-korea": {
+   "tools": 1,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 0
+  },
+  "saudi-arabia": {
+   "tools": 1,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "singapore": {
+   "tools": 2,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 0
+  },
+  "sweden": {
+   "tools": 2,
+   "any_mandatory": 1,
+   "any_env_required": 0,
+   "any_numeric": 0
+  },
+  "united-arab-emirates": {
+   "tools": 4,
+   "any_mandatory": 1,
+   "any_env_required": 0,
+   "any_numeric": 0
+  },
+  "united-kingdom-of-great-britain-and-northern-ireland": {
+   "tools": 5,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "united-states-of-america": {
+   "tools": 4,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  },
+  "viet-nam": {
+   "tools": 5,
+   "any_mandatory": 1,
+   "any_env_required": 1,
+   "any_numeric": 1
+  }
+ }
+}
