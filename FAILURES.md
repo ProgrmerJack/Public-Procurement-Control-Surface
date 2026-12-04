@@ -79,3 +79,8 @@ Rule: do not run country-level CVD outcome designs; would need operator- or conc
 Tried: gate check only (not run): ma cantine 2021–24 (SD 15.1 pp; within-canteen Δ SD 7.3 pp) × TED FR catering 2017–23 (586 buyers).
 Failed: half-width ~2.0–4.8 pp vs 3 pp target effect → ratio 0.6–1.5; DECP has no offers/env fields before 2024.
 Rule: rerun the gate when the 2025 campaign is published: DECP 2024–26 (1,122 buyers) + 2024 baseline → est. ratio ~3.5.
+
+## 2026-12-04 — UK DEC measured energy × energy-contract competition/criteria: below decidability
+Tried: gate check only (not run): DEC 2008–26 (622k certs; LA-year Δ mean log CO2/m² SD 0.106) × UK TED energy awards 2012–20.
+Failed: DEC has no owner field → link only at LA level; 421 matched awards, ~11 green, ~9 single-bid → ratio ~0.75.
+Rule: needs a building-level contract link (UPRN/address in notices); do not re-slice LA-level data.
