@@ -1,7 +1,7 @@
-# Reviving the paper for *Nature Sustainability*: analysis memo (v3)
+# Reviving the paper for *Nature Sustainability*: analysis memo (v4)
 
 **Date:** 2026-12-04 · **Branch:** `claude/nature-sustainability-paper-fipsaq` (committed locally; not pushed)
-**Code:** `scripts/revival/r1–r15*.py` · **Results:** `results/revival/*.json` · **Figures:** `results/revival/figures/fig1–fig5`
+**Code:** `scripts/revival/r1–r15*.py` · **Results:** `results/revival/*.json` · **Figures:** `results/revival/figures/fig1–fig6`
 **Pre-registrations:** `results/revival/R2_ANALYSIS_PLAN.md` (eForms 2024–25) and `results/revival/R12_REPLICATION_PLAN_2026.md`
 (held-out 2026 data). Each was committed *before* the data it governs were fetched.
 **Legal sources:** `LEGAL_DATES.md`, `MANDATES_RESEARCH.md`.
@@ -9,8 +9,11 @@
 ## 0. Bottom line (v4: claim discipline after the second editor review, plus stringency and "teeth" tests)
 
 ### Headline (Analysis framing)
-> **Green public-procurement criteria carry no detectable competition or price penalty, in Europe and the United States,
-> even when they are heavily weighted.**
+> **Voluntary green procurement criteria carry no detectable competition or price penalty, in Europe and the United States,
+> even when heavily weighted. Universal mandates may cost up to ~5 pp of single bidding.**
+>
+> The paper **bounds the costs** of green procurement. It does **not** establish environmental benefits: delivered-outcome
+> tests are null.
 
 * **Voluntary green award criteria** leave single bidding unchanged or lower in:
   * 2.1 M EU awards, 2012–23 (0.0 pp within buyer × market);
@@ -18,7 +21,7 @@
   * **0.23 M held-out 2026 awards, a pre-registered confirmation** (−1.0 pp, upper bound +0.4 pp);
   * **US federal contracts** (−0.5 pp, SE 1.2).
 * **Price premium:** 0–1% in the EU; 0–3% cost growth in the US.
-* **Stringency dose-response (new):** in 2.1 M weighted awards, each +10 pp of environmental weight in the award
+* **Stringency dose-response (new):** in 2.1 M weighted awards (analysis sample; 3.59 M before filters), each +10 pp of environmental weight in the award
   formula changes:
   * single bidding by −0.07 pp (SE 0.07);
   * bids by +0.2% (SE 0.15);

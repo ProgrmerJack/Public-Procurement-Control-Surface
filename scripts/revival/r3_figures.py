@@ -85,7 +85,7 @@ if r5p.exists() and r6p.exists():
         ax[1].text(b+1.96*se+0.6, yi, f"{100*(np.exp(r['b'])-1):+.1f}%", va="center", fontsize=7, color=INK)
     ax[1].axvline(0, color=INK2, lw=0.8); ax[1].set_yticks(y, [r[0] for r in rows], fontsize=7); ax[1].grid(axis="y", visible=False)
     ax[1].set_xlim(-3, 19); ax[1].set_xlabel("Price vs estimate (log pts ×100)")
-    ax[1].set_title("b  Single bids cost ~10× the green premium", loc="left", fontsize=8, color=INK)
+    ax[1].set_title("b  Price gaps (associations, within buyer)", loc="left", fontsize=8, color=INK)
     fig.savefig(FIG/"fig3_price_competition_vs_green.png", dpi=300); fig.savefig(FIG/"fig3_price_competition_vs_green.pdf"); print("fig3 ok")
 
 # ---- Fig 4: green criteria select greener suppliers only where there is competition (exploratory) ----
@@ -123,8 +123,8 @@ if r9p.exists():
     ax.set_xticks(x, [it[0] if it[1]["eu"] else NAMES.get(it[0], it[0]) for it in items], rotation=90, fontsize=6)
     ax.set_ylabel("Trend in single-bid share (pp per year)"); ax.grid(axis="x", visible=False)
     e, n, dd = r9["eu_trend"], r9["non_eu_trend"], r9["difference_eu_minus_non_eu"]
-    ax.set_title(f"Europe (blue, {r9['eu_series']} countries): {e['b_pp_per_yr']:+.2f} pp/yr   ·   elsewhere (orange, {r9['non_eu_series']} series): "
-                 f"{n['b_pp_per_yr']:+.2f} pp/yr   ·   difference {dd['b_pp_per_yr']:+.2f} (p={dd['p']:.4f})", loc="left", fontsize=7, color=INK)
+    ax.set_title(f"Within-series trend in single bidding — EU/EEA (blue, {r9['eu_series']} countries): {e['b_pp_per_yr']:+.2f} pp/yr; "
+                 f"14 other OCDS systems (orange): {n['b_pp_per_yr']:+.2f} pp/yr; US federal (not shown): +0.24 to +0.58 pp/yr", loc="left", fontsize=6.5, color=INK)
     fig.savefig(FIG/"fig5_europe_vs_world.png", dpi=300); fig.savefig(FIG/"fig5_europe_vs_world.pdf"); print("fig5 ok")
 
 # ---- Fig 6: stringency dose-response — environmental share of award-criteria weight ----
@@ -140,5 +140,5 @@ if r16p.exists():
         p10 = S[y]["buyer"]["per_10pp"]["envc"]; a_.set_title(ttl, loc="left", fontsize=8, color=INK)
         a_.text(0.02, 0.04, f"per +10 pp weight: {sc*10*p10['b']:+.2f} (SE {sc*10*p10['se']:.2f})", transform=a_.transAxes, fontsize=6, color=INK2)
     ax[0].set_ylabel("Effect vs no environmental criterion")
-    fig.suptitle(f"Heavier green award criteria do not thin competition or raise prices (TED 2012–23, {r16['N_MEAT_awards']/1e6:.1f} M awards, within buyer)", fontsize=7.5, x=0.01, ha="left", color=INK)
+    fig.suptitle(f"Heavier green award criteria do not thin competition or raise prices (TED 2012–23, {r16['N_MEAT_awards']/1e6:.1f} M weighted awards in analysis sample, within buyer)", fontsize=7.5, x=0.01, ha="left", color=INK)
     fig.savefig(FIG/"fig6_stringency_dose_response.png", dpi=300); fig.savefig(FIG/"fig6_stringency_dose_response.pdf"); print("fig6 ok")
