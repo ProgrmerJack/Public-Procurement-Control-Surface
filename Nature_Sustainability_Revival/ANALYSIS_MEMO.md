@@ -949,3 +949,85 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   * **Framing:** Analysis, not Article; promote the EU tender-text audit (1 in 7 green-flagged awards checkable)
     to a main-text second leg. Suggested title: "Climate rules cover most public procurement emissions on paper
     but bind little of them".
+
+## R45 — Statute-text recoding (answers the R44 desk review; supersedes the R44 survey-checkbox layers)
+* **Diagnosis** (one-at-a-time swing, ICIO central; `KNOBS` in r44d): the R44 range came from the valuation of the
+  "broad" product scope (numeric 13.8–42.9%, required 15.5–67.1%). The firm-majority threshold pulled numeric down
+  to 8.5%. Every other choice moved results ≤ ±3 pt.
+* **Protocol** `results/revival/R45_STATUTE_CODING_PROTOCOL.md`, committed 2026-12-04 18:07 UTC (173a2f7) before any
+  statute was retrieved.
+  * Reference date 2025-12-31.
+  * Codes taken from each tool's own legal text: in force, binding on buyers, environmental requirement, numeric,
+    explicit product groups, tiers.
+  * A verbatim quote is required for every 1.
+  * Coder interval pre-specified: lower = both coders, upper = either coder.
+  * R44 design doc relabelled as a dated design, not a preregistration; A2 marked post hoc.
+* **Coding:** 107 tools.
+  * Coder A retrieved official texts and saved verbatim excerpts (`research_notes/R45 statute coding/excerpts/`).
+    Coder B coded blind from those excerpts. Both are model coders; disclosed.
+  * Primary text found for 94 tools; 13 not found (mostly Australia, where sites blocked access; none bypassed),
+    reported as unverified.
+  * Agreement (93 tools with text, in force):
+    * in force / binding: 100%, κ 1.00;
+    * env requirement: 97.8%, κ 0.95;
+    * numeric: 98.9%, κ 0.97;
+    * scope groups: κ 0.82–1.00.
+  * Caveat: coder B reads coder A's excerpt selection, so agreement measures consistent reading, not independent
+    retrieval.
+  * 11 disagreements adjudicated with reasons (`r45_adjudications.csv`).
+* **Status changes the trackers missed (not in force on 2025-12-31):**
+  * US EPA/GSA low-embodied-carbon materials: funds rescinded by P.L. 119-21;
+  * California ACF 2025 amendments: from 2026-09-10 (sensitivity with the base rule in force: numeric +0.4 pt);
+  * Colombia standard tender documents 2025: from 2026-02-16;
+  * Poland State Purchasing Policy: from 2026-04-25;
+  * South Africa PPA 2024: never commenced.
+  * Separately, US EO 14057 was revoked on 2025-01-20.
+* **Tracker vs statute** (88 tools with text and in force; `r45_tracker_vs_statute.json`): of the law-firm survey
+  ticks, statute text confirms:
+  * 55% of "requires environmental content";
+  * 52% of "numeric";
+  * 72% of "mandatory".
+* **Denominator** (`r45_denominator.json`, used everywhere): 7.4 Gt CO2e, 16% of the 46.4 Gt global consumption
+  footprint (OECD ICIO 2022, primary).
+  * Range 6.1–8.9 Gt across: EXIOBASE 8.13; incl. PPP 7.49; EXIOBASE construction-weighted 8.88; China's public
+    GFCF share at the other-country median 6.13 or at 0.40, 7.64.
+  * China is 47% of the primary.
+* **Funnel** (ICIO primary; `r45_statute_coverage.json`; figure `fig_funnel_gt.png`), on assessed jurisdictions
+  (41% of world) plus China (47%):
+
+| Layer | Gt | % of world | % of assessed + China | Coder interval |
+|---|---|---|---|---|
+| Rule listed and in force | 5.14 | 69.4 | 78.6 | — |
+| Binds public buyers | 2.22 | 29.9 | 33.9 | 31.3–34.9 |
+| Requires environmental content | 1.43 | 19.3 | 21.9 | 19.3–24.1 |
+| Numeric requirement | 0.58 | 7.9 | 8.9 | 6.5–10.6 |
+| Numeric threshold above pre-rule practice | 0.19 | 2.5 | 2.9 | — |
+
+  * EXIOBASE (sensitivity), on the same base: env 21.3%, numeric 11.7% (5.9–14.5), above practice 2.5%.
+  * One-at-a-time sensitivities (fleet/building split of public direct emissions 0.3/0.7, sub-national fallback
+    0.3/0.7, PPP boundary, California base rule): each ≤ 0.4 pt.
+  * The R44 range (2.8–31.9% numeric) is gone because the "broad" scope valuation is gone.
+* **Numeric coverage by baseline verdict** (0.58 Gt; `baselines.csv`, `baselines2.csv`, mapped in
+  `r45_binds_beyond_practice.csv`):
+  * binds beyond practice, 0.19 Gt:
+    * EU Clean Vehicles Directive;
+    * EED Art. 6 public-building renovation;
+    * Italy CAM (vehicles, equipment, food);
+    * US ENERGY STAR/FEMP;
+    * India BEE star thresholds;
+    * Japan government-building energy standard;
+    * Colombia 30% EV;
+  * partly, 0.13 Gt: EED Art. 7, Japan Green Purchasing Act, AVV Klima, Canada embodied carbon, UK GBS, Danish
+    transpositions;
+  * slack, 0.14 Gt: China's NEV 30% floor (market 41–48%) and star list (72–92% already compliant);
+  * unknown, 0.13 Gt.
+* **Delivery:** about 2.5% of world public-procurement emissions sit under a numeric rule whose threshold is above
+  documented pre-rule practice. That is an upper bound on what the rules can force, not measured delivery.
+  * Several baselines are market proxies or post-rule compliance figures, and some came via search summaries, so
+    they must be re-checked before citation.
+* **Human validation:** sheet of 40 tools (30 random, 10 top-numeric) and guide in `results/revival/`. Pending; it
+  must be done by the author. Results labelled "model-coded, human validation pending".
+* **Scripts:** r45a_merge_codes, r45b_statute_coverage, r45c_denominator, r45d_human_validation,
+  r45e_tracker_vs_statute, r45f_funnel_figure.
+* **Bug fixed in r45b:** product groups across tools in a cell were combined by max of weights. That made the
+  fleet/building split non-monotone. They are now combined as a union of groups before weighting.
