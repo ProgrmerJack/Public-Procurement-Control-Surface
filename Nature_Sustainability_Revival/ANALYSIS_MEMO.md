@@ -673,3 +673,20 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
     (0.015–0.03), because the gate omitted clustering by recipient and the heavy DEC tails.
   * Measured against the proposal's own Gate-1 rule (ratio ≥ 3.5, flat pre-trends), the realised ratio is about 1.5–3
     for fuel and below 1.5 for total CO2 → Gate 1 FAILS in realised terms.
+
+### R42 (Lead B) — metered municipal electricity at ferry contract starts (2026-12-04; script committed before the run)
+* Data: SSB 10314 (GWh by municipality and consumer group, 2010–23). Units are stable components of the KLASS
+  code-change graph: 348 units, 52 with electrified connections, 72 re-tendered (ITT).
+* First reading (TWFE, winsorised logs):
+  * services electricity +0.069 (SE 0.023) electrified, +0.074 (0.020) ITT;
+  * total +0.036 (0.020); industry +0.002 (0.042);
+  * leads flat (−0.014 to +0.002); post ramp +0.02 → +0.14;
+  * randomisation inference (B = 2,000) p = 0.005.
+* Checks overturn the reading:
+  * the placebo of re-tendered municipalities with only non-electrified connections (21) gives services +0.084
+    (0.038), the same as electrified;
+  * the services level effect is −0.72 GWh (2.63), against an expected ~5–7 GWh (1.38 electric connections per
+    treated unit × ~5 GWh, Fjord1 2024).
+* Conclusion: municipal metered electricity rises at re-tender dates whether or not the ferry is electric, and not
+  by a charger-sized amount. It does NOT corroborate the electrification mechanism. The AIS-modelled ferry result
+  stays uncorroborated by measured data. Closed: no re-slicing of 10314.

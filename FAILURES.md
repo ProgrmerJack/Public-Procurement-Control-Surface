@@ -184,3 +184,8 @@ Rule: a lead-market test needs many treated jurisdictions with private/public bu
 Tried: R41, PSDS-linked DEC buildings (222 treated), outcome DEC heating_co2 and total CO2, gate SE predicted 0.015–0.03.
 Failed: DEC converts electricity at a fixed 0.55 kgCO2/kWh (all years), so total CO2 cannot fall with heat pumps; realised SE 0.06–0.11 (recipient clustering, heavy tails).
 Rule: use DEC metered kWh with current factors; size gates with clustered SEs from a placebo run, not from residual SD alone.
+
+## 2026-12-04 — Municipal electricity (SSB 10314) cannot isolate ferry chargers
+Tried: R42, staggered DiD of log services electricity on electrified ferry contract starts (52 units, flat leads, RI p=0.005).
+Failed: non-electrified re-tenders show the same +8% rise; GWh level effect −0.7 (SE 2.6) vs ~5–7 expected.
+Rule: a municipal aggregate needs a specificity placebo and a level check before any log effect is read as a mechanism.
