@@ -77,7 +77,190 @@ collapsed when it was revoked) are the closed-valve binding cases.
 * stringency dose-response detail;
 * greener-winner tests.
 
-### What is NOT claimed (tested and null, reported transparently)
+*Detail of every design tested, including the nulls, is in section 6 (ledger).*
+
+## 1. Data
+
+| Source | Coverage | N | Used for |
+|---|---|---|---|
+| Zenodo 10.5281/zenodo.21176249 (clean raw-TED rebuild) | EU/EEA 2012–23 | 8.18 M awards | R1 |
+| Official TED CSV (data.europa.eu `ted-csv`) | EU 2012–23 | 9.6 M awards | R4/R5/R7/R10/R13/R14/R15 |
+| TED Search API v3, eForms (green flags BT-06/774/805; tenders BT-759; lowest tender BT-710; winners) | 2024–25 + **2026 held out** | 675 k + 331 k notices | R2, R6, R8, R12 |
+| eForms Clean Vehicles Directive reporting (OPT-155/156: total, clean and zero-emission vehicles per contract) | 2024–26 | 6,969 notices | R11 |
+| Open Contracting registry (OCDS) | 14 non-EU series | ~4.7 M tenders | R9 |
+| Green-supplier registries: SBTi, EMAS (EC register), EU Ecolabel (ECAT), EU ETS Union Registry with verified emissions | 2026 snapshots | 38.5 k firms | R8, R12 |
+| National legislation (IT, LT, NO and 25 Clean Vehicles Directive transpositions) | — | — | R7, R15 |
+| US FPDS / USAspending archive (all contracts) | FY2012–25 | 57 M actions; 200 k competed base awards ≥$250k (main sample) | generality (`results/revival/us/`) |
+
+## 2. Results (all numbers taken from the JSON outputs)
+
+### R1/R10/R13/R9 — the erosion
+* **Single-bid share** (TED rebuild): 26.4% (2012) → 34.2% (2023). In eForms: 33.9% (2024), 33.8% (2025),
+  **34.8% (2026)**.
+* **Within-market trend:**
+  * +1.04 pp/yr on the independent CSV build (SE 0.12);
+  * zero in 2012–16, rising from 2017;
+  * the shift-share decomposition is within markets (+9.6 pp); sector composition offsets it (−2.8 pp);
+  * 82% of markets rise in each carbon tier;
+  * worst-case disclosure bound: 21.5% → 26.0%.
+  * **By carbon tercile** (within-market, pp/yr): over 2012–23, low 0.81, mid 1.12, high 1.03. Over 2017–23, low 0.83,
+    mid 0.69 and high 0.55 (the high-carbon 95% CI includes 0).
+* **Drivers (R13):** procedure type, price-only award, frameworks, e-auctions, EU funding, lots, value, buyer type and
+  buyer fixed effects explain **≈0%** of the trend (0.93 → 0.92 pp/yr).
+* **Supply side:** the entrant share of awards (no win in that market in the previous two years) falls from ~30%
+  (2014–18) to ~23% (2020–23), i.e. −1.2 pp/yr (p < 10⁻⁴). Distinct winners per 100 awards fall by 0.70 a year
+  (p = 0.0001).
+* **Europe vs elsewhere (R9):** EU +1.16 pp/yr; 14 non-EU series −0.40 pp/yr; difference +1.57 (p = 0.0001).
+* **Directive 2014/24** staggered DiD: +3.5 pp [−0.4, +7.4]. The reform did not reverse the trend.
+
+### R6/R5/R12 — prices
+* **Single bid, within buyer:** +12.3 log points (TED, N = 1.30 M); +14.9 (eForms 2024–25); **+15.4 (2026,
+  pre-registered H3)**.
+* **By number of bids:** prices fall monotonically, to −23% (TED) and −32% (eForms) at 10+ bids.
+* **Green criteria:** +1.1% (TED, p = 0.045); +0.1% (eForms, n.s.).
+
+### R14 — magnitudes (TED-visible contracts, 2019–23 average; notified values, order of magnitude)
+* Single-bid value: €128 bn a year. Embodied emissions in single-bid awards: **51 MtCO₂e a year** (23%). That is 9 Mt a
+  year more than at the 2012–16 share.
+* Excess cost: **€14.8 bn a year** (conservative €9.4 bn).
+* Cost of applying green criteria to the same contracts: **€1.4 bn a year** (upper bound €2.7 bn).
+* Ratio: **10.8×** (conservative 3.4×). The excess cost is 3.2× the carbon value of the embodied emissions at €90/t.
+
+### R2/R5/R12 — voluntary green criteria and competition
+* **eForms 2024–25 (locked plan):** −2.2 pp single bidding within buyer (CI −3.3 to −1.0).
+* **TED 2012–23:** 0.0 pp within buyer × market (SE 0.4).
+* **Adoption event study:** no rise after adoption.
+* **2026 held-out (pre-registered H1): −1.0 pp, upper bound +0.4 pp. Confirmed.**
+
+### R7/R15 — mandates
+| Design | First stage | Single-bid effect |
+|---|---|---|
+| Italy CAM (2016–17; triple difference vs 26 countries) | not measurable in notices | +1.8 pp (SE 3.8, code permutation) |
+| Clean Vehicles Directive (2021–23 staggered, 25 countries) | +3 pp green criteria (p = 0.14) | +3.5 pp (SE 2.6); stacked clean-control 0.0; vs non-covered vehicles +2.1 |
+| **Lithuania** (10% → 50% → 100% GPP 2021–23; vs LV+EE) | **+8 pp green-criteria text (p = 0.002)** | post +2.1 pp (SE 1.7); dose +6.9 pp at full mandate (p = 0.009); vs 10 CEE countries +3.7 (p = 0.017) |
+| Norway (≥30% environmental weight, 2024; exploratory) | not observable (flags unreported) | −1.9 pp (p = 0.06) |
+| **Pooled (IT, CVD, LT)** | | **+2.5 pp (95% CI −0.2 to +5.1)** |
+
+### US generality (FPDS; `results/revival/us/us_results.json`)
+* **Single-offer trend** (within office × PSC4), pp/yr:
+  * main sample: +0.24 (SE 0.13);
+  * FY2012–23: +0.53 (SE 0.17);
+  * awards ≥$25k: +0.51 (SE 0.10);
+  * all standalone awards: +0.58 (SE 0.14).
+* **Sustainability clauses** (FAR 52.223 / energy-efficient / bio-based / environmentally preferable):
+  * single offer: −0.005 (SE 0.012) within office × PSC4 × FY; −0.022 (SE 0.006) with office FE + PSC4 × FY FE;
+  * log(offers): +0.007 to +0.050.
+* **Prices:** FPDS has no buyer estimate, so the bid-versus-estimate premium cannot be tested. Post-award cost growth
+  for single-offer awards is ≤1%.
+* **Carbon-intensive NAICS:** no interactions are significant.
+
+### R16 — stringency and "teeth" (`r16_stringency_and_teeth.py`, Fig. 6)
+* **Sample:** 3.59 M weighted (MEAT) awards with aligned criterion names and weights. 8.3% carry an environmental
+  criterion; its median weight is 15%, and the p90 is 60% (mixed technical-environmental criteria). The average weight
+  rose from 17% (2012) to 28% (2023).
+* **Dose-response** (within buyer; reference = no environmental criterion):
+  * single bid: 0.0 / −1.4 / −0.6 / −0.9 / −0.3 pp for the 0–5 / 5–10 / 10–20 / 20–30 / >30% bins; per +10 pp, −0.07 pp
+    (SE 0.07);
+  * price per +10 pp: −0.02% (SE 0.12);
+  * with buyer × CPV4 fixed effects: same conclusion;
+  * pure environmental criteria: same conclusion.
+* **Teeth** (winner in EMAS / Ecolabel / SBTi; EU ETS emissions per installation):
+  * no consistent dose-response;
+  * isolated positives: EMAS at >30% weight; Ecolabel in contested tenders;
+  * EU ETS: null (12 k awards, 608 firms).
+* **Lithuania, price step:** −6.6% (SE 5.3) against LV+EE; −31% (SE 12) against 10 CEE countries. This is not credible:
+  estimates are sparse and erratic, so the step is **not identified**.
+
+### R11 — delivered clean-vehicle outcomes (null)
+* 4,240 notices (2,833 single-result) report the vehicles bought.
+* Effect of a contested tender:
+  * zero-emission share: −0.3 pp (SE 1.5);
+  * clean share: +2.3 pp (SE 3.6).
+* Price per vehicle: single bid −0.7% (SE 12%; N = 1,232).
+* Green flags show no association with zero-emission share.
+
+### R8/R12 — greener winners (not confirmed)
+* **2024–25 exploratory:**
+  * contested +0.33 pp (p = 0.04); single-bid −0.02 pp;
+  * raw gaps are cross-country composition (FE ladder, Fig. 4a).
+* **2026 pre-registered:**
+  * contested +0.12 pp (p₁ = 0.23); interaction −0.24 pp (p₁ = 0.07). **H2 not confirmed.**
+  * Wider registries (EMAS, Ecolabel, EU ETS) are also null.
+
+## 3. Framing and venue (honest)
+
+**Working title (Analysis):** "Green public procurement delivers only as far as its requirements exceed existing
+practice". Desk-review proposal, 2026-12-04; fallback: "Slack in green public procurement rules explains their low cost
+and limited effect".
+
+**Strengths an editor will see:**
+* one measurable quantity (ex-ante slack) linking instrument-, award- and outcome-level evidence;
+* a binding case with a delivered outcome and null placebos (Norwegian ferries), plus a US federal binding case;
+* a live legislative hook: COM(2026) 590 Art. 98(4), quantified;
+* breadth and two pre-registrations on the cost side.
+
+**Remaining desk weaknesses** (independent desk review, 2026-12-04: ~40% sent out as is, 55–60% if restructured):
+* the binding case is one country;
+* no instrument has slack, cost and delivery all measured;
+* the atlas has 12 heterogeneous cells;
+* the outcome is modelled (corroborated by national metered electricity).
+* Work in progress addresses each: ferry cost per tonne; metered energy; robust estimators (done, R27); a second
+  binding case (R28 partial); a 25–30-cell double-coded atlas.
+
+**Display items (planned):**
+* Fig. 1: slack atlas, ex-ante attainment vs delivery evidence, cost ring, slack valves (built: `results/revival/figures/fig1_slack_atlas.png`, R33);
+* Fig. 2: award-level pivotality and the 30% floor (R23/R29; built: `results/revival/figures/fig2_floor_pivotality.png`, R34);
+* Fig. 3: Norway ferries, event study and placebos (R25/R27);
+* Fig. 4: cost side compressed (voluntary criteria; mandates);
+* Extended Data: erosion, price associations, stakes, dose-response, greener-winner tests, US federal ZEV.
+
+**Preprint (resolved 2026-12-04):** keep Research Square rs-8767793 (v1, CC BY 4.0, no Nature imprint). Do not withdraw
+it, and do not post the new paper as its v2. Disclose it, and the earlier NS submission, at submission. Cite it in Methods
+where its data processing is reused, and recycle no text. Draft wording: `Nature_Sustainability_Revival/PREPRINT_DISCLOSURE.md`.
+Optional: a corrective v2 of the same study that lists the claims since withdrawn (section 4).
+## 4. Earlier claims withdrawn (unchanged)
+
+* Directive −7.2 pp: now +3.5 on clean data.
+* RDD: dead.
+* E-PRTR +65%: a size artefact.
+* Governance-contingent premium: refuted.
+* N = 21.6 M: inflated by the 2018 vintage.
+
+## 5. Reproduction
+
+Order: `r1` → `r2_fetch` / `r2_parse` / `r2_green` → `r4` (download + build) → `r5` → `r6` → `r7` → `r8` → `ocds/*` → `r9` →
+`r10` → `r11` (fetch + analysis) → `r12` (after the 2026 fetch with `YEARS=2026`) → `r13` → `r14` → `r15` → `r3_figures`.
+Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGISTRY`. The registry build script is in
+`scripts/revival/registries/`.
+
+### R32/R33 — Slack atlas double coding and organising figure (2026-12-04)
+* Coder 2 recoded 40 cells blind to coder 1 (instrument, requirement and window only). Agreement: 85% class,
+  α nominal 0.744; α interval 0.946 on share (37 pairs). NJ duplicate (cell 12) was dropped, leaving 39 cells.
+* Adjudication rules: (i) a baseline measured after the rule applied is not slack evidence (timing amendment);
+  (ii) the unit follows the requirement; (iii) the last 1–2 years before application; (iv) aggregate quotas use
+  baseline/target. Each change is recorded in the `adjudication` column.
+* The figure plots x = adjudicated attainment (mean of the two coders where not adjudicated). y = delivery evidence
+  tier, coded from the atlas and our own estimates. Data: `results/revival/fig1_slack_atlas_data.csv`.
+* Limitation, stated in the figure title and caption: delivery is measured for 9 of 37 cells, all chosen by data
+  availability. The figure shows where the evidence sits; it is not a cross-instrument test.
+
+### Independent desk review, fresh context (2026-12-04, after R32–R34)
+* Reviewer setup: no memory of earlier reviews. Its package was cleaned of all earlier verdicts (sections 0, 2 and 3,
+  Figs 1–2, disclosure draft). It judged the work assuming all results are true.
+* Verdict: borderline, leaning decline; ~25–30% chance of being sent out, ~45–50% with the fixes below.
+* Main objection: the thesis is a conditional, and the atlas cannot test it. 28 of 37 cells have no delivery measured,
+  and no slack cell does. The slack-valve refinement looks like it can absorb any outcome.
+* Fixes, ranked:
+  1. Measure delivery for 3–4 slack cells (Buy Clean CO/NY/MN, CA state fleet) plus more binding cells, with one
+     outcome definition, and report the slack–delivery gradient.
+  2. Code valves open/closed for all cells before looking at delivery, using two coders; otherwise demote valves.
+  3. Use metered ferry energy and cut the retired material.
+* Fig. 1: put the size of the delivered change on the y-axis and plot unmeasured cells as a rug. Format: Analysis.
+
+
+## 6. Ledger: tested designs and analysis detail (moved out of the bottom line)
+
+### Tested designs not in the paper, and the R17–R31 analysis detail (moved from section 0 on 2026-12-04)
 * **Delivered environmental outcomes:** competition does not change the zero-emission or clean share of vehicles bought
   (4,240 Clean Vehicles Directive contracts).
 * **Greener winners (2024–25 exploratory):** not confirmed in the pre-registered 2026 replication.
@@ -349,181 +532,3 @@ collapsed when it was revoked) are the closed-valve binding cases.
   * Finland's 2026–27 contracts allow a future pre-registered replication. Data: `/home/user/zdata/second_case/`;
     notes `second_case_ferries_elsewhere.md`.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
-
-## 1. Data
-
-| Source | Coverage | N | Used for |
-|---|---|---|---|
-| Zenodo 10.5281/zenodo.21176249 (clean raw-TED rebuild) | EU/EEA 2012–23 | 8.18 M awards | R1 |
-| Official TED CSV (data.europa.eu `ted-csv`) | EU 2012–23 | 9.6 M awards | R4/R5/R7/R10/R13/R14/R15 |
-| TED Search API v3, eForms (green flags BT-06/774/805; tenders BT-759; lowest tender BT-710; winners) | 2024–25 + **2026 held out** | 675 k + 331 k notices | R2, R6, R8, R12 |
-| eForms Clean Vehicles Directive reporting (OPT-155/156: total, clean and zero-emission vehicles per contract) | 2024–26 | 6,969 notices | R11 |
-| Open Contracting registry (OCDS) | 14 non-EU series | ~4.7 M tenders | R9 |
-| Green-supplier registries: SBTi, EMAS (EC register), EU Ecolabel (ECAT), EU ETS Union Registry with verified emissions | 2026 snapshots | 38.5 k firms | R8, R12 |
-| National legislation (IT, LT, NO and 25 Clean Vehicles Directive transpositions) | — | — | R7, R15 |
-| US FPDS / USAspending archive (all contracts) | FY2012–25 | 57 M actions; 200 k competed base awards ≥$250k (main sample) | generality (`results/revival/us/`) |
-
-## 2. Results (all numbers taken from the JSON outputs)
-
-### R1/R10/R13/R9 — the erosion
-* **Single-bid share** (TED rebuild): 26.4% (2012) → 34.2% (2023). In eForms: 33.9% (2024), 33.8% (2025),
-  **34.8% (2026)**.
-* **Within-market trend:**
-  * +1.04 pp/yr on the independent CSV build (SE 0.12);
-  * zero in 2012–16, rising from 2017;
-  * the shift-share decomposition is within markets (+9.6 pp); sector composition offsets it (−2.8 pp);
-  * 82% of markets rise in each carbon tier;
-  * worst-case disclosure bound: 21.5% → 26.0%.
-  * **By carbon tercile** (within-market, pp/yr): over 2012–23, low 0.81, mid 1.12, high 1.03. Over 2017–23, low 0.83,
-    mid 0.69 and high 0.55 (the high-carbon 95% CI includes 0).
-* **Drivers (R13):** procedure type, price-only award, frameworks, e-auctions, EU funding, lots, value, buyer type and
-  buyer fixed effects explain **≈0%** of the trend (0.93 → 0.92 pp/yr).
-* **Supply side:** the entrant share of awards (no win in that market in the previous two years) falls from ~30%
-  (2014–18) to ~23% (2020–23), i.e. −1.2 pp/yr (p < 10⁻⁴). Distinct winners per 100 awards fall by 0.70 a year
-  (p = 0.0001).
-* **Europe vs elsewhere (R9):** EU +1.16 pp/yr; 14 non-EU series −0.40 pp/yr; difference +1.57 (p = 0.0001).
-* **Directive 2014/24** staggered DiD: +3.5 pp [−0.4, +7.4]. The reform did not reverse the trend.
-
-### R6/R5/R12 — prices
-* **Single bid, within buyer:** +12.3 log points (TED, N = 1.30 M); +14.9 (eForms 2024–25); **+15.4 (2026,
-  pre-registered H3)**.
-* **By number of bids:** prices fall monotonically, to −23% (TED) and −32% (eForms) at 10+ bids.
-* **Green criteria:** +1.1% (TED, p = 0.045); +0.1% (eForms, n.s.).
-
-### R14 — magnitudes (TED-visible contracts, 2019–23 average; notified values, order of magnitude)
-* Single-bid value: €128 bn a year. Embodied emissions in single-bid awards: **51 MtCO₂e a year** (23%). That is 9 Mt a
-  year more than at the 2012–16 share.
-* Excess cost: **€14.8 bn a year** (conservative €9.4 bn).
-* Cost of applying green criteria to the same contracts: **€1.4 bn a year** (upper bound €2.7 bn).
-* Ratio: **10.8×** (conservative 3.4×). The excess cost is 3.2× the carbon value of the embodied emissions at €90/t.
-
-### R2/R5/R12 — voluntary green criteria and competition
-* **eForms 2024–25 (locked plan):** −2.2 pp single bidding within buyer (CI −3.3 to −1.0).
-* **TED 2012–23:** 0.0 pp within buyer × market (SE 0.4).
-* **Adoption event study:** no rise after adoption.
-* **2026 held-out (pre-registered H1): −1.0 pp, upper bound +0.4 pp. Confirmed.**
-
-### R7/R15 — mandates
-| Design | First stage | Single-bid effect |
-|---|---|---|
-| Italy CAM (2016–17; triple difference vs 26 countries) | not measurable in notices | +1.8 pp (SE 3.8, code permutation) |
-| Clean Vehicles Directive (2021–23 staggered, 25 countries) | +3 pp green criteria (p = 0.14) | +3.5 pp (SE 2.6); stacked clean-control 0.0; vs non-covered vehicles +2.1 |
-| **Lithuania** (10% → 50% → 100% GPP 2021–23; vs LV+EE) | **+8 pp green-criteria text (p = 0.002)** | post +2.1 pp (SE 1.7); dose +6.9 pp at full mandate (p = 0.009); vs 10 CEE countries +3.7 (p = 0.017) |
-| Norway (≥30% environmental weight, 2024; exploratory) | not observable (flags unreported) | −1.9 pp (p = 0.06) |
-| **Pooled (IT, CVD, LT)** | | **+2.5 pp (95% CI −0.2 to +5.1)** |
-
-### US generality (FPDS; `results/revival/us/us_results.json`)
-* **Single-offer trend** (within office × PSC4), pp/yr:
-  * main sample: +0.24 (SE 0.13);
-  * FY2012–23: +0.53 (SE 0.17);
-  * awards ≥$25k: +0.51 (SE 0.10);
-  * all standalone awards: +0.58 (SE 0.14).
-* **Sustainability clauses** (FAR 52.223 / energy-efficient / bio-based / environmentally preferable):
-  * single offer: −0.005 (SE 0.012) within office × PSC4 × FY; −0.022 (SE 0.006) with office FE + PSC4 × FY FE;
-  * log(offers): +0.007 to +0.050.
-* **Prices:** FPDS has no buyer estimate, so the bid-versus-estimate premium cannot be tested. Post-award cost growth
-  for single-offer awards is ≤1%.
-* **Carbon-intensive NAICS:** no interactions are significant.
-
-### R16 — stringency and "teeth" (`r16_stringency_and_teeth.py`, Fig. 6)
-* **Sample:** 3.59 M weighted (MEAT) awards with aligned criterion names and weights. 8.3% carry an environmental
-  criterion; its median weight is 15%, and the p90 is 60% (mixed technical-environmental criteria). The average weight
-  rose from 17% (2012) to 28% (2023).
-* **Dose-response** (within buyer; reference = no environmental criterion):
-  * single bid: 0.0 / −1.4 / −0.6 / −0.9 / −0.3 pp for the 0–5 / 5–10 / 10–20 / 20–30 / >30% bins; per +10 pp, −0.07 pp
-    (SE 0.07);
-  * price per +10 pp: −0.02% (SE 0.12);
-  * with buyer × CPV4 fixed effects: same conclusion;
-  * pure environmental criteria: same conclusion.
-* **Teeth** (winner in EMAS / Ecolabel / SBTi; EU ETS emissions per installation):
-  * no consistent dose-response;
-  * isolated positives: EMAS at >30% weight; Ecolabel in contested tenders;
-  * EU ETS: null (12 k awards, 608 firms).
-* **Lithuania, price step:** −6.6% (SE 5.3) against LV+EE; −31% (SE 12) against 10 CEE countries. This is not credible:
-  estimates are sparse and erratic, so the step is **not identified**.
-
-### R11 — delivered clean-vehicle outcomes (null)
-* 4,240 notices (2,833 single-result) report the vehicles bought.
-* Effect of a contested tender:
-  * zero-emission share: −0.3 pp (SE 1.5);
-  * clean share: +2.3 pp (SE 3.6).
-* Price per vehicle: single bid −0.7% (SE 12%; N = 1,232).
-* Green flags show no association with zero-emission share.
-
-### R8/R12 — greener winners (not confirmed)
-* **2024–25 exploratory:**
-  * contested +0.33 pp (p = 0.04); single-bid −0.02 pp;
-  * raw gaps are cross-country composition (FE ladder, Fig. 4a).
-* **2026 pre-registered:**
-  * contested +0.12 pp (p₁ = 0.23); interaction −0.24 pp (p₁ = 0.07). **H2 not confirmed.**
-  * Wider registries (EMAS, Ecolabel, EU ETS) are also null.
-
-## 3. Framing and venue (honest)
-
-**Working title (Analysis):** "Green public procurement delivers only as far as its requirements exceed existing
-practice". Desk-review proposal, 2026-12-04; fallback: "Slack in green public procurement rules explains their low cost
-and limited effect".
-
-**Strengths an editor will see:**
-* one measurable quantity (ex-ante slack) linking instrument-, award- and outcome-level evidence;
-* a binding case with a delivered outcome and null placebos (Norwegian ferries), plus a US federal binding case;
-* a live legislative hook: COM(2026) 590 Art. 98(4), quantified;
-* breadth and two pre-registrations on the cost side.
-
-**Remaining desk weaknesses** (independent desk review, 2026-12-04: ~40% sent out as is, 55–60% if restructured):
-* the binding case is one country;
-* no instrument has slack, cost and delivery all measured;
-* the atlas has 12 heterogeneous cells;
-* the outcome is modelled (corroborated by national metered electricity).
-* Work in progress addresses each: ferry cost per tonne; metered energy; robust estimators (done, R27); a second
-  binding case (R28 partial); a 25–30-cell double-coded atlas.
-
-**Display items (planned):**
-* Fig. 1: slack atlas, ex-ante attainment vs delivery evidence, cost ring, slack valves (built: `results/revival/figures/fig1_slack_atlas.png`, R33);
-* Fig. 2: award-level pivotality and the 30% floor (R23/R29; built: `results/revival/figures/fig2_floor_pivotality.png`, R34);
-* Fig. 3: Norway ferries, event study and placebos (R25/R27);
-* Fig. 4: cost side compressed (voluntary criteria; mandates);
-* Extended Data: erosion, price associations, stakes, dose-response, greener-winner tests, US federal ZEV.
-
-**Preprint (resolved 2026-12-04):** keep Research Square rs-8767793 (v1, CC BY 4.0, no Nature imprint). Do not withdraw
-it, and do not post the new paper as its v2. Disclose it, and the earlier NS submission, at submission. Cite it in Methods
-where its data processing is reused, and recycle no text. Draft wording: `Nature_Sustainability_Revival/PREPRINT_DISCLOSURE.md`.
-Optional: a corrective v2 of the same study that lists the claims since withdrawn (section 4).
-## 4. Earlier claims withdrawn (unchanged)
-
-* Directive −7.2 pp: now +3.5 on clean data.
-* RDD: dead.
-* E-PRTR +65%: a size artefact.
-* Governance-contingent premium: refuted.
-* N = 21.6 M: inflated by the 2018 vintage.
-
-## 5. Reproduction
-
-Order: `r1` → `r2_fetch` / `r2_parse` / `r2_green` → `r4` (download + build) → `r5` → `r6` → `r7` → `r8` → `ocds/*` → `r9` →
-`r10` → `r11` (fetch + analysis) → `r12` (after the 2026 fetch with `YEARS=2026`) → `r13` → `r14` → `r15` → `r3_figures`.
-Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGISTRY`. The registry build script is in
-`scripts/revival/registries/`.
-
-### R32/R33 — Slack atlas double coding and organising figure (2026-12-04)
-* Coder 2 recoded 40 cells blind to coder 1 (instrument, requirement and window only). Agreement: 85% class,
-  α nominal 0.744; α interval 0.946 on share (37 pairs). NJ duplicate (cell 12) was dropped, leaving 39 cells.
-* Adjudication rules: (i) a baseline measured after the rule applied is not slack evidence (timing amendment);
-  (ii) the unit follows the requirement; (iii) the last 1–2 years before application; (iv) aggregate quotas use
-  baseline/target. Each change is recorded in the `adjudication` column.
-* The figure plots x = adjudicated attainment (mean of the two coders where not adjudicated). y = delivery evidence
-  tier, coded from the atlas and our own estimates. Data: `results/revival/fig1_slack_atlas_data.csv`.
-* Limitation, stated in the figure title and caption: delivery is measured for 9 of 37 cells, all chosen by data
-  availability. The figure shows where the evidence sits; it is not a cross-instrument test.
-
-### Independent desk review, fresh context (2026-12-04, after R32–R34)
-* Reviewer setup: no memory of earlier reviews. Its package was cleaned of all earlier verdicts (sections 0, 2 and 3,
-  Figs 1–2, disclosure draft). It judged the work assuming all results are true.
-* Verdict: borderline, leaning decline; ~25–30% chance of being sent out, ~45–50% with the fixes below.
-* Main objection: the thesis is a conditional, and the atlas cannot test it. 28 of 37 cells have no delivery measured,
-  and no slack cell does. The slack-valve refinement looks like it can absorb any outcome.
-* Fixes, ranked:
-  1. Measure delivery for 3–4 slack cells (Buy Clean CO/NY/MN, CA state fleet) plus more binding cells, with one
-     outcome definition, and report the slack–delivery gradient.
-  2. Code valves open/closed for all cells before looking at delivery, using two coders; otherwise demote valves.
-  3. Use metered ferry energy and cut the retired material.
-* Fig. 1: put the size of the delivered change on the y-axis and plot unmeasured cells as a rug. Format: Analysis.
