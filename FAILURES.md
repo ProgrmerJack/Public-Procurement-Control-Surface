@@ -99,3 +99,8 @@ Rule: do not pursue waste-fuel or Danish municipal designs without a less noisy 
 Tried: gate only: KOSTRA kWh/m² (FGK6; resid SD 0.30 log) × single-bid municipal energy awards in TED (7 treated).
 Failed: placebo half-width 0.28 log vs 0.05 effect → ratio 0.18.
 Rule: KOSTRA building energy too noisy and too few treated municipalities; do not pursue with TED treatments.
+
+## 2026-12-04 — US federal fleet AFV/ZEV outcomes × agency procurement competition: closed (access found, design fails)
+Tried: GSA FFR dashboard (JWT-embedded Tableau; not circumvented) → DOE public xlsx (EPAct AFV acquisitions FY2000–25, fuel use by agency).
+Failed: only 28 agencies (C3); vehicles mostly procured centrally via GSA Fleet, so agency contract competition is not the buyer of the outcome (C2).
+Rule: federal fleet outcomes need sub-agency/bureau-level data with agency-run vehicle procurement; not available publicly.
