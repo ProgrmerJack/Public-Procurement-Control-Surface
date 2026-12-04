@@ -1,0 +1,70 @@
+{
+ "status": "decidability gate only; no outcome-treatment link estimated",
+ "noise": {
+  "U07514": {
+   "years": "2008-2025",
+   "n_munis": 289,
+   "mean": 23.2,
+   "sd_cross": 12.69,
+   "sd_yoy": 4.64,
+   "sd_resid_FE": 5.41
+  },
+  "U00502": {
+   "years": "2020-2025",
+   "n_munis": 290,
+   "mean": 50.63,
+   "sd_cross": 24.24,
+   "sd_yoy": 6.65,
+   "sd_resid_FE": 6.96
+  },
+  "U07488": {
+   "years": "2014-2025",
+   "n_munis": 283,
+   "mean": 67.78,
+   "sd_cross": 39.88,
+   "sd_yoy": 20.99,
+   "sd_resid_FE": 20.79
+  }
+ },
+ "gate": {
+  "food": {
+   "kpi": "U07514",
+   "outcome_years": "2015-2024",
+   "municipal_orgs_in_TED": 179,
+   "ever_treated": 129,
+   "switchers": 129,
+   "effect_required": 3.0,
+   "placebo_half_width": 0.995,
+   "ratio": 3.01,
+   "crv1_false_rejection": 0.05
+  },
+  "vehicles": {
+   "kpi": "U00502",
+   "outcome_years": "2020-2024",
+   "municipal_orgs_in_TED": 161,
+   "ever_treated": 100,
+   "switchers": 74,
+   "effect_required": 5.0,
+   "placebo_half_width": 2.224,
+   "ratio": 2.25,
+   "crv1_false_rejection": 0.07
+  },
+  "waste": {
+   "kpi": "U07488",
+   "outcome_years": "2015-2024",
+   "municipal_orgs_in_TED": 126,
+   "ever_treated": 57,
+   "switchers": 57,
+   "effect_required": 5.0,
+   "placebo_half_width": 6.029,
+   "ratio": 0.83,
+   "crv1_false_rejection": 0.037
+  }
+ },
+ "versions": {
+  "python": "3.13.18",
+  "pandas": "3.0.5",
+  "pyfixest": "0.70.1",
+  "duckdb": "2.0.1"
+ }
+}

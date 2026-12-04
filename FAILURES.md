@@ -89,3 +89,8 @@ Rule: validated by run (R17): honest ratios 0.9 (green, 5 LAs) / 1.1 (single bid
 Tried: R17 realised half-widths from CRV1 SEs (UK green: 4 treated LAs → ratio 2.29; FR panel: ratio 1.38).
 Failed: placebo reassignment rejected a true null 15–21% of the time; honest ratios 0.9 and 0.59.
 Rule: with <~30 treated clusters, size and test with placebo/randomisation inference, never CRV1 alone.
+
+## 2026-12-04 — Sweden waste-collection renewable fuel × competition: closed at the gate
+Tried: R18 gate (not run): Kolada U07488 (resid SD 20.8 pp) × single-bid in municipal waste tenders (57 treated).
+Failed: placebo half-width 6.0 pp vs 5 pp effect → ratio 0.83. Denmark: no municipal outcome series found (DST).
+Rule: do not pursue waste-fuel or Danish municipal designs without a less noisy outcome series.
