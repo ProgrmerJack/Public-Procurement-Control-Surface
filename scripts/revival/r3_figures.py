@@ -84,7 +84,7 @@ if r5p.exists() and r6p.exists():
         ax[1].plot([b-1.96*se, b+1.96*se], [yi, yi], color=col, lw=2); ax[1].plot(b, yi, "o", color=col, ms=6, mec="white", mew=1)
         ax[1].text(b+1.96*se+0.6, yi, f"{100*(np.exp(r['b'])-1):+.1f}%", va="center", fontsize=7, color=INK)
     ax[1].axvline(0, color=INK2, lw=0.8); ax[1].set_yticks(y, [r[0] for r in rows], fontsize=7); ax[1].grid(axis="y", visible=False)
-    ax[1].set_xlim(-3, 19); ax[1].set_xlabel("Price vs buyer's estimate (log points ×100), within buyer")
+    ax[1].set_xlim(-3, 19); ax[1].set_xlabel("Price vs estimate (log pts ×100)")
     ax[1].set_title("b  Single bids cost ~10× the green premium", loc="left", fontsize=8, color=INK)
     fig.savefig(FIG/"fig3_price_competition_vs_green.png", dpi=300); fig.savefig(FIG/"fig3_price_competition_vs_green.pdf"); print("fig3 ok")
 
@@ -105,7 +105,7 @@ if r8p.exists():
         ax[1].plot([b-1.96*se, b+1.96*se], [yi, yi], color=col, lw=2); ax[1].plot(b, yi, "o", color=col, ms=6, mec="white", mew=1)
     ax[1].axvline(0, color=INK2, lw=0.8); ax[1].set_yticks([1, 0], [r[0] for r in rows], fontsize=7); ax[1].grid(axis="y", visible=False)
     ax[1].set_ylim(-0.6, 1.6); ax[1].set_xlabel("Green-criteria effect on SBTi winner (pp)")
-    ax[1].set_title("b  Criteria bite only with competition", loc="left", fontsize=8, color=INK)
+    ax[1].set_title("b  2024–25 exploratory; NOT confirmed in 2026", loc="left", fontsize=8, color=INK)
     fig.savefig(FIG/"fig4_green_needs_competition.png", dpi=300); fig.savefig(FIG/"fig4_green_needs_competition.pdf"); print("fig4 ok")
 
 # ---- Fig 5: Europe vs the rest — per-series trends in single bidding ----
