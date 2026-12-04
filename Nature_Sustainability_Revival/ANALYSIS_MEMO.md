@@ -100,6 +100,21 @@
   * EU CVD bindingness could not be measured: eForms vehicle counts are inconsistent; EAFO registrations mix coaches
     with city buses (FAILURES).
   * Scripts `scripts/revival/us/r21_ntd_ict_bindingness.py`, `scripts/revival/r21_cvd_bindingness_check.py`.
+* **R22, Norway ferries: binding requirement → delivered emissions (2026-12-04; gate only, no real link):**
+  * Data:
+    * Statens vegvesen market overview per 1 Jan 2026: 130 connections; current-contract start years, mostly 2019–21.
+    * Endpoints mapped to 120 municipalities via Kartverket place names; 42 endpoints ambiguous within county.
+    * Miljødirektoratet municipal accounts: "Passasjer" shipping CO₂e by municipality, AIS-based. Usable 2016–24 only
+      (zero before 2016). The 2016–19 national total is near-constant, so possibly calibrated.
+  * Gate (re-tendered contract start 2017–24 as event; 83 treated municipalities; placebo, 300 draws):
+    * all municipalities with passenger traffic: half-width 0.12 log, ratio 1.35 at −15% and 2.97 at −30%;
+    * ferry municipalities only: 1.17 / 2.57.
+    * The ratio depends on ferries' share of municipal passenger emissions, which cannot be measured without the link.
+  * The decidable version needs connection-level energy/CO₂ by year. It exists in Ferjedatabanken: the vegvesen
+    workbook's compressed Power Pivot model holds `Tab_Energiforbruk` (connection × year × energy carrier) and
+    `Qry_Ferjer` (vessel × energy carrier), but the format was not decoded. Access requires a Skyttel API request.
+  * Competition side held: 213 Norwegian ferry awards in TED 2012–23 (single-bid share 9–40% a year after 2017).
+  * Scripts: `scripts/revival/r22_norway_ferry_*.py`; results `results/revival/r22_norway_ferry_gate*.json`.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data
