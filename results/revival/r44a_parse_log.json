@@ -10,7 +10,7 @@
  ],
  "procurement_surveys": 214,
  "surveys": 185,
- "tools": 118,
+ "tools": 113,
  "jurisdictions": 31,
  "tools_per_jurisdiction": {
   "australia": 6,
@@ -19,7 +19,7 @@
   "canada": 4,
   "chile": 8,
   "colombia": 7,
-  "costa-rica": 3,
+  "costa-rica": 2,
   "denmark": 3,
   "egypt": 4,
   "ethiopia": 2,
@@ -34,7 +34,7 @@
   "mexico": 6,
   "netherlands": 2,
   "philippines": 3,
-  "poland": 6,
+  "poland": 2,
   "republic-of-korea": 1,
   "saudi-arabia": 1,
   "singapore": 2,
@@ -46,9 +46,9 @@
   "viet-nam": 5
  },
  "firms_per_tool": {
-  "1": 65,
-  "2": 39,
-  "3": 14
+  "1": 58,
+  "2": 38,
+  "3": 17
  },
  "median_answered_cells": 78.0
 }

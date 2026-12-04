@@ -40,6 +40,15 @@ def parse(R):
             if i + 1 < len(R) and R[i + 1] and R[i + 1][0] == "" and len(R[i + 1]) == 2:
                 text[code] = R[i + 1][1]
     return ans, text
+# jurisdiction comes from the survey's own Q2 answer: multi-country firms ship one ZIP listed on several pages
+JMAP = {"european union": "european-union", "eu": "european-union", "united kingdom": "united-kingdom-of-great-britain-and-northern-ireland",
+        "uk": "united-kingdom-of-great-britain-and-northern-ireland", "united states": "united-states-of-america", "usa": "united-states-of-america",
+        "us": "united-states-of-america", "us federal": "united-states-of-america", "korea": "republic-of-korea", "south korea": "republic-of-korea", "republic of korea": "republic-of-korea",
+        "tanzania": "united-republic-of-tanzania", "vietnam": "viet-nam", "viet nam": "viet-nam", "uae": "united-arab-emirates", "united arab emirates": "united-arab-emirates",
+        "turkey": "turkiye", "türkiye": "turkiye", "costa rica": "costa-rica", "saudi arabia": "saudi-arabia", "south africa": "south-africa", "california": "california",
+        **{k: k for k in ["argentina", "australia", "brazil", "canada", "chile", "china", "colombia", "denmark", "egypt", "ethiopia", "france", "germany", "india",
+                          "indonesia", "italy", "japan", "kenya", "mexico", "netherlands", "nigeria", "philippines", "poland", "russia", "rwanda", "singapore",
+                          "sweden", "thailand"]}}
 def has(ans, code, word): return any(word in a for a in ans.get(code, []))
 recs, log = [], {"zips": 0, "files": 0, "unparsed": [], "procurement_surveys": 0}
 for zf in sorted(glob.glob(f"{ZD}/oxcpm/zips/*.zip")) + sorted(glob.glob(f"{ZD}/oxcpm/zips2025/*.zip")):
@@ -54,7 +63,9 @@ for zf in sorted(glob.glob(f"{ZD}/oxcpm/zips/*.zip")) + sorted(glob.glob(f"{ZD}/
         if not ans.get("5.3"): continue      # Q5.3 = Public procurement domain marked
         log["procurement_surveys"] += 1
         tiers = {"supranational": "3.1.7", "national": "3.1.8", "regional": "3.1.9", "local": "3.1.10", "unspecified": "3.1.11", "sectoral": "3.1.12"}
-        r = {"edition": edition, "jurisdiction": jur, "firm": firm, "file": name.split("/")[-1], "tool": text.get("3", ""), "src": text.get("4", ""),
+        q2 = text.get("2", "").strip().lower()
+        jur_q2 = "california" if "california" in q2 else (JMAP.get(q2) or next((v for k, v in sorted(JMAP.items(), key=lambda kv: -len(kv[0])) if len(k) > 3 and k in q2), None))
+        r = {"edition": edition, "jurisdiction": jur_q2 or jur, "jurisdiction_page": jur, "jurisdiction_q2": q2[:60], "firm": firm, "file": name.split("/")[-1], "tool": text.get("3", ""), "src": text.get("4", ""),
              "status_in_force": int(bool(ans.get("7.1"))), "year_adopted": text.get("9", ""),
              "description": text.get("6", "")[:3000]}
         for t, c in tiers.items(): r[f"tier_{t}"] = (ans.get(c) or ["none"])[0]

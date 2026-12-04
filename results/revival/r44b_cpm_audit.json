@@ -1,98 +1,98 @@
 {
  "surveys": 185,
- "tools": 118,
+ "tools": 113,
  "jurisdictions": 31,
  "inter_firm_agreement": {
   "status_in_force": {
-   "tools": 53,
-   "pct_agree": 90.1,
-   "alpha": 0.166
+   "tools": 55,
+   "pct_agree": 91.0,
+   "alpha": 0.169
   },
   "applies_mandatory": {
-   "tools": 53,
-   "pct_agree": 84.0,
-   "alpha": 0.428
+   "tools": 55,
+   "pct_agree": 83.1,
+   "alpha": 0.4
   },
   "env_required": {
-   "tools": 53,
-   "pct_agree": 66.7,
+   "tools": 55,
+   "pct_agree": 67.4,
    "alpha": 0.366
   },
   "env_allowed_only": {
-   "tools": 53,
-   "pct_agree": 74.1,
-   "alpha": 0.427
+   "tools": 55,
+   "pct_agree": 75.3,
+   "alpha": 0.413
   },
   "numeric": {
-   "tools": 53,
-   "pct_agree": 81.5,
-   "alpha": 0.399
+   "tools": 55,
+   "pct_agree": 83.1,
+   "alpha": 0.44
   },
   "optout": {
-   "tools": 53,
-   "pct_agree": 92.6,
-   "alpha": 0.469
+   "tools": 55,
+   "pct_agree": 92.1,
+   "alpha": 0.407
   },
   "sanction_any": {
-   "tools": 53,
-   "pct_agree": 84.0,
-   "alpha": 0.668
+   "tools": 55,
+   "pct_agree": 82.0,
+   "alpha": 0.651
   },
   "implemented": {
-   "tools": 53,
-   "pct_agree": 60.5,
-   "alpha": 0.145
+   "tools": 55,
+   "pct_agree": 62.9,
+   "alpha": 0.153
   },
   "enforced": {
-   "tools": 53,
-   "pct_agree": 72.8,
-   "alpha": 0.445
+   "tools": 55,
+   "pct_agree": 74.2,
+   "alpha": 0.435
   }
  },
- "tools_in_force": 113,
+ "tools_in_force": 108,
  "share_tools_pct": {
   "applies_mandatory": [
-   74.3,
+   74.1,
    79.6
   ],
   "env_required": [
-   45.1,
-   54.9
+   44.4,
+   54.6
   ],
   "env_allowed_only": [
-   28.3,
-   35.4
+   28.7,
+   37.0
   ],
   "numeric": [
-   15.0,
-   23.0
+   14.8,
+   23.1
   ],
   "optout": [
-   7.1,
-   8.8
+   6.5,
+   9.3
   ],
   "sanction_any": [
-   34.5,
-   40.7
+   36.1,
+   41.7
   ],
   "implemented": [
-   46.9,
-   58.4
+   45.4,
+   58.3
   ],
   "enforced": [
-   23.0,
-   31.9
+   23.1,
+   33.3
   ]
  },
  "checkbox_inflation": {
-  "mandatory_tools": 90,
-  "mandatory_without_required_env_content_pct": 50.0,
+  "mandatory_tools": 86,
+  "mandatory_without_required_env_content_pct": 51.2,
   "mandatory_with_numeric_pct": 24.4
  },
  "jurisdictions_with": {
   "any_mandatory": 29,
-  "any_env_required": 27,
-  "any_numeric": 18
+  "any_env_required": 25,
+  "any_numeric": 17
  },
  "jurisdiction_table": {
   "australia": {
@@ -132,9 +132,9 @@
    "any_numeric": 1
   },
   "costa-rica": {
-   "tools": 3,
+   "tools": 2,
    "any_mandatory": 1,
-   "any_env_required": 1,
+   "any_env_required": 0,
    "any_numeric": 0
   },
   "denmark": {
@@ -222,10 +222,10 @@
    "any_numeric": 1
   },
   "poland": {
-   "tools": 6,
+   "tools": 2,
    "any_mandatory": 1,
-   "any_env_required": 1,
-   "any_numeric": 1
+   "any_env_required": 0,
+   "any_numeric": 0
   },
   "republic-of-korea": {
    "tools": 1,
