@@ -13,6 +13,16 @@
  ],
  "procurement_construction_weighted_upper_Gt": 8.56,
  "procurement_construction_weighted_upper_share_pct": 17.7,
+ "world_group_shares_pct": {
+  "vehicles_fuel": 8.9,
+  "elec_heat": 7.4,
+  "construction": 35.5,
+  "equipment": 6.2,
+  "food": 4.8,
+  "public_direct": 13.3,
+  "other": 23.8
+ },
+ "decomposition_max_abs_error_Mt": 0.0,
  "china_share_of_procurement_pct": 45.6,
  "public_share_median_imputed": [
   0.161,

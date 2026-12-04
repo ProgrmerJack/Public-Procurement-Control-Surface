@@ -44,6 +44,24 @@ for r in regions:
                  "gov_cons_MEUR": yg.sum(), "gfcf_MEUR": yk.sum(),
                  "production_Mt": g.groupby(level=0).sum().get(r, 0)/1e9 + fy_r.get(r, 0)/1e9})
 P = pd.DataFrame(rows)
+# product-group decomposition of procurement demand (first-tier unrolling, amendment A2); central public share = pub_lo
+sec = A.index.get_level_values(1); sid = {n: i for i, n in enumerate(A.loc[A.index.get_level_values(0)[0]].index)}
+names = list(A.loc[A.index.get_level_values(0)[0]].index)
+k_of = np.array([names.index(n) for n in sec])
+GRP = np.full(len(sec), "other", dtype=object)
+for a, b, gname in [(56, 56, "vehicles_fuel"), (90, 91, "vehicles_fuel"), (114, 115, "vehicles_fuel"), (95, 110, "elec_heat"),
+                    (67, 72, "construction"), (112, 113, "construction"), (84, 89, "equipment"), (92, 92, "equipment"),
+                    (0, 16, "food"), (34, 45, "food"), (118, 118, "food"), (135, 137, "public_direct")]:
+    GRP[(k_of >= a) & (k_of <= b)] = gname
+PUBS = np.where(GRP == "public_direct")[0]
+
+GROUPS = ["vehicles_fuel", "elec_heat", "construction", "equipment", "food", "public_direct", "other"]
+def decompose(y):
+    c = np.where(GRP == "public_direct", 0.0, m*y)                 # direct final purchases of non-public products
+    c = c + m*(A.values[:, PUBS] @ y[PUBS])                      # inputs bought by public-service sectors
+    inter = m[PUBS]*(A.values[np.ix_(PUBS, PUBS)] @ y[PUBS])   # purchases among public-service sectors (full footprint)
+    c[PUBS] = s[PUBS]*y[PUBS] + inter                          # public sectors' own (scope-1) emissions + inter-public purchases
+    return {g_: float(c[GRP == g_].sum())/1e9 for g_ in GROUPS}
 # public share of GFCF, IMF ICSD 2015-2019
 ic = pd.read_csv(f"{ZD}/mrio/icsd.csv"); ic["yr"] = ic.TIME_PERIOD.astype(int); ic = ic[ic.yr.between(2015, 2019)]
 pv = ic.pivot_table(index=["COUNTRY", "yr"], columns="INDICATOR", values="v").reset_index()
@@ -64,6 +82,14 @@ P["proc_lo_Mt"] = P.gov_cons_Mt + P.pub_lo*P.gfcf_Mt; P["proc_hi_Mt"] = P.gov_co
 # construction-weighted upper bound: public GFCF valued at its EUR amount but at the GHG intensity of construction GFCF
 P["proc_hiC_Mt"] = P.gov_cons_Mt + P.pub_hi*P.gfcf_MEUR*P.gfcf_constr_intensity/1e9
 P["proc_share_lo_pct"] = 100*P.proc_lo_Mt/P.total_fp_Mt; P["proc_share_hi_pct"] = 100*P.proc_hi_Mt/P.total_fp_Mt
+dec = []
+for _, row in P.iterrows():
+    r = row.region
+    y = Y[(r, gov)].reindex(A.index).fillna(0).values + row.pub_lo*Y[(r, gfcf)].reindex(A.index).fillna(0).values
+    d = decompose(y); d["region"] = r; dec.append(d)
+Dg = pd.DataFrame(dec)
+P = P.merge(Dg.rename(columns={g_: "grp_" + g_ for g_ in GROUPS}), on="region")
+P["grp_check"] = P[["grp_" + g_ for g_ in GROUPS]].sum(axis=1) - P.proc_lo_Mt
 P.round(4).to_csv(OUT/"r44c_procurement_footprint.csv", index=False)
 T = P[["gov_cons_Mt", "gfcf_Mt", "total_fp_Mt", "proc_lo_Mt", "proc_hi_Mt", "proc_hiC_Mt", "production_Mt"]].sum()
 R = {"world_total_footprint_Gt": round(T.total_fp_Mt/1e3, 2), "world_production_Gt_check": round(T.production_Mt/1e3, 2),
@@ -72,6 +98,8 @@ R = {"world_total_footprint_Gt": round(T.total_fp_Mt/1e3, 2), "world_production_
      "procurement_share_pct": [round(100*T.proc_lo_Mt/T.total_fp_Mt, 1), round(100*T.proc_hi_Mt/T.total_fp_Mt, 1)],
      "procurement_construction_weighted_upper_Gt": round(T.proc_hiC_Mt/1e3, 2),
      "procurement_construction_weighted_upper_share_pct": round(100*T.proc_hiC_Mt/T.total_fp_Mt, 1),
+     "world_group_shares_pct": {g_: round(100*float(P["grp_" + g_].sum())/float(P.proc_lo_Mt.sum()), 1) for g_ in GROUPS},
+     "decomposition_max_abs_error_Mt": round(float(P.grp_check.abs().max()), 4),
      "china_share_of_procurement_pct": round(100*float(P[P.region == "CN"].proc_lo_Mt.iloc[0])/T.proc_lo_Mt, 1),
      "public_share_median_imputed": [round(med_lo, 3), round(med_hi, 3)], "regions_imputed_share": P[P.pub_share_imputed].region.tolist(),
      "notes": ["EXIOBASE 3.9.6 2022 ixi; GHG = fossil CO2 + 28 CH4 + 265 N2O (no F-gases, no LULUCF)",
