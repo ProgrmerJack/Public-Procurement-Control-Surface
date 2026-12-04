@@ -1,0 +1,196 @@
+{
+ "n_joined": 140878,
+ "excluded": {
+  "r_below_0.999": 11331,
+  "r_above_3": 5476,
+  "ESP": 21806
+ },
+ "n_analysis": 104129,
+ "n_buyers": 26757,
+ "countries": 39,
+ "raw": {
+  "missing|green=0": {
+   "n": 983,
+   "non_lowest": 0.1,
+   "mean_log_premium": 0.0179,
+   "median_premium_if_non_lowest": 0.133
+  },
+  "missing|green=1": {
+   "n": 50,
+   "non_lowest": 0.16,
+   "mean_log_premium": 0.0262,
+   "median_premium_if_non_lowest": 0.112
+  },
+  "price-only|green=0": {
+   "n": 45587,
+   "non_lowest": 0.077,
+   "mean_log_premium": 0.022,
+   "median_premium_if_non_lowest": 0.2
+  },
+  "price-only|green=1": {
+   "n": 9258,
+   "non_lowest": 0.073,
+   "mean_log_premium": 0.0193,
+   "median_premium_if_non_lowest": 0.181
+  },
+  "quality/cost|green=0": {
+   "n": 44335,
+   "non_lowest": 0.11,
+   "mean_log_premium": 0.0198,
+   "median_premium_if_non_lowest": 0.115
+  },
+  "quality/cost|green=1": {
+   "n": 3916,
+   "non_lowest": 0.143,
+   "mean_log_premium": 0.0249,
+   "median_premium_if_non_lowest": 0.117
+  }
+ },
+ "quality_cost": {
+  "non_lowest_cty_fe": {
+   "b": 0.0172,
+   "se": 0.0091,
+   "p": 0.0596,
+   "N": 47826
+  },
+  "non_lowest_buyer_fe": {
+   "b": 0.0163,
+   "se": 0.0104,
+   "p": 0.1187,
+   "N": 32266
+  },
+  "log_premium_cty_fe": {
+   "b": -0.0002,
+   "se": 0.0026,
+   "p": 0.9425,
+   "N": 47826
+  },
+  "log_premium_buyer_fe": {
+   "b": -0.0017,
+   "se": 0.003,
+   "p": 0.5575,
+   "N": 32266
+  }
+ },
+ "quality_weight_ge30": {
+  "n": 34955,
+  "share_ge30": 0.804,
+  "non_lowest_cty_fe": {
+   "b": 0.041,
+   "se": 0.0052,
+   "p": 0.0,
+   "N": 34547
+  },
+  "non_lowest_buyer_fe": {
+   "b": 0.0493,
+   "se": 0.0074,
+   "p": 0.0,
+   "N": 27300
+  },
+  "log_premium_cty_fe": {
+   "b": 0.005,
+   "se": 0.0014,
+   "p": 0.0003,
+   "N": 34547
+  }
+ },
+ "placebo_price_only": {
+  "non_lowest_cty_fe": {
+   "b": -0.0015,
+   "se": 0.0066,
+   "p": 0.8241,
+   "N": 54458
+  },
+  "log_premium_cty_fe": {
+   "b": -0.0022,
+   "se": 0.0029,
+   "p": 0.4536,
+   "N": 54458
+  }
+ },
+ "all_with_crit_control": {
+  "non_lowest": {
+   "b": 0.0038,
+   "se": 0.0054,
+   "p": 0.4732,
+   "N": 103694
+  },
+  "log_premium": {
+   "b": -0.0019,
+   "se": 0.0022,
+   "p": 0.3865,
+   "N": 103694
+  }
+ },
+ "competition_reference_quality_cost": {
+  "single_bid": {
+   "b": -0.05,
+   "se": 0.0151,
+   "p": 0.0009,
+   "N": 38412
+  },
+  "log_tenders": {
+   "b": 0.0801,
+   "se": 0.0234,
+   "p": 0.0006,
+   "N": 38412
+  }
+ },
+ "by_country_quality_cost_non_lowest": {
+  "BGR": {
+   "n": 2580,
+   "green": 906,
+   "gap": 0.001
+  },
+  "CZE": {
+   "n": 1427,
+   "green": 775,
+   "gap": 0.0
+  },
+  "DEU": {
+   "n": 4975,
+   "green": 542,
+   "gap": 0.03
+  },
+  "FIN": {
+   "n": 250,
+   "green": 72,
+   "gap": 0.029
+  },
+  "FRA": {
+   "n": 865,
+   "green": 56,
+   "gap": -0.103
+  },
+  "POL": {
+   "n": 9249,
+   "green": 274,
+   "gap": 0.018
+  },
+  "ROU": {
+   "n": 9232,
+   "green": 356,
+   "gap": 0.03
+  },
+  "SVK": {
+   "n": 270,
+   "green": 53,
+   "gap": 0.024
+  },
+  "SVN": {
+   "n": 1665,
+   "green": 667,
+   "gap": 0.035
+  },
+  "SWE": {
+   "n": 206,
+   "green": 34,
+   "gap": 0.048
+  }
+ },
+ "versions": {
+  "python": "3.13.18",
+  "pandas": "3.0.5",
+  "pyfixest": "0.70.1"
+ }
+}
