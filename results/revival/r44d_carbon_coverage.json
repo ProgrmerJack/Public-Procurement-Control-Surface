@@ -653,5 +653,104 @@
   "CH",
   "NO",
   "TW"
- ]
+ ],
+ "china_supplement": {
+  "lower": {
+   "paper": {
+    "china_Gt": 3.652,
+    "china_pct_of_china": 100.0,
+    "pct_world": 68.4,
+    "pct_assessed_incl_china": 79.5
+   },
+   "mandatory": {
+    "china_Gt": 3.652,
+    "china_pct_of_china": 100.0,
+    "pct_world": 66.5,
+    "pct_assessed_incl_china": 77.4
+   },
+   "env_required_scope_weighted": {
+    "china_Gt": 0.192,
+    "china_pct_of_china": 5.3,
+    "pct_world": 5.7,
+    "pct_assessed_incl_china": 6.7
+   },
+   "narrative_scope_weighted": {
+    "china_Gt": 0.192,
+    "china_pct_of_china": 5.3,
+    "pct_world": 5.2,
+    "pct_assessed_incl_china": 6.0
+   },
+   "numeric_scope_weighted": {
+    "china_Gt": 0.05,
+    "china_pct_of_china": 1.4,
+    "pct_world": 2.5,
+    "pct_assessed_incl_china": 2.9
+   }
+  },
+  "central": {
+   "paper": {
+    "china_Gt": 3.652,
+    "china_pct_of_china": 100.0,
+    "pct_world": 83.4,
+    "pct_assessed_incl_china": 97.0
+   },
+   "mandatory": {
+    "china_Gt": 3.652,
+    "china_pct_of_china": 100.0,
+    "pct_world": 73.5,
+    "pct_assessed_incl_china": 85.5
+   },
+   "env_required_scope_weighted": {
+    "china_Gt": 0.692,
+    "china_pct_of_china": 18.9,
+    "pct_world": 19.3,
+    "pct_assessed_incl_china": 22.5
+   },
+   "narrative_scope_weighted": {
+    "china_Gt": 0.692,
+    "china_pct_of_china": 18.9,
+    "pct_world": 17.3,
+    "pct_assessed_incl_china": 20.1
+   },
+   "numeric_scope_weighted": {
+    "china_Gt": 0.55,
+    "china_pct_of_china": 15.1,
+    "pct_world": 15.0,
+    "pct_assessed_incl_china": 17.4
+   }
+  },
+  "upper": {
+   "paper": {
+    "china_Gt": 3.652,
+    "china_pct_of_china": 100.0,
+    "pct_world": 83.4,
+    "pct_assessed_incl_china": 97.0
+   },
+   "mandatory": {
+    "china_Gt": 3.652,
+    "china_pct_of_china": 100.0,
+    "pct_world": 73.5,
+    "pct_assessed_incl_china": 85.5
+   },
+   "env_required_scope_weighted": {
+    "china_Gt": 0.971,
+    "china_pct_of_china": 26.6,
+    "pct_world": 39.1,
+    "pct_assessed_incl_china": 45.4
+   },
+   "narrative_scope_weighted": {
+    "china_Gt": 0.971,
+    "china_pct_of_china": 26.6,
+    "pct_world": 35.0,
+    "pct_assessed_incl_china": 40.7
+   },
+   "numeric_scope_weighted": {
+    "china_Gt": 0.829,
+    "china_pct_of_china": 22.7,
+    "pct_world": 28.9,
+    "pct_assessed_incl_china": 33.6
+   }
+  }
+ },
+ "china_supplement_note": "single coder on verified official texts; green-building-materials coverage fraction (0.05/0.15/0.40 of sub-national public construction) assumed; Tendering and Bidding Law (infrastructure) has no green requirement"
 }

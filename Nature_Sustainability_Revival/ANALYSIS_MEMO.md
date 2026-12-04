@@ -841,3 +841,28 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   * Tools: 40–43 of 65 are confirmed.
   * Carbon-weighted, scope-weighted narrative layer (lower / central / upper, % of assessed): **6.8 / 21.3 / 56.0**,
     against 8.2 / 26.3 / 65.9 for the checkbox "required" layer.
+* **China primary-statute supplement** (separate row; official texts verified and saved; single coder; codes in
+  `results/revival/r44_china_supplement_codes.csv`, notes in
+  `research_notes/China green public procurement statutes/`):
+  * Instruments:
+    * Energy-saving catalogue 财库〔2019〕19号: 17 ★ mandatory items (PCs, printers, monitors, ACs, water heaters,
+      lamps, TVs, sanitary ware);
+    * Eco-label catalogue 财库〔2019〕18号: preferential only;
+    * NEV circular 财办库〔2024〕269号: ≥ 30% of official-car purchases, "原则上" (in principle);
+    * Green building materials 财库〔2024〕36号: mandatory only in a named list of 101 cities/districts, buildings
+      only;
+    * Government Procurement Law Art. 9 / Regulation Art. 6: general goals;
+    * **Tendering and Bidding Law: no green requirement at all**, and it governs most public infrastructure works.
+  * China coverage, scope-weighted (lower / central / upper, % of China procurement emissions): required
+    5.3 / 18.9 / 26.6; numeric 1.4 / 15.1 / 22.7.
+  * Assumption: the green-building-materials coverage fraction (0.05 / 0.15 / 0.40 of sub-national public
+    construction) has no official split, and is flagged as assumed.
+  * Headroom: the NEV floor (30%) sat below China's national retail NEV share (51.1% in July 2024, snippet), so it is
+    likely slack. To be verified.
+  * **Assessed incl. China = 86% of world procurement emissions.** Central (lower–upper):
+    * narrative-confirmed 20.1% (6.0–40.7);
+    * numeric 17.4% (2.9–33.6) of assessed incl. China;
+    * world shares 17.3% and 15.0%.
+  * Official statistics: 2025 government procurement 3.32 trillion yuan; energy- and water-saving products 38.5 bn
+    yuan (90.9% of those categories); eco-label 81.3 bn yuan (87.4%); green building materials 380 bn yuan across
+    1,080 projects.

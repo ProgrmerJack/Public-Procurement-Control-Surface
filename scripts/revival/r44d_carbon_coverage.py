@@ -146,3 +146,39 @@ print(json.dumps({s: {k: (v["pct_world"], v["pct_assessed"]) for k, v in m[s].it
 print(m["denominators_pct_world"]); print(json.dumps(R["unknown_baseline_band_Z"])); print("fallback:", R["subnational_share_fallback_50pct_regions"])
 for k in ["sensitivity_without_public_direct", "sensitivity_US_public_direct_capped"]:
     print(k, {s: {l: R[k][s][l]["pct_assessed"] for l in ["numeric_scope_weighted", "env_required_scope_weighted"]} for s in THR})
+
+# ---- China primary-statute supplement (separate row; single coder, verified official texts; tracker-only result stays main) ----
+# Codes: results/revival/r44_china_supplement_codes.csv (research_notes/China green public procurement statutes/notes.md).
+CNE, CNS = tier_emissions("CN", "proc_lo_Mt")
+cn_sh = CNS
+def cn_cov(layer, scen):
+    """returns Mt of China procurement emissions covered at this layer (scope-weighted for env/narrative/numeric)"""
+    fr = {"lower": "coverage_fraction_lower", "central": "coverage_fraction_central", "upper": "coverage_fraction_upper"}[scen]
+    tot = CNE["central"] + CNE["sub"]
+    if layer == "paper": return tot
+    if layer == "mandatory": return tot                     # energy-saving ★ items apply mandatorily to all GPL buyers (both tiers)
+    w = dict.fromkeys(GR, 0.0)
+    # energy-saving catalogue: equipment (Q) - env_required and narrative, not numeric
+    if layer in ("env_required", "narrative"): w["equipment"] = 1.0
+    # NEV circular: vehicles; 'in principle' -> excluded in lower for narrative/numeric/env
+    if scen != "lower": w["vehicles_fuel"] = 1.0; w["public_direct"] = {"central": 0.5, "upper": 1.0}[scen]
+    # green building materials: sub-national tier only, construction x assumed city/buildings fraction
+    f = {"lower": 0.05, "central": 0.15, "upper": 0.40}[scen]
+    c = sum(w[k]*cn_sh["grp_" + k] for k in GR)*tot + f*cn_sh["grp_construction"]*CNE["sub"]
+    return c
+CNR = {}
+for scen in THR:
+    CNR[scen] = {}
+    for layer in ["paper", "mandatory", "env_required", "narrative", "numeric"]:
+        key = layer if layer in ("paper", "mandatory") else layer + "_scope_weighted"
+        base = R["main_proc_lo"][scen][key]["Gt"]*1e3
+        cnc = cn_cov(layer, scen)
+        assessed_plus = R["main_proc_lo"]["denominators_Gt"]["assessed"]*1e3 + CNE["central"] + CNE["sub"]
+        world = R["main_proc_lo"]["denominators_Gt"]["world"]*1e3
+        CNR[scen][key] = {"china_Gt": round(cnc/1e3, 3), "china_pct_of_china": round(100*cnc/(CNE["central"] + CNE["sub"]), 1),
+                          "pct_world": round(100*(base + cnc)/world, 1), "pct_assessed_incl_china": round(100*(base + cnc)/assessed_plus, 1)}
+R["china_supplement"] = CNR
+R["china_supplement_note"] = ("single coder on verified official texts; green-building-materials coverage fraction (0.05/0.15/0.40 of sub-national "
+                              "public construction) assumed; Tendering and Bidding Law (infrastructure) has no green requirement")
+json.dump(R, open(RES/"r44d_carbon_coverage.json", "w"), indent=1, default=str)
+print(json.dumps(CNR, indent=1))

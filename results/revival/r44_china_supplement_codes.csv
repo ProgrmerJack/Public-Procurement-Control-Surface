@@ -1,0 +1,8 @@
+instrument,number,tiers,paper,mandatory,env_required,narrative_M,numeric,scope,coverage_fraction_lower,coverage_fraction_central,coverage_fraction_upper,basis
+Energy-saving product catalogue (mandatory ★ items),财库〔2019〕19号 with 财库〔2019〕9号,central+sub,1,1,1,1,0,Q,1,1,1,"17 ★ items 以'★'标注的为政府强制采购产品; all GPL buyers; certification requirement, no numeric target"
+Environmental-label product catalogue,财库〔2019〕18号,central+sub,1,0,0,0,0,BR,0,0,0,"preferential only (优先采购); no ★ items"
+NEV share in official vehicle purchases,财办库〔2024〕269号,central+sub,1,1,1,"lower 0, central/upper 1",1,V,1,1,1,"年度公务用车采购总量中新能源汽车占比原则上不低于30% ('in principle'); lower scenario treats 'in principle' as not binding"
+Green building materials in government-procured buildings (101 cities),财库〔2024〕36号,sub,1,1,1,1,1,C,0.05,0.15,0.40,"named list of 101 cities/districts; buildings only (not infrastructure); 必选类 all green, >=40% 可选类; coverage fraction of China public construction emissions ASSUMED (no official split), flagged"
+Government Procurement Law Art. 9 / Regulation Art. 6,GPL,central+sub,1,0,0,0,0,BR,0,0,0,general goals; no mandatory purchase wording
+Tendering and Bidding Law and Regulation,TBL,central+sub,0,0,0,0,0,none,0,0,0,no green requirement in full text (searched); infrastructure works largely here
+Green road procurement pilot,财库〔2025〕32号,central,1,0,0,0,0,C,0,0,0,pilot tasks only
