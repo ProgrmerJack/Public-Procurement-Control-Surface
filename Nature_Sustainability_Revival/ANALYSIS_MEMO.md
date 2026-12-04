@@ -6,56 +6,58 @@
 (held-out 2026 data). Each was committed *before* the data it governs were fetched.
 **Legal sources:** `LEGAL_DATES.md`, `MANDATES_RESEARCH.md`.
 
-## 0. Bottom line (v3, after the editor-roadmap round)
+## 0. Bottom line (v4: claim discipline after the second editor review, plus stringency and "teeth" tests)
 
-The surviving paper has **three robust, pre-registered or replicated results** and **two honest nulls on environmental
-outcomes**.
+### Headline (Analysis framing)
+> **Green public-procurement criteria carry no detectable competition or price penalty, in Europe and the United States,
+> even when they are heavily weighted.**
 
-**Robust results**
+* **Voluntary green award criteria** leave single bidding unchanged or lower in:
+  * 2.1 M EU awards, 2012–23 (0.0 pp within buyer × market);
+  * 0.4 M eForms awards under a locked plan (−2.2 pp);
+  * **0.23 M held-out 2026 awards, a pre-registered confirmation** (−1.0 pp, upper bound +0.4 pp);
+  * **US federal contracts** (−0.5 pp, SE 1.2).
+* **Price premium:** 0–1% in the EU; 0–3% cost growth in the US.
+* **Stringency dose-response (new):** in 2.1 M weighted awards, each +10 pp of environmental weight in the award
+  formula changes:
+  * single bidding by −0.07 pp (SE 0.07);
+  * bids by +0.2% (SE 0.15);
+  * price by −0.02% (SE 0.12).
+  * Even weights above 30% show no competition cost (−0.3 pp, SE 0.5).
+  * One bin, 20–30% weight, shows +2.8% price (p ≈ 0.01), with no overall gradient.
+  * The "costless because toothless" reading is therefore not supported: criteria with real weight in the award decision
+    are also costless.
+* **Universal mandates:** pooled across Italy CAM, the Clean Vehicles Directive and Lithuania, single bidding rises
+  **+2.5 pp (95% CI −0.2 to +5.1)**, so increases above ~5 pp are ruled out. Lithuania, which has the strongest first
+  stage, shows +2 to +7 pp: the one place where a modest trade-off appears.
 
-1. **Europe's procurement markets are thinning.**
-   * Single bidding rose ~1 pp a year within markets (2016→2022) and has stayed at **34–35% through 2026**. It rose in
-     93% of EU/EEA countries and in every carbon tier.
-   * The rise is **much weaker outside the EU:**
-     * −0.4 pp a year across 14 non-EU OCDS systems (difference +1.6 pp a year, p = 0.0001);
-     * +0.24 to +0.58 pp a year within office × product in **US federal procurement** (FPDS, FY2012–25), about half the
-       EU rate.
-   * It is driven by the **supply side**:
-     * tender design explains **0%** of the trend, and the trend persists within buyer;
-     * the entrant share of awards falls 1.2 pp a year;
-     * winners per award are falling.
-   * **About a quarter of procurement-embodied emissions** (23–27%, roughly 51 MtCO₂e a year in TED-visible contracts)
-     are now bought from a sole bidder.
-2. **Thin markets are expensive.** Single-bid awards cost **+13% (TED 2012–23), +16% (eForms 2024–25) and +17% (2026,
-   pre-registered)** relative to the buyer's estimate. That is ~**€9–15 bn a year** in TED-visible contracts.
-3. **Green criteria are not the problem.**
-   * Voluntary green award criteria show **no competition cost** in three independent EU samples (2.1 M legacy awards;
-     0.4 M eForms awards under a locked plan; **0.23 M held-out 2026 awards, pre-registered and confirmed**) **and in US
-     federal procurement**. US sustainability clauses change the single-offer probability by −0.5 pp (SE 1.2) within
-     office × product × year (N = 137 k), and add 0–3% post-award cost growth.
-   * Their price premium is **0–1%**.
-   * Universal green **mandates** have at most a modest competition cost. Pooling Italy CAM, the Clean Vehicles
-     Directive and Lithuania gives **+2.5 pp (95% CI −0.2 to +5.1)**. Lithuania has the strongest first stage and shows
-     +2 to +7 pp.
-   * Thin markets cost **~11× (conservative ≥3×)** what applying green criteria to the same contracts would cost, and
-     **~3×** the EU ETS carbon value of the emissions embodied in them.
+### Context (not the headline)
+* **Single bidding rose:**
+  * in the EU: 26% → 34–35% (2012 → 2026), within markets, plateauing since 2022;
+  * in US federal procurement: about half that rate;
+  * not in a mixed set of 14 other systems.
+  * The rise is supply-side: tender design explains ≈0%, and the entrant share is falling.
+  * In carbon-intensive sectors it is weakest: their 2017–23 trend CI includes zero.
+* **Single-bid awards are priced 13–17% above the buyer's estimate**, within buyer, in three EU datasets. That is
+  **an association, not an identified effect**. As an upper-bound illustration it implies €9–15 bn a year on
+  TED-visible contracts, against ~€1–3 bn for greening the same contracts.
+* **About a quarter of procurement-embodied emissions (~51 MtCO₂e a year, TED-visible)** are bought on a single bid. This
+  is the *stakes*, not an estimated effect.
 
-**Honest nulls and failures**
-
-* **Delivered environmental outcomes:** in 4,240 Clean Vehicles Directive award notices (2024–26), competition does
-  **not** change the delivered zero-emission or clean vehicle share. The environmental content is set by the buyer's
-  specification; competition sets the price.
-* **"Green criteria select greener suppliers only when contested"** was exploratory in 2024–25 (+0.33 pp). It was
-  **not confirmed** in the pre-registered 2026 replication: contested +0.12 pp, one-sided p = 0.23.
-* Winners matched to EU ETS emissions show directionally consistent but non-significant differences
-  (3,444 awards, 511 firms).
-
-**The resulting thesis:**
-
-> Green public procurement in Europe is limited not by the cost or competition burden of green criteria, which is
-> negligible, but by a decade-long, Europe-specific thinning of supplier markets that raises prices by ~15% on a
-> quarter of procurement-embodied emissions. Green criteria and mandates do not cause it, and transparency reform did
-> not fix it.
+### What is NOT claimed (tested and null, reported transparently)
+* **Delivered environmental outcomes:** competition does not change the zero-emission or clean share of vehicles bought
+  (4,240 Clean Vehicles Directive contracts).
+* **Greener winners (2024–25 exploratory):** not confirmed in the pre-registered 2026 replication.
+* **Environmental weight → certified-green or lower-emitting winners** (2.1 M awards; EMAS, Ecolabel, SBTi, EU ETS):
+  * EMAS winners +0.20 pp at weight >30% (p = 0.02, base 0.42%);
+  * Ecolabel winners +0.13 pp in contested tenders only (p = 0.014, base 0.17%);
+  * no consistent dose-response, and EU ETS winners show no emissions difference.
+  * This is weak evidence at best, given the number of outcomes tested.
+* **Lithuanian mandate chain:**
+  * mandate → green criteria used (+8 pp, p = 0.002) → single bidding (+2 to +7 pp);
+  * the price step is not identified (sparse estimates);
+  * the delivered step is not observable.
+* "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data
 
@@ -132,6 +134,23 @@ outcomes**.
   for single-offer awards is ≤1%.
 * **Carbon-intensive NAICS:** no interactions are significant.
 
+### R16 — stringency and "teeth" (`r16_stringency_and_teeth.py`, Fig. 6)
+* **Sample:** 3.59 M weighted (MEAT) awards with aligned criterion names and weights. 8.3% carry an environmental
+  criterion; its median weight is 15%, and the p90 is 60% (mixed technical-environmental criteria). The average weight
+  rose from 17% (2012) to 28% (2023).
+* **Dose-response** (within buyer; reference = no environmental criterion):
+  * single bid: 0.0 / −1.4 / −0.6 / −0.9 / −0.3 pp for the 0–5 / 5–10 / 10–20 / 20–30 / >30% bins; per +10 pp, −0.07 pp
+    (SE 0.07);
+  * price per +10 pp: −0.02% (SE 0.12);
+  * with buyer × CPV4 fixed effects: same conclusion;
+  * pure environmental criteria: same conclusion.
+* **Teeth** (winner in EMAS / Ecolabel / SBTi; EU ETS emissions per installation):
+  * no consistent dose-response;
+  * isolated positives: EMAS at >30% weight; Ecolabel in contested tenders;
+  * EU ETS: null (12 k awards, 608 firms).
+* **Lithuania, price step:** −6.6% (SE 5.3) against LV+EE; −31% (SE 12) against 10 CEE countries. This is not credible:
+  estimates are sparse and erratic, so the step is **not identified**.
+
 ### R11 — delivered clean-vehicle outcomes (null)
 * 4,240 notices (2,833 single-result) report the vehicles bought.
 * Effect of a contested tender:
@@ -150,7 +169,7 @@ outcomes**.
 
 ## 3. Framing and venue (honest)
 
-**Strongest title:** "Thinning supplier markets, not green criteria, limit Europe's climate procurement".
+**Title (Analysis):** "Green procurement criteria carry no detectable competition or price penalty in Europe and the United States".
 
 **Strengths an editor will see:**
 * breadth: ~12 M EU awards, six sources, 14 non-EU systems, and the US federal universe;
@@ -159,7 +178,7 @@ outcomes**.
   rules: green criteria are not what makes procurement uncompetitive or expensive;
 * candour about the nulls.
 
-**Remaining weakness for *Nature Sustainability*:** there is still **no delivered environmental outcome that responds to
+**Remaining weakness for *Nature Sustainability*, unchanged after two attempts:** there is still **no delivered environmental outcome that responds to
 competition**. The two attempts (clean-vehicle shares; greener winners) are null. The carbon dimension is the *stakes*
 (51 Mt a year bought uncontested), not an estimated effect. The independent editor review said this is decisive for
 this journal.
@@ -168,6 +187,13 @@ this journal.
 * *Nature Communications* or *Nature Climate Change* (policy analysis) if the climate-policy angle is framed tightly;
 * *Economic Policy*, *Climate Policy* or JEEM for the economics.
 * A *Nature Sustainability* "Analysis" remains possible but is not a desk-safe bet.
+
+**Display items for the Analysis framing:**
+* Fig. 2 and Fig. 6: green criteria vs competition (level and dose-response);
+* Fig. 3: price of competition vs green;
+* Table 1: mandates (Italy, the Clean Vehicles Directive, Lithuania, pooled) and the 2026 pre-registered confirmations;
+* Fig. 1 and Fig. 5: context (erosion; Europe, the US and 14 other systems);
+* Fig. 4: exploratory, moved to Extended Data.
 
 ## 4. Earlier claims withdrawn (unchanged)
 
