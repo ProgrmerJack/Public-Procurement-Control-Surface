@@ -925,3 +925,27 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
     (central); scenario bounds 5.8–38.8% and 2.8–31.9%.
   * Files: `scripts/revival/r44h_icio_footprint.py`, `results/revival/r44h_icio_footprint.{csv,json}`,
     `r44d_carbon_coverage_icio.json` (`MRIO=icio`).
+* **R44 desk review (fresh-context reviewer; package = R44 memo sections, R43, case illustrations, design doc,
+  funnel figure, draft disclosure; results assumed true).**
+  * **Verdict: borderline, leaning decline — ~25–30% sent out as submitted; 35–40% as an *Analysis* with fixes;
+    <15% as an *Article*.** Question judged big and new (8 Gt, ~1/6 of global footprint; first carbon-weighted
+    audit of what rules require).
+  * **Biggest decline reason:** headline range too wide to be a finding (numeric 2.8–31.9%, narrative 5.8–38.8%
+    incl. China), and the width is driven by analyst choices — single-coder product scope with an arbitrary
+    "broad" valuation, a source instrument with α = 0.14 on env_required, a China supplement (45% of denominator)
+    read by the author, model coders with no human check. "Locked before analysis" buys nothing when dated with the
+    analysis and carrying a post-hoc amendment. Coverage ≠ delivery.
+  * **Fixes ranked:** (1) rule-by-rule human product-scope coding of all in-force tools (two coders, ≥1 procurement
+    lawyer), drop the "broad" scenario valuation, decompose the residual range by source; target ±5 pt or make
+    ambiguity the headline (3–5 weeks). (2) Human double-coding of narrative layer and ~150 of 600 EU awards;
+    Chinese procurement-law expert sign-off on the China supplement (3–6 weeks). (3) "Binds beyond current
+    practice" layer for the 10–15 rules carrying most numeric coverage (threshold vs pre-rule practice, cf. China
+    NEV 30% floor vs ~51% market) — turns the Z band into the result (4–8 weeks).
+  * **Housekeeping:** PREPRINT_DISCLOSURE.md describes a different paper — rewrite; make ICIO (or US-capped)
+    primary given the US public-direct anomaly; state the denominator (6.3–8.9 Gt) consistently.
+  * **Figure:** right shape, but mixed denominators and very wide bars advertise the weakness; panel a title
+    (8.1–8.9) conflicts with text (6.3–8.9) and labels collide. Proposed redraw: one funnel in absolute Gt from
+    ~8 Gt to "numeric with measured baseline" (~0.2 Gt, ~2%), with China/unassessed as stacked segments.
+  * **Framing:** Analysis, not Article; promote the EU tender-text audit (1 in 7 green-flagged awards checkable)
+    to a main-text second leg. Suggested title: "Climate rules cover most public procurement emissions on paper
+    but bind little of them".
