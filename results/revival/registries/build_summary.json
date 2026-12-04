@@ -1,0 +1,21 @@
+{
+ "per_signal": {
+  "EU_ETS": 17700,
+  "SBTi": 14034,
+  "EMAS": 4270,
+  "EU_Ecolabel": 2542
+ },
+ "per_signal_unique_norm": {
+  "EMAS": 4232,
+  "EU_ETS": 17395,
+  "EU_Ecolabel": 2515,
+  "SBTi": 14002
+ },
+ "per_signal_with_id": {
+  "EU_ETS": 17040,
+  "EU_Ecolabel": 2026,
+  "SBTi": 3985
+ },
+ "dropped_short_norm": 583,
+ "no_country": {}
+}

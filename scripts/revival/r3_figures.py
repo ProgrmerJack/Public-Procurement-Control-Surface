@@ -92,14 +92,13 @@ if r5p.exists() and r6p.exists():
 r8p = RES/"r8_green_criteria_select_greener.json"
 if r8p.exists():
     r8 = json.load(open(r8p)); fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.6), constrained_layout=True)
-    raw = r8["raw"]; xs = np.arange(2); w = 0.38
-    for i, g in enumerate([0, 1]):
-        v = [100*raw[f"green={g},single_bid=0"], 100*raw[f"green={g},single_bid=1"]]
-        bars = ax[0].bar(xs+(i-0.5)*w, v, w*0.92, color=C["low"] if g else "#b8b8b8")
-        for b_, vv in zip(bars, v): ax[0].text(b_.get_x()+b_.get_width()/2, vv+0.03, f"{vv:.2f}", ha="center", fontsize=6.5, color=INK)
-    ax[0].set_xticks(xs, ["Contested (≥2 bids)", "Single bid"]); ax[0].set_ylabel("Awards won by SBTi-validated firm (%)")
-    ax[0].set_ylim(0, 2.0); ax[0].text(-0.45, 1.85, "grey: no green criteria   blue: green criteria", fontsize=6, color=INK2)
-    ax[0].set_title("a  Raw shares, eForms 2024–25", loc="left", fontsize=8, color=INK)
+    L = r8["fe_ladder"]; steps = ["raw", "country", "market", "market+value", "buyer"]; xs = np.arange(len(steps))
+    for nm, col, off in [("contested", C["low"], -0.1), ("single_bid", C["high"], 0.1)]:
+        b = [100*L[nm][k]["b"] for k in steps]; se = [100*L[nm][k]["se"] for k in steps]
+        ax[0].errorbar(xs+off, b, yerr=[1.96*x for x in se], color=col, marker="o", ms=4, lw=1.5, capsize=2, label="Contested" if nm == "contested" else "Single bid")
+    ax[0].axhline(0, color=INK2, lw=0.8); ax[0].set_xticks(xs, ["Raw", "+Country", "+Market\n×month", "+Value", "+Buyer"], fontsize=7)
+    ax[0].set_ylabel("Green-criteria effect on SBTi winner (pp)"); ax[0].legend(frameon=False, fontsize=7)
+    ax[0].set_title("a  Raw gaps are cross-country composition", loc="left", fontsize=8, color=INK)
     rows = [("Contested tenders", r8["green_contested_only"]["g"]), ("Single-bid tenders", r8["green_single_bid_only"]["g"])]
     for yi, (lab, r) in zip([1, 0], rows):
         b, se = 100*r["b"], 100*r["se"]; col = C["low"] if yi else C["high"]

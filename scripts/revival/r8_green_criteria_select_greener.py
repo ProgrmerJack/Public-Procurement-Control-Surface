@@ -36,4 +36,8 @@ for _ in range(200):
     dd = d.assign(g=d.groupby("ccp").g.transform(lambda s: rng.permutation(s.values)))
     perm.append(pf.feols(f"y ~ g + sb + g:sb | {FE}", data=dd).coef()["g:sb"])
 perm = np.array(perm); R["placebo_interaction"] = {"null_sd": round(float(perm.std()), 5), "p_two_sided": round(float(np.mean(np.abs(perm) >= abs(b0))), 4)}
+R["fe_ladder"] = {}
+for nm, sub in [("contested", d[d.sb == 0]), ("single_bid", d[d.sb == 1])]:
+    R["fe_ladder"][nm] = {k: tid(pf.feols(f, data=sub, vcov={"CRV1": "buyer"}))["g"] for k, f in
+        [("raw", "y ~ g"), ("country", "y ~ g | country"), ("market", "y ~ g | ccp + date"), ("market+value", "y ~ g | ccp + date + vb"), ("buyer", f"y ~ g | {FE}")]}
 json.dump(R, open(OUT/"r8_green_criteria_select_greener.json", "w"), indent=1, default=str); print(json.dumps(R, indent=1, default=str)[:5000])
