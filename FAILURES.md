@@ -78,9 +78,14 @@ Rule: do not run country-level CVD outcome designs; would need operator- or conc
 ## 2026-12-04 — French canteen organic share × catering competition: below decidability with current data
 Tried: gate check only (not run): ma cantine 2021–24 (SD 15.1 pp; within-canteen Δ SD 7.3 pp) × TED FR catering 2017–23 (586 buyers).
 Failed: half-width ~2.0–4.8 pp vs 3 pp target effect → ratio 0.6–1.5; DECP has no offers/env fields before 2024.
-Rule: rerun the gate when the 2025 campaign is published: DECP 2024–26 (1,122 buyers) + 2024 baseline → est. ratio ~3.5.
+Rule: gate validated by run (R17): honest ratios 0.4–1.6; for the 2025 ANCOVA budget ~2.5–3 (not 3.5): rerun gate on real 2025 data.
 
 ## 2026-12-04 — UK DEC measured energy × energy-contract competition/criteria: below decidability
 Tried: gate check only (not run): DEC 2008–26 (622k certs; LA-year Δ mean log CO2/m² SD 0.106) × UK TED energy awards 2012–20.
 Failed: DEC has no owner field → link only at LA level; 421 matched awards, ~11 green, ~9 single-bid → ratio ~0.75.
-Rule: needs a building-level contract link (UPRN/address in notices); do not re-slice LA-level data.
+Rule: validated by run (R17): honest ratios 0.9 (green, 5 LAs) / 1.1 (single bid, 8 LAs); needs a building-level contract link.
+
+## 2026-12-04 — Clustered SEs with few treated clusters overstate decidability
+Tried: R17 realised half-widths from CRV1 SEs (UK green: 4 treated LAs → ratio 2.29; FR panel: ratio 1.38).
+Failed: placebo reassignment rejected a true null 15–21% of the time; honest ratios 0.9 and 0.59.
+Rule: with <~30 treated clusters, size and test with placebo/randomisation inference, never CRV1 alone.

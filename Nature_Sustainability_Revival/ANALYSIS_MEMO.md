@@ -61,10 +61,13 @@
   * the price step is not identified (sparse estimates);
   * the delivered step is not observable.
 * **Delivered-outcome designs closed at the decidability gate (2026-12-04; not run; details in `FAILURES.md`):**
-  * *French canteen organic share × catering competition/criteria:* SD 15.1 pp; 586 matched buyers; ratio 0.6–1.5. It
-    becomes decidable (~3.5) with the 2025 canteen campaign plus DECP 2024–26.
+  * *French canteen organic share × catering competition/criteria:* SD 15.1 pp; 573 matched buyers. Gate-validation
+    runs (R17, user-requested) give honest ratios 0.4–1.6 against a 3 pp effect. The 2025 canteen campaign plus DECP
+    2024–26 budget is ~2.5–3.
   * *UK DEC measured energy × energy-contract competition/criteria:* there is no owner field, so the link is at local
-    authority level only; ~10 treated awards; ratio ~0.75.
+    authority level only. R17 with placebo inference gives honest ratios 0.9 (green; 5 councils) and 1.1 (single bid;
+    8 councils). The only well-powered contrast is any energy contract (79 councils, ratio 3.9), which does not test
+    competition or criteria: −0.9% CO₂/m², placebo half-width ±1.3%.
   * *Clean Vehicles Directive targets × bus registrations:* targets non-binding for most countries; ratio <1.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 

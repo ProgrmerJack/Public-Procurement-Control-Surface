@@ -1,0 +1,143 @@
+{
+ "status": "gate-validation runs requested by user; not confirmatory; not registered",
+ "date_run": "2026-12-04T09:25:54.328066+00:00",
+ "post_hoc_fixes_after_review": [
+  "A4: build 2023/2024 wide table by canteen_id only (pivot dropped NaN-department / changed-SIRET canteens); SIREN and department from the 2024 row",
+  "A4: green = any clause/criterion in env list (was startswith('Pas') exclusion)",
+  "B: identical normalisation on both sides (non-letters -> space, collapse spaces); council patterns add 'metropolitan borough/district council', 'county borough council'; aliases durham->county durham, newcastle->newcastle upon tyne, bristol city council->bristol city of, hull city council->kingston upon hull city of, herefordshire council->herefordshire county of",
+  "B: buyers naming more than one council are excluded (were assigned to the longest name)",
+  "B3: any such award regardless of n_offers (was n_offers.notna())",
+  "B1/B2/B3, A3: add placebo (randomisation) inference: 500 draws reassigning treated units' treatment-year patterns to random untreated units; honest half-width = 1.96*SD(placebo b); report placebo rejection rate of |b/se|>1.96",
+  "Original pre-fix output kept at results/revival/r17_gate_validation_run1_prefix.json"
+ ],
+ "A_rows": {
+  "raw": 40079,
+  "kept_canteen_years": 40079,
+  "canteens": 25044
+ },
+ "A_link": {
+  "ted_buyers": 1279,
+  "matched_canteen_years": 3862,
+  "matched_canteens": 2302,
+  "matched_buyers": 573,
+  "green_buyers": 189
+ },
+ "A1_green_any": {
+  "b": -2.43714,
+  "se": 2.26676,
+  "p": 0.2828,
+  "N": 3779,
+  "realised_half_width": 4.44284,
+  "predicted_half_width": 2.6,
+  "required_effect": 3.0,
+  "realised_ratio": 0.68
+ },
+ "A2_sb_share": {
+  "b": 4.67121,
+  "se": 4.17676,
+  "p": 0.2639,
+  "N": 3779,
+  "realised_half_width": 8.18645,
+  "predicted_half_width": 4.8,
+  "required_effect": 3.0,
+  "realised_ratio": 0.37
+ },
+ "A3_panel": {
+  "b": 0.60764,
+  "se": 1.1083,
+  "p": 0.584,
+  "N": 2536,
+  "realised_half_width": 2.17226,
+  "predicted_half_width": 2.0,
+  "required_effect": 3.0,
+  "realised_ratio": 1.38,
+  "treat_switchers_buyers": 52,
+  "placebo": {
+   "placebo_sd": 2.59935,
+   "honest_half_width": 5.09472,
+   "placebo_rejection_rate_nominal5": 0.176,
+   "treated_units": 140
+  },
+  "honest_ratio": 0.59,
+  "linkability_note": "TED FR buyer-ID linkability rises 25% (2017) -> 52% (2023); switches may partly reflect coverage, not procurement"
+ },
+ "A4_decp_proxy": {
+  "b": -2.11872,
+  "se": 0.96712,
+  "p": 0.0295,
+  "N": 768,
+  "realised_half_width": 1.89555,
+  "predicted_half_width": 0.9,
+  "required_effect": 3.0,
+  "realised_ratio": 1.58,
+  "note": "timing imperfect: contracts notified in 2024 vs 2024 purchases; proxy for gated 2025 ANCOVA",
+  "buyers": 238
+ },
+ "B_link": {
+  "uk_energy_awards": 486,
+  "las_matched": 79,
+  "green": 12,
+  "single_bid": 10
+ },
+ "B1_green": {
+  "b": -0.00895,
+  "se": 0.01258,
+  "p": 0.4775,
+  "N": 3177,
+  "realised_half_width": 0.02467,
+  "predicted_half_width": 0.066,
+  "required_effect": 0.05,
+  "realised_ratio": 2.03,
+  "treated_cells": 11,
+  "placebo": {
+   "placebo_sd": 0.02839,
+   "honest_half_width": 0.05564,
+   "placebo_rejection_rate_nominal5": 0.214,
+   "treated_units": 5
+  },
+  "honest_ratio": 0.9
+ },
+ "B2_single_bid": {
+  "b": -0.03328,
+  "se": 0.01486,
+  "p": 0.0258,
+  "N": 3177,
+  "realised_half_width": 0.02912,
+  "predicted_half_width": 0.066,
+  "required_effect": 0.05,
+  "realised_ratio": 1.72,
+  "treated_cells": 13,
+  "placebo": {
+   "placebo_sd": 0.02403,
+   "honest_half_width": 0.04711,
+   "placebo_rejection_rate_nominal5": 0.154,
+   "treated_units": 8
+  },
+  "honest_ratio": 1.06
+ },
+ "B3_any_energy_award": {
+  "b": -0.00948,
+  "se": 0.00613,
+  "p": 0.1232,
+  "N": 3177,
+  "realised_half_width": 0.01202,
+  "predicted_half_width": 0.066,
+  "required_effect": 0.05,
+  "realised_ratio": 4.16,
+  "treated_cells": 212,
+  "placebo": {
+   "placebo_sd": 0.00647,
+   "honest_half_width": 0.01268,
+   "placebo_rejection_rate_nominal5": 0.052,
+   "treated_units": 79
+  },
+  "honest_ratio": 3.94
+ },
+ "versions": {
+  "python": "3.13.18",
+  "pandas": "3.0.5",
+  "duckdb": "2.0.1",
+  "pyfixest": "0.70.1",
+  "numpy": "2.5.3"
+ }
+}

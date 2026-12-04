@@ -1,0 +1,105 @@
+{
+ "status": "gate-validation runs requested by user; not confirmatory; not registered",
+ "date_run": "2026-12-04T09:19:07.718607+00:00",
+ "A_rows": {
+  "raw": 40079,
+  "kept_canteen_years": 40079,
+  "canteens": 25044
+ },
+ "A_link": {
+  "ted_buyers": 1279,
+  "matched_canteen_years": 3862,
+  "matched_canteens": 2302,
+  "matched_buyers": 573,
+  "green_buyers": 189
+ },
+ "A1_green_any": {
+  "b": -2.43714,
+  "se": 2.26676,
+  "p": 0.2828,
+  "N": 3779,
+  "realised_half_width": 4.44284,
+  "predicted_half_width": 2.6,
+  "required_effect": 3.0,
+  "realised_ratio": 0.68
+ },
+ "A2_sb_share": {
+  "b": 4.67121,
+  "se": 4.17676,
+  "p": 0.2639,
+  "N": 3779,
+  "realised_half_width": 8.18645,
+  "predicted_half_width": 4.8,
+  "required_effect": 3.0,
+  "realised_ratio": 0.37
+ },
+ "A3_panel": {
+  "b": 0.60764,
+  "se": 1.1083,
+  "p": 0.584,
+  "N": 2536,
+  "realised_half_width": 2.17226,
+  "predicted_half_width": 2.0,
+  "required_effect": 3.0,
+  "realised_ratio": 1.38,
+  "treat_switchers_buyers": 52
+ },
+ "A4_decp_proxy": {
+  "b": -2.12488,
+  "se": 0.97178,
+  "p": 0.0298,
+  "N": 733,
+  "realised_half_width": 1.90469,
+  "predicted_half_width": 0.9,
+  "required_effect": 3.0,
+  "realised_ratio": 1.58,
+  "note": "timing imperfect: contracts notified in 2024 vs 2024 purchases; proxy for gated 2025 ANCOVA",
+  "buyers": 236
+ },
+ "B_link": {
+  "uk_energy_awards": 421,
+  "las_matched": 69,
+  "green": 11,
+  "single_bid": 8
+ },
+ "B1_green": {
+  "b": 0.00571,
+  "se": 0.01112,
+  "p": 0.6079,
+  "N": 3177,
+  "realised_half_width": 0.0218,
+  "predicted_half_width": 0.066,
+  "required_effect": 0.05,
+  "realised_ratio": 2.29,
+  "treated_cells": 9
+ },
+ "B2_single_bid": {
+  "b": -0.02949,
+  "se": 0.02968,
+  "p": 0.3213,
+  "N": 3177,
+  "realised_half_width": 0.05818,
+  "predicted_half_width": 0.066,
+  "required_effect": 0.05,
+  "realised_ratio": 0.86,
+  "treated_cells": 10
+ },
+ "B3_any_energy_award": {
+  "b": -0.00837,
+  "se": 0.00689,
+  "p": 0.2257,
+  "N": 3177,
+  "realised_half_width": 0.01351,
+  "predicted_half_width": 0.066,
+  "required_effect": 0.05,
+  "realised_ratio": 3.7,
+  "treated_cells": 168
+ },
+ "versions": {
+  "python": "3.13.18",
+  "pandas": "3.0.5",
+  "duckdb": "2.0.1",
+  "pyfixest": "0.70.1",
+  "numpy": "2.5.3"
+ }
+}
