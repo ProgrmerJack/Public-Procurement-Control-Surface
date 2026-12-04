@@ -137,6 +137,31 @@
     measured) / binding on a label (compliance, no delivery).
   * Descriptive; the cells are not yet comparable. Voluntary EU criteria await the pivotality test (R23: fetching
     BT-720 winning and BT-710 lowest tender values, 2024–26).
+* **Slack atlas: inclusion and coding rule (fixed 2026-12-04, before further cells are added).**
+  * **Universe:** statutory or regulatory green public-procurement requirements in the EU (EU-level and national), the
+    US (federal and state), Norway, Japan and Korea that set a checkable standard on what is bought (share,
+    label/class, emission or GWP limit, fuel/drivetrain).
+  * **Inclusion:**
+    * a public source quantifies practice before the requirement applied;
+    * the source is not chosen for its result;
+    * every instrument that meets these conditions is coded, whatever its result.
+  * **Slack measure:** share of buyers, facilities, products or market already meeting the requirement in the last
+    1–2 years before it applied. The unit follows the requirement's own unit.
+  * **Class:** slack if ≥ 2/3 already compliant; binding if ≤ 1/3; intermediate otherwise. "Binding on a label" if
+    compliance is met by an attribute that does not fix the environmental outcome (e.g., flex-fuel capability).
+  * **Outcomes coded separately:** delivery (the environmental attribute or quantity actually delivered) and cost
+    (competition/price), each with its source; "not measured" where absent.
+  * **Candidates still to code:**
+    * EU Energy Efficiency Directive Art. 6 (central-government purchases in the highest energy-label classes);
+    * EU Energy Star Regulation (office equipment, to 2018);
+    * EPBD near-zero-energy public buildings (2019);
+    * US EO 13423/13514 (EPEAT, biobased), EO 14057 (federal ZEV);
+    * Buy Clean CO, NY, NJ, MN, OR;
+    * state transit ZEB mandates (NY, IL, MA, NJ);
+    * Japan Green Purchasing Act;
+    * Korea mandatory green-product purchasing;
+    * Italy CAM;
+    * Norway 30% environmental weight.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data
