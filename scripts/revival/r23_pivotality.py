@@ -73,6 +73,7 @@ R["excluded"]["winner_above_highest"] = int(d.above_hi.sum()); d = d[d.above_hi 
 novar = [c for c, g in d.groupby("country") if (g.r <= 1.001).all()]; R["excluded"]["no_variation_countries"] = novar  # D2
 d = d[~d.country.isin(novar)].copy()
 d["non_lowest"] = (d.r > 1.001).astype(int); d["prem"] = np.log(d.r).clip(lower=0); d["cty"] = d.country + "_" + d.cpv2 + "_" + d.yr
+if os.environ.get("FRAME_OUT"): d.to_parquet(os.environ["FRAME_OUT"])
 R["n_analysis"] = len(d); R["n_buyers"] = int(d.buyer.nunique()); R["countries"] = int(d.country.nunique())
 R["raw"] = {f"{c}|green={g}": {"n": int(len(s)), "non_lowest": round(s.non_lowest.mean(), 3), "mean_log_premium": round(s.prem.mean(), 4),
             "median_premium_if_non_lowest": round(float(np.expm1(s.prem[s.non_lowest == 1].median())), 3) if s.non_lowest.sum() else None}

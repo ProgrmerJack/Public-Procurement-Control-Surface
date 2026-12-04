@@ -240,6 +240,17 @@
   * Reading: a binding requirement on the drivetrain moved purchases and electricity use; a fleet-level petroleum
     effect is not yet visible. FY2012 edition looks incomplete (fleet 455k vs ~640k).
   * Scripts: `scripts/revival/us/r28_federal_fleet_panel.py`, `r28b_federal_zev_delivery.py`.
+* **R29, the proposed EU 30% quality floor (COM(2026) 590 Art. 98(4)): policy display (2026-12-04).**
+  * Data: R23 frame, 91,740 single-lot eForms awards 2024–26.
+  * Regimes: 59.2% price-only, 26.3% quality ≥30%, 7.7% quality <30%, 6.8% criteria missing.
+  * Correction to the earlier framing: the floor is slack only for quality-weighted awards (77% of those already
+    comply). It binds for the 72% of awards below it, mostly price-only, unless Art. 98(5) derogations apply.
+  * Within country × CPV2 × year, relative to price-only awards (associational):
+    * winner ≠ lowest: +3.7 pp (q < 30%) and +9.2 pp (q ≥ 30%);
+    * premium over lowest: +0.5% and +1.4%.
+  * Implied if all below-floor awards moved to ≥30% quality with no derogation: winner changes in +6.3% of all awards;
+    mean premium +1.0%.
+  * Script `scripts/revival/r29_quality_floor_policy.py`; `results/revival/r29_quality_floor_policy.json`.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data

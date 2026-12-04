@@ -1,0 +1,51 @@
+{
+ "n": 91740,
+ "shares": {
+  "price_only": 0.5919,
+  "q_ge30": 0.263,
+  "q_lt30": 0.077,
+  "missing": 0.0681
+ },
+ "within_cty_vs_price_only": {
+  "non_lowest": {
+   "q_lt30": {
+    "b": 0.0368,
+    "se": 0.0046
+   },
+   "q_ge30": {
+    "b": 0.092,
+    "se": 0.0041
+   }
+  },
+  "prem": {
+   "q_lt30": {
+    "b": 0.0047,
+    "se": 0.0009
+   },
+   "q_ge30": {
+    "b": 0.0143,
+    "se": 0.0009
+   }
+  }
+ },
+ "raw_rates": {
+  "price_only": {
+   "non_lowest": 0.0455,
+   "prem": 0.0098
+  },
+  "q_ge30": {
+   "non_lowest": 0.1513,
+   "prem": 0.0241
+  },
+  "q_lt30": {
+   "non_lowest": 0.059,
+   "prem": 0.0071
+  }
+ },
+ "implied_if_all_below_floor_move_to_ge30": {
+  "share_of_awards_below_floor": 0.7178,
+  "additional_winner_changes_pp_of_all_awards": 6.3,
+  "additional_mean_log_premium_all_awards": 0.0099,
+  "caveat": "price-only vs quality contrasts are associational (regime chosen by buyers); Art. 98(5) derogations would reduce the affected share"
+ }
+}
