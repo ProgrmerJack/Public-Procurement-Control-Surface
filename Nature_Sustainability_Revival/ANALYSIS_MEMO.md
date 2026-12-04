@@ -162,23 +162,27 @@
     * Korea mandatory green-product purchasing;
     * Italy CAM;
     * Norway 30% environmental weight.
-* **R23, pivotality: do award criteria change who wins? (2026-12-04; full 2024-01–2026-11 eForms; spec fixed in script
-  before the full run; fresh-context review pending).**
-  * Sample: 104,129 single-lot awards with lowest (BT-710) and winning (BT-720) tender values; 26,757 buyers; 39
-    countries. Excluded: winner < lowest (11,331), ratio > 3 (5,476), Spain (21,806; winning values incl. VAT).
-  * Raw rates: the lowest bid wins 89% of quality/cost awards. Price-only awards show 7.7% non-lowest, which is the
-    reporting-noise floor.
-  * Green flag in quality/cost awards (country × CPV2 × year FE): winner ≠ lowest +1.7 pp (SE 0.9, p = 0.06);
-    within buyer +1.6 pp (SE 1.0); premium over lowest −0.02% (ns).
-    * Placebo in price-only awards: −0.15 pp (ns).
-    * Green → single bid −5.0 pp (SE 1.5).
-  * Quality weight ≥ 30% vs < 30% (the COM(2026) 590 Art. 98(4) floor, verified in the Commission text, 9.9.2026):
-    * 80% of quality/cost awards already meet it;
-    * winner ≠ lowest +4.1 pp (SE 0.5; within buyer +4.9 pp);
-    * premium +0.5% (SE 0.14).
-  * Reading (Gate 2, award-stage slack): green criteria almost never change the winner (upper bound ~3.5 pp) and carry
-    no premium. Even 30%+ quality weights change it in ~4–5 pp more awards at ~0.5%. This explains why green criteria
-    are costless.
+* **R23, pivotality: do award criteria change who wins? (2026-12-04; full 2024-01–2026-11 eForms).**
+  * The spec was fixed in the script before the full run. A fresh-context review found 5 defects; fixes D1–D4 are
+    labelled post-hoc in the script and applied before any use of the results.
+  * Sample: 91,740 single-lot awards with one lowest (BT-710) and one winning (BT-720) value; 16,746 buyers; 25 countries.
+  * Exclusions:
+    * winner < lowest (11,330); ratio > 3 (5,471); winner > highest tender (2,485);
+    * Spain (21,803; VAT-inclusive winning values);
+    * 14 countries with winning = lowest in every row (e.g. CHE).
+  * Rates: the lowest bid wins 87% of quality/cost awards; price-only awards show 4.6% non-lowest (the noise floor).
+  * Green flag in quality/cost awards: winner ≠ lowest +1.6 pp (SE 0.9; country × CPV2 × year FE) and +1.9 pp (SE 1.0)
+    within buyer; premium over lowest +0.1–0.2% (ns).
+    * Placebo in price-only awards: +0.25 pp (ns).
+    * Green → single bid −4.3 pp (SE 1.6).
+  * Quality weight ≥ 30% vs < 30% (COM(2026) 590 final, Art. 98(4), verified in the Commission text of 9.9.2026):
+    * 77% of quality/cost awards already meet it;
+    * winner ≠ lowest +5.0 pp (+5.8 pp within buyer);
+    * premium +0.8% (SE 0.1).
+  * Dropping exact VAT-rate ratios: green +1.7 pp, ≥30% +4.8 pp.
+  * Reading (Gate 2, award-stage slack): quality criteria decide ~8% of awards beyond noise. Green criteria add ~2 pp
+    (upper bound ~3.5) at no premium, which is why they are costless. The proposed 30% floor would change winners in
+    ~5–6 pp more awards at ~0.8% price.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data

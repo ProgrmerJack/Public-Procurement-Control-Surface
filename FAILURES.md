@@ -149,3 +149,8 @@ Rule: compare only within country × market or buyer; drop r < 1 and countries w
 Tried: vegvesen market overview (xlsx, PDF; embedded Power Pivot model), Kystdatahuset open API (AIS + ship registry), Havbase.
 Failed: overview has contracts but no vessels/energy (model compressed, not decoded); the open ship registry has no propulsion/fuel field; Havbase unreachable.
 Rule: connection × year energy/CO₂ needs Ferjedatabanken (Skyttel access request); municipal AIS passenger emissions give ratio only 1.2–3.
+
+## 2026-12-04 — eForms award weights and tender values mix units and conventions
+Tried: quality share = 100 − price weight; any lowest/winning pair; all countries (R23 first full run).
+Failed: weights come as fractions or points; 'cost' counted as quality; CHE reports winning = lowest always; 26% of non-lowest rows had winner > highest tender.
+Rule: normalise weights to shares, treat cost as price-like, require one result/one lowest, drop winner > highest and no-variation countries.
