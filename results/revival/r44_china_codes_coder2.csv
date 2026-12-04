@@ -1,0 +1,15 @@
+number,paper,mandatory,env_required,numeric,in_principle_softener,scope,tiers,evidence,confidence
+财库〔2019〕9号,1,1,1,0,0,BR,central+sub,"应当 apply 优先采购或强制采购 to certified catalogue products; covers both energy-saving and environmental-label catalogues",high
+财库〔2019〕19号,1,1,1,0,0,Q,central+sub,"★ items are 政府强制采购产品; certified energy/water-efficient equipment; efficiency grade is a standard, not a numeric target",high
+财库〔2019〕18号,1,0,0,0,0,BR,central+sub,"No ★ in catalogue; preferential purchase only, so no imposed requirement; 50 lines across many product types",medium
+财库〔2020〕31号,0,1,1,0,0,C,pilot-cities,"Expired two-year pilot (to end-2022); green materials as 实质性条件 in six pilot cities",high
+财库〔2022〕35号,0,1,1,1,0,C,pilot-cities,"应当全部采购 compliant green materials; progress payments ≥80%; superseded by 2024-36 covering all 48 cities, so not coded in force",medium
+财库〔2024〕36号,1,1,1,1,0,C,pilot-cities,"必选类 应当全部采购 green materials; 可选类 ≥40% of sub-classes; limited to 101 named cities",high
+财办库〔2024〕269号,1,1,1,1,1,V,central+sub,"NEVs 原则上不低于30% of official-car purchases, 原则上100% for fixed-route cars; central and local units",high
+"2002 law, amended 2014-08-31",1,0,0,0,0,BR,central+sub,"Art. 9: procurement 应当有助于 policy goals incl. 保护环境; general objective, no purchasing obligation",medium
+国务院令第658号,1,0,0,0,0,BR,central+sub,"Art. 6 enabling: demand standards, preferences, 优先采购 for energy saving and environment; no 强制 duty",medium
+"Law 1999, amended 2017-12-27; Order 613, revised 2019-03-02",0,0,0,0,0,none,central+sub,"No environmental, energy-saving or green clause in either text",high
+国办发〔2024〕21号,1,0,0,0,0,BR,central+sub,"Guidance only: 引导 tenderers to set green, energy-saving and low-carbon requirements; no obligation",medium
+国办发〔2024〕33号,1,0,0,1,0,BR,central+sub,"Plan directs adopting 优先采购或者强制采购 policies; expand green materials from 48 to 100 cities; does not itself bind buyers",low
+财库〔2025〕32号,1,0,0,0,0,C,pilot-cities,"Pilot units choose 实质性要求或者加分项 and may adopt all or part of Basic Requirements",medium
+,0,0,0,0,0,none,central+sub,"Statistical bulletin reporting 2025 purchase figures; not a rule",high

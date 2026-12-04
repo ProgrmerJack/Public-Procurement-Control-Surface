@@ -163,6 +163,7 @@ for k in ["sensitivity_without_public_direct", "sensitivity_US_public_direct_cap
 # ---- China primary-statute supplement (separate row; single coder, verified official texts; tracker-only result stays main) ----
 # Codes: results/revival/r44_china_supplement_codes.csv (research_notes/China green public procurement statutes/notes.md).
 CNE, CNS = tier_emissions("CN", "proc_lo_Mt")
+GBM = json.load(open(RES/"r44g_china_gbm_fraction.json"))["coverage_fraction"]
 cn_sh = CNS
 def cn_cov(layer, scen):
     """returns Mt of China procurement emissions covered at this layer (scope-weighted for env/narrative/numeric)"""
@@ -175,9 +176,10 @@ def cn_cov(layer, scen):
     if layer in ("env_required", "narrative"): w["equipment"] = 1.0
     # NEV circular: vehicles; 'in principle' -> excluded in lower for narrative/numeric/env
     if scen != "lower": w["vehicles_fuel"] = 1.0; w["public_direct"] = {"central": 0.5, "upper": 1.0}[scen]
-    # green building materials: sub-national tier only, construction x assumed city/buildings fraction
-    f = {"lower": 0.05, "central": 0.15, "upper": 0.40}[scen]
-    c = sum(w[k]*cn_sh["grp_" + k] for k in GR)*tot + f*cn_sh["grp_construction"]*CNE["sub"]
+    # green building materials: data-based fraction of China's public construction (r44g: official cumulative GBM purchases,
+    # annualised, over EXIOBASE public-construction material purchases), applied to the construction group, both tiers
+    f = GBM[scen]
+    c = sum(w[k]*cn_sh["grp_" + k] for k in GR)*tot + f*cn_sh["grp_construction"]*tot
     return c
 CNR = {}
 for scen in THR:
@@ -191,7 +193,7 @@ for scen in THR:
         CNR[scen][key] = {"china_Gt": round(cnc/1e3, 3), "china_pct_of_china": round(100*cnc/(CNE["central"] + CNE["sub"]), 1),
                           "pct_world": round(100*(base + cnc)/world, 1), "pct_assessed_incl_china": round(100*(base + cnc)/assessed_plus, 1)}
 R["china_supplement"] = CNR
-R["china_supplement_note"] = ("single coder on verified official texts; green-building-materials coverage fraction (0.05/0.15/0.40 of sub-national "
-                              "public construction) assumed; Tendering and Bidding Law (infrastructure) has no green requirement")
+R["china_supplement_note"] = ("codes on verified official texts (two coders, see r44_china_codes_agreement); green-building-materials coverage "
+                              "fraction data-based (r44g: 0.021/0.040/0.076 of public construction); Tendering and Bidding Law has no green requirement")
 json.dump(R, open(RES/"r44d_carbon_coverage.json", "w"), indent=1, default=str)
 print(json.dumps(CNR, indent=1))

@@ -1,0 +1,24 @@
+{
+ "china_public_construction_demand_MEUR": 1479969,
+ "materials_input_coefficient": 0.298,
+ "public_construction_materials_bn_yuan_per_year": 3122.4,
+ "annual_GBM_purchases_bn_yuan": {
+  "lower": 65.5,
+  "upper": 237.5,
+  "central": 124.7
+ },
+ "coverage_fraction": {
+  "lower": 0.021,
+  "upper": 0.0761,
+  "central": 0.04
+ },
+ "replaces_assumed": {
+  "lower": 0.05,
+  "central": 0.15,
+  "upper": 0.4
+ },
+ "notes": [
+  "numerator is cumulative GBM purchases (official); annualisation bounds are the main uncertainty",
+  "fraction applied to China's construction group (sub-national tier), consistent with r44d"
+ ]
+}

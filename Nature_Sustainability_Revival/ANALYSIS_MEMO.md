@@ -892,3 +892,16 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   * Panel b: coverage layers, central scenario with lower–upper ranges, tracker-assessed vs adding China; the
     no-baseline share is annotated.
   * The caption must give the 6.3–8.9 Gt denominator range across China's public-investment boundary.
+* **China single-coder judgements resolved:**
+  * **Statute codes:** a blind second coder, reading the saved official texts, agreed on all 28 shared decisions
+    (7 instruments × mandatory, required, numeric, scope), including the 原则上 softener on the NEV circular
+    (`r44_china_codes_agreement.json`).
+  * **Green-building-materials coverage is now data-based** (r44g). It replaces the assumed 5/15/40%:
+    * official cumulative green-material purchases are 380 bn yuan (CNCA/SAMR 2026-08-20; 1,080 projects, 101
+      cities), annualised to 65–238 bn yuan/yr;
+    * EXIOBASE public-construction material purchases are ~3.1 tn yuan/yr (public construction demand 1.48 tn EUR ×
+      materials input coefficient 0.298 × 7.08 CNY/EUR);
+    * **coverage fraction 2.1% / 4.0% / 7.6%**, applied to China's construction group, both tiers.
+  * **China supplement, updated:** narrative-confirmed 5.0 / 17.0 / 19.8%, numeric 1.2 / 13.1 / 15.9% of China's
+    procurement emissions.
+  * Including China (91% of world): narrative-confirmed 19.4% central (5.8–38.8), numeric 16.7% (2.8–31.9).

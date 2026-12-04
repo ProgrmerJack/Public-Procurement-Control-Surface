@@ -1,0 +1,22 @@
+{
+ "shared_instruments": [
+  "财库〔2019〕19号",
+  "财库〔2019〕18号",
+  "财办库〔2024〕269号",
+  "财库〔2024〕36号",
+  "GPL Art.9 / Reg. 658",
+  "TBL + Order 613",
+  "财库〔2025〕32号"
+ ],
+ "fields": [
+  "mandatory",
+  "env_required",
+  "numeric",
+  "scope"
+ ],
+ "decisions": 28,
+ "agreement_pct": 100.0,
+ "softener_agreement": "both flag 269号 as 'in principle' (原则上)",
+ "coder2_extra_rows": "9号 framework, predecessor notices 2020-31 and 2022-35, State Council directives 2024-21 and 2024-33: none adds coverage beyond the coded instruments (9号 operates through the 19号 ★ list; 33号 directs ministries)",
+ "caveat": "both coders are model coders; texts verified from official sources"
+}
