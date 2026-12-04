@@ -87,6 +87,19 @@
     `results/revival/r19_sweden_delivered.json`; gate `r18b_sweden_gate_fixed.json` (ratio 3.51).
   * Closed at the gate or unavailable: waste fuel (0.83), Norway building energy (0.18), Italy organic canteens,
     Denmark/Finland organic series (FAILURES).
+* **R21, is a binding mandate binding? (2026-12-04, descriptive, new data: US National Transit Database 2025 inventory):**
+  * California ICT requires large transit agencies to make 25% of new bus purchases zero-emission from 2023.
+  * Before it bound (2020–22), 13 of 18 large agencies already bought ≥25% ZEB (median 45%). After (2023–25), 7 of 18
+    bought <25%, five at 0% (early-purchase credits allow this; not verified per agency). The requirement sat below
+    practice.
+  * Nationally, ZEB share of new transit buses rose from 0% (2015) to 18% (2024). States without a transit mandate
+    (CT 31%, MO 29%, IN 25%, WA 25%) matched or exceeded California (23%); NJ, with a 2019 purchase law, bought 0.7%.
+    Associations only.
+  * A causal mandate test is not decidable now: ~22 large CA agencies and few 2024–25 deliveries; other state mandates
+    bind from 2026–30.
+  * EU CVD bindingness could not be measured: eForms vehicle counts are inconsistent; EAFO registrations mix coaches
+    with city buses (FAILURES).
+  * Scripts `scripts/revival/us/r21_ntd_ict_bindingness.py`, `scripts/revival/r21_cvd_bindingness_check.py`.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data

@@ -134,3 +134,8 @@ Rule: Sweden (Kolada U07514) is the only open municipal panel; breadth must come
 Tried: R18 gate and R19 draft script mapped only 10-digit buyer org nrs to municipalities.
 Failed: pre-2017 buyers are names ("lunds kommun|lund"): 2012–15 had 0–5 treated municipalities instead of 10–17; lead coded coverage start.
 Rule: check identifier coverage by year before building a treatment; R18b (name matching) gives ratio 3.51.
+
+## 2026-12-04 — eForms CVD vehicle counts cannot measure national target compliance
+Tried: country × category clean/ZE shares from OPT-155/156 (2024–26) vs Directive 2019/1161 Annex targets (legislation.gov.uk text).
+Failed: inconsistent reporting (ZE > clean in DNK; DEU service contracts report ~96k "vehicles"); FRA/ITA/POL nearly absent.
+Rule: judge CVD bindingness on registrations or national CVD reports, not on eForms vehicle counts.
