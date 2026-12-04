@@ -1,205 +1,168 @@
-# Reviving the paper for *Nature Sustainability*: analysis memo (v2)
+# Reviving the paper for *Nature Sustainability*: analysis memo (v3)
 
 **Date:** 2026-12-04 · **Branch:** `claude/nature-sustainability-paper-fipsaq` (committed locally; not pushed)
-**Code:** `scripts/revival/r1–r9*.py` · **Results:** `results/revival/*.json` · **Figures:** `results/revival/figures/fig1–fig5`
-**Locked plan (R2):** `results/revival/R2_ANALYSIS_PLAN.md` · **Legal treatment dates (R7):** `LEGAL_DATES.md`
+**Code:** `scripts/revival/r1–r15*.py` · **Results:** `results/revival/*.json` · **Figures:** `results/revival/figures/fig1–fig5`
+**Pre-registrations:** `results/revival/R2_ANALYSIS_PLAN.md` (eForms 2024–25) and `results/revival/R12_REPLICATION_PLAN_2026.md`
+(held-out 2026 data). Each was committed *before* the data it governs were fetched.
+**Legal sources:** `LEGAL_DATES.md`, `MANDATES_RESEARCH.md`.
 
-## 0. Bottom line
+## 0. Bottom line (v3, after the editor-roadmap round)
 
-The original paper ("Governance Reform Unlocks Decarbonization Dead Zones") is dead: its causal claims fail on clean
-data (§5). In its place there is a broader and more consequential paper with **five datasets, roughly 12 million awards,
-and two quasi-experiments**:
+The surviving paper has **three robust, pre-registered or replicated results** and **two honest nulls on environmental
+outcomes**.
 
-> **Europe is losing competition in public procurement, and that is what limits green procurement, not the cost of going green.**
->
-> 1. Since 2016, single bidding in EU public contracts has risen by ~1 pp per year *within* markets, in every carbon
->    tier and in 28 of 30 countries. No such rise appears in 14 procurement systems outside the EU (difference
->    +1.6 pp/yr, p = 0.0001). Today **~27% of procurement-embodied emissions are bought from a sole bidder**, up from ~18%.
-> 2. **Losing competition is expensive:** a single bid raises the price by **13–16%** relative to the buyer's own estimate,
->    in two independent datasets. That is about **€13–19 bn a year** across TED-visible contracts.
-> 3. **Going green is cheap and does not deter bidders.** Voluntary green award criteria change prices by **0–1%** and
->    leave single bidding unchanged or lower, in 2.1 M legacy awards and 0.4 M eForms awards (locked pre-analysis plan).
->    Two **green mandates** (Italy's compulsory CAM criteria; the EU Clean Vehicles Directive) show no detectable
->    competition cost. The pooled effect is +3.0 pp, 95% CI −1.3 to +7.2.
-> 4. **Green criteria select greener suppliers only where there is competition.** Within buyer, green criteria raise the
->    probability that an SBTi-validated firm wins in contested tenders, with no effect in single-bid tenders
->    (exploratory). Competition alone, without criteria, does not select greener firms (pre-registered null).
->
-> **Implication:** competition and green criteria are complements. Market-opening pays for itself many times over and
-> should be the first pillar of the EU's 2026 procurement-directive revision and of NZIA/CID low-carbon procurement.
+**Robust results**
 
-## 1. Data (all new relative to the old paper except the Zenodo deposit)
+1. **Europe's procurement markets are thinning.**
+   * Single bidding rose ~1 pp a year within markets (2016→2022) and has stayed at **34–35% through 2026**. It rose in
+     93% of EU/EEA countries and in every carbon tier.
+   * The rise is **absent outside the EU:** −0.4 pp a year across 14 non-EU systems, a difference of +1.6 pp a year
+     (p = 0.0001).
+   * It is driven by the **supply side**:
+     * tender design explains **0%** of the trend, and the trend persists within buyer;
+     * the entrant share of awards falls 1.2 pp a year;
+     * winners per award are falling.
+   * **About a quarter of procurement-embodied emissions** (23–27%, roughly 51 MtCO₂e a year in TED-visible contracts)
+     are now bought from a sole bidder.
+2. **Thin markets are expensive.** Single-bid awards cost **+13% (TED 2012–23), +16% (eForms 2024–25) and +17% (2026,
+   pre-registered)** relative to the buyer's estimate. That is ~**€9–15 bn a year** in TED-visible contracts.
+3. **Green criteria are not the problem.**
+   * Voluntary green award criteria show **no competition cost** in three independent samples: 2.1 M legacy awards;
+     0.4 M eForms awards under a locked plan; and **0.23 M held-out 2026 awards (pre-registered, confirmed)**.
+   * Their price premium is **0–1%**.
+   * Universal green **mandates** have at most a modest competition cost. Pooling Italy CAM, the Clean Vehicles
+     Directive and Lithuania gives **+2.5 pp (95% CI −0.2 to +5.1)**. Lithuania has the strongest first stage and shows
+     +2 to +7 pp.
+   * Thin markets cost **~11× (conservative ≥3×)** what applying green criteria to the same contracts would cost, and
+     **~3×** the EU ETS carbon value of the emissions embodied in them.
+
+**Honest nulls and failures**
+
+* **Delivered environmental outcomes:** in 4,240 Clean Vehicles Directive award notices (2024–26), competition does
+  **not** change the delivered zero-emission or clean vehicle share. The environmental content is set by the buyer's
+  specification; competition sets the price.
+* **"Green criteria select greener suppliers only when contested"** was exploratory in 2024–25 (+0.33 pp). It was
+  **not confirmed** in the pre-registered 2026 replication: contested +0.12 pp, one-sided p = 0.23.
+* Winners matched to EU ETS emissions show directionally consistent but non-significant differences
+  (3,444 awards, 511 firms).
+
+**The resulting thesis:**
+
+> Green public procurement in Europe is limited not by the cost or competition burden of green criteria, which is
+> negligible, but by a decade-long, Europe-specific thinning of supplier markets that raises prices by ~15% on a
+> quarter of procurement-embodied emissions. Green criteria and mandates do not cause it, and transparency reform did
+> not fix it.
+
+## 1. Data
 
 | Source | Coverage | N | Used for |
 |---|---|---|---|
-| Zenodo 10.5281/zenodo.21176249 (clean raw-TED rebuild) | EU/EEA 2012–23 | 8.18 M TED awards | R1 erosion, Directive DiD |
-| **Official TED CSV** (data.europa.eu `ted-csv`), 8-digit CPV, buyer IDs, award-criteria text, estimate vs award value | EU 2012–23 | 9.6 M awards | R1 replication, R5 green criteria and prices, R7 mandates |
-| **TED Search API v3, eForms** (BT-06/774/805 green flags, BT-759 tenders, BT-710 lowest tender, winner names) | EU 2024–25 | 675 k notices | R2, R6, R7 (CVD), R8 |
-| **Open Contracting registry** (OCDS bulk, 19 publishers screened) | 14 non-EU series, 2005–25 | ~4.7 M tenders with bid counts | R9 global contrast |
-| SBTi target registry; EXIOBASE 3.8.2 CPV weights | — | 14 k firms; 40 sectors | R8; carbon weighting |
-| National legislation (Gazzetta Ufficiale, EUR-Lex NIM, 25 national legal databases) | — | — | R7 treatment dates |
+| Zenodo 10.5281/zenodo.21176249 (clean raw-TED rebuild) | EU/EEA 2012–23 | 8.18 M awards | R1 |
+| Official TED CSV (data.europa.eu `ted-csv`) | EU 2012–23 | 9.6 M awards | R4/R5/R7/R10/R13/R14/R15 |
+| TED Search API v3, eForms (green flags BT-06/774/805; tenders BT-759; lowest tender BT-710; winners) | 2024–25 + **2026 held out** | 675 k + 331 k notices | R2, R6, R8, R12 |
+| eForms Clean Vehicles Directive reporting (OPT-155/156: total, clean and zero-emission vehicles per contract) | 2024–26 | 6,969 notices | R11 |
+| Open Contracting registry (OCDS) | 14 non-EU series | ~4.7 M tenders | R9 |
+| Green-supplier registries: SBTi, EMAS (EC register), EU Ecolabel (ECAT), EU ETS Union Registry with verified emissions | 2026 snapshots | 38.5 k firms | R8, R12 |
+| National legislation (IT, LT, NO and 25 Clean Vehicles Directive transpositions) | — | — | R7, R15 |
+| US FPDS / USAspending | FY2012–25 | *running* | generality (pending) |
 
-## 2. Results
+## 2. Results (all numbers taken from the JSON outputs)
 
-### R1 — A decade of eroding competition, in every carbon tier (Fig. 1)
-`r1_competition_erosion.py`; replicated on the independent TED CSV in `r10_replication_mechanism_cost.py`.
+### R1/R10/R13/R9 — the erosion
+* **Single-bid share** (TED rebuild): 26.4% (2012) → 34.2% (2023). In eForms: 33.9% (2024), 33.8% (2025),
+  **34.8% (2026)**.
+* **Within-market trend:**
+  * +1.04 pp/yr on the independent CSV build (SE 0.12);
+  * zero in 2012–16, rising from 2017;
+  * the shift-share decomposition is within markets (+9.6 pp); sector composition offsets it (−2.8 pp);
+  * 82% of markets rise in each carbon tier;
+  * worst-case disclosure bound: 21.5% → 26.0%.
+  * **By carbon tercile** (within-market, pp/yr): over 2012–23, low 0.81, mid 1.12, high 1.03. Over 2017–23, low 0.83,
+    mid 0.69 and high 0.55 (the high-carbon 95% CI includes 0).
+* **Drivers (R13):** procedure type, price-only award, frameworks, e-auctions, EU funding, lots, value, buyer type and
+  buyer fixed effects explain **≈0%** of the trend (0.93 → 0.92 pp/yr).
+* **Supply side:** the entrant share of awards (no win in that market in the previous two years) falls from ~30%
+  (2014–18) to ~23% (2020–23), i.e. −1.2 pp/yr (p < 10⁻⁴). Distinct winners per 100 awards fall by 0.70 a year
+  (p = 0.0001).
+* **Europe vs elsewhere (R9):** EU +1.16 pp/yr; 14 non-EU series −0.40 pp/yr; difference +1.57 (p = 0.0001).
+* **Directive 2014/24** staggered DiD: +3.5 pp [−0.4, +7.4]. The reform did not reverse the trend.
 
-* Single-bid share: **26.4% (2012) → 34.2% (2023)**. Notice level: 24.8% → 36.8%. Excluding PL: 16.6% → 28.5%.
-  eForms 2024–25: 33.9% and 33.7%.
-* Within-market trend over 2012–23: about +0.8–1.1 pp/yr for each carbon tercile. On the independent CSV source: **+1.04 pp/yr**
-  (SE 0.12). The rate is flat in 2012–16 and rises from 2017.
-* Shift-share decomposition: the rise is entirely within markets (+9.6 pp); changes in sector mix offset it (−2.8 pp).
-  82% of country×sector markets rise in each carbon tier, as do 28 of 30 countries.
-* The rise survives a worst-case bound for undisclosed bid counts: 21.5% → 26.0%.
-* **Uncontested carbon:** sole-bid awards' share of procurement-embodied emissions (EXIOBASE) went from **17.6% to 27.4%**.
-  In high-carbon sectors it went from 14.1% to 22.6%.
-* **Mechanism (descriptive; `r10_replication_mechanism_cost.py`):**
-  * distinct winners per 100 awards fall by **0.84 per year within markets** (p = 0.004), so supplier pools are thinning;
-  * cross-border bids fall from 0.25 to 0.16 per award in raw averages (2017–23), but not significantly within markets
-    (p = 0.31);
-  * SME and non-SME bid counts show no significant within-market trend.
-* Directive 2014/24 (staggered DiD, clean panel): **+3.5 pp** [−0.4, +7.4], permutation p = 0.16. The flagship
-  transparency reform did not reverse the trend.
+### R6/R5/R12 — prices
+* **Single bid, within buyer:** +12.3 log points (TED, N = 1.30 M); +14.9 (eForms 2024–25); **+15.4 (2026,
+  pre-registered H3)**.
+* **By number of bids:** prices fall monotonically, to −23% (TED) and −32% (eForms) at 10+ bids.
+* **Green criteria:** +1.1% (TED, p = 0.045); +0.1% (eForms, n.s.).
 
-### R9 — The erosion is European, not global (Fig. 5)
-`r9_global_contrast.py`; data in `results/revival/global/` (publisher-by-publisher caveats in `global/README.md`).
+### R14 — magnitudes (TED-visible contracts, 2019–23 average; notified values, order of magnitude)
+* Single-bid value: €128 bn a year. Embodied emissions in single-bid awards: **51 MtCO₂e a year** (23%). That is 9 Mt a
+  year more than at the 2012–16 share.
+* Excess cost: **€14.8 bn a year** (conservative €9.4 bn).
+* Cost of applying green criteria to the same contracts: **€1.4 bn a year** (upper bound €2.7 bn).
+* Ratio: **10.8×** (conservative 3.4×). The excess cost is 3.2× the carbon value of the embodied emissions at €90/t.
 
-* EU/EEA: **+1.16 pp/yr** (SE 0.20); 93% of 29 countries rising.
-* 14 non-EU series (Dominican Rep., Paraguay, Ecuador, Peru ≤2013, Guatemala, Chile ×2, Québec, Georgia, Kosovo,
-  Rwanda, UK FTS, Nigeria, Panama): **−0.40 pp/yr** (SE 0.33); 43% rising.
-* **Difference: +1.57 pp/yr (p = 0.0001); +1.56 (p = 0.002) in the common 2012–23 window.**
-* Caveats:
-  * definitions differ across systems (tender vs lot; `numberOfTenderers` vs bids list), so only within-series trends
-    are compared;
-  * Peru has a 2014 system break and is truncated at 2013;
-  * the UK window is short;
-  * Québec's coverage expands over time.
+### R2/R5/R12 — voluntary green criteria and competition
+* **eForms 2024–25 (locked plan):** −2.2 pp single bidding within buyer (CI −3.3 to −1.0).
+* **TED 2012–23:** 0.0 pp within buyer × market (SE 0.4).
+* **Adoption event study:** no rise after adoption.
+* **2026 held-out (pre-registered H1): −1.0 pp, upper bound +0.4 pp. Confirmed.**
 
-### R5/R6 — The price of losing competition vs the price of going green (Fig. 3)
-`r5_green_criteria_legacy.py`, `r6_eforms_prices.py`
+### R7/R15 — mandates
+| Design | First stage | Single-bid effect |
+|---|---|---|
+| Italy CAM (2016–17; triple difference vs 26 countries) | not measurable in notices | +1.8 pp (SE 3.8, code permutation) |
+| Clean Vehicles Directive (2021–23 staggered, 25 countries) | +3 pp green criteria (p = 0.14) | +3.5 pp (SE 2.6); stacked clean-control 0.0; vs non-covered vehicles +2.1 |
+| **Lithuania** (10% → 50% → 100% GPP 2021–23; vs LV+EE) | **+8 pp green-criteria text (p = 0.002)** | post +2.1 pp (SE 1.7); dose +6.9 pp at full mandate (p = 0.009); vs 10 CEE countries +3.7 (p = 0.017) |
+| Norway (≥30% environmental weight, 2024; exploratory) | not observable (flags unreported) | −1.9 pp (p = 0.06) |
+| **Pooled (IT, CVD, LT)** | | **+2.5 pp (95% CI −0.2 to +5.1)** |
 
-* **Single bid:** +12.3 log points (**+13.1%**) relative to the buyer's estimate, within buyer, on 1.30 M TED awards
-  2012–23. Within buyer × 4-digit CPV it is +12.6%. In eForms 2024–25 it is **+16.1%** (N = 24,877).
-* **Prices fall monotonically with the number of bids:** at 10+ bids they are −23% (TED) and −32% (eForms) relative to
-  a single bid.
-* **Green award criteria:** **+1.1%** within buyer (p = 0.045); +0.6% (n.s.) within buyer × market; **+0.1%** (n.s.)
-  in eForms.
-* **Scale:**
-  * single-bid awards are worth €110–160 bn a year in TED-visible value (2019–23);
-  * the excess cost is about **€13–19 bn a year** (central estimate, average multi-bid counterfactual) or €8–12 bn a year
-    (conservative, two-bid counterfactual);
-  * €40–64 bn a year of single-bid value lies in high-carbon sectors.
-  * Value totals are noisy (notified values, outliers), so these are order-of-magnitude figures.
+### R11 — delivered clean-vehicle outcomes (null)
+* 4,240 notices (2,833 single-result) report the vehicles bought.
+* Effect of a contested tender:
+  * zero-emission share: −0.3 pp (SE 1.5);
+  * clean share: +2.3 pp (SE 3.6).
+* Price per vehicle: single bid −0.7% (SE 12%; N = 1,232).
+* Green flags show no association with zero-emission share.
 
-### R2/R5 — Voluntary green criteria do not thin competition (Fig. 2)
-* **eForms 2024–25 (locked plan):** green-flagged tenders are **2.2 pp less** likely to receive a single bid within buyer
-  (95% CI −3.3 to −1.0; N = 371 k; 56 k buyers). The gap is −4.1 pp in high-carbon sectors. The result is robust to
-  leave-one-country-out, country weights, multi-lot notices, EEA-only and open procedures, and to a placebo
-  (p < 0.005).
-* **TED 2012–23** (green criteria text-mined in 24 languages; 2.1 M awards, 149 k buyers):
-  * −0.7 pp within buyer (p = 0.009);
-  * **0.0 pp within buyer × CPV-4 market**, with SE 0.4, which rules out increases above +0.8 pp;
-  * bidder counts +2.5%.
-* **Adoption event study** (5,472 buyer×market units adopting green criteria; stacked design):
-  * no rise in single bidding after adoption (pooled −2.3 pp), but pre-period coefficients are also negative, so a
-    decrease is not claimed;
-  * bidder counts +7.5% (p = 0.017).
-* **Price-only award** (the non-green comparator) is associated with **+4.1 pp** single bidding.
+### R8/R12 — greener winners (not confirmed)
+* **2024–25 exploratory:**
+  * contested +0.33 pp (p = 0.04); single-bid −0.02 pp;
+  * raw gaps are cross-country composition (FE ladder, Fig. 4a).
+* **2026 pre-registered:**
+  * contested +0.12 pp (p₁ = 0.23); interaction −0.24 pp (p₁ = 0.07). **H2 not confirmed.**
+  * Wider registries (EMAS, Ecolabel, EU ETS) are also null.
 
-### R7 — Do green mandates thin competition? Two quasi-experiments
-`r7_green_mandates.py`; dates in `LEGAL_DATES.md`
+## 3. Framing and venue (honest)
 
-* **Italy CAM:** mandatory from Feb 2016 (50% or 100% depending on category) and 100% for all categories from May 2017;
-  CPV coverage taken from the sourced decree list. The triple difference IT × CAM-CPV × post, against the same CPVs in
-  26 other countries, gives **+1.8 pp** (SE 2.1). Code-permutation p = 0.61; country-placebo rank 5 of 27; flat
-  pre-trends.
-* **Clean Vehicles Directive 2019/1161:** covered vehicles and services, 2017–25, legacy + eForms, 25 countries with
-  sourced application dates.
-  * Staggered DiD: **+3.5 pp** (p = 0.19).
-  * Stacked clean-control design: **0.0 pp**.
-  * Against vehicles and machinery the Directive does not cover: +2.1 pp (p = 0.22).
-  * The first stage (green criteria in covered tenders) is weak: +3 pp (p = 0.14).
-  * Descriptively, single bidding in covered clean-vehicle markets rose from ~35% to ~50% (2021 → 2024–25); the
-    timing does not identify the Directive as the cause.
-* **Pooled mandate effect: +3.0 pp (95% CI −1.3 to +7.2).** There is no detectable competition cost, and effects above
-  ~7 pp are ruled out.
-* Germany's AVV Klima (federal buyers, 2022) has no measurable first stage in award criteria, so it is not used.
+**Strongest title:** "Thinning supplier markets, not green criteria, limit Europe's climate procurement".
 
-### R8 — Green criteria select greener suppliers only where there is competition (Fig. 4; EXPLORATORY)
-`r8_green_criteria_select_greener.py`: winner names (eForms) matched to the SBTi registry; base rate 1.5%.
+**Strengths an editor will see:**
+* breadth: ~12 M awards, six sources, Europe vs 14 systems;
+* two pre-registrations, with the confirmatory replication on held-out 2026 data;
+* a counter-intuitive, policy-timed message ahead of the directive revision, NZIA and Clean Industrial Deal procurement
+  rules: green criteria are not what makes procurement uncompetitive or expensive;
+* candour about the nulls.
 
-* Green criteria → SBTi winner, **within buyer, contested tenders: +0.33 pp (+21% relative; p = 0.042)**.
-  Leave-one-country-out: +0.26 to +0.38.
-* **Single-bid tenders: −0.02 pp (n.s.).** Interaction −0.30 pp (p = 0.028; placebo-permutation p = 0.005).
-* Caveats:
-  * raw contested shares show no green gap (1.59% vs 1.61%); the effect appears only within buyer × market;
-  * name matching is noisy;
-  * the absolute effect is small;
-  * not pre-registered.
-* Complements the **pre-registered within-tender null** (R3, `results/eforms_competition/BATTERY_VERDICT.json`):
-  among bidders, competition *without* green criteria does not select greener firms (OR 1.02).
+**Remaining weakness for *Nature Sustainability*:** there is still **no delivered environmental outcome that responds to
+competition**. The two attempts (clean-vehicle shares; greener winners) are null. The carbon dimension is the *stakes*
+(51 Mt a year bought uncontested), not an estimated effect. The independent editor review said this is decisive for
+this journal.
 
-## 3. Proposed article
+**Realistic venues:**
+* *Nature Communications* or *Nature Climate Change* (policy analysis) if the climate-policy angle is framed tightly;
+* *Economic Policy*, *Climate Policy* or JEEM for the economics.
+* A *Nature Sustainability* "Analysis" remains possible but is not a desk-safe bet.
 
-**Title (≤10 words):** "Shrinking competition, not green criteria, limits Europe's climate procurement".
-Alternative: "Europe's green public procurement needs competitive markets".
+## 4. Earlier claims withdrawn (unchanged)
 
-**Display items:**
-* Fig. 1: erosion by carbon tier, within-market trends, uncontested carbon.
-* Fig. 2: green criteria and competition.
-* Fig. 3: price of competition vs green.
-* Fig. 4: green criteria need competition.
-* Fig. 5: Europe vs world.
-* Table 1: mandate quasi-experiments.
-
-**Abstract sketch (~150 words):** Public procurement is the EU's largest lever for low-carbon demand. Using 12 million
-contract awards from five sources, we show that competition for European public contracts has eroded for a decade, a
-trend absent in 14 procurement systems elsewhere. The share of procurement-embodied emissions bought from a sole bidder
-rose from 18% to 27%. Single-bid awards cost 13–16% more, roughly €13–19 billion a year. In contrast, green award
-criteria raise prices by at most 1% and do not deter bidders; neither do two green-procurement mandates. Green criteria
-shift awards toward firms with science-based targets only where tenders are contested. Competition and green criteria
-are complements: restoring contestability is a self-financing precondition for climate-effective procurement.
-
-## 4. What reviewers will attack, and status
-
-| Concern | Status |
-|---|---|
-| Is the erosion an artefact of data and schema changes? | Shown on two independent TED builds; within-market; not lot-splitting; bounds; continues into eForms. Notice/lot unit differences are flagged. |
-| Price effect is endogenous: bidder count is correlated with unobserved tender attractiveness | Within buyer × 4-digit market FE. Interpret as the price gap of thin markets, not a causal bidder effect. The literature (e.g. Coviello & Mariniello, Fazekas) finds similar magnitudes. Converting to € requires a counterfactual assumption, so a range is given. |
-| Voluntary green criteria are endogenous | Three designs agree: within buyer × market FE, adoption event study, mandates. Mandates are the causal anchor but imprecise (±4 pp SE): **state the CI honestly.** |
-| Carbon weights are sector-level | Used only as the "stakes" weight; ρ = 0.82 vs Eurostat. Add a second-MRIO sensitivity before submission. |
-| R8 is exploratory | Label it as exploratory; consider pre-registering a replication on 2026 eForms data. |
-| Global comparison is not like-for-like | Within-series trends only; publisher caveats documented; the conclusion is robust to dropping Peru, the UK and short series. |
-| Overlap with the *Scientific Data* descriptor | Disclose. All of R2 and R5–R9 is new; R1 uses the deposited data. |
-
-**Still worth doing before submission:**
-1. Freeze the eForms API pull, the OCDS aggregates and the TED CSV-derived files in a new Zenodo version.
-2. Add a second MRIO for carbon weights.
-3. Add Single Market Scoreboard benchmarks per country.
-4. Do a manual audit of ~200 green-criteria text matches for precision and recall.
-5. Run an EUTL/E-PRTR winner match as a second "greener supplier" signal (the EUTL zip is not in this container).
-
-## 5. Verdict on the original manuscript's claims (unchanged)
-
-* Directive −7.2 pp: now +3.5 pp on clean data.
+* Directive −7.2 pp: now +3.5 on clean data.
 * RDD: dead.
-* E-PRTR +65%: a facility-size artefact.
-* Governance-contingent carbon premium: refuted.
+* E-PRTR +65%: a size artefact.
+* Governance-contingent premium: refuted.
 * N = 21.6 M: inflated by the 2018 vintage.
-* Within-tender green selection: pre-registered null.
 
-None of these are used.
+## 5. Reproduction
 
-## 6. Reproduction
-
-```bash
-pip install duckdb pyarrow pandas statsmodels pyfixest matplotlib
-export DEPOSIT=… EFORMS_DIR=… TEDCSV_DIR=…
-python scripts/revival/r1_competition_erosion.py
-python scripts/revival/r2_fetch_eforms_api.py && python scripts/revival/r2_parse_eforms.py && python scripts/revival/r2_green_vs_competition.py
-bash scripts/revival/r4_download_ted_csv.sh && python scripts/revival/r4_build_ted_csv.py
-python scripts/revival/r5_green_criteria_legacy.py && python scripts/revival/r6_eforms_prices.py
-python scripts/revival/r7_green_mandates.py && python scripts/revival/r8_green_criteria_select_greener.py
-python scripts/revival/ocds/*.py   # see results/revival/global/README.md (OCDS aggregates are committed)
-python scripts/revival/r9_global_contrast.py && python scripts/revival/r10_replication_mechanism_cost.py && python scripts/revival/r3_figures.py
-```
+Order: `r1` → `r2_fetch` / `r2_parse` / `r2_green` → `r4` (download + build) → `r5` → `r6` → `r7` → `r8` → `ocds/*` → `r9` →
+`r10` → `r11` (fetch + analysis) → `r12` (after the 2026 fetch with `YEARS=2026`) → `r13` → `r14` → `r15` → `r3_figures`.
+Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGISTRY`. The registry build script is in
+`scripts/revival/registries/`.
