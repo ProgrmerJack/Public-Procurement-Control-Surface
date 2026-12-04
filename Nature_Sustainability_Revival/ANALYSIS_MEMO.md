@@ -365,32 +365,33 @@
 
 ## 3. Framing and venue (honest)
 
-**Title (Analysis):** "Green procurement criteria carry no detectable competition or price penalty in Europe and the United States".
+**Working title (Analysis):** "Green public procurement delivers only as far as its requirements exceed existing
+practice". Desk-review proposal, 2026-12-04; fallback: "Slack in green public procurement rules explains their low cost
+and limited effect".
 
 **Strengths an editor will see:**
-* breadth: ~12 M EU awards, six sources, 14 non-EU systems, and the US federal universe;
-* two pre-registrations, with the confirmatory replication on held-out 2026 data;
-* a counter-intuitive, policy-timed message ahead of the directive revision, NZIA and Clean Industrial Deal procurement
-  rules: green criteria are not what makes procurement uncompetitive or expensive;
-* candour about the nulls.
+* one measurable quantity (ex-ante slack) linking instrument-, award- and outcome-level evidence;
+* a binding case with a delivered outcome and null placebos (Norwegian ferries), plus a US federal binding case;
+* a live legislative hook: COM(2026) 590 Art. 98(4), quantified;
+* breadth and two pre-registrations on the cost side.
 
-**Remaining weakness for *Nature Sustainability*, unchanged after two attempts:** there is still **no delivered environmental outcome that responds to
-competition**. The two attempts (clean-vehicle shares; greener winners) are null. The carbon dimension is the *stakes*
-(51 Mt a year bought uncontested), not an estimated effect. The independent editor review said this is decisive for
-this journal.
+**Remaining desk weaknesses** (independent desk review, 2026-12-04: ~40% sent out as is, 55–60% if restructured):
+* the binding case is one country;
+* no instrument has slack, cost and delivery all measured;
+* the atlas has 12 heterogeneous cells;
+* the outcome is modelled (corroborated by national metered electricity).
+* Work in progress addresses each: ferry cost per tonne; metered energy; robust estimators (done, R27); a second
+  binding case (R28 partial); a 25–30-cell double-coded atlas.
 
-**Realistic venues:**
-* *Nature Communications* or *Nature Climate Change* (policy analysis) if the climate-policy angle is framed tightly;
-* *Economic Policy*, *Climate Policy* or JEEM for the economics.
-* A *Nature Sustainability* "Analysis" remains possible but is not a desk-safe bet.
+**Display items (planned):**
+* Fig. 1: slack atlas, ex-ante compliance vs delivery and cost;
+* Fig. 2: award-level pivotality and the 30% floor (R23/R29);
+* Fig. 3: Norway ferries, event study and placebos (R25/R27);
+* Fig. 4: cost side compressed (voluntary criteria; mandates);
+* Extended Data: erosion, price associations, stakes, dose-response, greener-winner tests, US federal ZEV.
 
-**Display items for the Analysis framing:**
-* Fig. 2 and Fig. 6: green criteria vs competition (level and dose-response);
-* Fig. 3: price of competition vs green;
-* Table 1: mandates (Italy, the Clean Vehicles Directive, Lithuania, pooled) and the 2026 pre-registered confirmations;
-* Fig. 1 and Fig. 5: context (erosion; Europe, the US and 14 other systems);
-* Fig. 4: exploratory, moved to Extended Data.
-
+**Preprint:** Research Square rs-8767793 (the superseded predecessor with withdrawn claims) must be withdrawn or
+versioned and disclosed in the cover letter before submission.
 ## 4. Earlier claims withdrawn (unchanged)
 
 * Directive −7.2 pp: now +3.5 on clean data.
