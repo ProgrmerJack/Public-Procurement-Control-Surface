@@ -1,0 +1,65 @@
+"""Figures for the Nature Sustainability revival (reads results/revival/*.json)."""
+import json
+from pathlib import Path
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt, numpy as np
+ROOT = Path(__file__).resolve().parents[2]; RES = ROOT/"results"/"revival"; FIG = RES/"figures"; FIG.mkdir(exist_ok=True)
+C = {"low": "#257de0", "mid": "#00b894", "high": "#f47230"}; INK = "#191919"; INK2 = "#666666"; GRID = "#e6e6e6"
+plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2,
+                     "ytick.color": INK2, "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": GRID,
+                     "grid.linewidth": 0.6, "axes.axisbelow": True, "lines.linewidth": 2})
+r1 = json.load(open(RES/"r1_competition_erosion.json"))
+r2 = json.load(open(RES/"r2_green_vs_competition.json")) if (RES/"r2_green_vs_competition.json").exists() else None
+LAB = {"low": "Low carbon (≤0.20 kg/$)", "mid": "Mid (0.20–0.40)", "high": "High carbon (>0.40)"}
+
+fig, ax = plt.subplots(1, 3, figsize=(7.2, 2.6), constrained_layout=True)
+# a: single-bid share by carbon tercile (country-equal weights)
+s = r1["sb_by_tercile_country_equal"]
+for t in ["low", "mid", "high"]:
+    yrs = sorted(int(y) for y in s[t]); v = [100*s[t][str(y)] if str(y) in s[t] else 100*s[t][y] for y in yrs]
+    ax[0].plot(yrs, v, color=C[t], marker="o", ms=3); ax[0].annotate(LAB[t].split(" (")[0], (yrs[-1], v[-1]), xytext=(3, 0), textcoords="offset points", va="center", fontsize=7, color=INK)
+if r2:
+    pass
+ax[0].set_ylabel("Awards with a single bid (%)"); ax[0].set_xlim(2011.5, 2025.5); ax[0].set_title("a  Single bidding rose in every carbon tier", loc="left", fontsize=8, color=INK)
+ax[0].text(2012, ax[0].get_ylim()[0]+0.5, "country-equal weights; TED 2012–2023", fontsize=6, color=INK2)
+# b: share of cells rising + within-cell trend
+tr = r1["within_cell_trend"]
+xs = np.arange(3); w = 0.36
+for i, per in enumerate(["2012-2016", "2017-2023"]):
+    b = [tr[per][t]["pp_per_yr"] for t in ["low", "mid", "high"]]; e = [1.96*tr[per][t]["se"] for t in ["low", "mid", "high"]]
+    ax[1].bar(xs+(i-0.5)*w, b, w*0.92, color=[C[t] for t in ["low", "mid", "high"]], alpha=0.45 if i == 0 else 1.0, yerr=e, ecolor=INK2, capsize=2, error_kw={"lw": 0.8})
+ax[1].axhline(0, color=INK2, lw=0.8); ax[1].set_xticks(xs, ["Low", "Mid", "High"]); ax[1].set_ylabel("Within-market trend (pp per year)")
+ax[1].set_title("b  Erosion is within markets", loc="left", fontsize=8, color=INK)
+ax[1].text(-0.45, ax[1].get_ylim()[1]*0.92, "pale: 2012–16   solid: 2017–23", fontsize=6, color=INK2)
+# c: share of procurement-embodied emissions awarded on a single bid
+u = r1["uncontested_emissions"]; yrs = [d["year"] for d in u]
+ax[2].plot(yrs, [100*d["sb_emis_share"] for d in u], color=INK, marker="o", ms=3, label="All sectors")
+ax[2].plot(yrs, [100*d["sb_share_of_highC_emis"] for d in u], color=C["high"], marker="o", ms=3, label="High-carbon sectors")
+ax[2].set_ylabel("Embodied emissions in single-bid awards (%)"); ax[2].legend(frameon=False, fontsize=7, loc="upper left")
+ax[2].set_title("c  Uncontested carbon", loc="left", fontsize=8, color=INK)
+for a_ in (ax[0], ax[2]): a_.set_xticks([2012, 2015, 2018, 2021])
+ax[0].set_xlim(2011.5, 2026)
+for a_ in ax: a_.tick_params(labelsize=7)
+fig.savefig(FIG/"fig1_competition_erosion.png", dpi=300); fig.savefig(FIG/"fig1_competition_erosion.pdf")
+print("fig1 ok")
+
+if r2:
+    fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.8), constrained_layout=True)
+    rows = [("Any green flag (primary)", r2["primary"]["green_i"]), ("  ×high-carbon interaction", r2["sec_het_high_carbon"]["green_i:high"]),
+            ("Env. strategic objective (BT-06)", r2["components"]["envimp"]["envimp"]), ("EU/national GPP criteria (BT-805)", r2["components"]["gppf"]["gppf"]),
+            ("Climate-mitigation aim (BT-774)", r2["components"]["clim"]["clim"]), ("Price-only award (comparator)", r2["components"]["price_only_i"]["price_only_i"])]
+    y = np.arange(len(rows))[::-1]
+    for yi, (lab, r) in zip(y, rows):
+        col = C["high"] if "Price" in lab else C["low"]
+        ax[0].plot([100*r["ci"][0], 100*r["ci"][1]], [yi, yi], color=col, lw=2); ax[0].plot(100*r["b"], yi, "o", color=col, ms=6, mec="white", mew=1)
+    ax[0].axvline(0, color=INK2, lw=0.8); ax[0].set_yticks(y, [r[0] for r in rows], fontsize=7); ax[0].grid(axis="y", visible=False)
+    ax[0].set_xlabel("Change in single-bid probability (pp), within buyer"); ax[0].set_title("a  Green criteria coincide with more bidders", loc="left", fontsize=8, color=INK)
+    s = r2["sb_by_tercile_green"]; xs = np.arange(3); w = 0.38
+    for i, g in enumerate([False, True]):
+        v = [100*next(x["mean"] for x in s if x["terc"] == t and x["green"] == g) for t in ["low", "mid", "high"]]
+        bars = ax[1].bar(xs+(i-0.5)*w, v, w*0.92, color=[C[t] for t in ["low", "mid", "high"]], alpha=0.45 if not g else 1.0)
+        for b_, vv in zip(bars, v): ax[1].text(b_.get_x()+b_.get_width()/2, vv+0.6, f"{vv:.0f}", ha="center", fontsize=6.5, color=INK)
+    ax[1].set_xticks(xs, ["Low", "Mid", "High"]); ax[1].set_ylabel("Single-bid awards (%)"); ax[1].set_xlabel("Sector carbon intensity")
+    ax[1].set_title("b  Raw single-bid shares, eForms 2024–25", loc="left", fontsize=8, color=INK)
+    ax[1].set_ylim(0, 56); ax[1].text(-0.45, 53, "pale: no green flag   solid: green-flagged", fontsize=6, color=INK2)
+    fig.savefig(FIG/"fig2_green_vs_competition.png", dpi=300); fig.savefig(FIG/"fig2_green_vs_competition.pdf"); print("fig2 ok")

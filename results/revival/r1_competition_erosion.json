@@ -1,0 +1,574 @@
+{
+ "annual": [
+  {
+   "year": 2012,
+   "awards": 461567,
+   "sb_obs": 0.2645,
+   "sb_lower": 0.2153,
+   "sb_upper": 0.4013,
+   "disclosed": 0.814
+  },
+  {
+   "year": 2013,
+   "awards": 465031,
+   "sb_obs": 0.2626,
+   "sb_lower": 0.2136,
+   "sb_upper": 0.4003,
+   "disclosed": 0.8133
+  },
+  {
+   "year": 2014,
+   "awards": 487398,
+   "sb_obs": 0.262,
+   "sb_lower": 0.2127,
+   "sb_upper": 0.4009,
+   "disclosed": 0.8118
+  },
+  {
+   "year": 2015,
+   "awards": 495798,
+   "sb_obs": 0.2676,
+   "sb_lower": 0.2159,
+   "sb_upper": 0.409,
+   "disclosed": 0.8069
+  },
+  {
+   "year": 2016,
+   "awards": 487125,
+   "sb_obs": 0.2589,
+   "sb_lower": 0.2129,
+   "sb_upper": 0.3906,
+   "disclosed": 0.8223
+  },
+  {
+   "year": 2017,
+   "awards": 610532,
+   "sb_obs": 0.3061,
+   "sb_lower": 0.2573,
+   "sb_upper": 0.4166,
+   "disclosed": 0.8407
+  },
+  {
+   "year": 2018,
+   "awards": 671378,
+   "sb_obs": 0.3245,
+   "sb_lower": 0.2642,
+   "sb_upper": 0.45,
+   "disclosed": 0.8142
+  },
+  {
+   "year": 2019,
+   "awards": 768824,
+   "sb_obs": 0.3317,
+   "sb_lower": 0.2655,
+   "sb_upper": 0.4649,
+   "disclosed": 0.8006
+  },
+  {
+   "year": 2020,
+   "awards": 845808,
+   "sb_obs": 0.3335,
+   "sb_lower": 0.2541,
+   "sb_upper": 0.4922,
+   "disclosed": 0.7618
+  },
+  {
+   "year": 2021,
+   "awards": 946952,
+   "sb_obs": 0.3158,
+   "sb_lower": 0.2425,
+   "sb_upper": 0.4747,
+   "disclosed": 0.7678
+  },
+  {
+   "year": 2022,
+   "awards": 953693,
+   "sb_obs": 0.3312,
+   "sb_lower": 0.2523,
+   "sb_upper": 0.4904,
+   "disclosed": 0.762
+  },
+  {
+   "year": 2023,
+   "awards": 967610,
+   "sb_obs": 0.3417,
+   "sb_lower": 0.2596,
+   "sb_upper": 0.5,
+   "disclosed": 0.7596
+  }
+ ],
+ "notice_level": [
+  {
+   "year": 2012,
+   "notices": 122054,
+   "lots_per_notice": 3.0783,
+   "notice_sb": 0.2477
+  },
+  {
+   "year": 2013,
+   "notices": 124246,
+   "lots_per_notice": 3.0441,
+   "notice_sb": 0.2449
+  },
+  {
+   "year": 2014,
+   "notices": 125564,
+   "lots_per_notice": 3.1511,
+   "notice_sb": 0.2405
+  },
+  {
+   "year": 2015,
+   "notices": 130310,
+   "lots_per_notice": 3.0699,
+   "notice_sb": 0.2586
+  },
+  {
+   "year": 2016,
+   "notices": 132451,
+   "lots_per_notice": 3.0243,
+   "notice_sb": 0.2499
+  },
+  {
+   "year": 2017,
+   "notices": 156971,
+   "lots_per_notice": 3.27,
+   "notice_sb": 0.2882
+  },
+  {
+   "year": 2018,
+   "notices": 179274,
+   "lots_per_notice": 3.049,
+   "notice_sb": 0.3141
+  },
+  {
+   "year": 2019,
+   "notices": 206153,
+   "lots_per_notice": 2.9859,
+   "notice_sb": 0.3337
+  },
+  {
+   "year": 2020,
+   "notices": 215198,
+   "lots_per_notice": 2.9943,
+   "notice_sb": 0.3307
+  },
+  {
+   "year": 2021,
+   "notices": 242084,
+   "lots_per_notice": 3.0033,
+   "notice_sb": 0.3255
+  },
+  {
+   "year": 2022,
+   "notices": 255022,
+   "lots_per_notice": 2.8495,
+   "notice_sb": 0.3659
+  },
+  {
+   "year": 2023,
+   "notices": 261374,
+   "lots_per_notice": 2.812,
+   "notice_sb": 0.3676
+  }
+ ],
+ "exclusions": [
+  {
+   "year": 2012,
+   "sb_exPL": 0.1664,
+   "sb_exPL_ex33": 0.1646
+  },
+  {
+   "year": 2013,
+   "sb_exPL": 0.1736,
+   "sb_exPL_ex33": 0.1698
+  },
+  {
+   "year": 2014,
+   "sb_exPL": 0.1731,
+   "sb_exPL_ex33": 0.1716
+  },
+  {
+   "year": 2015,
+   "sb_exPL": 0.1945,
+   "sb_exPL_ex33": 0.1855
+  },
+  {
+   "year": 2016,
+   "sb_exPL": 0.1897,
+   "sb_exPL_ex33": 0.1805
+  },
+  {
+   "year": 2017,
+   "sb_exPL": 0.2503,
+   "sb_exPL_ex33": 0.2459
+  },
+  {
+   "year": 2018,
+   "sb_exPL": 0.2685,
+   "sb_exPL_ex33": 0.2605
+  },
+  {
+   "year": 2019,
+   "sb_exPL": 0.2851,
+   "sb_exPL_ex33": 0.2809
+  },
+  {
+   "year": 2020,
+   "sb_exPL": 0.29,
+   "sb_exPL_ex33": 0.2781
+  },
+  {
+   "year": 2021,
+   "sb_exPL": 0.273,
+   "sb_exPL_ex33": 0.2682
+  },
+  {
+   "year": 2022,
+   "sb_exPL": 0.2818,
+   "sb_exPL_ex33": 0.2837
+  },
+  {
+   "year": 2023,
+   "sb_exPL": 0.2852,
+   "sb_exPL_ex33": 0.2829
+  }
+ ],
+ "sb_by_tercile_award_weighted": {
+  "low": {
+   "2012": 0.2703,
+   "2013": 0.2468,
+   "2014": 0.2707,
+   "2015": 0.2261,
+   "2016": 0.2242,
+   "2017": 0.2637,
+   "2018": 0.2758,
+   "2019": 0.295,
+   "2020": 0.2851,
+   "2021": 0.2871,
+   "2022": 0.3207,
+   "2023": 0.3191
+  },
+  "mid": {
+   "2012": 0.304,
+   "2013": 0.3159,
+   "2014": 0.2977,
+   "2015": 0.3245,
+   "2016": 0.3171,
+   "2017": 0.3476,
+   "2018": 0.3756,
+   "2019": 0.3703,
+   "2020": 0.3855,
+   "2021": 0.3579,
+   "2022": 0.3667,
+   "2023": 0.3923
+  },
+  "high": {
+   "2012": 0.1827,
+   "2013": 0.1753,
+   "2014": 0.1758,
+   "2015": 0.1844,
+   "2016": 0.1758,
+   "2017": 0.2687,
+   "2018": 0.2802,
+   "2019": 0.2984,
+   "2020": 0.2862,
+   "2021": 0.2649,
+   "2022": 0.2732,
+   "2023": 0.2668
+  }
+ },
+ "sb_by_tercile_country_equal": {
+  "low": {
+   "2012": 0.2535,
+   "2013": 0.231,
+   "2014": 0.2369,
+   "2015": 0.2165,
+   "2016": 0.2291,
+   "2017": 0.2748,
+   "2018": 0.2837,
+   "2019": 0.2851,
+   "2020": 0.2722,
+   "2021": 0.2891,
+   "2022": 0.3254,
+   "2023": 0.3234
+  },
+  "mid": {
+   "2012": 0.2029,
+   "2013": 0.2093,
+   "2014": 0.1888,
+   "2015": 0.2228,
+   "2016": 0.2157,
+   "2017": 0.2452,
+   "2018": 0.2655,
+   "2019": 0.2715,
+   "2020": 0.2946,
+   "2021": 0.2881,
+   "2022": 0.3053,
+   "2023": 0.3111
+  },
+  "high": {
+   "2012": 0.1529,
+   "2013": 0.1674,
+   "2014": 0.1492,
+   "2015": 0.1659,
+   "2016": 0.1606,
+   "2017": 0.1949,
+   "2018": 0.216,
+   "2019": 0.2345,
+   "2020": 0.2356,
+   "2021": 0.2294,
+   "2022": 0.2615,
+   "2023": 0.2576
+  }
+ },
+ "within_cell_trend": {
+  "2012-2023": {
+   "low": {
+    "pp_per_yr": 0.813,
+    "se": 0.166,
+    "cells": 612
+   },
+   "mid": {
+    "pp_per_yr": 1.118,
+    "se": 0.147,
+    "cells": 321
+   },
+   "high": {
+    "pp_per_yr": 1.034,
+    "se": 0.191,
+    "cells": 384
+   }
+  },
+  "2012-2016": {
+   "low": {
+    "pp_per_yr": -0.167,
+    "se": 0.617,
+    "cells": 593
+   },
+   "mid": {
+    "pp_per_yr": 0.54,
+    "se": 0.24,
+    "cells": 316
+   },
+   "high": {
+    "pp_per_yr": 0.02,
+    "se": 0.359,
+    "cells": 376
+   }
+  },
+  "2017-2023": {
+   "low": {
+    "pp_per_yr": 0.825,
+    "se": 0.19,
+    "cells": 606
+   },
+   "mid": {
+    "pp_per_yr": 0.692,
+    "se": 0.336,
+    "cells": 321
+   },
+   "high": {
+    "pp_per_yr": 0.552,
+    "se": 0.303,
+    "cells": 384
+   }
+  }
+ },
+ "trend_x_log_carbon": {
+  "yr": 0.01222,
+  "yr_x_lnCI": 0.00163,
+  "p": 0.1139
+ },
+ "shift_share_pp": {
+  "total": 6.642547827679684,
+  "within": 9.587682531875515,
+  "composition": -2.779023048456146,
+  "interaction": -0.16611165573967873,
+  "cells": 1250
+ },
+ "cells_rising": {
+  "low": {
+   "cells": 268,
+   "share_rising": 0.813,
+   "median_change_pp": 8.44
+  },
+  "mid": {
+   "cells": 196,
+   "share_rising": 0.832,
+   "median_change_pp": 7.88
+  },
+  "high": {
+   "cells": 207,
+   "share_rising": 0.821,
+   "median_change_pp": 8.06
+  }
+ },
+ "country_change_pp_2012_14_to_2021_23": {
+  "HR": -18.93,
+  "CY": -0.11,
+  "FI": 2.51,
+  "SE": 3.68,
+  "RO": 3.93,
+  "NO": 3.98,
+  "FR": 5.3,
+  "PT": 5.42,
+  "EE": 5.48,
+  "MT": 6.18,
+  "SK": 6.99,
+  "IT": 7.37,
+  "PL": 7.54,
+  "HU": 8.89,
+  "IS": 8.96,
+  "BE": 10.61,
+  "ES": 10.92,
+  "LU": 11.54,
+  "NL": 11.61,
+  "IE": 11.74,
+  "LI": 13.17,
+  "LV": 13.66,
+  "DE": 13.72,
+  "DK": 14.04,
+  "LT": 17.45,
+  "AT": 17.9,
+  "BG": 19.06,
+  "GR": 21.41,
+  "CZ": 29.67,
+  "SI": 32.2
+ },
+ "countries_rising": "28 of 30",
+ "uncontested_emissions": [
+  {
+   "year": 2012,
+   "value_bn": 105.9158,
+   "sb_value_share": 0.2008,
+   "emis_Mt": 45.0542,
+   "sb_emis_share": 0.1763,
+   "sb_share_of_highC_emis": 0.1408,
+   "sb_emis_Mt": 7.9438
+  },
+  {
+   "year": 2013,
+   "value_bn": 105.5518,
+   "sb_value_share": 0.2118,
+   "emis_Mt": 44.5892,
+   "sb_emis_share": 0.1837,
+   "sb_share_of_highC_emis": 0.1414,
+   "sb_emis_Mt": 8.1903
+  },
+  {
+   "year": 2014,
+   "value_bn": 111.1926,
+   "sb_value_share": 0.2226,
+   "emis_Mt": 47.433,
+   "sb_emis_share": 0.1864,
+   "sb_share_of_highC_emis": 0.1369,
+   "sb_emis_Mt": 8.8436
+  },
+  {
+   "year": 2015,
+   "value_bn": 102.3558,
+   "sb_value_share": 0.2183,
+   "emis_Mt": 41.4444,
+   "sb_emis_share": 0.1969,
+   "sb_share_of_highC_emis": 0.1546,
+   "sb_emis_Mt": 8.1612
+  },
+  {
+   "year": 2016,
+   "value_bn": 124.703,
+   "sb_value_share": 0.217,
+   "emis_Mt": 51.9089,
+   "sb_emis_share": 0.191,
+   "sb_share_of_highC_emis": 0.1451,
+   "sb_emis_Mt": 9.9121
+  },
+  {
+   "year": 2017,
+   "value_bn": 165.5496,
+   "sb_value_share": 0.2167,
+   "emis_Mt": 66.9434,
+   "sb_emis_share": 0.1993,
+   "sb_share_of_highC_emis": 0.1619,
+   "sb_emis_Mt": 13.3388
+  },
+  {
+   "year": 2018,
+   "value_bn": 193.9996,
+   "sb_value_share": 0.2414,
+   "emis_Mt": 79.5192,
+   "sb_emis_share": 0.2233,
+   "sb_share_of_highC_emis": 0.186,
+   "sb_emis_Mt": 17.7577
+  },
+  {
+   "year": 2019,
+   "value_bn": 218.4495,
+   "sb_value_share": 0.2529,
+   "emis_Mt": 87.1116,
+   "sb_emis_share": 0.2395,
+   "sb_share_of_highC_emis": 0.2058,
+   "sb_emis_Mt": 20.8624
+  },
+  {
+   "year": 2020,
+   "value_bn": 215.7046,
+   "sb_value_share": 0.2636,
+   "emis_Mt": 84.6729,
+   "sb_emis_share": 0.2456,
+   "sb_share_of_highC_emis": 0.1988,
+   "sb_emis_Mt": 20.7927
+  },
+  {
+   "year": 2021,
+   "value_bn": 242.8182,
+   "sb_value_share": 0.2495,
+   "emis_Mt": 96.3768,
+   "sb_emis_share": 0.2211,
+   "sb_share_of_highC_emis": 0.1663,
+   "sb_emis_Mt": 21.3106
+  },
+  {
+   "year": 2022,
+   "value_bn": 278.9453,
+   "sb_value_share": 0.2783,
+   "emis_Mt": 109.0077,
+   "sb_emis_share": 0.2599,
+   "sb_share_of_highC_emis": 0.216,
+   "sb_emis_Mt": 28.3345
+  },
+  {
+   "year": 2023,
+   "value_bn": 300.9167,
+   "sb_value_share": 0.2889,
+   "emis_Mt": 116.9519,
+   "sb_emis_share": 0.2736,
+   "sb_share_of_highC_emis": 0.2264,
+   "sb_emis_Mt": 31.9989
+  }
+ ],
+ "directive_did": {
+  "sb": {
+   "att_pp": 3.5,
+   "cells": 3,
+   "boot95_pp": [
+    -0.38,
+    7.35
+   ],
+   "perm_p_two_sided": 0.162
+  },
+  "c3": {
+   "att_pp": -3.48,
+   "cells": 3,
+   "boot95_pp": [
+    -7.22,
+    1.14
+   ],
+   "perm_p_two_sided": 0.234
+  },
+  "cohorts": {
+   "2016": 15,
+   "2017": 6,
+   "2018": 4
+  }
+ }
+}
