@@ -114,3 +114,8 @@ Rule: use eForms green flags (2024+; 53 municipalities) for criteria treatments 
 Tried: placebo gate counting green-flagged municipalities from 2024–25 notices (53 → ratio 2.56) against a 2024-only plan.
 Failed: with the plan's own 2024 window only 23 treated → ratio 1.82; the 2.56 mixed in outcome-year notices.
 Rule: compute the gate on exactly the treatment definition written in the plan; H2 re-gated on Kolada 2026.
+
+## 2026-12-04 — Italy certified-organic school canteens × catering competition: closed at the gate
+Tried: GU annex lists of organic canteens by comune (2023: 211, 2024: 261 comuni parsed) × TED IT comune catering single bid (427 comuni).
+Failed: 2023→2024 only 54 comuni switch treatment, 5 of them on any list; est. ratio <0.5. Organic share is set in the catering contract (C1).
+Rule: Italian canteen outcomes are fixed by the tender spec; do not pursue as a delivered-outcome test.

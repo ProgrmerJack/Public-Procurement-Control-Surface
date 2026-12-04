@@ -35,8 +35,9 @@ change, relative to other municipalities in the same year and to the same munici
   * Including 2025 notices gives 47 treated and a ratio of 2.43, but the timing is contaminated (notices in the outcome
     year).
   * Re-gate when Kolada 2026 values are published: 2024–25 notices → 2026 outcome.
-* **Placebo outcome (pre-specified):** a Kolada indicator unrelated to food procurement, to be chosen and named before
-  the lock. Expected effect 0.
+* **Placebo outcome (pre-specified, named 2026-12-04):** Kolada N00090, sick leave among municipal employees (% of
+  working time), 2015–2024, same food treatment. It is measured at the same unit (the municipal organisation) and has
+  no plausible channel from food-tender competition. Expected effect 0. Fetched; never linked to treatment before the run.
 
 ## Model
 * `y_mt = β·treat_mt + α_m + γ_t + ε_mt`, OLS.
@@ -58,6 +59,12 @@ change, relative to other municipalities in the same year and to the same munici
 ## Verification
 * Re-derive Kolada national mean organic share by year and compare it with Ekomatcentrum's published national figures
   (e.g. 37% in 2022 for municipalities and regions).
+  * **Done 2026-12-04 (outcome only, no treatment link).** The 37% is value-weighted and includes regions, so it is not
+    comparable with the unweighted municipal mean (28.9% in 2022). The municipal figures match the report
+    (Ekomatcentrum 2023):
+    * municipalities at ≥30% in 2022: 105 in Kolada, 105 in the report;
+    * Örebro 71.2 → 70.0, Borlänge 67.1 → 68.0, Lund 68.2 → 63.0, Leksand +7.7 pp: all as reported;
+    * municipalities whose share rose 2021→22: 84 in Kolada vs 73 in the report (2021 has gaps).
 * Hand-check 20 org-nr → kommun mappings (sample already checked: 20/20 correct).
 * One fresh-context review of the analysis script before the result is reported.
 
