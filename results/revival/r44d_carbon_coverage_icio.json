@@ -1,0 +1,813 @@
+{
+ "main_proc_lo": {
+  "lower": {
+   "paper": {
+    "Gt": 1.883,
+    "pct_world": 25.4,
+    "pct_assessed": 61.8
+   },
+   "mandatory": {
+    "Gt": 1.76,
+    "pct_world": 23.8,
+    "pct_assessed": 57.7
+   },
+   "env_required": {
+    "Gt": 1.553,
+    "pct_world": 21.0,
+    "pct_assessed": 50.9
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.306,
+    "pct_world": 4.1,
+    "pct_assessed": 10.0
+   },
+   "narrative": {
+    "Gt": 1.336,
+    "pct_world": 18.0,
+    "pct_assessed": 43.8
+   },
+   "narrative_scope_weighted": {
+    "Gt": 0.272,
+    "pct_world": 3.7,
+    "pct_assessed": 8.9
+   },
+   "numeric": {
+    "Gt": 0.88,
+    "pct_world": 11.9,
+    "pct_assessed": 28.9
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.171,
+    "pct_world": 2.3,
+    "pct_assessed": 5.6
+   }
+  },
+  "central": {
+   "paper": {
+    "Gt": 2.76,
+    "pct_world": 37.3,
+    "pct_assessed": 90.5
+   },
+   "mandatory": {
+    "Gt": 2.277,
+    "pct_world": 30.8,
+    "pct_assessed": 74.7
+   },
+   "env_required": {
+    "Gt": 2.202,
+    "pct_world": 29.7,
+    "pct_assessed": 72.2
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.646,
+    "pct_world": 8.7,
+    "pct_assessed": 21.2
+   },
+   "narrative": {
+    "Gt": 2.119,
+    "pct_world": 28.6,
+    "pct_assessed": 69.5
+   },
+   "narrative_scope_weighted": {
+    "Gt": 0.552,
+    "pct_world": 7.5,
+    "pct_assessed": 18.1
+   },
+   "numeric": {
+    "Gt": 1.781,
+    "pct_world": 24.1,
+    "pct_assessed": 58.4
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.512,
+    "pct_world": 6.9,
+    "pct_assessed": 16.8
+   }
+  },
+  "upper": {
+   "paper": {
+    "Gt": 2.76,
+    "pct_world": 37.3,
+    "pct_assessed": 90.5
+   },
+   "mandatory": {
+    "Gt": 2.277,
+    "pct_world": 30.8,
+    "pct_assessed": 74.7
+   },
+   "env_required": {
+    "Gt": 2.202,
+    "pct_world": 29.7,
+    "pct_assessed": 72.2
+   },
+   "env_required_scope_weighted": {
+    "Gt": 2.061,
+    "pct_world": 27.8,
+    "pct_assessed": 67.6
+   },
+   "narrative": {
+    "Gt": 2.119,
+    "pct_world": 28.6,
+    "pct_assessed": 69.5
+   },
+   "narrative_scope_weighted": {
+    "Gt": 1.734,
+    "pct_world": 23.4,
+    "pct_assessed": 56.9
+   },
+   "numeric": {
+    "Gt": 1.909,
+    "pct_world": 25.8,
+    "pct_assessed": 62.6
+   },
+   "numeric_scope_weighted": {
+    "Gt": 1.429,
+    "pct_world": 19.3,
+    "pct_assessed": 46.8
+   }
+  },
+  "denominators_Gt": {
+   "world": 7.4,
+   "assessed": 3.05,
+   "china_unsurveyed": 3.49,
+   "other_unsurveyed_TR_ARG_THA_NGA": 0.166,
+   "RoW_remainder_nonCPM_and_KEN_ETH_RWA_TZA": 0.28,
+   "outside_frame_resolved": 0.41
+  },
+  "denominators_pct_world": {
+   "world": 100.0,
+   "assessed": 41.2,
+   "china_unsurveyed": 47.1,
+   "other_unsurveyed_TR_ARG_THA_NGA": 2.2,
+   "RoW_remainder_nonCPM_and_KEN_ETH_RWA_TZA": 3.8,
+   "outside_frame_resolved": 5.5
+  }
+ },
+ "construction_weighted_upper_denominator": {
+  "lower": {
+   "paper": {
+    "Gt": 1.907,
+    "pct_world": 25.5,
+    "pct_assessed": 61.6
+   },
+   "mandatory": {
+    "Gt": 1.78,
+    "pct_world": 23.8,
+    "pct_assessed": 57.5
+   },
+   "env_required": {
+    "Gt": 1.57,
+    "pct_world": 21.0,
+    "pct_assessed": 50.7
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.307,
+    "pct_world": 4.1,
+    "pct_assessed": 9.9
+   },
+   "narrative": {
+    "Gt": 1.349,
+    "pct_world": 18.0,
+    "pct_assessed": 43.6
+   },
+   "narrative_scope_weighted": {
+    "Gt": 0.273,
+    "pct_world": 3.6,
+    "pct_assessed": 8.8
+   },
+   "numeric": {
+    "Gt": 0.883,
+    "pct_world": 11.8,
+    "pct_assessed": 28.5
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.171,
+    "pct_world": 2.3,
+    "pct_assessed": 5.5
+   }
+  },
+  "central": {
+   "paper": {
+    "Gt": 2.801,
+    "pct_world": 37.4,
+    "pct_assessed": 90.5
+   },
+   "mandatory": {
+    "Gt": 2.308,
+    "pct_world": 30.8,
+    "pct_assessed": 74.6
+   },
+   "env_required": {
+    "Gt": 2.231,
+    "pct_world": 29.8,
+    "pct_assessed": 72.1
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.652,
+    "pct_world": 8.7,
+    "pct_assessed": 21.1
+   },
+   "narrative": {
+    "Gt": 2.149,
+    "pct_world": 28.7,
+    "pct_assessed": 69.4
+   },
+   "narrative_scope_weighted": {
+    "Gt": 0.558,
+    "pct_world": 7.4,
+    "pct_assessed": 18.0
+   },
+   "numeric": {
+    "Gt": 1.806,
+    "pct_world": 24.1,
+    "pct_assessed": 58.4
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.516,
+    "pct_world": 6.9,
+    "pct_assessed": 16.7
+   }
+  },
+  "upper": {
+   "paper": {
+    "Gt": 2.801,
+    "pct_world": 37.4,
+    "pct_assessed": 90.5
+   },
+   "mandatory": {
+    "Gt": 2.308,
+    "pct_world": 30.8,
+    "pct_assessed": 74.6
+   },
+   "env_required": {
+    "Gt": 2.231,
+    "pct_world": 29.8,
+    "pct_assessed": 72.1
+   },
+   "env_required_scope_weighted": {
+    "Gt": 2.09,
+    "pct_world": 27.9,
+    "pct_assessed": 67.5
+   },
+   "narrative": {
+    "Gt": 2.149,
+    "pct_world": 28.7,
+    "pct_assessed": 69.4
+   },
+   "narrative_scope_weighted": {
+    "Gt": 1.762,
+    "pct_world": 23.5,
+    "pct_assessed": 56.9
+   },
+   "numeric": {
+    "Gt": 1.936,
+    "pct_world": 25.9,
+    "pct_assessed": 62.6
+   },
+   "numeric_scope_weighted": {
+    "Gt": 1.455,
+    "pct_world": 19.4,
+    "pct_assessed": 47.0
+   }
+  },
+  "denominators_Gt": {
+   "world": 7.49,
+   "assessed": 3.09,
+   "china_unsurveyed": 3.5,
+   "other_unsurveyed_TR_ARG_THA_NGA": 0.177,
+   "RoW_remainder_nonCPM_and_KEN_ETH_RWA_TZA": 0.29,
+   "outside_frame_resolved": 0.42
+  },
+  "denominators_pct_world": {
+   "world": 100.1,
+   "assessed": 41.3,
+   "china_unsurveyed": 46.8,
+   "other_unsurveyed_TR_ARG_THA_NGA": 2.4,
+   "RoW_remainder_nonCPM_and_KEN_ETH_RWA_TZA": 3.9,
+   "outside_frame_resolved": 5.6
+  }
+ },
+ "sensitivity_without_public_direct": {
+  "lower": {
+   "paper": {
+    "Gt": 1.708,
+    "pct_world": 24.2,
+    "pct_assessed": 61.2
+   },
+   "mandatory": {
+    "Gt": 1.592,
+    "pct_world": 22.6,
+    "pct_assessed": 57.0
+   },
+   "env_required": {
+    "Gt": 1.406,
+    "pct_world": 19.9,
+    "pct_assessed": 50.3
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.306,
+    "pct_world": 4.3,
+    "pct_assessed": 11.0
+   },
+   "narrative": {
+    "Gt": 1.213,
+    "pct_world": 17.2,
+    "pct_assessed": 43.4
+   },
+   "narrative_scope_weighted": {
+    "Gt": 0.272,
+    "pct_world": 3.9,
+    "pct_assessed": 9.7
+   },
+   "numeric": {
+    "Gt": 0.808,
+    "pct_world": 11.5,
+    "pct_assessed": 28.9
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.171,
+    "pct_world": 2.4,
+    "pct_assessed": 6.1
+   }
+  },
+  "central": {
+   "paper": {
+    "Gt": 2.519,
+    "pct_world": 35.7,
+    "pct_assessed": 90.2
+   },
+   "mandatory": {
+    "Gt": 2.078,
+    "pct_world": 29.5,
+    "pct_assessed": 74.4
+   },
+   "env_required": {
+    "Gt": 2.007,
+    "pct_world": 28.5,
+    "pct_assessed": 71.9
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.552,
+    "pct_world": 7.8,
+    "pct_assessed": 19.8
+   },
+   "narrative": {
+    "Gt": 1.941,
+    "pct_world": 27.5,
+    "pct_assessed": 69.5
+   },
+   "narrative_scope_weighted": {
+    "Gt": 0.473,
+    "pct_world": 6.7,
+    "pct_assessed": 16.9
+   },
+   "numeric": {
+    "Gt": 1.645,
+    "pct_world": 23.3,
+    "pct_assessed": 58.9
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.431,
+    "pct_world": 6.1,
+    "pct_assessed": 15.4
+   }
+  },
+  "upper": {
+   "paper": {
+    "Gt": 2.519,
+    "pct_world": 35.7,
+    "pct_assessed": 90.2
+   },
+   "mandatory": {
+    "Gt": 2.078,
+    "pct_world": 29.5,
+    "pct_assessed": 74.4
+   },
+   "env_required": {
+    "Gt": 2.007,
+    "pct_world": 28.5,
+    "pct_assessed": 71.9
+   },
+   "env_required_scope_weighted": {
+    "Gt": 1.867,
+    "pct_world": 26.5,
+    "pct_assessed": 66.8
+   },
+   "narrative": {
+    "Gt": 1.941,
+    "pct_world": 27.5,
+    "pct_assessed": 69.5
+   },
+   "narrative_scope_weighted": {
+    "Gt": 1.556,
+    "pct_world": 22.1,
+    "pct_assessed": 55.7
+   },
+   "numeric": {
+    "Gt": 1.756,
+    "pct_world": 24.9,
+    "pct_assessed": 62.9
+   },
+   "numeric_scope_weighted": {
+    "Gt": 1.276,
+    "pct_world": 18.1,
+    "pct_assessed": 45.7
+   }
+  },
+  "denominators_Gt": {
+   "world": 7.05,
+   "assessed": 2.79,
+   "china_unsurveyed": 3.46,
+   "other_unsurveyed_TR_ARG_THA_NGA": 0.144,
+   "RoW_remainder_nonCPM_and_KEN_ETH_RWA_TZA": 0.27,
+   "outside_frame_resolved": 0.38
+  },
+  "denominators_pct_world": {
+   "world": 100.0,
+   "assessed": 39.6,
+   "china_unsurveyed": 49.1,
+   "other_unsurveyed_TR_ARG_THA_NGA": 2.0,
+   "RoW_remainder_nonCPM_and_KEN_ETH_RWA_TZA": 3.8,
+   "outside_frame_resolved": 5.4
+  }
+ },
+ "sensitivity_US_public_direct_capped": {
+  "cap_share": 0.111,
+  "us_raw_share": 0.077,
+  "lower": {
+   "paper": {
+    "Gt": 1.883,
+    "pct_world": 25.4,
+    "pct_assessed": 61.8
+   },
+   "mandatory": {
+    "Gt": 1.76,
+    "pct_world": 23.8,
+    "pct_assessed": 57.7
+   },
+   "env_required": {
+    "Gt": 1.553,
+    "pct_world": 21.0,
+    "pct_assessed": 50.9
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.302,
+    "pct_world": 4.1,
+    "pct_assessed": 9.9
+   },
+   "narrative": {
+    "Gt": 1.336,
+    "pct_world": 18.0,
+    "pct_assessed": 43.8
+   },
+   "narrative_scope_weighted": {
+    "Gt": 0.268,
+    "pct_world": 3.6,
+    "pct_assessed": 8.8
+   },
+   "numeric": {
+    "Gt": 0.88,
+    "pct_world": 11.9,
+    "pct_assessed": 28.9
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.167,
+    "pct_world": 2.3,
+    "pct_assessed": 5.5
+   }
+  },
+  "central": {
+   "paper": {
+    "Gt": 2.76,
+    "pct_world": 37.3,
+    "pct_assessed": 90.5
+   },
+   "mandatory": {
+    "Gt": 2.277,
+    "pct_world": 30.8,
+    "pct_assessed": 74.7
+   },
+   "env_required": {
+    "Gt": 2.202,
+    "pct_world": 29.7,
+    "pct_assessed": 72.2
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.652,
+    "pct_world": 8.8,
+    "pct_assessed": 21.4
+   },
+   "narrative": {
+    "Gt": 2.119,
+    "pct_world": 28.6,
+    "pct_assessed": 69.5
+   },
+   "narrative_scope_weighted": {
+    "Gt": 0.557,
+    "pct_world": 7.5,
+    "pct_assessed": 18.3
+   },
+   "numeric": {
+    "Gt": 1.781,
+    "pct_world": 24.1,
+    "pct_assessed": 58.4
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.516,
+    "pct_world": 7.0,
+    "pct_assessed": 16.9
+   }
+  },
+  "upper": {
+   "paper": {
+    "Gt": 2.76,
+    "pct_world": 37.3,
+    "pct_assessed": 90.5
+   },
+   "mandatory": {
+    "Gt": 2.277,
+    "pct_world": 30.8,
+    "pct_assessed": 74.7
+   },
+   "env_required": {
+    "Gt": 2.202,
+    "pct_world": 29.7,
+    "pct_assessed": 72.2
+   },
+   "env_required_scope_weighted": {
+    "Gt": 2.062,
+    "pct_world": 27.9,
+    "pct_assessed": 67.6
+   },
+   "narrative": {
+    "Gt": 2.119,
+    "pct_world": 28.6,
+    "pct_assessed": 69.5
+   },
+   "narrative_scope_weighted": {
+    "Gt": 1.739,
+    "pct_world": 23.5,
+    "pct_assessed": 57.0
+   },
+   "numeric": {
+    "Gt": 1.909,
+    "pct_world": 25.8,
+    "pct_assessed": 62.6
+   },
+   "numeric_scope_weighted": {
+    "Gt": 1.43,
+    "pct_world": 19.3,
+    "pct_assessed": 46.9
+   }
+  },
+  "denominators_Gt": {
+   "world": 7.4,
+   "assessed": 3.05,
+   "china_unsurveyed": 3.49,
+   "other_unsurveyed_TR_ARG_THA_NGA": 0.166,
+   "RoW_remainder_nonCPM_and_KEN_ETH_RWA_TZA": 0.28,
+   "outside_frame_resolved": 0.41
+  },
+  "denominators_pct_world": {
+   "world": 100.0,
+   "assessed": 41.2,
+   "china_unsurveyed": 47.1,
+   "other_unsurveyed_TR_ARG_THA_NGA": 2.2,
+   "RoW_remainder_nonCPM_and_KEN_ETH_RWA_TZA": 3.8,
+   "outside_frame_resolved": 5.5
+  }
+ },
+ "unknown_baseline_band_Z": {
+  "lower": {
+   "numeric_scope_weighted_Gt_total": 0.171,
+   "with_measured_baseline_Gt": 0.027,
+   "Z_Gt": 0.144
+  },
+  "central": {
+   "numeric_scope_weighted_Gt_total": 0.512,
+   "with_measured_baseline_Gt": 0.174,
+   "Z_Gt": 0.338
+  },
+  "upper": {
+   "numeric_scope_weighted_Gt_total": 1.429,
+   "with_measured_baseline_Gt": 0.251,
+   "Z_Gt": 1.178
+  }
+ },
+ "tools_with_measured_baseline": [
+  "european-union#1",
+  "european-union#2"
+ ],
+ "subnational_share_fallback_50pct_regions": [
+  "ARE",
+  "BGD",
+  "BLR",
+  "BRN",
+  "CMR",
+  "CN",
+  "COD",
+  "EGY",
+  "E_O",
+  "HKG",
+  "LAO",
+  "MMR",
+  "NGA",
+  "O_O",
+  "PAK",
+  "RU",
+  "SAU",
+  "SGP",
+  "STP",
+  "TW",
+  "VNM",
+  "WA",
+  "WE",
+  "WF",
+  "WL",
+  "ZMB"
+ ],
+ "assessed_regions": [
+  "ARE",
+  "AT",
+  "AU",
+  "BE",
+  "BG",
+  "BR",
+  "CA",
+  "CHL",
+  "COL",
+  "CRI",
+  "CY",
+  "CZ",
+  "DE",
+  "DK",
+  "EE",
+  "EGY",
+  "ES",
+  "FI",
+  "FR",
+  "GB",
+  "GR",
+  "HR",
+  "HU",
+  "ID",
+  "IE",
+  "IN",
+  "IT",
+  "JP",
+  "KEN",
+  "KR",
+  "LT",
+  "LU",
+  "LV",
+  "MT",
+  "MX",
+  "NL",
+  "PHL",
+  "PL",
+  "PT",
+  "RO",
+  "RU",
+  "SAU",
+  "SE",
+  "SGP",
+  "SI",
+  "SK",
+  "US",
+  "VNM",
+  "ZA"
+ ],
+ "outside_frame_regions": [
+  "AGO",
+  "BGD",
+  "BLR",
+  "BRN",
+  "CH",
+  "CIV",
+  "CMR",
+  "COD",
+  "E_O",
+  "HKG",
+  "ISL",
+  "ISR",
+  "JOR",
+  "KAZ",
+  "KHM",
+  "LAO",
+  "MAR",
+  "MMR",
+  "MUS",
+  "MYS",
+  "NO",
+  "NZL",
+  "O_O",
+  "PAK",
+  "PER",
+  "SEN",
+  "STP",
+  "TUN",
+  "TW",
+  "UKR",
+  "ZMB"
+ ],
+ "frame_codes_absent_from_mrio": [],
+ "china_supplement": {
+  "lower": {
+   "paper": {
+    "china_Gt": 3.489,
+    "china_pct_of_china": 100.0,
+    "pct_world": 72.6,
+    "pct_assessed_incl_china": 82.2
+   },
+   "mandatory": {
+    "china_Gt": 3.489,
+    "china_pct_of_china": 100.0,
+    "pct_world": 70.9,
+    "pct_assessed_incl_china": 80.3
+   },
+   "env_required_scope_weighted": {
+    "china_Gt": 0.421,
+    "china_pct_of_china": 12.1,
+    "pct_world": 9.8,
+    "pct_assessed_incl_china": 11.1
+   },
+   "narrative_scope_weighted": {
+    "china_Gt": 0.421,
+    "china_pct_of_china": 12.1,
+    "pct_world": 9.4,
+    "pct_assessed_incl_china": 10.6
+   },
+   "numeric_scope_weighted": {
+    "china_Gt": 0.039,
+    "china_pct_of_china": 1.1,
+    "pct_world": 2.8,
+    "pct_assessed_incl_china": 3.2
+   }
+  },
+  "central": {
+   "paper": {
+    "china_Gt": 3.489,
+    "china_pct_of_china": 100.0,
+    "pct_world": 84.5,
+    "pct_assessed_incl_china": 95.6
+   },
+   "mandatory": {
+    "china_Gt": 3.489,
+    "china_pct_of_china": 100.0,
+    "pct_world": 77.9,
+    "pct_assessed_incl_china": 88.2
+   },
+   "env_required_scope_weighted": {
+    "china_Gt": 0.593,
+    "china_pct_of_china": 17.0,
+    "pct_world": 16.7,
+    "pct_assessed_incl_china": 19.0
+   },
+   "narrative_scope_weighted": {
+    "china_Gt": 0.593,
+    "china_pct_of_china": 17.0,
+    "pct_world": 15.5,
+    "pct_assessed_incl_china": 17.5
+   },
+   "numeric_scope_weighted": {
+    "china_Gt": 0.211,
+    "china_pct_of_china": 6.0,
+    "pct_world": 9.8,
+    "pct_assessed_incl_china": 11.1
+   }
+  },
+  "upper": {
+   "paper": {
+    "china_Gt": 3.489,
+    "china_pct_of_china": 100.0,
+    "pct_world": 84.5,
+    "pct_assessed_incl_china": 95.6
+   },
+   "mandatory": {
+    "china_Gt": 3.489,
+    "china_pct_of_china": 100.0,
+    "pct_world": 77.9,
+    "pct_assessed_incl_china": 88.2
+   },
+   "env_required_scope_weighted": {
+    "china_Gt": 0.676,
+    "china_pct_of_china": 19.4,
+    "pct_world": 37.0,
+    "pct_assessed_incl_china": 41.9
+   },
+   "narrative_scope_weighted": {
+    "china_Gt": 0.676,
+    "china_pct_of_china": 19.4,
+    "pct_world": 32.6,
+    "pct_assessed_incl_china": 36.9
+   },
+   "numeric_scope_weighted": {
+    "china_Gt": 0.293,
+    "china_pct_of_china": 8.4,
+    "pct_world": 23.3,
+    "pct_assessed_incl_china": 26.3
+   }
+  }
+ },
+ "china_supplement_note": "codes on verified official texts (two coders, see r44_china_codes_agreement); green-building-materials coverage fraction data-based (r44g: 0.021/0.040/0.076 of public construction); Tendering and Bidding Law has no green requirement"
+}

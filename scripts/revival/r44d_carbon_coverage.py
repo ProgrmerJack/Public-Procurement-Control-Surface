@@ -27,10 +27,24 @@ ZD = os.environ["ZD"]; RES = Path(__file__).resolve().parents[2]/"results"/"revi
 S = pd.read_parquet(f"{ZD}/oxcpm/cpm_procurement_surveys.parquet")
 NC = pd.read_csv(RES/"r44_narrative_codes_adjudicated.csv")[["tool_id", "firm_n", "M"]]   # two blind coders, adjudicated
 S = S.merge(NC, on=["tool_id", "firm_n"], how="left"); S["narr_M"] = (S.env_required.eq(1) & S.M.eq(1)).astype(int)
+MRIO = os.environ.get("MRIO", "exiobase")
 P = pd.read_csv(RES/"r44c_procurement_footprint.csv").set_index("region")
+if MRIO == "icio":   # second-MRIO run: OECD ICIO 2025 (r44h), countries resolved directly; regional remainders -> RoW bucket
+    I = pd.read_csv(RES/"r44h_icio_footprint.csv")
+    inv = {v: k for k, v in {"AT": "AUT", "BE": "BEL", "BG": "BGR", "CY": "CYP", "CZ": "CZE", "DE": "DEU", "DK": "DNK", "EE": "EST", "ES": "ESP", "FI": "FIN",
+           "FR": "FRA", "GR": "GRC", "HR": "HRV", "HU": "HUN", "IE": "IRL", "IT": "ITA", "LT": "LTU", "LU": "LUX", "LV": "LVA", "MT": "MLT", "NL": "NLD",
+           "PL": "POL", "PT": "PRT", "RO": "ROU", "SE": "SWE", "SI": "SVN", "SK": "SVK", "GB": "GBR", "US": "USA", "JP": "JPN", "CN": "CHN", "CA": "CAN",
+           "KR": "KOR", "BR": "BRA", "IN": "IND", "MX": "MEX", "RU": "RUS", "AU": "AUS", "CH": "CHE", "TR": "TUR", "TW": "TWN", "NO": "NOR",
+           "ID": "IDN", "ZA": "ZAF"}.items()}
+    rem = {"ROW": "WA", "A2_X": "WE", "A7_X": "WE", "A9_X": "WA", "F4_X": "WF", "F6_X": "WF", "S2_X": "WL", "S3_X": "WL", "S4_X": "WL", "S7_X": "WL", "S8_X": "WL"}
+    I["region"] = I.iso3.map(lambda c: rem.get(c, inv.get(c, c)))
+    I = I.groupby("region").sum(numeric_only=True); I["iso3"] = [{v: k for k, v in inv.items()}.get(r, r) if r not in ("WA", "WE", "WF", "WL", "WM") else np.nan for r in I.index]
+    I["proc_hiC_Mt"] = I.proc_hi_Mt
+    P = I
 # R44e: CPM jurisdictions inside EXIOBASE RoW regions resolved with OECD GHGFP 2025 (calibrated on EXIOBASE); taken out of
 # their RoW region and added as own regions, with the RoW region's product-group shares
 NR = pd.read_csv(RES/"r44e_oecd_resolve_row.csv"); NR = NR[NR.resolved == True]
+if MRIO == "icio": NR = NR.iloc[0:0]   # ICIO resolves these countries directly
 GRC = [c for c in P.columns if c.startswith("grp_")]
 for _, n in NR.iterrows():
     reg = n.row_region; base = P.loc[reg]; f = n.proc_lo_Mt/base.proc_lo_Mt
@@ -45,11 +59,13 @@ JR = {"australia": "AU", "brazil": "BR", "canada": "CA", "china": "CN", "denmark
       "italy": "IT", "japan": "JP", "republic-of-korea": "KR", "mexico": "MX", "netherlands": "NL", "poland": "PL", "russia": "RU", "south-africa": "ZA",
       "sweden": "SE", "united-kingdom-of-great-britain-and-northern-ireland": "GB", "united-states-of-america": "US", "turkiye": "TR",
       "chile": "CHL", "colombia": "COL", "costa-rica": "CRI", "egypt": "EGY", "saudi-arabia": "SAU", "united-arab-emirates": "ARE",
-      "singapore": "SGP", "viet-nam": "VNM", "philippines": "PHL", "argentina": "ARG", "thailand": "THA", "nigeria": "NGA"}
+      "singapore": "SGP", "viet-nam": "VNM", "philippines": "PHL", "argentina": "ARG", "thailand": "THA", "nigeria": "NGA", "kenya": "KEN"}
 ROW = ["WA", "WE", "WF", "WL", "WM"]; UNASSESSED = ["CN", "TR", "ARG", "THA", "NGA"]   # in frame, tools listed, no parseable survey
 ASSESSED = sorted(set(EU) | set(JR.values()) - set(UNASSESSED))
 OUTSIDE = sorted(set(P.index) - set(ASSESSED) - set(UNASSESSED) - set(ROW))
-assert abs(sum(1 for _ in P.index) - len(set(ASSESSED) | set(UNASSESSED) | set(ROW) | set(OUTSIDE))) == 0, "region partition broken"
+ASSESSED = [r for r in ASSESSED if r in P.index]; UNASSESSED = [r for r in UNASSESSED if r in P.index]; ROW = [r for r in ROW if r in P.index]
+_missing = sorted((set(EU) | set(JR.values())) - set(P.index))
+assert set(P.index) == set(ASSESSED) | set(UNASSESSED) | set(ROW) | set(OUTSIDE), "region partition broken"
 CA_SHARE = 0.14
 GR = ["vehicles_fuel", "elec_heat", "construction", "equipment", "food", "public_direct", "other"]
 THR = {"lower": lambda m: m > 0.5, "central": lambda m: m >= 0.5, "upper": lambda m: m > 0}
@@ -152,8 +168,9 @@ R["unknown_baseline_band_Z"] = {scen: {"numeric_scope_weighted_Gt_total": R["mai
                                 for scen in THR}
 R["tools_with_measured_baseline"] = sorted(known)
 R["subnational_share_fallback_50pct_regions"] = sorted(set(fallback))
-R["assessed_regions"] = ASSESSED; R["outside_frame_regions"] = OUTSIDE
-json.dump(R, open(RES/"r44d_carbon_coverage.json", "w"), indent=1, default=str)
+R["assessed_regions"] = ASSESSED; R["outside_frame_regions"] = OUTSIDE; R["frame_codes_absent_from_mrio"] = _missing
+OUTF = RES/("r44d_carbon_coverage.json" if MRIO == "exiobase" else "r44d_carbon_coverage_icio.json")
+json.dump(R, open(OUTF, "w"), indent=1, default=str)
 m = R["main_proc_lo"]
 print(json.dumps({s: {k: (v["pct_world"], v["pct_assessed"]) for k, v in m[s].items()} for s in THR}, indent=1))
 print(m["denominators_pct_world"]); print(json.dumps(R["unknown_baseline_band_Z"])); print("fallback:", R["subnational_share_fallback_50pct_regions"])
@@ -195,5 +212,5 @@ for scen in THR:
 R["china_supplement"] = CNR
 R["china_supplement_note"] = ("codes on verified official texts (two coders, see r44_china_codes_agreement); green-building-materials coverage "
                               "fraction data-based (r44g: 0.021/0.040/0.076 of public construction); Tendering and Bidding Law has no green requirement")
-json.dump(R, open(RES/"r44d_carbon_coverage.json", "w"), indent=1, default=str)
+json.dump(R, open(OUTF, "w"), indent=1, default=str)
 print(json.dumps(CNR, indent=1))

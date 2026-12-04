@@ -1,0 +1,48 @@
+{
+ "world_procurement_Gt_ICIO": 7.4,
+ "world_total_footprint_Gt_ICIO": 46.41,
+ "world_production_Gt_check_excl_households": 42.48,
+ "households_direct_Gt_countries": 3.92,
+ "procurement_share_pct_ICIO": 16.0,
+ "group_shares_pct_ICIO": {
+  "vehicles_fuel": 5.0,
+  "elec_heat": 8.2,
+  "construction": 36.4,
+  "equipment": 9.5,
+  "food": 4.2,
+  "public_direct": 4.8,
+  "other": 32.0
+ },
+ "crosscheck_countries": 44,
+ "crosscheck_median_abs_pct_diff": 14.9,
+ "crosscheck_iqr_pct_diff": [
+  -18.7,
+  2.9
+ ],
+ "crosscheck_sum_ratio_ICIO_over_EXIO": 0.884,
+ "china_ICIO_Mt": 3489.4,
+ "china_EXIO_Mt": 3651.7,
+ "us_ICIO_Mt": 731.8,
+ "us_EXIO_Mt": 1282.6,
+ "us_public_direct_share_ICIO": 0.077,
+ "missing_emission_cells": 800,
+ "imputed_world_average_intensity_output_share_pct": 3.69,
+ "missing_areas": [
+  "A2_X",
+  "A7_X",
+  "A9_X",
+  "E_O",
+  "F4_X",
+  "F6_X",
+  "KEN",
+  "MUS",
+  "O_O",
+  "ROW",
+  "S2_X",
+  "S3_X",
+  "S4_X",
+  "S7_X",
+  "S8_X",
+  "ZMB"
+ ]
+}

@@ -905,3 +905,23 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   * **China supplement, updated:** narrative-confirmed 5.0 / 17.0 / 19.8%, numeric 1.2 / 13.1 / 15.9% of China's
     procurement emissions.
   * Including China (91% of world): narrative-confirmed 19.4% central (5.8–38.8), numeric 16.7% (2.8–31.9).
+* **R44h — Second MRIO: OECD ICIO 2025 extended tables (2022), uploaded by the author.**
+  * Emissions: OECD GHGFP production-based GHG by country × industry (SDMX). China and Mexico emissions are split
+    across their processing and non-processing blocks by output. Regional remainder blocks and the RoW (3.7% of
+    world output) take world-average industry intensities, flagged.
+  * Consistency: consumption total 46.4 Gt ≈ production 42.5 Gt + households' direct 3.9 Gt.
+  * **Public procurement 7.40 Gt (16.0% of footprint)**, against EXIOBASE 8.13 Gt (16.4%).
+  * Per-country cross-check on 44 countries: median absolute difference 15% (IQR −19% to +3%); sum ratio
+    ICIO/EXIOBASE 0.88.
+  * **The US is the outlier: 732 Mt (ICIO) vs 1,283 Mt (EXIOBASE).** Public-sector direct emissions are 7.7% of US
+    procurement in ICIO vs 57% in EXIOBASE. This confirms the code review's EXIOBASE anomaly; ICIO's world
+    public-direct share is 4.8% vs 12.1%.
+  * China agrees (3.49 vs 3.65 Gt). ICIO resolves Kenya.
+  * **Funnel on ICIO** (central, % of assessed; incl. China in brackets):
+    * narrative-confirmed 18.1 (17.5);
+    * numeric 16.8 (11.1);
+    * the EXIOBASE equivalents are 21.6 (19.4) and 20.1 (16.7).
+  * **Two-model envelope (incl. China, ~91% of world):** narrative-confirmed 17.5–19.4%, numeric 11.1–16.7%
+    (central); scenario bounds 5.8–38.8% and 2.8–31.9%.
+  * Files: `scripts/revival/r44h_icio_footprint.py`, `results/revival/r44h_icio_footprint.{csv,json}`,
+    `r44d_carbon_coverage_icio.json` (`MRIO=icio`).

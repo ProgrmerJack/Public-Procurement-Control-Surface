@@ -669,6 +669,9 @@
   "NO",
   "TW"
  ],
+ "frame_codes_absent_from_mrio": [
+  "KEN"
+ ],
  "china_supplement": {
   "lower": {
    "paper": {
