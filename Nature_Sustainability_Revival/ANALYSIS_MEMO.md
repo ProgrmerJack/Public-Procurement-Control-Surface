@@ -202,6 +202,11 @@
     municipalities).
   * National context (MarU, car-ferry segment): battery share of energy 13% → 37%; CO₂e 383 → 260 kt (−32%),
     2016–2024.
+  * Independent metered check (SSB energy balance, table 11561, row 12.2.4 "Kysttransport", electricity):
+    * 8 GWh (2016), 24 (2018), 90 (2019), 229 (2020), 319 (2021), 380 (2022), 422 (2023), 447 (2024), 447 (2025);
+    * the jump coincides with the 2019–21 wave of re-tendered contracts.
+    * MarU's 92 GWh of battery energy in 2016 exceeds the 8 GWh metered: confirms early-year over-assignment
+      (bias toward zero).
   * Limitations:
     * MarU models electric vessels with a fixed electrification factor, so this is AIS-verified electric operation
       with modelled emissions;
