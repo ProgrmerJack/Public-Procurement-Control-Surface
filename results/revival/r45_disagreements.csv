@@ -1,5 +1,1 @@
 tool_id,field,coder_A,coder_B
-brazil#2,scope_env,construction;buildings_ops;other,all
-united-states-of-america#4,scope_numeric,equipment;buildings_ops,equipment
-mexico#1,tiers,both,central
-united-states-of-america#2,tiers,both,central
