@@ -1,0 +1,25 @@
+{
+ "primary_Gt": 7.4,
+ "primary_share_of_global_footprint_pct": 16.0,
+ "global_footprint_Gt_ICIO": 46.4,
+ "range_Gt": [
+  6.1,
+  8.9
+ ],
+ "alternatives_Gt": {
+  "EXIOBASE 3.9.6 (lower boundary)": 8.13,
+  "ICIO, public investment incl. PPP": 7.49,
+  "EXIOBASE, construction-weighted upper": 8.88,
+  "ICIO, China public GFCF share = other-country median (0.178)": 6.13,
+  "ICIO, China public GFCF share 0.40": 7.64
+ },
+ "china_public_gfcf_share_icsd": 0.365,
+ "china_share_of_primary_pct": 47.1,
+ "china_share_grid_reference_only_Gt": {
+  "0.10": 5.61,
+  "0.20": 6.28,
+  "0.30": 6.96,
+  "0.40": 7.64
+ },
+ "statement": "Public procurement embodies 7.4 Gt CO2e (16% of the global consumption footprint; OECD ICIO 2022), 6.1-8.9 Gt across input-output model, public-investment boundary and China's public-investment share."
+}
