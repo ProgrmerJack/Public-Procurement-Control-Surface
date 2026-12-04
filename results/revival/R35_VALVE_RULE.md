@@ -41,3 +41,13 @@ not consult delivery measures. The adjudicated codes are committed before the te
   the direction is predicted).
 - If H2 fails or the number of cells is too small to tell (fewer than 3 cells in either group), valves are demoted to
   the Discussion and the thesis is stated without them.
+
+## Amendment A1 (2026-12-04, before any new delivery measure is computed): headroom units
+- Headroom is measured in the units of the required quantity: headroom = target level − pre-rule level, in
+  percentage points.
+- For per-purchase requirements (every purchase must comply, target 100%), this equals 100 × (1 − ex-ante
+  attainment), as stated above.
+- For quota cells (a target share T across purchases), it equals T − baseline. Here the formula above, applied to
+  attainment = baseline/T, would rescale the result by T/100, so this amendment replaces it.
+- Cells whose baseline already meets the target have no headroom. For them the delivered change beyond the
+  counterfactual is reported in percentage points, and H1 predicts that it is about 0.
