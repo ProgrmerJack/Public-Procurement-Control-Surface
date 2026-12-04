@@ -64,3 +64,16 @@ and for what share is it unknowable whether the rule exceeds existing practice?
 ## Not claimed
 * Coverage is not delivery. Delivery evidence enters only as the existing case illustrations: R19 null, R41
   heating-fuel effect with undecided total CO2, R25 modelled ferry effect, R42 failed metered check.
+
+## Amendment A1 (2026-12-04, before any linking was run)
+* CPM Q3.3 sectors describe the targeted *purchasing entities* (e.g. utilities buyers fall under a separate
+  ordinance in Germany), not the products bought. Linking by supplying ISIC sector is therefore dropped.
+* Coverage is linked by government tier:
+  * a national-tier tool covers central-government procurement emissions;
+  * regional and local tiers cover sub-national procurement emissions.
+* The sub-national share is the jurisdiction's sub-national share of general-government expenditure where an open
+  source gives it. Otherwise 50% (OECD average), flagged as assumed.
+* Sector marks are used only as an exclusion in the lower scenario: buyers in defence, utilities or transport marked
+  "not applicable" remove that share, using the COFOG function share where available.
+* Stage 1 public GFCF share: IMF ICSD, mean 2015–2019 (latest available), applied to EXIOBASE 2022. This assumes the
+  share is stable from 2019 to 2022, which is flagged.
