@@ -16,6 +16,12 @@ Specification (fixed 2026-12-04 before the AIS snapshot finished and before any 
 * Gate first (MODE=gate): half-width from 300 random reassignments; ratio at -20% and -40%.
 * What would show the design is wrong: significant leads; the placebo treatment (non-electrified re-tenders) showing an
   effect similar to the electrified one.
+* Added 2026-12-04 before any real link (MarU option, OUTCOME=maru): outcome = log CO2e of MarU 'Passasjer' vessels in
+  GT bands 400-4,999 (car-ferry size), voyage types Local / Departure-or-destination / Berthed (Transit excluded), from
+  $MARU_DIR/maru_muni_year.parquet; vessel-type placebo outcomes in the same municipalities: 'Fiskefartøy' and
+  'Stykkgods' (all non-transit). MarU municipality names mapped to numbers via the Miljødirektoratet file.
+  Known limitation: MarU assigns current register power systems; retrofitted ferries may appear electric before
+  conversion, biasing effects toward zero.
 Inputs: $NOF_DIR/{passenger_muni.parquet, conn_vessels_2024.csv, conn_muni.csv}; vegvesen workbook for contract dates.
 Output: results/revival/r25_norway_ferry_{gate,emissions}.json"""
 import os, json, warnings
@@ -24,6 +30,15 @@ import numpy as np, pandas as pd, pyfixest as pf
 warnings.filterwarnings("ignore")
 D = os.environ["NOF_DIR"]; MODE = os.environ.get("MODE", "gate"); OUT = Path(__file__).resolve().parents[2]/"results"/"revival"
 p = pd.read_parquet(f"{D}/passenger_muni.parquet"); p["m"] = p.m.astype(int); p = p[p.yr.between(2016, 2024)]
+OUTCOME = os.environ.get("OUTCOME", "mdir"); VTYPE = os.environ.get("VTYPE", "Passasjer")
+if OUTCOME == "maru":
+    names = p.drop_duplicates("m").set_index("name").m
+    mu = pd.read_parquet(os.environ["MARU_DIR"] + "/maru_muni_year.parquet")
+    mu = mu[(mu.vessel_type == VTYPE) & (mu.municipality_voyage_type != "Transit")]
+    if VTYPE == "Passasjer": mu = mu[mu.gt_group.isin(["gt2, 400-999", "gt3, 1000-2999", "gt4, 3000-4999"])]
+    mu = mu.groupby(["municipality_name", "year"]).sum_co2e_tonnes.sum().reset_index()
+    mu["m"] = mu.municipality_name.map(names)
+    p = mu.dropna(subset=["m"]).rename(columns={"year": "yr", "sum_co2e_tonnes": "y"}).astype({"m": int})[["m", "yr", "y"]]
 keep = p.groupby("m").y.min() > 10; y = p[p.m.isin(keep[keep].index)].assign(ly=lambda d: np.log(d.y))
 cm = pd.read_csv(f"{D}/conn_muni.csv"); cm["m"] = cm.m.astype(int); cm["sy"] = pd.to_datetime(cm.start).dt.year
 v = pd.read_csv(f"{D}/conn_vessels_2024.csv")
@@ -45,7 +60,7 @@ rng = np.random.default_rng(20261204)
 if MODE == "gate":
     bs = [beta(panel(ev_e, dict(zip(munis, rng.permutation(munis))))) for _ in range(300)]
     hw = 1.96*np.std(bs); R.update(placebo_half_width_log=round(float(hw), 3), ratio_at_minus20=round(abs(np.log(.8))/hw, 2), ratio_at_minus40=round(abs(np.log(.6))/hw, 2))
-    json.dump(R, open(OUT/"r25_norway_ferry_gate.json", "w"), indent=1)
+    json.dump(R, open(OUT/f"r25_norway_ferry_gate_{OUTCOME}_{VTYPE}.json", "w"), indent=1)
 else:
     for lab, ev in [("electrified", ev_e), ("placebo_non_electrified", ev_n)]:
         d = panel(ev); f = pf.feols("ly ~ post | m + yr", data=d, vcov={"CRV1": "m"}); t = f.tidy().loc["post"]; b = float(t.Estimate)
@@ -57,5 +72,5 @@ else:
             if k != -1: d[f"k{k+3}"] = (d.rel == k).astype(int)
         es = pf.feols("ly ~ " + " + ".join(f"k{k+3}" for k in range(-3, 5) if k != -1) + " | m + yr", data=d, vcov={"CRV1": "m"}).tidy()
         R[lab]["event_study"] = {str(int(i[1:])-3): [round(float(r.Estimate), 3), round(float(r["Std. Error"]), 3)] for i, r in es.iterrows()}
-    json.dump(R, open(OUT/"r25_norway_ferry_emissions.json", "w"), indent=1)
+    json.dump(R, open(OUT/f"r25_norway_ferry_emissions_{OUTCOME}_{VTYPE}.json", "w"), indent=1)
 print(json.dumps(R, indent=1))
