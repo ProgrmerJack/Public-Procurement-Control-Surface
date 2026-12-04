@@ -15,6 +15,17 @@
 > re-tendered under a zero/low-emission requirement reduced modelled passenger-vessel CO₂e in affected municipalities
 > by **24% (ITT; robust estimators −24% to −26%)**, corroborated by metered coastal-transport electricity.
 
+**Refinement from the EU/Asia atlas (2026-12-04):** every EU and Asian rule coded so far binds ex-ante (none is
+slack), but most write in a **slack valve**:
+* competition or cost-effectiveness escape clauses (EED Annex III);
+* alternative compliance (Norway's 30% rule via specifications: 7% met the weighting ex-ante, 57% with the
+  alternative);
+* national self-definition (EPBD nZEB, e.g. France = existing code);
+* supply-availability floors (Japan's "multiple suppliers", Reference Value 2).
+The thesis to test is therefore two-part: delivery requires the requirement to exceed practice AND the escape valve to
+be closed. Norway's ferries (requirement written into the buyer's specification) and the US ZEV order (purchases
+collapsed when it was revoked) are the closed-valve binding cases.
+
 **Unifying quantity: ex-ante slack**, the share already compliant before a requirement applied (fixed coding rule;
 `results/revival/slack_atlas.csv`). It is measured three ways:
 * **Instrument level (atlas):**
