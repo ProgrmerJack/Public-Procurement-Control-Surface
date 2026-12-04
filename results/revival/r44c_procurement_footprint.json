@@ -1,0 +1,33 @@
+{
+ "world_total_footprint_Gt": 48.28,
+ "world_production_Gt_check": 48.33,
+ "gov_consumption_Gt": 4.12,
+ "gfcf_all_Gt": 14.18,
+ "procurement_Gt": [
+  7.82,
+  7.9
+ ],
+ "procurement_share_pct": [
+  16.2,
+  16.4
+ ],
+ "procurement_construction_weighted_upper_Gt": 8.56,
+ "procurement_construction_weighted_upper_share_pct": 17.7,
+ "china_share_of_procurement_pct": 45.6,
+ "public_share_median_imputed": [
+  0.161,
+  0.17
+ ],
+ "regions_imputed_share": [
+  "WA",
+  "WL",
+  "WE",
+  "WF",
+  "WM"
+ ],
+ "notes": [
+  "EXIOBASE 3.9.6 2022 ixi; GHG = fossil CO2 + 28 CH4 + 265 N2O (no F-gases, no LULUCF)",
+  "public GFCF share from IMF ICSD 2015-2019 applied to 2022 (stability assumed)",
+  "government final consumption includes purchases of market output and the cost of non-market output (SNA); its footprint is the supply-chain footprint of that output - wages carry no direct emissions"
+ ]
+}
