@@ -15,6 +15,9 @@ made after inspecting 2024-01..04 only):
 * Placebo: price-only awards (a green flag should not change the winner when price alone decides; residual reflects
   reporting noise).
 * Competition (reference): received tenders, from BT-759 'tenders'.
+* Added 2026-12-04 before the full-sample run (policy hook verified in COM(2026) 590 final, Art. 98(4): quality criteria
+  >= 30% of total points): quality weight = 100 - price weight from BT-539/BT-541 ('price' type weights); contrast
+  non_lowest and premium for quality weight >= 30% vs < 30% among quality/cost awards, cty FE and buyer FE.
 Inputs: $PIVOT_DIR/*.jsonl (fields from r2_fetch_eforms_api.py FIELDS_MODE=pivot); $EFORMS_DIR and $EFORMS26_DIR jsonl for
 country, buyer and CPV (joined on publication-number). Output: results/revival/r23_pivotality.json
 """
@@ -48,7 +51,10 @@ for fn in sorted(glob.glob(os.environ["PIVOT_DIR"] + "/*.jsonl")):
         crit = set(x.get("BT-539-Lot") or [])
         types, vals = x.get("BT-760-LotResult") or [], x.get("BT-759-LotResult") or []
         tv = [int(float(v)) for t, v in zip(types, vals) if t == "tenders"] if len(types) == len(vals) else []
-        rows.append(dict(pub=x["publication-number"], country=m[0], buyer=m[1], cpv2=m[2], yr=m[3], r=w[0]/lo,
+        ty, wt = x.get("BT-539-Lot") or [], x.get("BT-541-Lot") or []
+        try: pw = sum(float(w) for t_, w in zip(ty, wt) if t_ == "price") if len(ty) == len(wt) and ty else np.nan
+        except ValueError: pw = np.nan
+        rows.append(dict(qual_w=(100 - pw) if pw == pw and 0 <= pw <= 100 else np.nan, pub=x["publication-number"], country=m[0], buyer=m[1], cpv2=m[2], yr=m[3], r=w[0]/lo,
                          green=int(bool(set(x.get("BT-805-Lot") or []) - {"none"} or set(x.get("BT-774-Lot") or []) - {"none"})),
                          crit="price-only" if crit == {"price"} else ("missing" if not crit else "quality/cost"),
                          tenders=min(tv) if tv else np.nan))
@@ -66,6 +72,10 @@ def est(data, fml, var="green"):
 q = d[d.crit == "quality/cost"]; p = d[d.crit == "price-only"]
 R["quality_cost"] = {"non_lowest_cty_fe": est(q, "non_lowest ~ green | cty"), "non_lowest_buyer_fe": est(q, "non_lowest ~ green | buyer + cpv2^yr"),
                      "log_premium_cty_fe": est(q, "prem ~ green | cty"), "log_premium_buyer_fe": est(q, "prem ~ green | buyer + cpv2^yr")}
+qw = q.dropna(subset=["qual_w"]).assign(q30=lambda z: (z.qual_w >= 30).astype(int))
+R["quality_weight_ge30"] = {"n": int(len(qw)), "share_ge30": round(qw.q30.mean(), 3),
+                            "non_lowest_cty_fe": est(qw, "non_lowest ~ q30 | cty", "q30"), "non_lowest_buyer_fe": est(qw, "non_lowest ~ q30 | buyer + cpv2^yr", "q30"),
+                            "log_premium_cty_fe": est(qw, "prem ~ q30 | cty", "q30")}
 R["placebo_price_only"] = {"non_lowest_cty_fe": est(p, "non_lowest ~ green | cty"), "log_premium_cty_fe": est(p, "prem ~ green | cty")}
 R["all_with_crit_control"] = {"non_lowest": est(d, "non_lowest ~ green + C(crit) | cty"), "log_premium": est(d, "prem ~ green + C(crit) | cty")}
 t = q.dropna(subset=["tenders"]).query("tenders >= 1 and tenders <= 200").assign(lt=lambda z: np.log(z.tenders), sb=lambda z: (z.tenders == 1).astype(int))
