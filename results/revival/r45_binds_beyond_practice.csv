@@ -1,8 +1,19 @@
 tool_id,groups,verdict,source,note
-european-union#1,vehicles,binds,baselines.csv (CVD buses; CVD light-duty),"2019 zero-emission city buses ~12% vs 22.5% ZE sub-target; clean LDV 38.5% vs ~3% plug-in market share (market proxy)"
-european-union#2,buildings_ops,binds,baselines.csv (EED Art. 6),"3%/yr renovation of all public bodies' buildings to nZEB vs ~0.2%/yr deep-renovation rate; old Art. 5 central government only"
-european-union#2,equipment,partly,baselines.csv (EED Art. 7/Annex IV),"top two well-populated label classes track the market; extends to ~84% of volume outside central government"
-denmark#2,vehicles,binds,baselines.csv (CVD; Danish transposition),"national transposition of 2019/1161 - same targets"
-denmark#3,buildings_ops,binds,baselines.csv (EED Art. 6; Danish transposition),"transposes EED public-sector obligations"
-denmark#3,equipment,partly,baselines.csv (EED Art. 7; Danish transposition),"transposes EED Annex IV purchasing"
-japan#2,vehicles;equipment;food;other,partly,baselines.csv (Green Purchasing Act),"FY2001 44% of items at >=95% procurement; near-saturated since - binds at introduction, slack now"
+european-union#1,vehicles,binds,baselines.csv (CVD buses; CVD light-duty),EU-wide: 2019 ZE city buses ~12% vs 22.5% ZE sub-target; clean LDV 38.5% vs ~3% plug-in market (proxy). Exception: Denmark buses already 78% ZE (baselines2) - EU-level verdict not region-specific
+european-union#2,buildings_ops,binds,baselines.csv (EED Art. 6),3%/yr renovation of all public bodies' buildings to nZEB vs ~0.2%/yr deep renovation
+european-union#2,equipment,partly,baselines.csv (EED Art. 7/Annex IV),top label classes track the market
+denmark#2,vehicles,partly,baselines2.csv (DK CVD),"cars 37.4% target ~ market by 2021, below market from 2023; buses slack (78% ZE in 2019); trucks unknown"
+denmark#3,equipment;buildings_ops,partly,baselines2.csv (DK BEK 1193/2025),EED transposition; in force from 2025-10-11
+japan#2,vehicles;equipment;food;other,partly,baselines.csv (Green Purchasing Act),"binds at introduction (FY2001), near-saturated since"
+japan#1,buildings_ops,binds,baselines2.csv (JP govt buildings energy),"only 16.2% of 55,445 non-residential designs FY2018-21 met <=0.6x standard; previous government rule 0.9"
+italy#2,vehicles;equipment;food,binds,baselines2.csv (IT CAM),2015 ISTAT: 41-59% applied full CAM set vs 100% required; 77.5% 'at least in part' in 2023; construction: no pre-rule practice (unknown)
+italy#3,equipment;buildings_ops,partly,baselines2.csv (IT D.Lgs. 102/2014 art. 6),product rule tracks market; building rule above stock but with cost-effectiveness exemptions
+germany#2,equipment;other,partly,baselines2.csv (DE AVV Klima),sustainability criteria in 4-10% of federal contracts 2021-22; CO2 price floor = low BEHG price; no evaluation yet
+france#2,equipment;buildings_ops,partly,baselines.csv/baselines2.csv (EED Art. 7 logic),Energy Code L. 234-1 transposes EED art. 7 - same verdict as EU EED Art. 7
+united-kingdom-of-great-britain-and-northern-ireland#2,other,partly,baselines2.csv (UK GBS paper),paper binds (~10% recycled pre-rule vs 75-100% standard) but paper is a small part of the 'other' group; other categories unknown
+canada#1,construction,partly,baselines2.csv (CA embodied carbon),10% cut vs regional industry average; one project reported
+canada#3,construction,partly,baselines2.csv (CA embodied carbon),same instrument as canada#1
+colombia#5,vehicles,binds,baselines2.csv (CO Law 1964/2019),"30% EV purchases vs ~0.35% EV market share 2019, 7.8% 2025 (market proxy)"
+united-states-of-america#1,equipment,binds,baselines2.csv (US ENERGY STAR/FEMP),"top-quartile spec; solicitation compliance 12% (2008), 46% (2010), 39% effective (2015, LBNL)"
+united-states-of-america#4,equipment,binds,baselines2.csv (US ENERGY STAR/FEMP),same product requirement (42 USC 8259b)
+india#1,equipment,binds,baselines2.csv (IN BEE star),"GeM purchases 2018-20 below threshold: fans ~49%, refrigerators ~75%, water heaters ~36%"
