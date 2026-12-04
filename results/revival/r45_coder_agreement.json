@@ -1,0 +1,108 @@
+{
+ "n_tools_frame": 107,
+ "coded_A": 47,
+ "coded_B": 47,
+ "agreement": {
+  "text_found": {
+   "n": 47,
+   "pct_agree": 100.0,
+   "kappa": 1.0
+  },
+  "in_force_ref": {
+   "n": 43,
+   "pct_agree": 100.0,
+   "kappa": 1.0
+  },
+  "binding_on_buyers": {
+   "n": 43,
+   "pct_agree": 100.0,
+   "kappa": 1.0
+  },
+  "env_requirement": {
+   "n": 43,
+   "pct_agree": 100.0,
+   "kappa": 1.0
+  },
+  "numeric": {
+   "n": 43,
+   "pct_agree": 100.0,
+   "kappa": 1.0
+  },
+  "scope_env": {
+   "vehicles": {
+    "n": 17,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "buildings_ops": {
+    "n": 17,
+    "pct_agree": 94.1,
+    "kappa": 0.85
+   },
+   "construction": {
+    "n": 17,
+    "pct_agree": 94.1,
+    "kappa": 0.88
+   },
+   "equipment": {
+    "n": 17,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "food": {
+    "n": 17,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "other": {
+    "n": 17,
+    "pct_agree": 94.1,
+    "kappa": 0.82
+   },
+   "all": {
+    "n": 17,
+    "pct_agree": 94.1,
+    "kappa": 0.64
+   }
+  },
+  "scope_numeric": {
+   "vehicles": {
+    "n": 13,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "buildings_ops": {
+    "n": 13,
+    "pct_agree": 92.3,
+    "kappa": 0.81
+   },
+   "construction": {
+    "n": 13,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "equipment": {
+    "n": 13,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "food": {
+    "n": 13,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "other": {
+    "n": 13,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   }
+  },
+  "tiers": {
+   "n": 43,
+   "pct_agree": 95.3
+  }
+ },
+ "n_disagreements": 4,
+ "n_unadjudicated": 4,
+ "n_adjudicated": 0
+}
