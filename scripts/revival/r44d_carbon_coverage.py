@@ -69,6 +69,11 @@ assert set(P.index) == set(ASSESSED) | set(UNASSESSED) | set(ROW) | set(OUTSIDE)
 CA_SHARE = 0.14
 GR = ["vehicles_fuel", "elec_heat", "construction", "equipment", "food", "public_direct", "other"]
 THR = {"lower": lambda m: m > 0.5, "central": lambda m: m >= 0.5, "upper": lambda m: m > 0}
+# R45 diagnosis: KNOBS='{"firm":"upper",...}' overrides one analyst choice in the central scenario only (tornado);
+# dims: firm (firm-majority threshold on flags and tiers), inforce, tier ('unspecified'/'sectoral' tier rule),
+# scope (valuation of broad 'BR' and 'B' scopes), pdw (public-sector direct-emission weight)
+KNOBS = json.loads(os.environ.get("KNOBS", "{}"))
+def K(dim, scen): return KNOBS.get(dim, scen) if scen == "central" else scen
 fallback = []
 def split_shares(r):
     iso = P.loc[r, "iso3"] if isinstance(P.loc[r, "iso3"], str) else None
@@ -85,18 +90,18 @@ def tier_emissions(r, col, drop_public_direct=False, us_cap=None):
     if drop_public_direct: scale = 1 - shares["grp_public_direct"]
     return {"central": (gov*(1 - s_ic) + pub*(1 - s_iv))*scale, "sub": (gov*s_ic + pub*s_iv)*scale}, shares
 def tiers_covered(g, layer, scen):
-    thr = THR[scen]; out = set()
+    thr = THR[K("firm", scen)]; out = set()
     flag = {"paper": None, "mandatory": None, "env_required": "env_required", "numeric": "numeric", "narrative": "narr_M"}[layer]
     if flag is not None and not thr(g[flag].mean()): return out
     want = ["mandatory", "voluntary"] if layer == "paper" else ["mandatory"]
     for t, tier in {"national": "central", "regional": "sub", "local": "sub"}.items():
         if thr(g[f"tier_{t}"].isin(want).mean()): out.add(tier)
-    both = [] if scen == "lower" else (["unspecified"] if scen == "central" else ["unspecified", "sectoral", "supranational"])
+    ts = K("tier", scen); both = [] if ts == "lower" else (["unspecified"] if ts == "central" else ["unspecified", "sectoral", "supranational"])
     for t in both:
         if thr(g[f"tier_{t}"].isin(want).mean()): out |= {"central", "sub"}
     return out
 def wts(scope, scen):
-    w = dict.fromkeys(GR, 0.0); pdw = {"lower": 0.0, "central": 0.5, "upper": 1.0}[scen]
+    w = dict.fromkeys(GR, 0.0); pdw = {"lower": 0.0, "central": 0.5, "upper": 1.0}[K("pdw", scen)]; scen = K("scope", scen)
     if "V" in scope: w["vehicles_fuel"] = 1.0; w["public_direct"] += pdw
     if "C" in scope: w["construction"] = 1.0
     if scope == "E": w["elec_heat"] = 1.0
@@ -115,7 +120,7 @@ def coverage(col="proc_lo_Mt", drop_public_direct=False, us_cap=None, only_tools
         if exclude_tools is not None and tid in exclude_tools: continue
         scope = SC.get(tid, "BR")
         for scen in THR:
-            if not THR[scen](g.status_in_force.mean()): continue          # in force decided per tool (review #1)
+            if not THR[K("inforce", scen)](g.status_in_force.mean()): continue          # in force decided per tool (review #1)
             for layer in ["paper", "mandatory", "env_required", "narrative", "numeric"]:
                 tiers = tiers_covered(g, layer, scen)
                 for r in regions_of(jur):
@@ -169,7 +174,7 @@ R["unknown_baseline_band_Z"] = {scen: {"numeric_scope_weighted_Gt_total": R["mai
 R["tools_with_measured_baseline"] = sorted(known)
 R["subnational_share_fallback_50pct_regions"] = sorted(set(fallback))
 R["assessed_regions"] = ASSESSED; R["outside_frame_regions"] = OUTSIDE; R["frame_codes_absent_from_mrio"] = _missing
-OUTF = RES/("r44d_carbon_coverage.json" if MRIO == "exiobase" else "r44d_carbon_coverage_icio.json")
+OUTF = Path(os.environ["OUTF"]) if "OUTF" in os.environ else RES/("r44d_carbon_coverage.json" if MRIO == "exiobase" else "r44d_carbon_coverage_icio.json")
 json.dump(R, open(OUTF, "w"), indent=1, default=str)
 m = R["main_proc_lo"]
 print(json.dumps({s: {k: (v["pct_world"], v["pct_assessed"]) for k, v in m[s].items()} for s in THR}, indent=1))

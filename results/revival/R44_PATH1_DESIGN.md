@@ -1,4 +1,10 @@
-# R44 — Path 1 design (locked 2026-12-04, before any survey is parsed for results)
+# R44 — Path 1 design (written 2026-12-04, commit 4f00122 at 15:44 UTC, 14 minutes before the first survey parse)
+
+> **Status note (added with R45).** This is a dated design document, not a preregistration. The analysis it
+> describes is a descriptive audit. Amendment A1 was made before any results; amendment A2 (product-scope
+> weighting) was made after the first results and is post hoc. The survey-based scope coding and the firm-checkbox
+> layers have been superseded by statute-text coding (R45_STATUTE_CODING_PROTOCOL.md), which was committed before
+> any statute text was retrieved.
 
 Question: what share of the greenhouse-gas emissions embodied in public procurement is covered by climate-procurement
 rules:

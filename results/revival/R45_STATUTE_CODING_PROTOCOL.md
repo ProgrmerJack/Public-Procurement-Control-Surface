@@ -1,0 +1,145 @@
+# R45: Statute-text coding protocol
+
+Committed before any statute is retrieved or coded. The git commit holding this file is the timestamp.
+
+## Why
+A fresh desk review (memo, R44 desk review) found that the R44 coverage range comes from analyst choices.
+
+A one-at-a-time diagnosis on the ICIO central case (R45a) shows where the width comes from:
+
+| Choice | Numeric coverage | Required coverage |
+|---|---|---|
+| Central case | 16.8 | 21.2 |
+| Valuation of the "broad" product scope | 13.8–42.9 | 15.5–67.1 |
+| Firm-majority threshold | 8.5–17.5 | — |
+| Every other choice | within ±3 points | within ±3 points |
+
+All figures are % of assessed emissions.
+
+The two drivers have the same root:
+* product scope was coded from tool titles and survey descriptions;
+* binding and numeric status came from law-firm checkboxes, on which firms barely agree (α = 0.14 for
+  env_required).
+
+R45 replaces both with codes read from each instrument's own legal text.
+
+## Frame and reference date
+* **Frame:** every tool in the Oxford CPM 2025/2026 procurement surveys (107 tools;
+  `research_notes/R45 statute coding/frame.csv`). China is coded separately (R44 China supplement).
+* **Reference date:** 31 December 2025. A tool revoked, rescinded, paused or not yet in force on that date is
+  coded as not in force (`in_force_ref = 0`), whatever the survey says. Its revocation instrument and date are
+  recorded.
+
+## Unit and source
+* **Unit:** one tool.
+* **Source:** the primary legal or official text of the tool, retrieved from an official site. That means an
+  official gazette, legislation portal, ministry or agency page, EUR-Lex, eCFR, or Federal Register.
+* **Secondary text:** law-firm summaries and news are used only to find the primary text. Never use them as the
+  basis for a code.
+* **No text found:** code `text_found = 0` and leave the other codes blank. These tools go to an "unverified"
+  band. They are not imputed.
+
+## Codes per tool (coder records a verbatim quote and article/section number for every 1)
+1. **`in_force_ref`** (1/0): in force on 2025-12-31.
+2. **`binding_on_buyers`** (1/0): the text obliges public buyers. Look for "shall/must" or a binding regulation or
+   decree. Guidance, strategies, roadmaps, "may", "should" and "encourage" all count as 0.
+3. **`env_requirement`** (1/0): the text obliges buyers to apply an environmental criterion, specification,
+   minimum standard or quantified target to purchases of named products or services. A duty only to "consider",
+   "take into account" or "promote" environmental aspects counts as 0. So does a permission to use criteria.
+4. **`numeric`** (1/0): an `env_requirement` that includes a quantified threshold buyers must meet. Examples: a
+   minimum share of purchases; an energy class or efficiency level; a CO2/GWP limit; a renewable share; a
+   minimum number or weight of criteria.
+5. **`scope_groups`**: the product groups to which the binding environmental requirement applies. Use these
+   groups, separated by semicolons:
+   * `vehicles` (vehicles and their fuel);
+   * `energy` (purchased electricity and heat);
+   * `buildings_ops` (energy performance and operation of public buildings, including their heating fuel);
+   * `construction` (works, construction materials such as cement, steel, asphalt and glass);
+   * `equipment` (ICT, appliances, lighting, furniture and other manufactured goods);
+   * `food` (food and catering);
+   * `other` (cleaning, textiles, paper and other services);
+   * `all` (only if the requirement explicitly binds every purchase of every product type).
+
+   Name a group only if the text, or a binding annex or catalogue it incorporates, names products in that group.
+   Example: a law requiring the use of ministerial criteria wherever criteria exist covers exactly the
+   categories with adopted criteria, and those categories are listed. Code scope for codes 3 and 4 separately
+   (`scope_env`, `scope_numeric`).
+6. **`tiers`**: the buyers to which the text applies. One of `central` (national or federal government bodies),
+   `subnational` (regional or local authorities), `both`, or `sectoral` (named sectors only, for example
+   utilities).
+
+Every code of 1 carries the following:
+* `quote_*`: a verbatim excerpt of at most 60 words, in the original language, with an English translation if the
+  original is not English;
+* `article_*`: the article or section number;
+* `url`: the source.
+
+## Coders, blinding, adjudication
+* **Coder A:** retrieves the text, saves the relevant verbatim articles to
+  `research_notes/R45 statute coding/excerpts/<tool_id>.md`, and codes the tool into `coderA_<batch>.csv`. The
+  saved articles must include, besides the provisions coded 1:
+  * the scope-of-application article;
+  * the obligation article;
+  * any annex list of products.
+* **Coder B:** codes the tool from the excerpt file, and may also read the URLs listed in it. Coder B never sees
+  the coder A CSV, the survey checkboxes, or any earlier R44 code.
+* **Model coders:** both coders are model coders, and this is disclosed. Human validation is described below.
+* **Agreement:** per code, report percentage agreement and Cohen's κ. For `scope_*`, report agreement on each
+  group indicator.
+* **Adjudication:** the author resolves every disagreement against the saved text and records a one-line reason
+  in `r45_statute_codes_adjudicated.csv`.
+* **Pre-specified bounds:** the coder interval is not a scenario. It is computed from the codes as follows:
+  * lower bound: a 1 only where both coders gave 1;
+  * upper bound: a 1 where either coder gave 1;
+  * central value: the adjudicated codes.
+
+## Human validation (pre-specified; carried out by the author, not by a model)
+* **Sample:** a random sample (seed 45) of 30 tools, stratified by batch. Plus the 10 tools carrying the most
+  adjudicated numeric coverage.
+* **Coding:** coded by the author from the excerpt files, blind to the model codes, on the sheet
+  `R45_HUMAN_VALIDATION_SHEET.csv`.
+* **Reporting:** κ between the human and the adjudicated codes. Until the sheet is filled, results are labelled
+  "model-coded, human validation pending".
+
+## Coverage computation (R45b)
+* **Rule:** a (region, tier, product group) cell is covered at a layer if at least one tool has all three of:
+  * in force at the reference date;
+  * the layer's code set to 1;
+  * the group in its scope.
+* **Layers:**
+  * paper: any tool listed in CPM;
+  * binding: `binding_on_buyers`;
+  * env requirement;
+  * numeric.
+* **Mapping from groups to MRIO product groups:**
+  * vehicles → vehicles_fuel;
+  * energy → elec_heat;
+  * buildings_ops → elec_heat plus the building share of public-sector direct emissions;
+  * construction → construction;
+  * equipment → equipment;
+  * food → food;
+  * other → other;
+  * all → every group.
+* **Public-sector direct emissions:**
+  * the vehicles group brings the fleet share of public-sector direct emissions;
+  * buildings_ops brings the building share.
+  * Central split 0.5/0.5. Sensitivities: 0.3/0.7 and 0.7/0.3.
+* **MRIO:** OECD ICIO 2025 (2022) is primary. EXIOBASE 3.9.6 is a sensitivity.
+* **Remaining stated uncertainties, each reported separately with one source per row; corners are not stacked:**
+  * coder interval;
+  * MRIO;
+  * public-direct split;
+  * sub-national split fallback;
+  * China green-building-materials fraction;
+  * public-investment boundary.
+* **Survey comparison:** the R44 survey-based layers are reported only as a tracker-versus-statute comparison.
+
+## What is exploratory
+* **Before any results were computed (R44, commit 4f00122, 2026-12-04 15:44 UTC):**
+  * the R44 design;
+  * amendment A1.
+* **Post hoc (commit 105a3ce):** amendment A2, product-scope weighting.
+* **Previously used R44 data:** this protocol is written after the R44 results were seen. It is not a
+  preregistration of a hypothesis test. Its purpose is to fix the coding rules and the reported bounds before
+  the statute texts are read.
+* **Description in the paper:** a descriptive audit (Analysis), with the dated design and amendments disclosed.
