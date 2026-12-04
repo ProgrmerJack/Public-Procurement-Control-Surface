@@ -824,3 +824,12 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
     182/2018), and planning obligations such as France's SPASER and Brazil's sustainable logistics plans.
 * Checkbox inflation (consistent scenarios): 37% (upper) – 53% (lower) of mandatory-applying tools require no
   environmental content.
+* **Denominator sensitivity: China's public-investment boundary.**
+  * IMF ICSD gives China a 36.5% general-government share of GFCF, against a median of 16.1% for other regions.
+  * With China's share at 0.40 / 0.30 / 0.20 / 0.10: world procurement 8.36 / 7.68 / 6.99 / 6.30 Gt, and China's share
+    of it 46.5 / 41.7 / 36.0 / 29.0%.
+  * Excluding China: 4.47 Gt, 12.4% of the non-China footprint.
+  * The headline denominator is therefore a range, **6.3–8.9 Gt**, across the China boundary and the
+    construction-weighted upper bound.
+* Second MRIO: OECD ICIO downloads return HTTP 403 here, and GLORIA needs an IELab account. The RoW slice (12.7%)
+  waits on the author.
