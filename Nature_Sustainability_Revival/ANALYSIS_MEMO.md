@@ -149,6 +149,12 @@
     * every instrument that meets these conditions is coded, whatever its result.
   * **Slack measure:** share of buyers, facilities, products or market already meeting the requirement in the last
     1–2 years before it applied. The unit follows the requirement's own unit.
+  * **Timing amendment (2026-12-04, before the atlas expansion):** following Ellerman & Buchner (2008, ERE 41:267),
+    compliance measured after a rule applies is not evidence of slack.
+    * Each cell records `baseline_timing`: pre-adoption, post-adoption/pre-binding, or ex-post.
+    * Ex-post cells are recoded or dropped: Buy Clean California 2022 (facility EPDs from the Jan-2025 study) and
+      EPAct AFV (FY2000–02).
+    * Post-adoption/pre-binding cells are flagged for anticipation.
   * **Class:** slack if ≥ 2/3 already compliant; binding if ≤ 1/3; intermediate otherwise. "Binding on a label" if
     compliance is met by an attribute that does not fix the environmental outcome (e.g., flex-fuel capability).
   * **Outcomes coded separately:** delivery (the environmental attribute or quantity actually delivered) and cost
@@ -253,6 +259,19 @@
   * Implied if all below-floor awards moved to ≥30% quality with no derogation: winner changes in +6.3% of all awards;
     mean premium +1.0%.
   * Script `scripts/revival/r29_quality_floor_policy.py`; `results/revival/r29_quality_floor_policy.json`.
+* **Policy context from the Commission's own impact assessment (SWD(2026) 591, read in full by the framing
+  researcher, 2026-12-04):**
+  * Attempts to estimate unit prices from EU tender data "were not successful".
+  * Environmental impact is assessed only as uptake (GPP could reach "40% of all procurement procedures").
+  * Targets do not show "whether they produce improvements on substance".
+  * Monitoring indicators are uptake shares.
+  * Where suppliers already operate near the benchmark, award criteria "may be artificial and generate limited
+    effects" — the slack mechanism, in the Commission's words.
+  * The Regulatory Scrutiny Board's first opinion was negative, partly because the environmental problem was "not
+    sufficiently analysed".
+  * Norway 30% rule cell: ~57% of procurements met it in 2023 (pre-rule), 75% in 2025.
+  * Preprint rs-8767793: keep, disclose with the earlier NS submission, explain the differences; do not post the new
+    paper as v2. Notes: `research_notes/Binding green procurement evidence gaps/framing_scope_preprint.md`.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data
