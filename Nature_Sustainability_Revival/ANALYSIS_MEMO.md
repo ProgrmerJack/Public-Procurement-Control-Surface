@@ -716,3 +716,29 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   CPM tracking), and its key finding 3 calls for better data. There is no carbon-weighted or contract-microdata
   audit, so it is complementary, not a scoop. Further OxGAP papers are announced. The e-mail to the CPM team is
   for the author to send.
+
+### R43 — What makes an EU procurement "green"? Text audit of 600 green-flagged eForms awards (2026-12-04)
+* Design (pre-committed, c962a25):
+  * random sample of 600 green-flagged awards from the cleaned R23 frame;
+  * text fields BT-24, BT-777 and BT-540 fetched from the TED API;
+  * two blind model coders (NOT human), fixed codebook; adjudication rule committed in advance.
+* Agreement: raw 98.3%, Cohen's κ 0.974. Model coders share priors, so this agreement overstates what independent
+  human coders would reach. A human check of a subsample remains to be done.
+* **Result (share of green-flagged awards, Wilson 95% CI):**
+  * **B, binding environmental requirement: 14.8% (12.2–17.9)**;
+  * P, procedural or generic only: 26.3% (23.0–30.0);
+  * S, social only: 8.3% (6.4–10.8);
+  * N, no usable text: 50.5% (46.5–54.5).
+* **Sentence:** about 1 in 7 EU green-flagged awards carries a checkable environmental requirement in the notice. The
+  rest are procedural, generic, social, or carry no text.
+* By country (n ≥ 15): Slovakia 50%, Poland 23%, Bulgaria 22%, Germany 21%, Czechia 6%, Slovenia 3%. Czechia,
+  Bulgaria and Slovenia make up 74% of green awards in the frame. Lithuania flags 76% of its awards green, Czechia
+  49%. A high flag rate goes with a low binding share, which supports flags as box-ticking (descriptive).
+* Exploratory, binding vs other green (underpowered, as pre-stated): single bid −0.06 (SE 0.07), winner not the
+  lowest −0.01 (0.04), premium −0.015 (0.012). Not interpretable.
+* Limits:
+  * the frame is single-lot awards that passed the R23 cleaning, not all EU green notices;
+  * award notices may omit requirements that sit in the tender documents, so B is a lower bound on binding content
+    and P/N may include tenders with requirements in the documents.
+* Files: `scripts/revival/r43_green_text_audit.py`, `results/revival/r43_green_text_audit.json`,
+  `r43_codes_{coder1,coder2,adjudicated}.csv`, `R43_GREEN_TEXT_CODEBOOK.md`.

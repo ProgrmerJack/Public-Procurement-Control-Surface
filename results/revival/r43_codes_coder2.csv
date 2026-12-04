@@ -1,0 +1,601 @@
+item,code,evidence,confidence
+1,N,No green description or award criteria text.,high
+2,P,"Award criteria generically mention ""quality, environmental and/or social aspects"" without naming any attribute.",medium
+3,S,Only social: requires timely payment of financial obligations to supply-chain participants.,high
+4,P,"""Negative environmental impacts generally minimised""; rest is labour and social conditions.",high
+5,S,"Only social: compliance with labour law and ILO conventions, declared by affidavit.",high
+6,N,"""Stanoveno v ZD"" (set out in tender documents).",high
+7,N,Award on supplier markup per MWh; no environmental or social text.,high
+8,N,No green description or award criteria text.,high
+9,N,"""Dle ZP"" (according to procurement documents).",high
+10,N,"""Žiūrėti pirkimo dokumentuose"" (see procurement documents).",high
+11,P,Generic statement of socially and environmentally responsible procurement principles; no checkable obligation.,high
+12,N,"""Delivery of medicinal products""; no environmental or social content.",high
+13,N,"""Awarded to the most economically advantageous tenderer""; no environmental content.",high
+14,N,"""Lowest final tender value incl. VAT""; no environmental content.",high
+15,N,"""Lowest price""; no environmental content.",high
+16,B,"""Requirement for an environmental management system""; social conditions also mentioned.",medium
+17,P,"Supplier to observe environmentally responsible procurement principles, confirmed by written affidavit; no specific obligation.",high
+18,N,Lowest total price criterion; no environmental content.,high
+19,N,Award by technical score points; no environmental or social content.,high
+20,P,Must respect DNSH principle (Reg. 2020/852) and minimum environmental characteristics; generic/legal compliance.,medium
+21,P,"Funded under RRF investment in ""green and digital technologies""; no concrete environmental obligation.",low
+22,N,Lowest total price in EUR excl. VAT; no environmental content.,high
+23,B,"Reduce primary energy use by min. 368,619.68 kWh/y; reach energy class ""A""; GHG cut of 81.22 t.",high
+24,P,Contractor must comply with national regulations incl. environmental requirements and DNSH principle.,high
+25,B,"Copy paper must meet ecological requirements of Ordinance N-1/2024 for ""Copy and graphic paper"".",medium
+26,N,"""Description evident from tender documentation"".",high
+27,N,Lowest total final value; no environmental text beyond the landfill subject itself.,high
+28,N,"""Not strategic and innovative""; lowest price for medicines.",high
+29,N,"""Dle ZP"" (according to procurement documents); lowest price.",high
+30,N,"""Contracting authority code, see tender conditions on profile""; no environmental content stated.",medium
+31,N,Tender price in EUR excl. VAT; no environmental content.,high
+32,P,"Activities per technical guidance on ""do no significant harm"" principle under RRF regulation.",high
+33,N,"""Lack of green public procurement criteria""; lowest price.",medium
+34,P,"No clean vehicles available; offers evaluated with life-cycle costs ""for sustainability""; no named environmental attribute.",low
+35,N,"""Price 100 %""; no environmental or social content.",high
+36,S,"""Decent working conditions - contractual condition""; nothing environmental.",high
+37,N,Lowest price for furniture; no environmental or social text.,high
+38,N,"""Lowest tender price""; no environmental content.",high
+39,B,"Award scores ""lowest fuel consumption in combined cycle"" (20 points) for leased car.",high
+40,P,Based on general principles of socially and environmentally responsible procurement; only social obligations specified.,medium
+41,B,Award criterion scores share of low-emission trucks (N1-N3) used in performing the framework agreement.,high
+42,N,"""See tender documents""; lowest price.",high
+43,N,"""Lowest price""; no environmental content.",high
+44,N,"""Lowest tender price""; no environmental content.",high
+45,N,"""Mervärden, Totalt anbudspris"" (added values, total price); no environmental content stated.",medium
+46,B,Vehicle must meet clean vehicle criteria of Ordinance N-21 with max CO2 g/km and pollutant limits.,high
+47,S,"""Ensuring conditions for employees""; nothing environmental.",medium
+48,S,"""Tariftreue"" (collective wage compliance); see service description; nothing environmental.",medium
+49,P,"""Aspects of energy efficiency, waste avoidance and resource-saving measures were considered"" in planning.",high
+50,B,"Aim to reduce carbon footprint via organic-certified foods, seasonal local products, limiting plastic packaging.",low
+51,N,No green description or award criteria text.,high
+52,N,"""Lowest offered price""; no environmental or social content.",high
+53,N,Award on completion time and price; no environmental content.,high
+54,N,No green description or award criteria text.,high
+55,N,Lowest price per lot for ceftriaxone; no environmental content.,high
+56,N,No green description or award criteria text.,high
+57,N,Award criterion cites only Art. 70(2)(1) ZOP (lowest price).,high
+58,N,"Price/quality evaluation, single bidder; no environmental or social text.",high
+59,N,No green description or award criteria text.,high
+60,N,"""Given the subject, no responsible procurement requirements were set.""",high
+61,N,Lowest price criterion; no environmental or social content.,high
+62,P,"Supplier commits to ""minimal production of all waste"", preferring reuse and recycling; no measurable obligation.",medium
+63,N,No green description or award criteria text.,high
+64,N,"""Taken into account through commercial terms in the framework agreement""; content not stated.",medium
+65,N,No green description or award criteria text.,high
+66,N,"""Stated in point 9 of the tender documents.""",high
+67,S,Extra points for bidder with agreement giving employees better working conditions than national rules.,high
+68,N,Lowest tender price excl. VAT; no environmental content.,high
+69,S,"Only labour law, subcontractor terms and timely payment obligations.",high
+70,B,"""Požadovaná emisná norma EURO VI"" (required emission standard Euro VI).",high
+71,P,"Only ""enviromentálně odpovědné zadávání"" (environmentally responsible procurement) stated; lowest price.",medium
+72,N,"""Lack of green public procurement criteria""; delivery time and price scored.",medium
+73,N,"""Total tender price""; no environmental content.",high
+74,S,Fair payment terms in supply chain and compliance with labour and safety law only.,high
+75,N,"""Not applicable""; lowest price.",high
+76,S,"Only social obligations: legal employment, fair pay, health and safety.",high
+77,S,"""Tariftreue, TVgG"" (wage compliance law); price only.",medium
+78,P,"""LV based on City of Münster building guidelines"", Tariftreue; no specific environmental obligation stated.",low
+79,N,"""Criterion described in tender documentation.""",high
+80,S,"""Důstojné pracovní podmínky"" (decent working conditions) only.",high
+81,N,"""Kustannusarvio"" (cost estimate); no environmental content.",high
+82,S,Seller ensures compliance with labour and employment law only.,high
+83,B,Compliance with EU Ecolabel criteria 1 (aquatic toxicity) and 4 (restricted substances) for hard-surface cleaners.,high
+84,B,Environmental requirements of Ordinance N-1/2024 (Arts. 4-5) applied to products in scope.,medium
+85,N,"""Most advantageous offer""; no environmental content.",high
+86,P,"No clean vehicles available; life-cycle costs considered ""for sustainability""; no named environmental attribute.",low
+87,P,"""Based on City of Münster building guidelines"", Tariftreue; no specific environmental obligation.",low
+88,P,"""LV based on City of Münster building guidelines"", Tariftreue; no specific environmental obligation.",low
+89,N,Price and professional staff criteria; no environmental content.,high
+90,N,"""Lowest price""; no environmental content.",high
+91,P,"""Considered green procurement given the conditions of participation""; nothing specific.",medium
+92,N,"""Lowest price is the only criterion""; no environmental content.",high
+93,B,"Replace heating boiler with renewable-energy (OZE) boiler to improve energy efficiency, per technical specification.",medium
+94,P,"Authority ""reserves the right"" to apply GPP in DNS calls, e.g. energy efficiency; generic intention.",medium
+95,P,"""Sonstiges Ziel: Aufstellung einer PV-Anlage"" (other goal: install PV system); price only.",low
+96,P,"Responsible procurement principles considered, ""explicitly stated requirement for energy saving""; no measurable obligation.",medium
+97,B,Technical specification sets requirements per Ordinance N-1/2024 on environmental requirements for products.,medium
+98,N,Lowest price; no environmental content.,high
+99,N,"""Criteria as in tender documents""; no environmental content.",high
+100,N,"""Uvedeno v návrhu smlouvy"" (stated in draft contract).",high
+101,N,"""Lowest price""; no environmental or social content.",high
+102,N,Price per MWh electricity formula; no environmental content.,high
+103,N,"""Lowest price""; no environmental content.",high
+104,N,Lowest total price; no environmental content.,high
+105,P,"Only the subject says ""environmentally friendly cleaning services""; no criteria or obligations given.",low
+106,N,"""Price is not the only criterion; criteria only in tender documents.""",high
+107,N,No green description or award criteria text.,high
+108,B,"Award scores manufacturer-declared fuel consumption (NEDC, l/100 km); current emission standard required.",high
+109,N,Lowest total price for wind power plant; no environmental requirement text.,medium
+110,N,No green description or award criteria text.,high
+111,N,"""Lowest price""; no environmental content.",high
+112,P,"Subject ""energy-efficient network printers""; lowest price only; no measurable criterion stated.",low
+113,N,"""Dle ZP a jejich příloh"" (per tender documents); lowest price.",high
+114,N,Lowest total price; no environmental content.,high
+115,B,Bidders must hold EN ISO 14001:2015 environmental management certification for construction.,high
+116,N,"""Evident from tender documentation.""",high
+117,N,Price and additional IT staff; no environmental content.,high
+118,B,"Must provide EPD declarations, reduce dust, measure construction noise, control waste separation.",high
+119,N,"""Lowest price 100 %""; no environmental content.",high
+120,N,Price and design-lead references; no environmental content.,high
+121,N,"""Ponudbena cena"" (tender price); no environmental content.",high
+122,N,No green description or award criteria text.,high
+123,N,"Green description is "".""; price only.",high
+124,N,Lowest total price; no environmental content.,high
+125,P,"""Procedure should reduce the environmental impacts of the contract, meet social goals.""",high
+126,N,Lowest total price; no environmental content.,high
+127,N,Lowest value excl. insurance tax; no environmental content.,high
+128,P,"""Maximum emphasis on environmentally and socially responsible procurement"" under tender conditions; nothing specific.",high
+129,P,"Project serves environmental innovation; contractor bound to ""ecological disposal of waste""; LCC award without environmental attribute.",medium
+130,P,"""LV based on City of Münster building guidelines"", Tariftreue; no specific environmental obligation.",low
+131,P,"Supplier commits to ""minimal production of all waste"", preferring reuse/recycling; rest social.",medium
+132,S,"Requires at least one disadvantaged person (over 55, disabled or graduate) in performance.",high
+133,P,"Environmental principle reflected in contract terms ""e.g. requirements on handling waste""; details not stated.",low
+134,N,"""As stated in tender documentation.""",high
+135,N,"""Skladno z RD"" (in line with tender documentation).",high
+136,B,"""Certifikáty EPEAT Gold, TCO Certified, ENERGY STAR, RoHS compliant, Low Halogen.""",high
+137,N,Price formula only; no environmental content.,high
+138,P,"""If the specific contract requires it, environmental and/or social aspects will be applied.""",high
+139,B,"""Travel: CO2-compensation for flights"" required of contractor.",medium
+140,B,"Award criteria: ""Preço, Materiais Recicláveis"" (price, recyclable materials).",medium
+141,P,"Supplier must comply with environmental law, notably Acts 114/1992 and 17/1992.",high
+142,S,"Legal employment, decent working conditions, fair pay, health and safety only.",high
+143,B,"Cleaning agents must meet EU Ecolabel criteria; award scores regional, seasonal food and sustainable fish.",high
+144,N,Polish price-points formula; no environmental content.,high
+145,P,Based on general principles of socially and environmentally responsible procurement; only social obligations specified.,medium
+146,N,Reservation to buy innovated goods; no environmental or social content.,high
+147,B,"Aim to reduce carbon footprint via organic-certified foods, seasonal local products, limiting plastic packaging.",low
+148,S,"Socially responsible procurement: employment, social and labour rights; nothing environmental.",medium
+149,B,"Building certified to BNB and QNG; material requirements ""binding to comply with and prove"".",high
+150,N,Price and guarantee criteria; no environmental content.,high
+151,N,Price and auditor qualification criteria; no environmental content.,high
+152,N,"""Lowest price""; no environmental content.",high
+153,N,Lowest price for furniture; no environmental content.,high
+154,N,"Award criteria ""/""; no green description.",high
+155,N,No green description or award criteria text.,high
+156,N,"""Lowest price"" for construction supervision; no environmental obligation stated.",medium
+157,N,Price-markup rules for food; no environmental content.,high
+158,N,"""V souladu se ZP"" (per tender documents); lowest price.",high
+159,N,"Lowest price, tie by lot; no environmental content.",high
+160,N,"""Lowest price""; no environmental content.",high
+161,N,No green description or award criteria text.,high
+162,N,No green description or award criteria text.,high
+163,N,"""Lowest price""; no environmental content.",high
+164,N,"Award criteria ""/""; no green description.",high
+165,B,Technical specification requires recycled material for selected items; minimum order value to cut delivery carbon footprint.,medium
+166,N,Weights 90/10 only; no environmental content.,high
+167,P,"Only ""enviromentálně odpovědné zadávání"" (environmentally responsible procurement) stated.",medium
+168,P,Equipment serves research in environmental technologies; only labour terms set for supplier.,low
+169,P,Contractor must observe environmental requirements per applicable environmental legislation.,high
+170,P,"""Aspects of green public procurement will be applied"" in DNS calls.",high
+171,P,"Supplier commits to deliver only ""ecologically friendly products"", e.g. energy-saving; no measurable criterion.",medium
+172,P,Generic accent on socially and environmentally responsible procurement; listed measures are social.,medium
+173,S,"Only labour law, working time, foreign workers, health and safety.",high
+174,N,Price and staff references; no environmental content.,high
+175,N,Price and early repayment option; no environmental content.,high
+176,P,"Subject includes ""ecological disposal of packaging and other waste""; green field says ""none of the options"".",low
+177,N,Price in EUR incl. VAT; no environmental content.,high
+178,P,"Supplier ensures ""minimal production of all waste"", seeks reuse and recycling beyond Waste Act 541/2020.",medium
+179,B,"Award scores products with ecolabel or equivalent characteristics, incl. EKO organic label.",high
+180,S,"""Důstojné pracovní podmínky"" (decent working conditions) only.",high
+181,P,"""Performance improves the living environment of citizens""; no checkable obligation.",medium
+182,B,Mandatory: organic food produced per Regulation (EU) 2018/848.,high
+183,B,"""Vorgabe durch DGNB zum schadstoffarmen Bauen"" (DGNB low-pollutant construction requirement).",medium
+184,P,"""LV based on City of Münster building guidelines"", Tariftreue; no specific environmental obligation.",low
+185,B,Planned to Essen Passivhaus standards; BNB Silver certification targeted.,medium
+186,B,Bidder must submit ISO 14001 certificate.,high
+187,B,Laptops subject to mandatory environmental requirements of Art. 47a ZOP and Ordinance N-1/2024.,high
+188,P,Participants must observe DNSH principle per Taxonomy Regulation guidance.,high
+189,N,Price and warranty period; no environmental content.,high
+190,P,Based on general principles of socially and environmentally responsible procurement; only social obligations specified.,medium
+191,B,Contractor must hold EMAS registration or equivalent environmental management evidence.,high
+192,P,"""Use of environmentally friendly and legally approved cleaning agents""; no named standard.",medium
+193,N,Price and staff references; no environmental content.,high
+194,P,"No clean vehicles available; life-cycle costs considered ""for sustainability""; award on price.",low
+195,N,"""As stated in tender documentation.""",high
+196,P,"Supplier to show environmentally friendly technologies, e.g. waste sorting/recycling, via affidavit; no measurable requirement.",medium
+197,N,Cheapest price; quality covered elsewhere; no environmental content.,high
+198,P,"""Ekologické vytápění dřevěnou štěpkou"" (ecological heating with wood chips); lowest price.",medium
+199,S,"Legal employment, fair working conditions, timely subcontractor payment only.",high
+200,N,"""Siehe Vergabeunterlagen"" (see tender documents); price only.",high
+201,N,No green description or award criteria text.,high
+202,N,"""Lowest price ranked first""; no environmental content.",high
+203,N,Lowest total price for workwear; no environmental content.,high
+204,N,Lowest price for GC-MS system; no environmental content.,high
+205,N,"""Selection of the most advantageous tenderer""; no environmental content.",high
+206,N,Completion time and price criteria; no environmental content.,high
+207,N,"""Given the subject, no responsible procurement requirements were set.""",high
+208,N,"""Lowest price""; no environmental content.",high
+209,N,Price formula Cmin/Cn; no environmental content.,high
+210,N,"""Lowest total price""; no environmental content.",high
+211,N,Award cites Art. 70(2)(1) ZOP only (lowest price).,high
+212,N,"""Lowest price""; no environmental content.",high
+213,N,Price and BAPCo SYSmark performance; no environmental content.,high
+214,S,Stair-climbing devices to give persons with physical disabilities access to services; nothing environmental.,medium
+215,N,LTE coverage and ISO 22301 continuity scored; no environmental content.,high
+216,N,"""Lowest price""; no environmental content.",high
+217,N,Lowest price per Art. 70(2)(1) ZOP; no environmental content.,high
+218,N,Lowest price for medical device; no environmental content.,high
+219,N,"""Evident from tender documentation.""",high
+220,N,"""Punteggio tecnico, Prezzo""; no environmental content.",high
+221,P,"""Намаление на екологичното въздействие"" (reduction of environmental impact) only.",high
+222,N,Lowest price for ABI system; no environmental content.,high
+223,N,Lowest price for composting service; no environmental obligation text beyond subject.,medium
+224,N,Price and staff experience; no environmental content.,high
+225,N,Lowest price selected; no environmental content.,high
+226,N,"Price, base stations, LTE coverage, discounts; no environmental content.",high
+227,P,"Where alternatives exist, supplier picks solution consistent with ""nature protection, ecological sustainability and waste management""; rest social.",high
+228,P,"""Zníženie energetickej náročnosti budovy"" (reducing building energy demand) as goal; lowest price.",medium
+229,N,Lowest price for construction supervision; no environmental content.,high
+230,N,Lowest price for waste collection vehicle; no environmental content in text.,high
+231,P,"""Reduction of harmful emissions. Cleaner (ecological) transport for the population""; criteria shown score ticket price.",medium
+232,P,Participants sign affidavit on environmentally and socially responsible procurement; no specific obligation.,high
+233,N,"Price and technical criteria (staff, quality, equipment); no environmental content.",medium
+234,B,Mandatory environmental requirements of Ordinance N-1/2024 set for items in lots 2 and 3.,medium
+235,P,"Design and build ""in compliance with the do no significant harm principle"".",high
+236,B,Contractor must prepare Waste Management Plan; bidders must apply EN ISO 14001 or equivalent system.,high
+237,P,"Goals: reduce greenhouse gases, mitigate climate change, cut energy costs; no checkable obligation.",medium
+238,P,"Supplier must comply with labour law and ""environmental protection regulations including waste handling"".",high
+239,P,"""Zakázka je podávána elektronicky, minimalizujeme tisk dokumentů"" (electronic submission, minimal printing).",high
+240,P,"""Einsparung von CO2"" (CO2 savings) only; price 100%.",high
+241,N,Lowest price; no environmental content.,high
+242,P,"Green aspect ""specified in annex 1, part e) Environment""; details not given; rest social.",low
+243,B,"Environmental characteristics applied; EMAS described, details in participation conditions point 3; requirement not explicit.",low
+244,P,"""Ekologické vytápění dřevěnou štěpkou"" (ecological heating with wood chips); lowest price.",medium
+245,P,"Affidavit to reduce impacts, e.g. ""low-emission cars if available"", eco-friendly paper, waste prevention.",medium
+246,P,"Authority ""reserves the right"" to apply GPP in DNS calls, e.g. energy efficiency; generic intention.",medium
+247,P,"""Leistungsverzeichnis based on City of Münster building guidelines"", Tariftreuegesetz; nothing specific.",low
+248,P,"Bidders explain how they meet ""sustainable procurement"" requirements, scored in matrix; ILO norms; no named attribute.",medium
+249,P,"Bidder asked to use ""as environmentally friendly and low-pollutant building materials as possible"".",medium
+250,N,Lowest price; no environmental content.,high
+251,N,Award text repeats the subject (excavator repair); no environmental content.,high
+252,N,"Price, 20/15/5 weights; no environmental content.",high
+253,N,Award cites Art. 70(2)(1) ZOP only (lowest price).,high
+254,N,"""Lowest price"" for fuel supply; no environmental content.",high
+255,B,"Subject requires ""three fully electric cars"" per technical specification; lowest price.",medium
+256,N,Quality of staff organisation scored; no environmental content.,high
+257,N,Lowest price for bio-waste treatment (EWC 20 01 08); no environmental obligation beyond the service itself.,medium
+258,N,"""Dle zadávací dokumentace"" (per tender documents); lowest price.",high
+259,N,Lowest total price; no environmental content.,high
+260,N,No green description or award criteria text.,high
+261,N,No green description or award criteria text.,high
+262,P,Supplier must comply with waste handling requirements under Act 185/2001 (legal compliance).,high
+263,N,No green description or award criteria text.,high
+264,N,"""Defined in tender documentation.""",high
+265,P,"""Made, among other things, from renewable sources, traditional materials, largely by hand""; descriptive, no obligation.",medium
+266,N,"Price, capital share and credit rating; no environmental content.",high
+267,N,Award references procurement law articles only.,high
+268,N,"""Viz ZD"" (see tender documents).",high
+269,N,Lowest price for supervision; no environmental content.,high
+270,N,"""Responsible procurement requirements detailed in Art. 12 of purchase contract""; content not stated.",medium
+271,P,"""Assessed the use of socially and environmentally responsible procurement principles""; nothing specific.",medium
+272,N,Price and optional clauses; no environmental content.,high
+273,P,"""Snížení dopadu na ŽP"" (reducing environmental impact) only.",high
+274,P,"Minimum statutory energy-performance requirements, e.g. HVAC ""designed so required energy is minimal""; no measurable value.",medium
+275,N,"""See documents""; technical score and price.",high
+276,P,"Works include ""introducing energy-saving measures and accessible environment""; no checkable obligation.",medium
+277,P,"Contract sets supplier obligations ""to reduce the impact of its activity on the environment""; unspecified.",high
+278,B,Supplier must take away and dispose of packaging waste at own cost; use recycled materials where possible.,medium
+279,B,Construction and demolition waste on site to be recycled/prepared for reuse.,medium
+280,P,"Works include ""introducing energy-saving measures and accessible environment""; no checkable obligation.",medium
+281,S,"""Důstojné pracovní podmínky"" (decent working conditions) only.",high
+282,N,Price 100% for municipal waste collection; no environmental content.,high
+283,B,"Mandatory minimum environmental requirements of Ordinance N-1/2024 for cleaning products marked ""*"".",high
+284,P,"Offices must ensure ""aspects of sustainability ... environment"" enter idea sketches; no checkable obligation.",medium
+285,S,"Only labour law compliance, legal employment, fair pay.",high
+286,N,"""Dle zadávací dokumentace"" (per tender documents); lowest price.",high
+287,P,"Labour law obligations; ""environmental objective of minimising negative impacts"" stated generically.",medium
+288,P,"Authority ""expects"" to accent environmental aspects ad hoc in DNS calls.",high
+289,N,"""Lowest price""; no environmental content.",high
+290,N,"""Lowest price""; no environmental content.",high
+291,B,Organic food items must comply with Regulation (EU) 2018/848; Ordinance N-1 requirements in specification.,high
+292,B,Award scores lowest energy consumption proportionally (C(n) = min consumption / offered).,high
+293,P,"""Seek solutions gentler to the environment (e.g. energy saving, fewer emissions, recycling)""; no obligation.",high
+294,P,Contractor to minimise all waste and prefer reuse/recycling; rest social.,medium
+295,P,"Socially responsible procurement incl. ""environment"" mentioned generically; obligations are social.",medium
+296,N,Price and delivery date; no environmental content.,high
+297,N,Price 60 points; no environmental content.,high
+298,P,"""Requirement to minimise waste"" and prefer recycling; subject itself is PV plant; no measurable obligation.",medium
+299,P,"""241 (Abfall) Vermeidung, Verwertung und Beseitigung von Bau- und Abbruchabfällen""; no specific obligation; rest wage law.",medium
+300,B,Requirements of Ordinance N-1/2024 on environmental requirements for products to be observed.,medium
+301,N,Price and customer satisfaction scored; no environmental content.,high
+302,N,"""Lowest price""; no environmental content.",high
+303,N,"""Criteria as follows:"" with nothing listed; no environmental content.",high
+304,N,"""Lowest price""; no environmental content.",high
+305,P,"Milled material ""can"" be recycled and reused as secondary raw material for verges; optional, not required.",medium
+306,N,No green description or award criteria text.,high
+307,N,"""Cena"" (price); no environmental content.",high
+308,B,"Subject ""Eko kruh in peciva"" (organic bread and pastries); quality 60, price 40.",medium
+309,B,"Subject: ""supply of electricity with a share of electricity from renewable sources (OVE)"".",medium
+310,N,Organisation of work and price scored; no environmental content.,high
+311,N,"""Lowest price""; no environmental content.",high
+312,N,Price-markup rules for food; no environmental content.,high
+313,B,Authority applies Slovenian Green Public Procurement Decree (Uredba o zelenem javnem naročanju) for furniture and play equipment.,medium
+314,N,Lowest total price; no environmental content.,high
+315,B,"""Environmental criterion of 10% in judging offers"" (""Valeur environnementale""); attribute not named.",low
+316,N,No green description or award criteria text.,high
+317,N,"""Lowest price""; no environmental content.",high
+318,B,Contractor prepares Waste Management Plan; bidders must apply EN ISO 14001 or equivalent.,high
+319,P,"Comply with legal environmental and waste duties; ""if possible use environmentally friendly procedures, recycling"".",high
+320,N,Price and technical evaluation 50/50; no environmental content stated.,high
+321,B,Contract condition: performance with vehicles meeting at least Euro IV emission class.,high
+322,N,"""More information in tender conditions, especially the contract.""",high
+323,N,"""Comprehensive architectural, construction and technical quality""; no environmental content.",high
+324,N,"""Lowest price"" for street reconstruction; no environmental content.",high
+325,P,Subject replaces coal boiler with air/water heat pumps and PV; no environmental requirement or criterion stated.,low
+326,N,"""Siehe Vergabeunterlagen"" (see tender documents); price only.",high
+327,N,Price and staff references; no environmental content.,high
+328,S,SME access and fair subcontractor sanctions only; nothing environmental.,high
+329,P,Deliveries must follow the six environmental objectives and DNSH technical guidance (RRF).,high
+330,N,"""Kustannusarvio"" (cost estimate); no environmental content.",high
+331,P,"""Gebäudeleitlinien der Stadt Münster"", Tariftreue; no specific environmental obligation.",low
+332,N,"""Lack of green public procurement criteria""; lowest price.",medium
+333,P,"Supplier must act with ""lowest possible negative environmental impact""; waste handled per law.",high
+334,N,"""See tender conditions points 6.2.1-6.2.4.""",high
+335,N,Price 60% formula; no environmental content.,high
+336,P,"Supplier ""should try to minimise environmental impact, respect sustainability or circular economy""; rest social.",high
+337,S,"Labour law, ILO conventions and occupational safety only.",high
+338,P,"""LV based on City of Münster building guidelines"", Tariftreue; no specific environmental obligation.",low
+339,B,Spec: new fully electric M1 vehicle; project ensures clean mobility in social services.,medium
+340,N,"""Lowest price""; no environmental content.",high
+341,S,"""Tariftreue, TVgG NW""; otherwise only ""see service description"".",medium
+342,P,"Authority ""reserves the right"" to apply GPP in DNS calls, e.g. energy efficiency; generic intention.",medium
+343,B,Award scores fuel consumption per WHSC (100-200 g/kWh: 20 points).,high
+344,P,"Green field lists ""Photovoltaik-Anlagen"" only; rest minimum wage and Tariftreue.",low
+345,B,Mandatory: organic fruit and vegetables per Regulation (EU) 2018/848.,high
+346,P,"Subject ""environmentally friendly cleaning services""; criteria ""described in tender documentation"".",low
+347,B,Must use eco-friendly cleaning agents where possible and follow authority's waste sorting system and Waste Act.,low
+348,B,EMAS registration or equivalent environmental management measures required.,high
+349,B,Vehicles must meet clean vehicle Ordinance N-21; award scores electricity consumption (20 points).,high
+350,N,"""Uvedeno v návrhu smlouvy"" (stated in draft contract).",high
+351,N,No green description or award criteria text.,high
+352,S,SME participation via low qualification thresholds and lots; nothing environmental.,medium
+353,N,"""Viz zadávací dokumentace a smlouvy"" (see tender documents); lowest hourly price.",high
+354,N,Total price per lot; no environmental content.,high
+355,P,Contract follows Section 6(4) principles incl. environmentally responsible procurement; details in Article 20 of documents.,high
+356,P,"""Environmental impact will be minimised, especially by waste sorting, energy saving""; no checkable obligation.",medium
+357,N,"""Lowest total price""; no environmental content.",high
+358,N,"""Lowest price""; no environmental content.",high
+359,N,"""Lowest price"" for conformity assessment; no environmental requirement stated.",high
+360,N,"""Lowest price""; no environmental content.",high
+361,P,"Supplier should ""minimise negative environmental impacts caused by its activity""; no specific obligation.",high
+362,N,No green description or award criteria text.,high
+363,S,"""s. Anlage 10 TVgG"" (wage and procurement law annex); nothing environmental.",medium
+364,N,Lowest price; no environmental content.,high
+365,N,"""In line with tender documentation.""",high
+366,N,"Price 60, warranty 40; no environmental content.",high
+367,N,Lowest tender price excl. VAT; no environmental content.,high
+368,N,Final tender price excl. VAT; no environmental content.,high
+369,N,"""Lowest price""; no environmental content.",high
+370,N,"""In accordance with tender documentation.""",high
+371,N,"""Dle ZD"" (per tender documents); lowest price.",high
+372,S,"""Tariftreue"" (collective wage compliance) only.",medium
+373,N,"""No responsible procurement requirements set given the subject.""",high
+374,P,"Project aims at CO2-neutral energy, replacing fossil fuels with biomass; social measures listed; no supplier obligation.",medium
+375,N,Quantity of crushed stone for track bed; no environmental content.,high
+376,B,Only vehicle with best available CO2-reducing technology; award scores CO2 emissions per km.,high
+377,B,At least 70% (by weight) of non-hazardous construction and demolition waste must be prepared for reuse/recycling.,high
+378,P,"""Applying energy efficiency measures to multi-family residential buildings""; no measurable requirement stated.",medium
+379,N,"""Skladno z razpisno dokumentacijo"" (in line with tender documentation).",high
+380,N,"Price sheet, delivery time and quality questions for boat trailers; no environmental content shown.",medium
+381,B,"Reach at least energy class ""B"" and minimum 30% primary energy savings.",high
+382,N,Price and quality points; no environmental content.,high
+383,P,Follow DNSH guidance and comply with environmental requirements under applicable legislation.,high
+384,P,"""LV auf Basis der Gebäudeleitlinien der Stadt Münster"", Tariftreue; no specific obligation.",low
+385,B,"RES hybrid luminaires up to 15 W, minimum 140 lm/W, replacing lights to cut consumption.",high
+386,P,DNSH principles applied by observing environmental objectives (Reg. 2020/852); nothing specific.,high
+387,P,Activities per technical guidance on DNSH principle under RRF regulation.,high
+388,N,Requires EN ISO 9001 quality management only; no environmental content.,medium
+389,N,"Green description ""-""; price, machine parameters, service.",high
+390,N,"""Žr. pirkimo dokumentuose"" (see procurement documents).",high
+391,N,"""Uvedeno v návrhu smlouvy"" (stated in draft contract).",high
+392,N,Water-protection advisory service; award on project team presentation; no environmental requirement.,medium
+393,N,"""Lowest price""; no environmental content.",high
+394,N,"""Lowest price""; no environmental content.",high
+395,N,"""Lowest price""; no environmental content.",high
+396,N,"""Lowest price""; no environmental content.",high
+397,S,"Social aspects only: SME support, labour conditions and safety.",high
+398,N,"""Lowest price""; no environmental content.",high
+399,N,Delivery time and price scored; no environmental content.,high
+400,B,"""Vyžaduje sa Certifikát ISO14001"" and technical specification with environmental aspect; also subcontractor payment terms.",high
+401,N,"""Lowest price""; no environmental content.",high
+402,S,"""Equal payment terms in supply chain; reduced administrative burden""; nothing environmental.",high
+403,B,"Award criteria: lowest price, payment term and ""Aspekt środowiskowy"" (environmental aspect); attribute not named.",low
+404,N,"""Stated in instructions to tenderers.""",high
+405,N,"""Lowest price""; no environmental content.",high
+406,N,No green description or award criteria text.,high
+407,N,"""Uvedeno v zadávací dokumentaci"" (stated in tender documents); lowest price.",high
+408,N,No green description or award criteria text.,high
+409,N,"""Evident in tender documentation.""",high
+410,N,"""Stated in tender documentation, point 1.15.""",high
+411,S,Based on Labour Ministry methodology on socially responsible procurement; nothing environmental.,medium
+412,S,Pre-filled forms and broad qualification to reduce administrative burden; social/SME only.,high
+413,N,"""Cena"" (price); no environmental content.",high
+414,P,"""Procedure should reduce the environmental impacts of the contract, meet social goals.""",high
+415,N,"""Lowest price""; no environmental content.",high
+416,B,Contractor prepares Waste Management Plan; bidders must apply EN ISO 14001 or equivalent.,high
+417,P,"""Zníženie energetickej náročnosti budovy"" (reducing building energy demand) as goal; lowest price.",medium
+418,B,"Contract requires removal and disposal of waste and packaging per law, minimising impact, respecting circular economy.",low
+419,P,"""Смекчаване на изменението на климата"" (climate change mitigation) only; award on system functions.",medium
+420,P,"""Obligation to eliminate environmental impact in pursuit of sustainable development""; rest labour law.",high
+421,P,"""Gemäß Gebäudeleitlinien der Stadt Münster"", Tariftreue; no specific obligation.",low
+422,P,"""Gebäudeleitlinien der Stadt Münster"", Tariftreue; no specific obligation.",low
+423,S,SME-friendly qualification and minimum labour standards only.,high
+424,S,"""Tariftreue, TVgG NW"" only; see service description.",medium
+425,P,"""Blau Grüne Infrastruktur"" (blue-green infrastructure), barrier-free schoolyard, Tariftreue; no checkable obligation.",medium
+426,N,Price 100% for rainwater sewer works; no environmental requirement text.,high
+427,N,"""Not strategic""; lowest price for infusion solution.",high
+428,P,"Subject: electricity supply ""taking into account environmental aspects""; criteria only in documents.",low
+429,P,Comply with national regulations incl. environmental requirements; DNSH principle.,high
+430,B,Participants must apply EN ISO 14001:2015 environmental management system or equivalent.,high
+431,P,Subject is PV installation with battery storage; price 60%; no environmental requirement stated.,low
+432,B,Minimum mandatory environmental requirements per Ordinance N-1/2024 set.,high
+433,P,"""Gemäß der Gebäudeleitlinie Stadt Münster"", Tariftreue; no specific obligation.",low
+434,S,Decent working conditions and occupational safety only.,high
+435,N,"""Lowest price""; no environmental content.",high
+436,P,"""Climate change adaptation, climate change mitigation, pollution prevention and control""; no obligation.",high
+437,S,"Legal employment, fair working conditions for all persons; social only.",high
+438,P,Section 6(4) principles incl. environmental cited; listed obligations are social and innovation.,medium
+439,B,"Materials must meet ecological criteria or be recyclable; reduce noise, dust; sort and classify specified C&D waste.",medium
+440,P,"Sustainable building principles; specification ""contains provisions on ecological aspects"" (G.III), not stated.",medium
+441,P,"Subject includes ""ecological recovery/disposal of biological waste (chipping)""; green field just ""description, conditions"".",low
+442,N,"""V souladu se zadávací dokumentací"" (per tender documents).",high
+443,S,"""Rovnocenné platební podmínky v rámci dodavatelského řetězce"" (equal payment terms in supply chain).",high
+444,B,At least 70% (by weight) of non-hazardous C&D waste must be recycled or recovered (DNSH).,high
+445,B,"""Vorgabe durch DGNB zum schadstoffarmen Bauen"" (DGNB low-pollutant construction requirement).",medium
+446,S,"Labour law, decent working conditions and fair subcontractor relations only.",high
+447,P,Contractor must observe environmental requirements per applicable environmental legislation.,high
+448,N,"""Viz čl. 7 Zadávací dokumentace"" (see article 7 of tender documents).",high
+449,N,"""Lowest price""; no environmental content.",high
+450,P,"Demolition material disposal ""clearly regulated and documented""; insulated profiles reduce energy use; no measurable requirement.",medium
+451,N,"""Lowest price"" definition; no environmental content.",high
+452,N,"""Technical advantages, price""; no environmental content.",high
+453,N,"""Lowest price""; no environmental content.",high
+454,N,No green description or award criteria text.,high
+455,P,"""Contains environmental protection requirements in the technical specification""; requirements not stated.",medium
+456,N,Lowest total price; no environmental content.,high
+457,N,Lowest price per formula; no environmental content.,high
+458,N,Lowest total value for diesel generator; no environmental content.,high
+459,N,"""Lowest total price""; no environmental content.",high
+460,N,Design for energy renovation; no green description or award criteria text.,medium
+461,N,No green description or award criteria text.,high
+462,N,"""As stated in tender documentation.""",high
+463,N,No green description or award criteria text.,high
+464,N,"""See point 1.2.6 of the tender documents.""",high
+465,N,No green description or award criteria text.,high
+466,P,"""Ecological vehicles and machines may be used in the field""; optional, no obligation.",medium
+467,N,Lowest total price for gases; no environmental content.,high
+468,B,Cleaning products must carry EU Ecolabel or ISO 14024 type I label; at least 30% concentrated products.,high
+469,N,Heat pump supply; award on defect-repair time etc.; no environmental requirement stated.,medium
+470,N,No green description or award criteria text.,high
+471,N,"""Lowest price""; no environmental content.",high
+472,B,Contractor prepares Waste Management Plan; bidders must apply EN ISO 14001 or equivalent.,high
+473,N,"""Acceptable price meeting general and technical requirements.""",high
+474,N,"""In accordance with tender documentation requirements.""",high
+475,N,"""No responsible procurement requirements set given the subject.""",high
+476,P,"""TLD cards and ring dosimeters to be shipped in one delivery""; environmental rationale implicit only.",low
+477,P,"Construction supervision ""in compliance with the do no significant harm principle"".",high
+478,N,Price and ISO 27001 information security; no environmental content.,high
+479,P,"Subject: ""environmentally less burdensome general laboratory equipment""; lowest price only.",low
+480,P,"Procedures per ""nature and landscape care standards"" and watercourse methodology; no measurable obligation.",medium
+481,S,"""Důstojné pracovní podmínky"" (decent working conditions) only.",high
+482,N,"""Lowest price"" over three indicators; no environmental content.",high
+483,B,Laptops must meet Ordinance N-1 requirements; declare typical energy consumption (IEC 62623) or EU energy label.,high
+484,P,"""Verminderung von CO2-Ausstoß"" (reduction of CO2 emissions) only; cheapest price.",high
+485,P,"""LV auf Basis der Gebäudeleitlinien der Stadt Münster"", Tariftreue; no specific obligation.",low
+486,N,Direct award justification (single supplier); no environmental content.,high
+487,N,Spatial plan incl. environmental assessment as part of subject; award on staff competence; no green obligation.,medium
+488,P,"Supplier commits to ""increased environmental protection"", minimise waste, dispose ecologically; no measurable obligation.",medium
+489,N,"""Lowest price""; no environmental content.",high
+490,N,Price and delivery time; no environmental content.,high
+491,B,"Award ""aspekt środowiskowy"" (14%) scores number of sweepers meeting EURO V or higher.",high
+492,N,Lowest price incl. VAT; no environmental content.,high
+493,S,"Only health and safety, working conditions and timely wages.",high
+494,N,"""Lowest price""; no environmental content.",high
+495,P,Must follow DNSH technical guidance under RRF regulation; no specific obligation shown.,high
+496,P,"Authority ""reserves the right"" to apply GPP in DNS calls, e.g. energy efficiency; generic intention.",medium
+497,N,"""Lowest price""; no environmental content.",high
+498,B,"Award factor ""energy performance of medical equipment"" (20%) scored by energy consumption.",high
+499,P,"Project aims at circular economy, green transition and marine protection; no checkable obligation.",medium
+500,P,"Supplier commits to ""increased environmental protection"", minimise waste, dispose ecologically; no measurable obligation.",medium
+501,N,No green description or award criteria text.,high
+502,N,"""No responsible procurement requirements set given the subject.""",high
+503,N,"""Lowest price"" per lot; no environmental content.",high
+504,N,"""Lowest price"" for transformers; no environmental content.",high
+505,N,"""Lowest price"" for transformers; no environmental content.",high
+506,N,"""Lowest price""; no environmental content.",high
+507,N,Price and MRI coil features scored; no environmental content.,high
+508,N,"""Lowest price offered""; no environmental content.",high
+509,N,No green description or award criteria text.,high
+510,N,"""Lowest price""; no environmental content.",high
+511,N,"""No responsible procurement requirements set given the subject.""",high
+512,P,"Seller commits to ""prioritise and observe environmental aspects (e.g. limiting energy, water, waste)""; no measurable obligation.",high
+513,N,No green description or award criteria text.,high
+514,B,"Award includes ""Nachhaltigkeitskriterien"": sustainability aspects earn a ""Wirtschaftlichkeitsbonus""; specific attributes not shown.",low
+515,N,"""Žádná z možností"" (none of the options); lowest price.",high
+516,N,"""Most advantageous offer""; no environmental content.",high
+517,N,"""Lowest price""; no environmental content.",high
+518,B,"Award scores ""lowest total annual electricity consumption"" of public lighting system; energy saving required.",high
+519,P,"""Заложени изисквания в техническата спецификация"" (requirements set in technical specification); unspecified.",low
+520,B,"""Achieve the targets of Annex 3 of Ordinance N-1/2024"" on environmental requirements for products (meat).",medium
+521,N,"""Lowest price""; no environmental content.",high
+522,P,"""As efficient an engine as possible"" chosen; no alternative drives available; Tariftreue.",medium
+523,B,Waste must be collected separately and handed to licensed operators under Waste Management Act with waste code.,medium
+524,P,"""Maximum emphasis on environmentally and socially responsible procurement"" under tender conditions; nothing specific.",high
+525,S,Optional use of disadvantaged persons; health and safety obligations only.,high
+526,N,"""V razpisni"" (in tender documents).",high
+527,B,Protect trees and vegetation; petrol-powered vehicles allowed only on paved surfaces.,medium
+528,P,"Only ""enviromentálně odpovědné zadávání"" (environmentally responsible procurement) stated.",medium
+529,P,Must not damage environment incl. trees; comply with Waste Act and C&D waste ordinance; recycled materials per regulation.,medium
+530,P,"Supervision of works ""introducing energy-saving measures and accessible environment""; no checkable obligation.",medium
+531,P,DNSH principle and six environmental objectives of Taxonomy Regulation; no specific obligation shown.,high
+532,P,"""LV based on City of Münster building guidelines"", Tariftreue; no specific obligation.",low
+533,N,"""Viz smlouva o dílo"" (see works contract); lowest price.",high
+534,B,"""Vorgabe durch DGNB zum schadstoffarmen Bauen"" (DGNB low-pollutant construction requirement).",medium
+535,N,Lowest price incl. VAT; no environmental content.,high
+536,B,Extra points for waste vehicles exceeding required emission standard or low-emission vehicles.,high
+537,N,Lowest price wins; no environmental content.,high
+538,B,Offered vehicles comply with clean vehicles Ordinance N-21/2023.,high
+539,S,"Award includes ""share of permanently employed staff""; nothing environmental.",medium
+540,P,"""Supports responsible procurement and innovation under Section 6(4)""; nothing specific.",medium
+541,N,"""Lowest price""; no environmental content.",high
+542,B,"Award ""aspekt środowiskowy"" (21%) scores number of vehicles meeting EURO V or higher.",high
+543,B,Organic food at least 15% of quantity; 20% integrated-quality foods; award points for organic items.,high
+544,B,At least one vehicle must meet clean vehicle requirements of Ordinance N-21/2023.,high
+545,B,"100% recycled paper, double-sided printing; cleaning agents meeting Blauer Engel DE-ZU 194 or EU Ecolabel.",high
+546,S,"Health and safety, protective equipment and legal compliance only; nothing explicitly environmental.",medium
+547,B,Participants must be certified to EN ISO 14001 environmental management.,high
+548,B,"""Holzherkunft: FSC or PEFC certificates for sustainable forestry or equivalent.""",high
+549,S,"""Rovné pracovní podmínky"" (equal working conditions) only.",high
+550,S,"Legal employment, decent working conditions and labour law affidavit only.",high
+551,N,No green description or award criteria text.,high
+552,N,"""Lowest total price""; no environmental content.",high
+553,N,Best price-quality ratio per methodology; no environmental content.,high
+554,P,"""Seek solutions gentler to the environment (e.g. energy saving, fewer emissions, recycling)""; no obligation.",high
+555,S,"Affidavit on labour contracts, wages, overtime pay and subcontractor terms only.",high
+556,N,No green description or award criteria text.,high
+557,B,Plastics within REACH VOC/phthalate/PAH limits and 100% recyclable; formaldehyde-free foams; no heavy metals.,high
+558,N,No green description or award criteria text.,high
+559,B,Includes take-back and ecological disposal of used toners and consumables under Waste Act 79/2015.,medium
+560,P,"Supplier commits to use ""only ecologically friendly products""; no named standard.",medium
+561,N,"""Lowest price""; no environmental content.",high
+562,N,"""Viz ZD"" (see tender documents).",high
+563,N,Most economically advantageous offer in EUR; no environmental content.,high
+564,N,"""Cena"" (price); no environmental content.",high
+565,S,Requires at least one geodesy student on placement; socially responsible procurement; nothing environmental.,medium
+566,P,Based on general principles of socially and environmentally responsible procurement; only social obligations specified.,medium
+567,N,"Price 60, warranty 40; no environmental content.",high
+568,N,"""Most advantageous offer""; no environmental content.",high
+569,N,"""Defined in more detail in tender documentation.""",high
+570,N,"""According to procurement documents.""",high
+571,P,"LED project ""positively impacts climate"" via energy efficiency; waste handled per legislation; no measurable criterion.",medium
+572,N,"""Lowest price""; no environmental content.",high
+573,N,"""Responsible procurement conditions detailed in Art. 14(4-9) of framework agreement""; content not stated.",medium
+574,P,Supplier must observe socially and environmentally responsible procurement principles; no specific obligation.,medium
+575,P,"""Ecologically compliant, as environmental requirements are set for the equipment""; requirements not stated.",medium
+576,N,"""Dle podmínek ZD"" (per tender documents).",high
+577,P,"Authority ""reserves the right"" to apply GPP in DNS calls; generic intention.",high
+578,B,"At least 70% (by weight) of non-hazardous C&D waste prepared for reuse, recycling or recovery.",high
+579,B,Selection condition: bidder states environmental management measures it will apply in performance (Sec. 34(1)(h)).,medium
+580,B,"Manual must include instructions to minimise energy, water use and emissions, plus SVHC content under REACH.",medium
+581,P,"Compliance with laws ""in the area of environmental protection""; rest labour and SME.",high
+582,P,"""Snižování spotřeby vody"" (reducing water consumption); subject is water-saving technology; no measurable criterion.",medium
+583,S,Timely subcontractor payments and labour law compliance only.,high
+584,B,Contractor must hold EMAS registration or equivalent environmental evidence.,high
+585,P,"""Gebäudeleitlinien der Stadt Münster"", Tariftreue; no specific obligation.",low
+586,P,"Works include ""introducing energy-saving measures and accessible environment""; no checkable obligation.",medium
+587,P,"Tenderer must ""outline how it can prevent negative impacts on environment and climate""; no specific obligation.",medium
+588,B,Extra points for vehicles exceeding required emission standard (low-emission vehicles).,high
+589,B,Cleaning products subject to mandatory environmental requirements of Ordinance N-1/2024 under Art. 47a ZOP.,high
+590,P,Based on general principles of socially and environmentally responsible procurement; only social obligations specified.,medium
+591,S,"""Důstojné pracovní podmínky - smluvní podmínka"" (decent working conditions, contract clause).",high
+592,S,Labour law compliance and timely payments in supply chain only.,high
+593,N,"""Lowest price""; no environmental content.",high
+594,P,Must follow DNSH technical guidance under RRF regulation; no specific obligation shown.,high
+595,N,"""Ekonomická výhodnost"" (economic advantageousness); no environmental content.",high
+596,B,"""Abgasminimierung und XTL-Kraftstoffe"" (exhaust minimisation, XTL fuels); also minimum wage; criteria unpublished.",low
+597,P,"""Ecologically compliant, as environmental requirements are set for the equipment""; requirements not stated.",medium
+598,N,"Green description "".""; lowest price.",high
+599,S,SME access and fair subcontractor sanctions only.,high
+600,P,"Contract ""accentuates"" socially and environmentally responsible procurement; no other aspects applied.",high

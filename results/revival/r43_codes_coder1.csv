@@ -1,0 +1,601 @@
+item,code,evidence,confidence
+1,N,No green description or award criteria text,high
+2,P,Award indicators 'including qualitative environmental and/or social aspects' - generic boilerplate,medium
+3,S,Socially responsible procurement: timely payment to supply-chain participants,high
+4,P,'Negative environmental impacts were generally minimised' plus labour/social conditions,high
+5,S,"Compliance with labour code, ILO conventions; socially responsible procurement",high
+6,N,'Stanoveno v ZD' (set out in tender documents),high
+7,N,Evaluated: trader margin per MWh; no environmental text,high
+8,N,No green description or award criteria text,high
+9,N,'Dle ZP' (according to tender conditions),high
+10,N,'See procurement documents',high
+11,P,Procurement 'in line with principles of socially and environmentally responsible procurement' - generic,high
+12,N,'Supply of medicinal products' - no environmental content,high
+13,N,Most economically advantageous tender; no environmental content,high
+14,N,Lowest final price incl. VAT,high
+15,N,Lowest price,high
+16,B,'Requirement for an environmental management system'; environmentally responsible principles in tender documents,medium
+17,P,Supplier to observe principles of environmentally responsible procurement; sworn declaration,medium
+18,N,Lowest total price; no environmental content,high
+19,N,Technical points score only; no environmental content,high
+20,P,Must respect 'Do No Significant Harm' principle (Reg. 2020/852) and minimum environmental requirements - legal compliance,medium
+21,P,Funded under RRF investment in 'green and digital technologies'; no specific obligation,low
+22,N,Lowest total price,high
+23,B,"Reduce primary energy by min 368,619.68 kWh/y; GHG cut min 81.22 t; energy class 'A'",high
+24,P,Contractor must comply with national regulations incl. environmental requirements; DNSH principle,high
+25,B,Copy paper must meet environmental requirements of Ordinance H-1 for 'copy and graphic paper' product group,medium
+26,N,'Description in tender documentation',high
+27,N,Lowest total final value; no environmental text,high
+28,N,'Not strategic and innovative'; lowest price,high
+29,N,'Dle ZP' (per tender conditions); lowest price,high
+30,N,"'Contracting authority code, see tender conditions'; price only",medium
+31,N,Bid price excl. VAT,high
+32,P,Activities per DNSH technical guidance under RRF Regulation,high
+33,N,'Absence of green public procurement criteria',high
+34,P,No clean vehicles available; offers evaluated including life-cycle costs for sustainability,low
+35,N,Price 100%,high
+36,S,'Decent working conditions - contractual condition',high
+37,N,Lowest bid price,high
+38,N,Lowest bid price; no environmental text,high
+39,B,Award points for lowest fuel consumption in combined cycle (20 points),high
+40,P,General principles of socially and environmentally responsible procurement; specific requirements only labour-related,medium
+41,B,Award criterion: share of low-emission trucks (N1-N3) used in performing the framework,high
+42,N,'See tender documentation'; lowest price,high
+43,N,Lowest price,high
+44,N,Lowest bid price,high
+45,N,"'Mervärden, Totalt anbudspris' (added values, total price) - no environmental content",medium
+46,B,Clean vehicle per Ordinance N-21 with max exhaust emission in CO2 g/km below limit values,high
+47,S,'Ensuring conditions for employees',high
+48,S,'Tariftreue' (collective wage compliance); see specification,medium
+49,P,"Energy efficiency, waste avoidance and resource-saving measures 'were considered' in planning",high
+50,P,"Aims to reduce carbon footprint by including organic foods, seasonal products, less plastic packaging - intention",low
+51,N,No green description or award criteria text,high
+52,N,Lowest offered price,high
+53,N,Criteria: execution time and price; no environmental content,high
+54,N,No green description or award criteria text,high
+55,N,Lowest price per lot,high
+56,N,No green description or award criteria text,high
+57,N,Art. 70(2)(1) ZOP (lowest price),high
+58,N,Bird survey for nature-management programme; award by price; no green aspect text,medium
+59,N,No green description or award criteria text,high
+60,N,'Contracting authority did not set responsible procurement requirements',high
+61,N,Lowest price,high
+62,P,Supplier to commit to 'minimal production of all types of waste' and strive for recycling; plus labour law,medium
+63,N,No green description or award criteria text,high
+64,N,'Taken into account through business terms in the framework agreement' - no content,medium
+65,N,No green description or award criteria text,high
+66,N,'Stated in point 9 of tender documentation',high
+67,S,Extra points for agreement giving employees better working conditions than national rules,high
+68,N,Lowest bid price,high
+69,S,Compliance with labour law; fair subcontractor terms and timely payment,high
+70,B,'Required emission standard EURO VI',high
+71,B,"Service: collection and disposal of biodegradable kitchen waste, catalogue no. 20 01 08; environmentally responsible procurement",low
+72,N,'Absence of green public procurement criteria',high
+73,N,Total bid price,high
+74,S,Fair payment terms in supply chain; labour law and OHS compliance,high
+75,N,'Not applicable'; lowest price,high
+76,S,"Legal employment, fair pay, OHS, timely payment to subcontractors",high
+77,S,"'Tariftreue, TVgG' (wage compliance); see specification",high
+78,P,Bill of quantities 'based on building guidelines of the City of Münster'; Tariftreue,low
+79,N,'Criterion described in tender documentation',high
+80,S,'Decent working conditions',high
+81,N,'Kustannusarvio' (cost estimate),high
+82,S,Seller to ensure compliance with labour code and employment law,high
+83,B,Compliance with criteria 1 (aquatic toxicity) and 4 (excluded substances) of EU Ecolabel for hard-surface cleaners,high
+84,B,Requirements of Arts. 4-5 of Ordinance N-1 on environmental requirements applied to part of the products,medium
+85,N,'Most advantageous offer',high
+86,P,No clean vehicles available; evaluation considers life-cycle costs for sustainability,low
+87,P,Specification 'based on building guidelines of the City of Münster'; Tariftreue,low
+88,P,Bill of quantities 'based on building guidelines of the City of Münster'; Tariftreue,low
+89,N,MEAT = price + professional staff,high
+90,N,Lowest price,high
+91,P,'Given the participation conditions the procurement is considered green public procurement',medium
+92,N,Lowest price is the only criterion,high
+93,B,Replace heating boiler with boiler using heat from renewable energy sources to improve energy efficiency,medium
+94,P,"Authority 'reserves the right' to apply GPP (replaceable components, energy efficiency) in individual contracts",medium
+95,P,'Other objective: installation of a PV plant'; see tender documents,low
+96,P,"Considered environmentally responsible procurement, 'in particular stated requirement for energy saving' - generic",medium
+97,B,Technical specification sets requirements under Ordinance N-1 on environmental requirements for products,medium
+98,N,Lowest bid price,high
+99,N,Price criteria as in tender documents,high
+100,N,'Stated in the draft contract',high
+101,N,Lowest price,high
+102,N,Price formula per MWh electricity; no environmental content,high
+103,N,Lowest price,high
+104,N,Lowest total price,high
+105,P,Subject: 'environmentally friendly cleaning services' - no specific obligations stated,low
+106,N,'All criteria stated only in tender documentation',high
+107,N,No green description or award criteria text,high
+108,B,"Award criterion: manufacturer-declared fuel consumption, combined NEDC (l/100 km)",high
+109,N,Wind power plant; lowest total price; no green aspect text,low
+110,N,No green description or award criteria text,high
+111,N,Lowest price,high
+112,P,Subject: purchase of 'energy-efficient network printers'; no measurable requirement stated; price only,low
+113,N,'According to tender conditions and annexes',high
+114,N,Lowest total price,high
+115,B,Bidders must be certified to EN ISO 14001:2015 environmental management systems or equivalent,high
+116,N,'Evident from tender documentation',high
+117,N,Price; additional IT staff,high
+118,B,Contractor must provide EPD declarations of materials; noise level measurements; dust reduction; waste separation control,high
+119,N,Lowest price 100%,high
+120,N,Price and design-lead references,high
+121,N,Bid price,high
+122,N,No green description or award criteria text,high
+123,N,Green description '.'; price,high
+124,N,Lowest total bid price,high
+125,P,"'Procedure should lead to reduced environmental impacts of the contract, fulfilment of social goals'",high
+126,N,Lowest total price,high
+127,N,Lowest bid value,high
+128,P,Conditions set 'with maximum emphasis on environmentally and socially responsible procurement' - generic,high
+129,P,Project's environmental benefit; contractor bound to 'ecological disposal of waste' - no specific standard,medium
+130,P,Bill of quantities 'based on building guidelines of the City of Münster'; Tariftreue,low
+131,P,"Supplier commits to 'minimal production of all kinds of waste', strive for recycling; plus labour conditions",medium
+132,S,"At least one person over 55, disabled, or graduate to be employed on the contract",high
+133,P,"Environmental principle reflected in commercial terms, e.g. requirements on handling construction waste - unspecified",low
+134,N,'As stated in tender documentation',high
+135,N,'In accordance with tender documentation',high
+136,B,"'Certificates EPEAT Gold, TCO Certified, ENERGY STAR, RoHS compliant, Low Halogen'",high
+137,N,Price formula only,high
+138,P,"'If required by the specific contract, authority will apply environmental and/or social aspects'",high
+139,B,'Travel: CO2-compensation for flights' required of contractor,medium
+140,B,"Award criteria: 'Preço, Materiais Recicláveis' (price, recyclable materials)",medium
+141,P,"Supplier must comply with environmental legislation (Acts 114/1992, 17/1992)",high
+142,S,"Legal employment, decent working conditions, fair pay, OHS training",high
+143,B,Only cleaning agents meeting EU Ecolabel environmental criteria may be used; hazardous waste disposal,high
+144,N,Price formula only,high
+145,P,General principles of socially and environmentally responsible procurement; specific requirements only labour-related,medium
+146,N,Reserve right to take innovated goods; no environmental or social content,medium
+147,P,"Aims to reduce carbon footprint by including organic foods, seasonal products, less plastic - intention",low
+148,S,"Socially responsible procurement: employment, social and labour rights",high
+149,B,Construction certified to BNB and QNG; material requirements 'binding and must be proven',high
+150,N,Price and warranty,high
+151,N,Price and auditor qualifications,high
+152,N,Lowest price,high
+153,N,Lowest price,high
+154,N,Butterfly monitoring service; award text '/'; no green aspect text,medium
+155,N,No green description or award criteria text,high
+156,N,Lowest price,high
+157,N,Price rules only; no environmental content,high
+158,N,'In accordance with tender conditions'; lowest price,high
+159,N,Lowest price; no environmental content,high
+160,N,Forest inventory service; lowest price; no green aspect text,high
+161,N,No green description or award criteria text,high
+162,N,No green description or award criteria text,high
+163,N,'Lowest price',high
+164,N,Award text '/',high
+165,B,Technical specification requires use of recycled material for selected items; minimum order value to cut carbon footprint,medium
+166,N,Weightings 90/10 only,high
+167,P,'Environmentally responsible procurement' - no specifics,medium
+168,P,Labour law terms; project serves research in environmental technologies - no environmental obligation,low
+169,P,Contractor must observe environmental requirements per applicable environmental legislation,high
+170,P,'Aspects of green public procurement will be applied' in DPS contracts,high
+171,P,Supplier commits to supply only 'ecologically friendly products' e.g. energy saving - no measurable criteria,medium
+172,P,Generic statement on socially and environmentally responsible procurement; listed measures are social,medium
+173,S,Compliance with labour code and employment law incl. subcontractors,high
+174,N,Bid price; project lead references,high
+175,N,Price; early repayment option,high
+176,P,Subject includes 'ecological disposal of packaging materials'; green field 'none of the options',low
+177,N,Price - total value,high
+178,P,Supplier to ensure 'minimal production of all kinds of waste' and strive for recycling - no measurable obligation,medium
+179,B,Award criteria require products bearing an environmental label; points for EKO organic label,high
+180,S,'Decent working conditions',high
+181,P,'Performance of the contract improves the environment of citizens' - generic,medium
+182,B,Mandatory organic food products produced per Regulation (EU) 2018/848,high
+183,B,'DGNB requirement for low-pollutant construction',medium
+184,P,Bill of quantities 'based on building guidelines of the City of Münster'; Tariftreue,low
+185,B,Planned to Passivhaus standards of City of Essen; BNB Silver certification targeted,medium
+186,B,Bidder must submit ISO 14001 certificate,high
+187,B,Laptops must meet minimum mandatory environmental requirements of Ordinance N-1; proof in technical specification,high
+188,P,Bidders to familiarise with 'Do No Significant Harm' principle (Reg. 2020/852),high
+189,N,Price 60; warranty period,high
+190,P,General principles of socially and environmentally responsible procurement; specific requirements only labour-related,medium
+191,B,Contractor must hold EMAS certificate/registration or equivalent proof,high
+192,P,'Use of environmentally friendly and legally approved cleaning agents' - no label or criteria,medium
+193,N,Lowest price; engineer references,high
+194,P,No clean vehicles available; sustainability via life-cycle costs (award criterion only price),low
+195,N,'As stated in tender documentation',high
+196,P,"Supplier to demonstrate environmentally friendly technologies (waste sorting, recycling), pollution prevention system; sworn declaration",medium
+197,N,Lowest price,high
+198,P,'Ecological heating with wood chips' - statement only,medium
+199,S,"Legal employment, fair working conditions, timely payment to subcontractors",high
+200,N,'See tender documents'; price,high
+201,N,No green description or award criteria text,high
+202,N,Lowest price ranked first,high
+203,N,Lowest total price,high
+204,N,Lowest price,high
+205,N,'Selection of most advantageous bidder',high
+206,N,Criteria: execution time and price,high
+207,N,'Authority did not set responsible procurement requirements',high
+208,N,Lowest price,high
+209,N,Price formula only,high
+210,N,Lowest total price,high
+211,N,Art. 70(2)(1) ZOP (lowest price),high
+212,N,Lowest price,high
+213,N,Price and BAPCo SYSmark performance; no environmental content,high
+214,S,Stair-climbing devices to give persons with physical disabilities free access to services,medium
+215,N,"LTE coverage, ISO 22301 business continuity - no environmental content",high
+216,N,Lowest price,high
+217,N,Lowest price,high
+218,N,Lowest price,high
+219,N,'Evident from tender documentation',high
+220,N,"Technical score, price",high
+221,P,'Reduction of environmental impact' - no specific obligation,medium
+222,N,Lowest price,high
+223,N,Composting plant operation; lowest price; no green aspect text,medium
+224,N,Price and staff experience,high
+225,N,Lowest price,high
+226,N,"Price, base stations, LTE coverage - no environmental content",high
+227,P,"Supplier to choose process consistent with 'nature protection, ecological sustainability and waste management' principles; plus labour terms",high
+228,P,'Reduction of energy intensity of the building' - goal only; price sole criterion,medium
+229,N,Lowest price,high
+230,N,Lowest price,high
+231,P,'Reduction of harmful emissions. Cleaner (ecological) transport' - goal statement,medium
+232,P,Sworn declaration on environmentally and socially responsible procurement,high
+233,N,"Price and technical (staff, quality, equipment) - no environmental content",high
+234,B,Mandatory environmental requirements under Ordinance N-1 set for items in lots 2 and 3,medium
+235,P,Design and construction 'in compliance with Do No Significant Harm principle',high
+236,B,Waste management plan required; bidders must apply EN ISO 14001 environmental system or equivalent,high
+237,P,"'Reducing greenhouse gases and mitigating climate change', reducing energy costs - goals",medium
+238,P,Comply with environmental protection and waste regulations; plus labour law,high
+239,P,"'Submitted electronically, we minimise printing of documents'",high
+240,P,'Einsparung von CO2' (CO2 saving) - no specific obligation; price 100%,medium
+241,N,Lowest bid price,high
+242,P,"Green aspect 'specified in annex 1, contract part e) Environment' - no content given; social transparent account",low
+243,B,Green aspect via environmental management system; EMAS referenced in participation conditions,medium
+244,P,'Ecological heating with wood chips' - statement only,medium
+245,P,"Reduce environmental impact via low-emission cars 'if available', eco-friendly paper, waste prevention",medium
+246,P,"Authority 'reserves the right' to apply GPP (replaceable components, energy efficiency) in individual contracts",medium
+247,P,Bill of quantities 'based on building guidelines of the City of Münster'; Tariftreuegesetz,low
+248,P,"Bidders explain implementation of 'sustainable procurement requirements', scored; ILO norms",medium
+249,P,Bidder asked to use 'as environmentally friendly and low-pollutant materials as possible'; Tariftreue,medium
+250,N,Lowest bid price,high
+251,N,Repair and spare parts for excavator; no environmental content,high
+252,N,Service price and weights only,high
+253,N,Art. 70(2)(1) ZOP (lowest price),high
+254,N,Lowest price for fuel supply,high
+255,B,Supply of three 'fully electric vehicles' meeting minimum technical requirements,medium
+256,N,Personnel organisation criterion; no environmental content,high
+257,B,"Takeover, final treatment and transport of household biowaste with EWC code 20 01 08",low
+258,N,'According to tender documentation',high
+259,N,Lowest total price,high
+260,N,No green description or award criteria text,high
+261,N,No green description or award criteria text,high
+262,P,Supplier must comply with waste handling requirements under Act 185/2001,high
+263,N,No green description or award criteria text,high
+264,N,'Defined in tender documentation',high
+265,P,"Piano 'made inter alia from renewable sources, traditional materials, largely by hand' - descriptive, not checkable",medium
+266,N,"Price per hour, capital share, credit rating",high
+267,N,Reference to procurement law articles only,high
+268,N,'See tender documentation',high
+269,N,Lowest price; supervision per Spatial Planning Act,high
+270,N,'Responsible procurement conditions in art. 12 of purchase contract' - no content,medium
+271,P,'Authority assessed use of socially and environmentally responsible procurement principles',high
+272,N,Gross price; optional clauses,high
+273,P,'Snížení dopadu na ŽP' (reduction of environmental impact),high
+274,P,Energy-efficiency project; building systems designed so energy needed 'is minimal' - generic requirements,medium
+275,N,'See documents',high
+276,P,Works include 'introduction of energy-saving measures' and accessible environment - no specific obligation,medium
+277,P,Contract obliges supplier 'to reduce impact of its activity on the environment' - generic; plus labour,high
+278,B,Supplier must take away and dispose of packaging at own cost; use recycled materials where possible,medium
+279,B,Construction and demolition waste on site to be recycled/prepared for reuse,low
+280,P,Works include 'introduction of energy-saving measures' and accessible environment - no specific obligation,medium
+281,S,'Decent working conditions',high
+282,N,Price 100%; no environmental text,high
+283,B,"Mandatory minimum ecological requirements of Ordinance N-1 for cleaning products, marked in technical specification",high
+284,P,"Offices to ensure 'sustainability aspects (innovation, social, environment, quality)' enter idea sketches",medium
+285,S,"Compliance with labour code: legal employment, fair pay, OHS",high
+286,N,'According to tender documentation',high
+287,P,Labour law compliance; 'environmental goal of minimising negative impacts' - generic,medium
+288,P,Authority 'expects' to accent environmental aspects ad hoc in individual DNS contracts,high
+289,N,Lowest price,high
+290,N,Lowest price,high
+291,B,Organic food items per Regulation (EU) 2018/848; Ordinance N-1 ecological requirements for listed items,high
+292,B,Award points for lowest energy consumption,high
+293,P,"'Seeking solutions more environmentally friendly (e.g. energy saving, recycling, minimum waste)' - generic",high
+294,P,"Minimise production of all waste, strive for recycling - generic; plus labour and payment terms",high
+295,P,Socially responsible procurement incl. 'impacts on environment' - generic; requirements are labour-related,medium
+296,N,Price and delivery time,high
+297,N,Price criterion; no environmental content,high
+298,P,'Requirement to minimise waste' and prefer recycling; PV plant from renewable source - no measurable obligation,medium
+299,P,"'241 (Waste) avoidance, recovery and disposal of construction waste' heading; Brandenburg minimum wage",low
+300,B,Requirements of Ordinance N-1 on environmental requirements for products to be met,medium
+301,N,Price and customer satisfaction,high
+302,N,Lowest price,high
+303,N,'Selected on the basis of the following criteria:' (none listed),high
+304,N,Lowest price,high
+305,P,"Milled material 'can be' recycled as secondary raw material - optional, not binding",medium
+306,N,No green description or award criteria text,high
+307,N,Price,high
+308,B,Subject: 'Eko kruh in peciva' (organic bread and pastries),medium
+309,B,Supply of electricity 'with a share of electricity from renewable sources' (share not stated),low
+310,N,Organisation of work and price; no environmental content,high
+311,N,Lowest price,high
+312,N,Price rules only; no environmental content,high
+313,B,Authority applies the Decree on Green Public Procurement (Uradni list RS 51/17...) to furniture and play equipment,medium
+314,N,Lowest total price,high
+315,B,'Environmental criterion of 10% in evaluation'; award criteria incl. 'Valeur environnementale',medium
+316,N,No green description or award criteria text,high
+317,N,Lowest price,high
+318,B,Waste management plan required; bidders must apply EN ISO 14001 environmental system or equivalent,high
+319,P,"Comply with environmental law; 'if possible' use environmentally friendly procedures, recycling; plus social",high
+320,N,"Price 50, technical score 50",high
+321,B,Contract performed with vehicles meeting at least Euro IV emission class,high
+322,N,"'Details in tender conditions and annexes, especially the contract'",high
+323,N,"'Comprehensive quality of design; architectural, construction and technical quality'",high
+324,N,Works per approved technical documentation; lowest price,high
+325,N,Heat pump replacing coal boiler house (subject only); price criterion; no green aspect text,low
+326,N,'See tender documents'; price,high
+327,N,Price; staff references incl. LIFE-programme consulting experience - no environmental obligation,medium
+328,S,SME access; no harsher sanctions on subcontractors,high
+329,P,Deliveries per six environmental objectives and DNSH technical guidance (RRF Regulation),high
+330,N,'Kustannusarvio' (cost estimate),high
+331,P,'Building guidelines of the City of Münster'; Tariftreue,low
+332,N,'Absence of green public procurement criteria',high
+333,P,Supplier to ensure 'lowest possible negative environmental impact'; waste per legislation; plus labour,high
+334,N,'See tender conditions point 6.2.x',high
+335,N,Price formula only,high
+336,P,"Supplier to 'try to minimise environmental impact, respect sustainability or circular economy'; plus labour",high
+337,S,"Compliance with labour code, employment act, ILO conventions, OHS",high
+338,P,Bill of quantities 'based on building guidelines of the City of Münster'; Tariftreue,low
+339,B,Supply of new fully electric M1 vehicle ensuring clean mobility,medium
+340,N,Lowest price,high
+341,S,"'Tariftreue, TVgG NW'; see specification",medium
+342,P,"Authority 'reserves the right' to apply GPP (replaceable components, energy efficiency) in individual contracts",medium
+343,B,Award points by fuel consumption per WHSC (g/kWh) bands,high
+344,P,'Photovoltaik-Anlagen' noted; otherwise minimum wage/Tariftreue conditions,low
+345,B,Mandatory organic food products per Regulation (EU) 2018/848,high
+346,P,Subject: 'environmentally friendly cleaning services' - no specific obligations stated,low
+347,P,Use eco-friendly cleaning agents 'whenever possible'; follow authority's waste sorting system and Waste Act,medium
+348,B,EMAS certificate/registration or equivalent environmental management measures required,high
+349,B,Vehicles must meet Clean Vehicles Ordinance N-21 / Dir. 2019/1161; award scores electricity consumption,high
+350,N,'Stated in the draft contract',high
+351,N,No green description or award criteria text,high
+352,S,Socially responsible: low qualification thresholds and lots to enable SME participation,high
+353,N,'See tender documentation and contracts',high
+354,N,Total price,high
+355,P,Contract in line with principles of socially/environmentally responsible procurement and DPP strategy - generic,high
+356,P,"Environmental impact 'will be minimised, especially by waste sorting, energy saving'; plus labour terms",high
+357,N,Lowest total price,high
+358,N,Lowest price,high
+359,N,Lowest price,high
+360,N,Lowest price,high
+361,P,Supplier to behave socially responsibly and 'minimise negative environmental impacts',high
+362,N,No green description or award criteria text,high
+363,S,'See Annex 10 TVgG' (collective-wage/procurement law declaration),low
+364,N,Lowest price,high
+365,N,'In accordance with tender documentation',high
+366,N,"Price 60, warranty 40",high
+367,N,Lowest bid price,high
+368,N,Final bid price,high
+369,N,Lowest total price,high
+370,N,'In accordance with tender documentation',high
+371,N,'Dle ZD' (per tender documentation); lowest price,high
+372,S,'Tariftreue',high
+373,N,'Authority did not set responsible procurement requirements',high
+374,P,"Aim: CO2-neutral energy, replace fossil fuel with biomass; specifics in tender documents; plus social",medium
+375,N,Aggregate grading and quantities only,high
+376,B,Award criterion: CO2 emissions in mg/km; vehicle with best available CO2-reducing technology; documented waste disposal,high
+377,B,At least 70% (by weight) of non-hazardous construction and demolition waste to be reused/recycled (DNSH),high
+378,P,'Application of energy efficiency measures for multi-family residential buildings' - no specific obligation,medium
+379,N,'In accordance with tender documentation',high
+380,N,"Price, delivery time, trailer questions - no environmental content visible",medium
+381,B,Reach at least energy class 'B' and minimum 30% primary energy savings,high
+382,N,Price and quality criteria; no environmental content,high
+383,P,DNSH guidance; contractor to comply with environmental requirements per applicable legislation,high
+384,P,Bill of quantities 'based on building guidelines of the City of Münster'; Tariftreue,low
+385,B,"RES hybrid luminaires with power up to 15 W, min. 140 lm/W",high
+386,P,Apply 'Do No Significant Harm' principles of Regulation 2020/852,high
+387,P,Activities per DNSH technical guidance under RRF Regulation,high
+388,N,Requirement EN ISO 9001 quality management only - not environmental,high
+389,N,Green field '-'; price and technical criteria,high
+390,N,'See procurement documents',high
+391,N,'Stated in the draft contract',high
+392,N,Water-protection advisory service; award by team qualification; no green aspect text,medium
+393,N,Lowest price,high
+394,N,Lowest price,high
+395,N,Lowest price,high
+396,N,Lowest price,high
+397,S,"Social aspects: SME support, labour conditions and OHS (used goods purchase)",medium
+398,N,Lowest price,high
+399,N,Delivery time and price,high
+400,B,'ISO 14001 certificate required and technical specification with environmental aspect',high
+401,N,Lowest price,high
+402,S,'Equal payment terms in supply chain; reduced administrative burden',high
+403,B,Award criteria include 'Aspekt środowiskowy' (environmental aspect) alongside price,low
+404,N,'Stated in instructions to bidders',high
+405,N,Lowest price,high
+406,N,No green description or award criteria text,high
+407,N,'Stated in tender documentation'; lowest price,high
+408,N,No green description or award criteria text,high
+409,N,'Evident in tender documentation',high
+410,N,"'Stated in tender documentation' (criteria M1, M2)",high
+411,S,Socially responsible procurement per Ministry of Labour methodology,high
+412,S,"Socially responsible: pre-filled forms, broad qualification access",high
+413,N,Price,high
+414,P,"'Procedure should lead to reduced environmental impacts of the contract, fulfilment of social goals'",high
+415,N,Lowest price,high
+416,B,Waste management plan required; bidders must apply EN ISO 14001 environmental system or equivalent,high
+417,P,'Reduction of energy intensity of the building' - goal only; price sole criterion,medium
+418,B,"Contract requires removal and disposal of waste and packaging per legislation, minimising environmental impact",low
+419,P,'Smekchavane na izmenenieto na klimata' (climate change mitigation) - no specific obligation,medium
+420,P,'Obligation to eliminate environmental impact in pursuit of sustainable development' - generic; plus labour,high
+421,P,'According to building guidelines of the City of Münster'; Tariftreue,low
+422,P,'Building guidelines of the City of Münster'; Tariftreue,low
+423,S,SME access and minimum labour standards,high
+424,S,"'Tariftreue, TVgG NW'; see specification",medium
+425,P,"'Blau Grüne Infrastruktur' (blue-green infrastructure), barrier-free schoolyard, Tariftreue",low
+426,N,Price 100%; no green aspect text,high
+427,N,'Not strategic'; lowest price,high
+428,P,Supply of electricity 'taking environmental aspects into account' - unspecified,medium
+429,P,Contractor must comply with national regulations incl. environmental requirements; DNSH principle,high
+430,B,Bidders must apply EN ISO 14001:2015 environmental management system or equivalent,high
+431,N,PV installation; price criterion; no green aspect text,medium
+432,B,Minimum mandatory environmental requirements per Ordinance N-1 on environmental requirements for products,medium
+433,P,'According to building guideline of the City of Münster'; Tariftreue,low
+434,S,Decent working conditions and occupational safety,high
+435,N,Lowest price,high
+436,P,"'Climate change adaptation, climate change mitigation, pollution prevention and control' - objectives only",high
+437,S,"Legal employment, fair and decent working conditions incl. subcontractors",high
+438,P,Principles of socially and environmentally responsible procurement cited; listed measures are labour/payment/innovation,medium
+439,B,"Materials must meet ecological criteria/be recyclable; reduce noise, dust; proper sorting and classification of C&D waste",medium
+440,P,Sustainable building principles; specification part G.III contains ecological provisions - no specifics here,medium
+441,P,Subject includes 'ecological recovery/disposal of biological waste (chipping)'; green field references description,low
+442,N,'In accordance with tender documentation',high
+443,S,'Equal payment terms in the supply chain',high
+444,B,DNSH: at least 70% (by weight) of non-hazardous C&D waste to be recycled or recovered,high
+445,B,'DGNB requirement for low-pollutant construction',medium
+446,S,"Labour law, decent working conditions, fair subcontractor relations",high
+447,P,Contractor to observe environmental requirements per applicable environmental legislation,high
+448,N,'See art. 7 of tender documentation',medium
+449,N,Lowest price,high
+450,B,Disposal of demolition material regulated and documented with proofs; high-quality insulated profiles and glazing,low
+451,N,Lowest price,high
+452,N,"Technical advantages, price",high
+453,N,Lowest price,high
+454,N,No green description or award criteria text,high
+455,P,'Contract contains environmental protection requirements in the technical specification' - not specified,medium
+456,N,Lowest total price,high
+457,N,Lowest total price,high
+458,N,Lowest price,high
+459,N,Lowest total value,high
+460,N,No green description or award criteria text,high
+461,N,No green description or award criteria text,high
+462,N,'As stated in tender documentation',high
+463,N,No green description or award criteria text,high
+464,N,'See point 1.2.6 of tender documentation',high
+465,N,No green description or award criteria text,high
+466,P,'Ecological vehicles and machines may be used' - optional; social enterprises possible,high
+467,N,Lowest total price,high
+468,B,Cleaning products must hold EU Ecolabel or ISO 14024 type I label; at least 30% concentrated products,high
+469,N,Supply of heat pumps (subject only); criteria on defect repair time; no green aspect text,low
+470,N,Total bid price,high
+471,N,No green description or award criteria text,high
+472,B,Waste management plan required; bidders must apply EN ISO 14001 environmental system or equivalent,high
+473,N,Acceptable price meeting requirements,high
+474,N,'In accordance with tender documentation',high
+475,N,'Authority did not set responsible procurement requirements',high
+476,B,TLD cards and finger-ring dosimeters to be shipped in a single delivery,low
+477,P,Construction supervision 'in compliance with Do No Significant Harm principle',high
+478,N,Price; ISO 27001 information security - not environmental,high
+479,P,Subject: 'environmentally less burdensome' general lab equipment - no specific criteria; lowest price,low
+480,B,Procedures per nature and landscape care standards and watercourse passportisation methodology,medium
+481,S,'Decent working conditions',high
+482,N,Lowest price,high
+483,B,Must meet Ordinance N-1 requirements; state typical energy consumption (ETEC) per EN 62623 or EU energy label,high
+484,P,'Verminderung von CO2-Ausstoß' (reduce CO2 emissions) - no specific obligation,medium
+485,P,Bill of quantities 'based on building guidelines of the City of Münster'; Tariftreue,low
+486,N,Direct award justification; no environmental content,high
+487,N,Spatial plan incl. statutory environmental assessment; award by staff competence; no green aspect text,medium
+488,P,"Increased environmental protection, minimise waste, ecological disposal 'to the extent possible'; plus labour",high
+489,N,Lowest price,high
+490,N,Price and delivery time,high
+491,B,Award 'environmental aspect' (14%): number of sweepers meeting EURO V or higher,high
+492,N,Lowest bid price,high
+493,S,"Socially responsible: OHS, working conditions, timely wages",high
+494,N,Lowest price,high
+495,P,Comply with DNSH technical guidance under RRF Regulation,high
+496,P,"Authority 'reserves the right' to apply GPP (replaceable components, energy efficiency) in individual contracts",medium
+497,N,Lowest price,high
+498,B,Award factor 'energy performance of medical equipment' (20%) by energy consumption,high
+499,P,"Project aims: circular economy, green transition, protection of marine environment - goals",medium
+500,P,"Increased environmental protection, minimise waste, ecological disposal 'to the extent possible'; plus labour",high
+501,N,No green description or award criteria text,high
+502,N,'Authority did not set responsible procurement requirements',high
+503,N,Lowest price,high
+504,N,Lowest price,high
+505,N,Lowest price,high
+506,N,Lowest price,high
+507,N,Price and technical (coil connectors) points,high
+508,N,Lowest price,high
+509,N,No green description or award criteria text,high
+510,N,Lowest price,high
+511,N,'Authority did not set responsible procurement requirements',high
+512,P,"Seller commits to 'prefer and observe environmental aspects (e.g. limiting energy, water, waste)' - generic; plus labour",high
+513,N,No green description or award criteria text,high
+514,B,Award includes sustainability criteria: contract-related sustainability aspects get an 'economic bonus'; see specification,low
+515,N,'Žádná z možností' (none of the options); lowest price,high
+516,N,'Most advantageous offer',high
+517,N,Lowest bid price,high
+518,B,Award criterion: lowest total annual electricity consumption of the lighting system,high
+519,P,'Requirements set in the technical specification' - not specified,low
+520,B,Achieve targets of Annex 3 of Ordinance N-1 on environmental requirements for products (meat supply),medium
+521,N,Lowest price,high
+522,P,Sustainability considered: 'most efficient possible engine' chosen; no alternative drives available; Tariftreue,medium
+523,B,"Separate collection of waste, recovery per Waste Management Act art. 32, handover with code per waste ordinance",medium
+524,P,Conditions set 'with maximum emphasis on environmentally and socially responsible procurement' - generic,high
+525,S,"Socially responsible: optional employment of disadvantaged persons, OHS compliance",high
+526,N,'In tender documentation',high
+527,B,Protect trees and vegetation; petrol-driven vehicles allowed only on paved surfaces,medium
+528,P,'Environmentally responsible procurement' - no specifics,medium
+529,P,Do not damage environment incl. trees; observe Waste Act and ordinance on recycled construction materials,medium
+530,P,Supervision of works 'for introduction of energy-saving measures' - no specific obligation,medium
+531,P,Measures must respect DNSH and six environmental objectives of Taxonomy Regulation,high
+532,P,Bill of quantities 'based on building guidelines of the City of Münster'; Tariftreue,low
+533,N,'See contract for work'; lowest price,medium
+534,B,'DGNB requirement for low-pollutant construction',medium
+535,N,Lowest price,high
+536,B,Extra points for waste vehicles exceeding minimum emission standard or low-emission vehicles,high
+537,N,Price only,high
+538,B,Specialised vehicles comply with Ordinance N-21 on clean vehicles,medium
+539,S,Award criterion 'share of permanently employed staff' alongside price,medium
+540,P,'Authority supports responsible procurement and innovation per § 6(4)' - generic,low
+541,N,Lowest price,high
+542,B,Award 'environmental aspect' (21%): number of vehicles meeting EURO V or higher,high
+543,B,"Organic foods at least 15%, integrated/quality-scheme foods at least 20%; points for organic foods",high
+544,B,At least one vehicle must meet clean-vehicle requirements of Ordinance N-21,high
+545,B,100% recycled paper; cleaning agents meeting Blue Angel (DE-ZU 194) or EU Ecolabel criteria,high
+546,S,"Compliance with OHS law (Act 309/2006), safety coordinator; no environmental content",medium
+547,B,Bidders must be certified to EN ISO 14001 environmental management,high
+548,B,Wood origin: FSC or PEFC certificates or equivalent,high
+549,S,'Equal working conditions',high
+550,S,"Legal employment, decent working conditions, OHS; sworn declaration",high
+551,N,No green description or award criteria text,high
+552,N,Lowest total price,high
+553,N,Best price-quality ratio per methodology; no environmental content,high
+554,P,"'Seeking solutions more environmentally friendly (e.g. energy saving, recycling, minimum waste)' - generic",high
+555,S,"Sworn declaration on socially responsible procurement: employment contracts, labour law, pay",high
+556,N,No green description or award criteria text,high
+557,B,Plastics within REACH VOC/phthalate/PAH limits and 100% recyclable; foams free of formaldehyde and CFC/HCFC,high
+558,N,No green description or award criteria text,high
+559,B,Take-back and ecological disposal of used consumables per Waste Act 79/2015,medium
+560,P,Supplier commits to use 'only ecologically friendly products' - no criteria or label,medium
+561,N,Lowest price,high
+562,N,'See tender documentation',high
+563,N,Most economically advantageous tender,high
+564,N,Price,high
+565,S,At least one geodesy student on practice placement; socially responsible procurement,high
+566,P,General principles of socially and environmentally responsible procurement; specific requirements only labour-related,medium
+567,N,Price and warranty,high
+568,N,'Most advantageous offer',high
+569,N,'Defined in tender documentation',high
+570,N,'According to procurement documents',high
+571,P,Project has 'positive climate impact' via energy efficiency; waste handled per legislation - no specific obligation,medium
+572,N,Lowest price,high
+573,N,'Responsible procurement conditions in art. 14 of framework agreement' - no content,medium
+574,P,Supplier to observe principles of socially and environmentally responsible procurement - generic,high
+575,P,'Eco-friendly because environmental requirements are set for the equipment' - not specified,medium
+576,N,'According to tender documentation',high
+577,P,Authority 'reserves the right' to apply green public procurement in individual DNS contracts,high
+578,B,DNSH: at least 70% (by weight) of non-hazardous C&D waste prepared for reuse/recycling,high
+579,B,Participation condition: bidder must state environmental management measures applied in contract performance,medium
+580,B,"Must supply manual with instructions to minimise energy/water use, SVHC (REACH) substance information",medium
+581,P,"Compliance with legislation incl. environmental protection; SME support, labour law",high
+582,P,'Snižování spotřeby vody' (reducing water consumption) - goal of technology; no measurable requirement,medium
+583,S,Timely payment to subcontractors; labour law compliance,high
+584,B,Contractor must hold EMAS certificate/registration or equivalent,high
+585,P,'Building guidelines of the City of Münster'; Tariftreue,low
+586,P,Works include 'introduction of energy-saving measures' and accessible environment - no specific obligation,medium
+587,P,Tenderer to outline how it prevents negative environmental/climate impacts - generic; gender equality,medium
+588,B,Extra points for vehicles exceeding minimum emission standards (low-emission vehicles),high
+589,B,"Cleaning products fall under Ordinance N-1 ecological requirements, detailed in technical specification",medium
+590,P,General principles of socially and environmentally responsible procurement; specific requirements only labour-related,medium
+591,S,'Decent working conditions - contractual condition',high
+592,S,Labour law compliance; timely payment in supply chain,high
+593,N,Lowest price,high
+594,P,Comply with DNSH technical guidance under RRF Regulation,high
+595,N,'Economic advantageousness',high
+596,B,"'Abgasminimierung und XTL-Kraftstoffe' (exhaust minimisation, XTL fuel capability); minimum wage",low
+597,P,'Eco-friendly because environmental requirements are set for the equipment' - not specified,medium
+598,N,Green field '.'; lowest price,high
+599,S,SME access; no harsher sanctions on subcontractors,high
+600,P,Contract 'accentuates principles of socially and environmentally responsible procurement' - generic,high
