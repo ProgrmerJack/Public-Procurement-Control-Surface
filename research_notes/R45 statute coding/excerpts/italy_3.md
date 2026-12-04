@@ -1,0 +1,69 @@
+# italy#3 — Legislative Decree 4 July 2014 no. 102 (energy efficiency), Articles 1, 5, 6 and Annex 1
+
+- tool_id: italy#3
+- Tool: Legislative Decree ("Decreto legislativo") of 4 July 2014, no. 102
+- URLs:
+  - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2014-07-04;102~art6!vig=2025-12-31 (and ~art1, ~art5 with the same date)
+  - Annex 1 retrieved through Normattiva's article loader for the act index at vig=2025-12-31: https://www.normattiva.it/atto/caricaArticolo?art.versione=2&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=14G00113&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2014-07-18&art.progressivo=0
+- Retrieval date: 2026-12-04
+- Language: Italian (original); English translations added by the coder
+
+## Article 1 (Purpose) — version in force on 2025-12-31 (verbatim)
+
+Testo in vigore dal: 29-7-2020
+Art. 1
+Finalità
+1. Il presente decreto, in attuazione della direttiva 2012/27/UE((, come modificata dalla direttiva (UE) 2018/2002,))
+e nel rispetto dei criteri fissati dalla legge 6 agosto 2013, n. 96, stabilisce un quadro di misure per la promozione e il miglioramento dell'efficienza energetica che concorrono al conseguimento dell'obiettivo nazionale di risparmio energetico indicato all'articolo 3((e che contribuiscono all'attuazione del principio europeo che pone l'efficienza energetica "al primo posto")). Il presente decreto, inoltre, detta norme finalizzate a rimuovere gli ostacoli sul mercato dell'energia e a superare le carenze del mercato che frenano l'efficienza nella fornitura e negli usi finali dell'energia.
+
+*English translation:* Art. 1 — Purpose. 1. This decree, implementing Directive 2012/27/EU ((as amended by Directive (EU) 2018/2002)) [...], establishes a framework of measures for the promotion and improvement of energy efficiency which contribute to achieving the national energy saving target referred to in Article 3 ((and to implementing the European 'energy efficiency first' principle)). This decree also lays down rules aimed at removing barriers in the energy market and overcoming market failures that hinder efficiency in the supply and end-use of energy.
+
+## Article 5 (Improving the energy performance of public administration buildings), paragraph 1 — version in force on 2025-12-31 (verbatim)
+
+Testo in vigore dal: 29-4-2022
+Art. 5
+Miglioramento della prestazione energetica degli immobili della Pubblica Amministrazione
+1. A partire dall'anno 2014 e fino al 2030, e nell'ambito della cabina di regia di cui all'articolo 4, sono realizzati attraverso le misure del presente articolo interventi sugli immobili della pubblica amministrazione centrale, inclusi gli immobili periferici, in grado di conseguire la riqualificazione energetica almeno pari al 3 per cento annuo della superficie coperta utile climatizzata.
+
+*English translation:* 1. From 2014 and until 2030, [...] interventions are carried out through the measures of this article on buildings of the central public administration, including peripheral buildings, capable of achieving energy renovation of at least 3% per year of the useful air-conditioned covered floor area.
+
+## Article 6 (Purchases by central public administrations) — full text, version in force on 2025-12-31 (verbatim; text in (( )) marks amendments noted by Normattiva)
+
+Testo in vigore dal: 29-7-2020
+Art. 6
+Acquisti delle Pubbliche amministrazioni centrali
+1. Le pubbliche amministrazioni centrali si attengono al rispetto dei requisiti minimi di efficienza energetica di cui all'allegato 1, in occasione delle procedure per la stipula di contratti di acquisto o di nuova locazione di immobili ovvero di acquisto di prodotti e servizi, come indicato al comma 3, avviate a decorrere dalla data di entrata in vigore del presente decreto. I medesimi requisiti devono essere rispettati nell'ambito degli appalti di fornitura in regime di locazione finanziaria. I requisiti minimi di efficienza energetica sono inclusi tra i criteri di valutazione delle offerte; il bando di gara precisa che i fornitori del servizio sono tenuti ad utilizzare prodotti conformi ai requisiti minimi e individua le modalità con le quali gli offerenti dimostrano di avere soddisfatto i requisiti stessi.
+((1-bis. Il rispetto dei requisiti per gli immobili di cui al comma 1 è verificato attraverso la relazione tecnica di cui al comma 1 dell'articolo 8 del decreto legislativo 19 agosto 2005, n. 192.))
+2. L'obbligo di cui al comma 1 si considera assolto qualora l'acquisto di prodotti, servizi ed immobili rispetti almeno le «specifiche tecniche» e le «clausole contrattuali» indicate nei «Criteri ambientali minimi» per le pertinenti categorie di prodotti indicate al punto 3.6 del «Piano d'azione per la sostenibilità ambientale dei consumi nel settore della Pubblica Amministrazione (PAN GPP)».
+3. L'obbligo di cui al comma 1 si applica agli appalti per gli acquisti di prodotti e servizi di importo pari o superiore alle soglie di cui all'articolo 28 del decreto legislativo 12 aprile 2006, n. 163. In relazione agli acquisti ovvero ai nuovi contratti di locazione di immobili, l'obbligo di cui al comma 1 si applica a tutti i contratti, indipendentemente dal relativo importo.
+4. È ammessa deroga dal rispetto dell'obbligo di cui al comma 1 qualora tale previsione non sia coerente con le valutazioni di costo-efficacia, fattibilità economica e idoneità tecnica, ovvero nel caso in cui comporti una severa restrizione della concorrenza.
+Gli elementi tecnici ed economici a sostegno della deroga sono precisati e motivati nei documenti di gara. In materia di immobili, è ammessa deroga al rispetto dei requisiti minimi, qualora l'acquisto sia finalizzato a:
+a) intraprendere una ristrutturazione importante o una demolizione;
+b) salvaguardare l'immobile in quanto ufficialmente protetto in virtù dell'appartenenza a determinate aree ovvero del suo particolare valore architettonico o storico.
+5. L'obbligo di cui al comma 1 si applica agli appalti delle forze armate solo se la sua applicazione non sia in contrasto con la natura e l'obiettivo primario delle attività delle forze armate. In ogni caso, l'obbligo non si applica agli appalti per la fornitura di materiale militare, ai sensi del decreto legislativo 15 novembre 2011, n. 208.
+6. Nel caso in cui la fornitura preveda l'acquisto contestuale di un insieme di prodotti, la valutazione dell'efficienza energetica globale di tale insieme costituisce criterio di scelta prevalente rispetto alla valutazione dell'efficienza energetica dei singoli prodotti che costituiscono l'intera fornitura.
+7. Le amministrazioni pubbliche centrali soggette agli obblighi di cui al comma 1 del presente articolo, individuano, al proprio interno, uno o più soggetti responsabili dell'attuazione degli obblighi suddetti.
+8. La Consip SpA adegua i criteri e le procedure per l'acquisto di beni e servizi alle disposizioni contenute nel presente articolo.
+Tutte le stazioni appaltanti dovranno applicare il criterio del presente articolo.
+9. Le amministrazioni diverse da quelle di cui al comma 1, comprese le Regioni, le Province Autonome di Trento e Bolzano, gli Enti Locali, ciascuno nell'ambito delle proprie competenze, adeguano i propri ordinamenti ai principi contenuti nel presente articolo.
+
+*English translation:* [Text in force from 29-7-2020.] Art. 6 — Purchases by central public administrations. 1. Central public administrations comply with the minimum energy efficiency requirements set out in Annex 1 in procedures for concluding contracts for the purchase or new lease of buildings or for the purchase of products and services, as indicated in paragraph 3, launched from the date of entry into force of this decree. The same requirements must be met in supply contracts under financial leasing. The minimum energy efficiency requirements are included among the criteria for evaluating tenders; the call for tenders specifies that service providers are required to use products complying with the minimum requirements and identifies how tenderers demonstrate compliance. ((1-bis. Compliance of buildings under paragraph 1 is verified through the technical report under Article 8(1) of Legislative Decree 192/2005.)) 2. The obligation in paragraph 1 is deemed fulfilled if the purchase of products, services and buildings complies at least with the 'technical specifications' and 'contract clauses' in the 'Minimum Environmental Criteria' for the relevant product categories indicated in point 3.6 of the PAN GPP. 3. The obligation in paragraph 1 applies to contracts for the purchase of products and services of an amount equal to or above the thresholds of Article 28 of Legislative Decree 163/2006. For purchases or new leases of buildings, the obligation applies to all contracts regardless of amount. 4. A derogation is allowed where the requirement is not consistent with cost-effectiveness, economic feasibility and technical suitability, or where it would severely restrict competition. [...] For buildings, a derogation is allowed where the purchase aims at: a) major renovation or demolition; b) preserving a protected building [...]. 5. The obligation applies to armed forces contracts only where not in conflict with the nature and primary objective of their activities; it never applies to military equipment [...]. 6. Where the supply includes the simultaneous purchase of a set of products, the evaluation of the overall energy efficiency of the set is the prevailing selection criterion over that of the individual products. 7. Central public administrations subject to paragraph 1 designate one or more persons responsible for implementing these obligations. 8. Consip SpA adapts its criteria and procedures for purchasing goods and services to this article. All contracting authorities shall apply the criterion of this article. 9. Administrations other than those in paragraph 1, including the Regions, the Autonomous Provinces of Trento and Bolzano and local authorities, each within its own competences, adapt their own legal systems to the principles of this article.
+
+## Annex 1 (Products, services and buildings governed by EU legislation) — version in force on 2025-12-31 (verbatim; table as rendered by Normattiva)
+
+Testo in vigore dal: 26-7-2016
+ALLEGATO 1
+Prodotti, servizi ed edifici disciplinati da legislazione comunitaria
+| Ambito | Norma nazionale | Requisiti minimi di efficienza energetica |
+| Apparecchiature disciplinate dalla Dir. 2010/30/UE (etichettatura energetica comunitaria) | decreto legislativo 104/2012 | Classe di efficienza energetica più elevata possibile in considerazione dell'esigenza di garantire un livello sufficiente di concorrenza; |
+| Apparecchiature disciplinate dalla Dir. 2009/125/CE (Ecodesign) | Decreto legislativo 15/2011 | Se non contemplate da un atto delegato adottato ai sensi della direttiva 2010/30/UE, il requisiti minimo per l'efficienza energetica definito nel Regolamento di attuazione della Dir. 2009/125/CE |
+| Apparecchiature per ufficio disciplinate dal Regolamento 106/2008 (Energy Star) | decisione 2006/1005/CE del Consiglio, del 18 dicembre 2006, | Conformi a requisiti di efficienza energetica altrettanto rigorosi di quelli elencati all'allegato C dell'accordo allegato alla decisione 2006/1005/CE del Consiglio, del 18 dicembre 2006 |
+| Edifici | Decreto legislativo 192/2005 | Requisiti minimi di prestazione energetica di cui ai decreti attuativi dell'art 4 comma 1 del dlgs 192/2005 e ss.mm.ii., validi per gli edifici nuovi o sottoposti a ristrutturazioni importanti |
+| Pneumatici - ((...)) | | ((Conformità al)) ((criterio della più)) ((elevata efficienza)) ((energetica in)) ((relazione al consumo)) ((di carburante, quale)) ((definito dal)) ((regolamento (CE) )) ((n. 1222/2009 del)) ((Parlamento europeo e)) ((del Consiglio del)) ((25 novembre 2009,)) ((sull'etichettatura)) ((degli pneumatici in)) ((relazione al consumo)) ((di carburante e ad)) ((altri parametri)) ((fondamentali,ovvero)) ((pneumatici della)) ((classe più elevata)) ((di aderenza sul)) ((bagnato o di)) ((rumorosità esterna)) ((rotolamento, laddove)) ((ciò sia)) ((giustificato da)) ((ragioni di sicurezza)) ((o salute pubblica)) |
+
+*English translation:* Annex 1 — Products, services and buildings governed by EU legislation. | Scope | National rule | Minimum energy efficiency requirements | — Equipment governed by Directive 2010/30/EU (EU energy labelling) | Legislative Decree 104/2012 | Highest possible energy efficiency class, taking into account the need to ensure a sufficient level of competition; — Equipment governed by Directive 2009/125/EC (Ecodesign) | Legislative Decree 15/2011 | If not covered by a delegated act under Directive 2010/30/EU, the minimum energy efficiency requirement defined in the implementing regulation under Directive 2009/125/EC; — Office equipment governed by Regulation 106/2008 (Energy Star) | Council Decision 2006/1005/EC | Compliant with energy efficiency requirements at least as stringent as those in Annex C of the agreement annexed to Council Decision 2006/1005/EC; — Buildings | Legislative Decree 192/2005 | Minimum energy performance requirements under the implementing decrees of Art. 4(1) of Legislative Decree 192/2005, valid for new buildings or buildings undergoing major renovation; — Tyres | | ((Compliance with the criterion of the highest fuel energy efficiency class as defined by Regulation (EC) No 1222/2009 [...] or tyres of the highest wet grip class [...])) [the table row continues; see source].
+
+## Status evidence (as of 2025-12-31)
+
+Normattiva retrieval with "!vig=2025-12-31": Art. 6 "Testo in vigore dal: 29-7-2020"; Annex 1 "Testo in vigore dal: 26-7-2016"; Art. 5 "Testo in vigore dal: 29-4-2022"; Art. 1 "Testo in vigore dal: 29-7-2020". No repeal of Art. 6 found as of the reference date.
+

@@ -1,0 +1,72 @@
+# germany#1 — Gesetz gegen Wettbewerbsbeschränkungen (GWB), Part 4 (public procurement)
+
+- tool_id: germany#1
+- Tool: Act against Restraints of Competition (Gesetz gegen Wettbewerbsbeschränkungen, GWB)
+- URLs:
+  - https://www.gesetze-im-internet.de/gwb/xml.zip (official consolidated XML, Federal Ministry of Justice; current version, see method note)
+  - https://www.recht.bund.de/bgbl/1/2026/137/VO.html and regelungstext.pdf (Gesetz zur Beschleunigung der Vergabe öffentlicher Aufträge, BGBl. 2026 I Nr. 137) and the other amending acts listed in the method note (recht.bund.de, BGBl. 2025 I Nr. 347; 2026 I Nr. 40, 82, 95, 98, 119, 191, 199, 215)
+- Retrieval date: 2026-12-04
+- Language: German (original); English translations added by the coder
+
+## Method note on the version used
+
+gesetze-im-internet.de serves only the current text (XML build 31.10.2026, 'Zuletzt geändert durch Art. 9 G v. 20.7.2026 I Nr. 215'). The text in force on 31.12.2025 was reconstructed by reversing the 2026 amendments found in the Federal Law Gazette (recht.bund.de). Amendment chain verified from each act's 'zuletzt geändert durch' clause: BGBl. 2025 I Nr. 347 (Art. 7, 18.12.2025, cartel-law cross-references only) -> 2026 I Nr. 40 Art. 3 (§§ 50, 50f, 100-102, 111, 116, 135) -> Nr. 82 Art. 2 (§ 29a) -> Nr. 95 Art. 2(9) (§ 123(1) Nr. 2) -> Nr. 98 Art. 5 (§§ 186a, 187) -> Nr. 119 Art. 4 (§ 124(2), § 129, § 160(2)) -> Nr. 137 Art. 1 (Vergabebeschleunigungsgesetz, in force 1.7.2026: inter alia § 97(2) and (4) replaced, § 97a inserted, § 113 replaced, § 121(1) 'und erschöpfend' deleted, § 122(3)-(4) replaced, § 124(1) Nr. 3 and 7 replaced, § 128(1) and (2) insertions) -> Nr. 191 Art. 3 (§ 47k, § 124(2)) -> Nr. 199 Art. 15(7) (§ 39) -> Nr. 215 Art. 9 (§ 124(2), from 1.11.2026). Below: provisions unaffected by 2026 amendments are reproduced verbatim from the current XML; § 121(1) and § 128(1)-(2) are shown with the 2026 insertions/deletions reversed (the reversed wording is stated exactly in the amending act); provisions replaced in 2026 whose earlier wording is not stated in the amending act (§ 97(2) and (4), § 113, § 122(3)-(4), § 124(1) Nr. 3 and 7, § 124(2), § 129) are omitted.
+
+## § 97 Grundsätze der Vergabe — paragraphs (1), (3), (5), (6) (verbatim; (2) and (4) omitted, replaced in 2026)
+
+(1) Öffentliche Aufträge und Konzessionen werden im Wettbewerb und im Wege transparenter Verfahren vergeben. Dabei werden die Grundsätze der Wirtschaftlichkeit und der Verhältnismäßigkeit gewahrt.
+(3) Bei der Vergabe werden Aspekte der Qualität und der Innovation sowie soziale und umweltbezogene Aspekte nach Maßgabe dieses Teils berücksichtigt.
+(5) Für das Senden, Empfangen, Weiterleiten und Speichern von Daten in einem Vergabeverfahren verwenden Auftraggeber und Unternehmen grundsätzlich elektronische Mittel nach Maßgabe der aufgrund des § 113 erlassenen Verordnungen.
+(6) Unternehmen haben Anspruch darauf, dass die Bestimmungen über das Vergabeverfahren eingehalten werden.
+
+*English translation:* (1) Public contracts and concessions are awarded through competition and transparent procedures. The principles of economic efficiency and proportionality are observed. (3) In the award, aspects of quality and innovation as well as social and environmental aspects are taken into account in accordance with this Part. (5) [electronic means of communication]. (6) Undertakings are entitled to compliance with the provisions on the award procedure.
+
+## § 98 Auftraggeber and § 99 Öffentliche Auftraggeber (verbatim; not amended in 2026)
+
+§ 98 Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des § 99, Sektorenauftraggeber im Sinne des § 100 und Konzessionsgeber im Sinne des § 101.
+§ 99 Öffentliche Auftraggeber sind 1. Gebietskörperschaften sowie deren Sondervermögen, 2. andere juristische Personen des öffentlichen und des privaten Rechts, die zu dem besonderen Zweck gegründet wurden, im Allgemeininteresse liegende Aufgaben nichtgewerblicher Art zu erfüllen, sofern a) sie überwiegend von Stellen nach Nummer 1 oder 3 einzeln oder gemeinsam durch Beteiligung oder auf sonstige Weise finanziert werden, b) ihre Leitung der Aufsicht durch Stellen nach Nummer 1 oder 3 unterliegt oder c) mehr als die Hälfte der Mitglieder eines ihrer zur Geschäftsführung oder zur Aufsicht berufenen Organe durch Stellen nach Nummer 1 oder 3 bestimmt worden sind; dasselbe gilt, wenn diese juristische Person einer anderen juristischen Person des öffentlichen oder privaten Rechts einzeln oder gemeinsam mit anderen die überwiegende Finanzierung gewährt, über deren Leitung die Aufsicht ausübt oder die Mehrheit der Mitglieder eines zur Geschäftsführung oder Aufsicht berufenen Organs bestimmt hat, 3. Verbände, deren Mitglieder unter Nummer 1 oder 2 fallen, 4. natürliche oder juristische Personen des privaten Rechts sowie juristische Personen des öffentlichen Rechts, soweit sie nicht unter Nummer 2 fallen, in den Fällen, in denen sie für Tiefbaumaßnahmen, für die Errichtung von Krankenhäusern, Sport-, Erholungs- oder Freizeiteinrichtungen, Schul-, Hochschul- oder Verwaltungsgebäuden oder für damit in Verbindung stehende Dienstleistungen und Wettbewerbe von Stellen, die unter die Nummern 1, 2 oder 3 fallen, Mittel erhalten, mit denen diese Vorhaben zu mehr als 50 Prozent subventioniert werden.
+
+*English translation:* § 98: Contracting entities within the meaning of this Part are public contracting authorities (§ 99), sector contracting entities (§ 100) and concession grantors (§ 101). § 99: Public contracting authorities are 1. territorial authorities [Bund, Länder, municipalities] and their special funds, 2. other legal persons of public and private law established for the specific purpose of meeting needs in the general interest not having an industrial or commercial character, [if financed, supervised or appointed by bodies under 1 or 3], 3. associations of bodies under 1 or 2, 4. [subsidised private bodies for certain works].
+
+## § 121 Leistungsbeschreibung (text as on 31.12.2025: 2026 deletion of "und erschöpfend" reversed)
+
+(1) In der Leistungsbeschreibung ist der Auftragsgegenstand so eindeutig und erschöpfend wie möglich zu beschreiben, sodass die Beschreibung für alle Unternehmen im gleichen Sinne verständlich ist und die Angebote miteinander verglichen werden können. Die Leistungsbeschreibung enthält die Funktions- oder Leistungsanforderungen oder eine Beschreibung der zu lösenden Aufgabe, deren Kenntnis für die Erstellung des Angebots erforderlich ist, sowie die Umstände und Bedingungen der Leistungserbringung.
+(2) Bei der Beschaffung von Leistungen, die zur Nutzung durch natürliche Personen vorgesehen sind, sind bei der Erstellung der Leistungsbeschreibung außer in ordnungsgemäß begründeten Fällen die Zugänglichkeitskriterien für Menschen mit Behinderungen oder die Konzeption für alle Nutzer zu berücksichtigen.
+(3) Die Leistungsbeschreibung ist den Vergabeunterlagen beizufügen.
+
+*English translation:* (1) In the specification, the subject-matter of the contract is to be described as clearly and exhaustively as possible, so that the description is understood in the same way by all undertakings and the tenders can be compared. The specification contains the functional or performance requirements or a description of the task to be solved [...]. (2) [accessibility criteria]. (3) The specification is attached to the procurement documents.
+
+## § 122 Eignung — paragraphs (1)-(2) (verbatim; (3)-(4) replaced in 2026, omitted)
+
+(1) Öffentliche Aufträge werden an fachkundige und leistungsfähige (geeignete) Unternehmen vergeben, die nicht nach den §§ 123 oder 124 ausgeschlossen worden sind.
+(2) Ein Unternehmen ist geeignet, wenn es die durch den öffentlichen Auftraggeber im Einzelnen zur ordnungsgemäßen Ausführung des öffentlichen Auftrags festgelegten Kriterien (Eignungskriterien) erfüllt. Die Eignungskriterien dürfen ausschließlich Folgendes betreffen: 1. Befähigung und Erlaubnis zur Berufsausübung, 2. wirtschaftliche und finanzielle Leistungsfähigkeit, 3. technische und berufliche Leistungsfähigkeit.
+
+*English translation:* (1) Public contracts are awarded to competent and capable (suitable) undertakings that have not been excluded under §§ 123 or 124. (2) [...] Suitability criteria may exclusively concern: 1. qualification and authorisation to pursue the professional activity, 2. economic and financial standing, 3. technical and professional ability.
+
+## § 124 Fakultative Ausschlussgründe — paragraph (1) introductory words and Nr. 1 (verbatim)
+
+(1) Öffentliche Auftraggeber können unter Berücksichtigung des Grundsatzes der Verhältnismäßigkeit ein Unternehmen zu jedem Zeitpunkt des Vergabeverfahrens von der Teilnahme an einem Vergabeverfahren ausschließen, wenn 1. das Unternehmen bei der Ausführung öffentlicher Aufträge nachweislich gegen geltende umwelt-, sozial- oder arbeitsrechtliche Verpflichtungen verstoßen hat, [Nummern 2 bis 9 not reproduced]
+
+*English translation:* (1) Public contracting authorities may, having regard to the principle of proportionality, exclude an undertaking at any stage of the procedure if 1. the undertaking has demonstrably breached applicable environmental, social or labour-law obligations in the performance of public contracts, [...]
+
+## § 127 Zuschlag (verbatim; not amended in 2026)
+
+(1) Der Zuschlag wird auf das wirtschaftlichste Angebot erteilt. Grundlage dafür ist eine Bewertung des öffentlichen Auftraggebers, ob und inwieweit das Angebot die vorgegebenen Zuschlagskriterien erfüllt. Das wirtschaftlichste Angebot bestimmt sich nach dem besten Preis-Leistungs-Verhältnis. Zu dessen Ermittlung können neben dem Preis oder den Kosten auch qualitative, umweltbezogene oder soziale Aspekte berücksichtigt werden.
+(2) Verbindliche Vorschriften zur Preisgestaltung sind bei der Ermittlung des wirtschaftlichsten Angebots zu beachten.
+(3) Die Zuschlagskriterien müssen mit dem Auftragsgegenstand in Verbindung stehen. Diese Verbindung ist auch dann anzunehmen, wenn sich ein Zuschlagskriterium auf Prozesse im Zusammenhang mit der Herstellung, Bereitstellung oder Entsorgung der Leistung, auf den Handel mit der Leistung oder auf ein anderes Stadium im Lebenszyklus der Leistung bezieht, auch wenn sich diese Faktoren nicht auf die materiellen Eigenschaften des Auftragsgegenstandes auswirken.
+(4) Die Zuschlagskriterien müssen so festgelegt und bestimmt sein, dass die Möglichkeit eines wirksamen Wettbewerbs gewährleistet wird, der Zuschlag nicht willkürlich erteilt werden kann und eine wirksame Überprüfung möglich ist, ob und inwieweit die Angebote die Zuschlagskriterien erfüllen. Lassen öffentliche Auftraggeber Nebenangebote zu, legen sie die Zuschlagskriterien so fest, dass sie sowohl auf Hauptangebote als auch auf Nebenangebote anwendbar sind.
+(5) Die Zuschlagskriterien und deren Gewichtung müssen in der Auftragsbekanntmachung oder den Vergabeunterlagen aufgeführt werden.
+
+*English translation:* (1) The contract is awarded to the most economically advantageous tender. [...] The most economically advantageous tender is determined by the best price-performance ratio. To determine it, qualitative, environmental or social aspects may be taken into account in addition to price or costs. (2) Binding pricing rules are to be observed [...]. (3) Award criteria must be linked to the subject-matter of the contract [...], including processes of production, provision or disposal [...] or another stage of the life cycle [...]. (4) [effective competition, no arbitrariness, verification]. (5) Award criteria and their weighting must be stated in the notice or procurement documents.
+
+## § 128 Auftragsausführung (text as on 31.12.2025: 2026 insertions in (1) and (2) reversed)
+
+(1) Unternehmen haben bei der Ausführung des öffentlichen Auftrags alle für sie geltenden rechtlichen Verpflichtungen einzuhalten, insbesondere Steuern, Abgaben und Beiträge zur Sozialversicherung zu entrichten, die arbeitsschutzrechtlichen Regelungen einzuhalten und den Arbeitnehmerinnen und Arbeitnehmern wenigstens diejenigen Mindestarbeitsbedingungen einschließlich des Mindestentgelts zu gewähren, die nach dem Mindestlohngesetz, einem nach dem Tarifvertragsgesetz mit den Wirkungen des Arbeitnehmer-Entsendegesetzes für allgemein verbindlich erklärten Tarifvertrag oder einer nach § 7, § 7a oder § 11 des Arbeitnehmer-Entsendegesetzes oder einer nach § 3a des Arbeitnehmerüberlassungsgesetzes erlassenen Rechtsverordnung für die betreffende Leistung verbindlich vorgegeben werden.
+(2) Öffentliche Auftraggeber können darüber hinaus besondere Bedingungen für die Ausführung eines Auftrags (Ausführungsbedingungen) festlegen, sofern diese mit dem Auftragsgegenstand entsprechend § 127 Absatz 3 in Verbindung stehen. Die Ausführungsbedingungen müssen sich aus der Auftragsbekanntmachung oder den Vergabeunterlagen ergeben. Sie können insbesondere wirtschaftliche, innovationsbezogene, umweltbezogene, soziale oder beschäftigungspolitische Belange oder den Schutz der Vertraulichkeit von Informationen umfassen.
+
+*English translation:* (1) Undertakings must comply with all legal obligations applicable to them when performing the public contract, in particular pay taxes, levies and social-security contributions, comply with occupational safety rules and grant employees at least the minimum working conditions including minimum wage [...]. (2) Public contracting authorities may in addition lay down special conditions for the performance of a contract (performance conditions), provided they are linked to the subject-matter [...]. They must be stated in the notice or procurement documents. They may in particular cover economic, innovation-related, environmental, social or employment-policy concerns or the protection of the confidentiality of information.
+
+## Status evidence (as of 2025-12-31)
+
+GWB in the version of the announcement of 26.6.2013 (BGBl. I S. 1750, 3245), Part 4 (procurement) as introduced by the Vergaberechtsmodernisierungsgesetz 2016; in force on 31.12.2025. The Vergabebeschleunigungsgesetz (BGBl. 2026 I Nr. 137, Art. 15: 'Dieses Gesetz tritt am 1. Juli 2026 in Kraft.') and the other 2026 amendments listed above postdate the reference date. The new § 113 Satz 2 Nr. 9 (authorisation for 'verpflichtender Anforderungen an die Klimafreundlichkeit bei der Beschaffung von Leistungen, insbesondere hinsichtlich der Verwendung von emissionsarmen Grundstoffen wie Stahl und Zement') entered into force only on 1.7.2026.
+
