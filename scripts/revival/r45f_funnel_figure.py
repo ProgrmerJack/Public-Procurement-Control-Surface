@@ -11,7 +11,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 RES = Path(__file__).resolve().parents[2]/"results"/"revival"; FIG = RES/"figures"
 R = json.load(open(RES/"r45_statute_coverage.json")); D = json.load(open(RES/"r45_denominator.json"))
-c, lo, up, ex = R["icio"]["central"], R["icio"]["coder_lower"], R["icio"]["coder_upper"], R["exiobase"]["central"]
+c, IV, ex = R["icio"]["central"], R["icio"]["interval"], R["exiobase"]["central"]
 BLUE, ORANGE, GREY, INK, MUTED = "#257de0", "#f47230", "#c9c9c9", "#191919", "#666666"
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7.5, "axes.edgecolor": MUTED, "xtick.color": MUTED,
                      "ytick.color": INK, "axes.labelcolor": INK, "svg.fonttype": "none"})
@@ -23,7 +23,7 @@ fig, ax = plt.subplots(figsize=(7.2, 3.6), dpi=150)
 rows = [("All public-procurement emissions", ass, cn, world - ass - cn, None)]
 for k, lab in layers:
     a = c[k]["Gt"]; ch = c[k]["incl_china_Gt"] - a
-    rows.append((lab, a, ch, 0.0, (lo[k]["incl_china_Gt"], up[k]["incl_china_Gt"], ex[k]["incl_china_Gt"])))
+    rows.append((lab, a, ch, 0.0, (IV[k]["incl_china_Gt"][0], IV[k]["incl_china_Gt"][1], ex[k]["incl_china_Gt"])))
 n = len(rows)
 for i, (lab, a, ch, rest, rng) in enumerate(rows):
     y = n - 1 - i
@@ -33,9 +33,10 @@ for i, (lab, a, ch, rest, rng) in enumerate(rows):
     tot = a + ch
     if rng is not None:
         l_, u_, e_ = rng
-        ax.plot([l_, u_], [y, y], color=INK, lw=0.9); ax.plot([l_, l_], [y - 0.12, y + 0.12], color=INK, lw=0.9); ax.plot([u_, u_], [y - 0.12, y + 0.12], color=INK, lw=0.9)
+        if u_ - l_ > 1e-3:
+            ax.plot([l_, u_], [y, y], color=INK, lw=0.9); ax.plot([l_, l_], [y - 0.12, y + 0.12], color=INK, lw=0.9); ax.plot([u_, u_], [y - 0.12, y + 0.12], color=INK, lw=0.9)
         ax.scatter([e_*world/R["exiobase"]["central"]["denominators_Gt"]["world"]], [y], s=16, facecolor="white", edgecolor=INK, lw=0.8, zorder=4)
-        xt = max(u_, tot) + 0.08
+        xt = max(u_, tot, e_*world/R["exiobase"]["central"]["denominators_Gt"]["world"]) + 0.12
         ax.text(xt, y, f"{tot:.2f} Gt  ({100*tot/world:.1f}% of world)", va="center", fontsize=7, color=INK)
     else:
         ax.text(world + 0.08, y, f"{world:.1f} Gt", va="center", fontsize=7, color=INK)

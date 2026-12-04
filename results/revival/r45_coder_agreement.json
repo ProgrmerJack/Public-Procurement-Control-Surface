@@ -1,118 +1,118 @@
 {
  "n_tools_frame": 107,
- "coded_A": 84,
- "coded_B": 84,
+ "coded_A": 107,
+ "coded_B": 107,
  "agreement": {
   "text_found": {
-   "n": 84,
+   "n": 107,
    "pct_agree": 100.0,
    "kappa": 1.0
   },
   "in_force_ref": {
-   "n": 70,
+   "n": 93,
    "pct_agree": 100.0,
    "kappa": 1.0
   },
   "binding_on_buyers": {
-   "n": 70,
+   "n": 93,
    "pct_agree": 100.0,
    "kappa": 1.0
   },
   "env_requirement": {
-   "n": 70,
-   "pct_agree": 98.6,
-   "kappa": 0.97
+   "n": 93,
+   "pct_agree": 97.8,
+   "kappa": 0.95
   },
   "numeric": {
-   "n": 70,
-   "pct_agree": 100.0,
-   "kappa": 1.0
+   "n": 93,
+   "pct_agree": 98.9,
+   "kappa": 0.97
   },
   "scope_env": {
    "vehicles": {
-    "n": 26,
+    "n": 34,
     "pct_agree": 100.0,
     "kappa": 1.0
    },
    "energy": {
-    "n": 26,
-    "pct_agree": 100.0,
-    "kappa": 1.0
+    "n": 34,
+    "pct_agree": 97.1,
+    "kappa": 0.78
    },
    "buildings_ops": {
-    "n": 26,
-    "pct_agree": 96.2,
-    "kappa": 0.9
+    "n": 34,
+    "pct_agree": 97.1,
+    "kappa": 0.93
    },
    "construction": {
-    "n": 26,
-    "pct_agree": 96.2,
-    "kappa": 0.92
+    "n": 34,
+    "pct_agree": 97.1,
+    "kappa": 0.94
    },
    "equipment": {
-    "n": 26,
-    "pct_agree": 96.2,
-    "kappa": 0.91
+    "n": 34,
+    "pct_agree": 94.1,
+    "kappa": 0.88
    },
    "food": {
-    "n": 26,
+    "n": 34,
     "pct_agree": 100.0,
     "kappa": 1.0
    },
    "other": {
-    "n": 26,
-    "pct_agree": 96.2,
-    "kappa": 0.9
+    "n": 34,
+    "pct_agree": 97.1,
+    "kappa": 0.92
    },
    "all": {
-    "n": 26,
-    "pct_agree": 96.2,
+    "n": 34,
+    "pct_agree": 97.1,
     "kappa": 0.84
    }
   },
   "scope_numeric": {
    "vehicles": {
-    "n": 17,
+    "n": 23,
     "pct_agree": 100.0,
     "kappa": 1.0
    },
    "energy": {
-    "n": 17,
-    "pct_agree": 100.0,
-    "kappa": 1.0
+    "n": 23,
+    "pct_agree": 95.7,
+    "kappa": 0.65
    },
    "buildings_ops": {
-    "n": 17,
-    "pct_agree": 94.1,
-    "kappa": 0.85
+    "n": 23,
+    "pct_agree": 95.7,
+    "kappa": 0.89
    },
    "construction": {
-    "n": 17,
-    "pct_agree": 94.1,
-    "kappa": 0.87
+    "n": 23,
+    "pct_agree": 95.7,
+    "kappa": 0.9
    },
    "equipment": {
-    "n": 17,
-    "pct_agree": 100.0,
-    "kappa": 1.0
+    "n": 23,
+    "pct_agree": 95.7,
+    "kappa": 0.91
    },
    "food": {
-    "n": 17,
+    "n": 23,
     "pct_agree": 100.0,
     "kappa": 1.0
    },
    "other": {
-    "n": 17,
+    "n": 23,
     "pct_agree": 100.0,
     "kappa": 1.0
    }
   },
   "tiers": {
-   "n": 65,
-   "pct_agree": 96.9
+   "n": 88,
+   "pct_agree": 97.7
   }
  },
- "n_disagreements": 7,
+ "n_disagreements": 11,
  "n_unadjudicated": 0,
- "n_adjudicated": 7
+ "n_adjudicated": 13
 }

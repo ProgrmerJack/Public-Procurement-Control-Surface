@@ -100,9 +100,9 @@ def coverage(codes, P, col="proc_lo_Mt", fleet=0.5, sng_fallback=0.5, beyond=Non
             for tier in tiers:
                 tk = "sub_CA" if (t.jurisdiction == "california" and tier == "sub") else tier
                 if t.jurisdiction == "california" and tier == "central": continue
-                for layer, grp in spec:
-                    w = group_weights(grp, fleet); cur = cells.setdefault((r, tk, layer), dict.fromkeys(GR, 0.0))
-                    for k in GR: cur[k] = max(cur[k], w[k])
+                for layer, grp in spec:   # union of covered groups per cell; weights computed once from the union
+                    cells.setdefault((r, tk, layer), set()).update(x.strip().lower() for x in str(grp).split(";") if x.strip() and x.strip().lower() != "nan")
+    cells = {k: group_weights(";".join(sorted(v)), fleet) for k, v in cells.items()}
     ASSESSED = sorted(r for r in (set(EU) | set(JR.values())) if r in P.index and r not in UNASSESSED)
     E, SHR, fb = {}, {}, []
     for r in P.index:
@@ -171,6 +171,14 @@ if __name__ == "__main__":
                 res[layer]["pct_world_incl_china"] = round(100*(res[layer]["Gt"]*1e3 + cv)/world, 1)
             res["china_Gt"] = round(cntot/1e3, 3); res["assessed_plus_china_pct_world"] = round(100*ap/world, 1)
             R[mrio][name] = res
+        # reported coder interval: the pre-specified bounds, widened to include the adjudicated central value where an
+        # adjudication departs from both coders (france#1: both coders' scope, not credited)
+        R[mrio]["interval"] = {l: {k: [min(R[mrio]["coder_lower"][l][k], R[mrio]["central"][l][k]), max(R[mrio]["coder_upper"][l][k], R[mrio]["central"][l][k])]
+                                   for k in ["Gt", "incl_china_Gt", "pct_assessed", "pct_assessed_incl_china", "pct_world_incl_china"]} for l in LAYERS}
+        # sensitivity: California's pre-amendment Advanced Clean Fleets rule (13 CCR 2013(d), 50% ZEV purchases from 2024)
+        # was in force on 2025-12-31 even though the coded tool (the 2025 amendments) was not
+        Cca = C.copy(); Cca.loc[Cca.tool_id == "california#1", "in_force_ref"] = 1
+        res, _, _ = coverage(Cca, P, beyond=beyond); R[mrio]["sens_california_base_ACF_in_force"] = {l: res[l]["pct_assessed"] for l in LAYERS}
         # one-at-a-time sensitivities on the ICIO/EXIOBASE central codes
         for lab, kw in [("fleet_share_0.3", {"fleet": 0.3}), ("fleet_share_0.7", {"fleet": 0.7}),
                         ("sng_fallback_0.3", {"sng_fallback": 0.3}), ("sng_fallback_0.7", {"sng_fallback": 0.7}),
