@@ -144,3 +144,8 @@ Rule: judge CVD bindingness on registrations or national CVD reports, not on eFo
 Tried: pivotality (winner ≠ lowest tender) from BT-720 / BT-710 in single-lot awards, pooled (Jan–Apr 2024 prototype).
 Failed: Spain reports winning values incl. VAT (932/2,005 at r = 1.21); DEU often winner < lowest. Raw "green 43% vs 64%" gap vanished within country × CPV × year (+3.6 pp, SE 5.8).
 Rule: compare only within country × market or buyer; drop r < 1 and countries with VAT-inclusive winning values.
+
+## 2026-12-04 — Connection-level ferry electrification from open Norwegian sources
+Tried: vegvesen market overview (xlsx, PDF; embedded Power Pivot model), Kystdatahuset open API (AIS + ship registry), Havbase.
+Failed: overview has contracts but no vessels/energy (model compressed, not decoded); the open ship registry has no propulsion/fuel field; Havbase unreachable.
+Rule: connection × year energy/CO₂ needs Ferjedatabanken (Skyttel access request); municipal AIS passenger emissions give ratio only 1.2–3.
