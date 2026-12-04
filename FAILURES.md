@@ -74,3 +74,8 @@ Rule: do not route around; ask the user to provide files or change the environme
 Tried: plan for a country-level DiD of CVD zero-emission-bus targets on registrations (not run).
 Failed: targets non-binding for most states (ICCT: 18/27 met; NL 99.5% vs 22.5%); ~9 informative of 27 clusters; est. ratio <1.
 Rule: do not run country-level CVD outcome designs; would need operator- or concession-level fleet data.
+
+## 2026-12-04 — French canteen organic share × catering competition: below decidability with current data
+Tried: gate check only (not run): ma cantine 2021–24 (SD 15.1 pp; within-canteen Δ SD 7.3 pp) × TED FR catering 2017–23 (586 buyers).
+Failed: half-width ~2.0–4.8 pp vs 3 pp target effect → ratio 0.6–1.5; DECP has no offers/env fields before 2024.
+Rule: rerun the gate when the 2025 campaign is published: DECP 2024–26 (1,122 buyers) + 2024 baseline → est. ratio ~3.5.
