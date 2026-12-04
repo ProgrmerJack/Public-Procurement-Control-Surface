@@ -599,3 +599,31 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   * metered ferry data (requests drafted, to be sent by the author);
   * a defined sampling frame for the atlas (months);
   * a second identified binding case.
+
+### Gate check of two outside leads (2026-12-04; no data analysis run)
+* **Lead A: does public procurement spill over to private markets?** Notes:
+  `research_notes/Lead A market spillover/notes.md`.
+  * Literature: the general claim already has causal precedents at local scale:
+    * Simcoe & Toffel 2014 (JEEM): +2.11 private LEED buildings, SE 0.69; 26 treated cities;
+    * Corts 2010 (JEEM): E85 stations.
+  * The Norwegian ferry, Chinese Ten Cities and Japanese cases are claimed (interviews, before–after) but never
+    estimated. Novelty: medium.
+  * Decidability:
+    * national or global spillover has 1 treated country → not decidable;
+    * Norwegian counties (11–15 treated) with Enova grant counts (national SD ~35 on a mean of 45 per year, driven
+      by the grant programme) → ratio well below 2;
+    * Chinese pilot cities (25 vs ~255) need paid vendor registration data with uncertain pre-2013 coverage → not
+      accessible.
+  * Closed at the gate.
+* **Correction to the ledger:** the R25 fishing and cargo placebos test modelled CO₂e only. MarU credits batteries
+  only to a manual list plus vessels registered electric, so local battery spillover was not tested by R25.
+* **Lead B: a measured ferry outcome.** Notes: `research_notes/Lead B measured ferry outcome/notes.md`.
+  * SSB marine fuel sales: no municipal table. Sales are located at the delivery point (SSB Notater 63/2012
+    p. 11), county series are suppressed in the three main ferry counties, and there are revision breaks. Closed.
+  * SSB 10314 municipal services electricity (2010–23):
+    * signal ~5 GWh per electric connection against a 14–45 GWh base;
+    * yearly noise SD 3–7 pp, tails to 18;
+    * ratio ~2.2–3.6 for 52 electrified municipalities and ~1.1–1.8 for the ITT;
+    * risks: meter-holder group (industry vs services), aquaculture shore power, the break between 10314 and 14490.
+  * Sentence it would change: "corroborated by national metered electricity" → "by municipal metered electricity
+    at contract start". This leaves the headline and the desk-level limit (breadth) unchanged.

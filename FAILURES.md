@@ -174,3 +174,8 @@ Rule: check the expected variance of a new coding variable on 5 cells before cod
 Tried: seven headline framings in two days (v1 competition → v7 "often ask for what is already bought"), each patched to the last desk review using data already on disk.
 Failed: three fresh-context desk reviews stayed at 15–30%; each patch exposed a new gap; derived tests (withdrawal p=0.30) were leftovers of earlier ones.
 Rule: after three failed framings, stop and report (CLAUDE.md §8); reviewer suggestions pass the decidability and sentence filters before adoption.
+
+## 2026-12-04 — Market spillover of procurement (lead-market) not decidable with open data
+Tried: gate check of private-market spillover from Norway ferries, China Ten Cities and Japan GPA (literature plus data access).
+Failed: Norway and Japan have one treated country; county-level Norway is grant-driven (ratio < 2); China needs paid registration data.
+Rule: a lead-market test needs many treated jurisdictions with private/public buyer splits; check that before any work.
