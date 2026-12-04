@@ -124,3 +124,8 @@ Rule: Italian canteen outcomes are fixed by the tender spec; do not pursue as a 
 Tried: legacy green_crit flag on 2,244 mapped municipal food awards (2013–23) as a long-history H2 treatment.
 Failed: 14 awards, 11 municipalities; 95% of notices carry no criteria text (lowest-price awards; requirements sit in specs).
 Rule: Swedish criteria treatments only from eForms (2024+); H2 waits for Kolada 2026.
+
+## 2026-12-04 — Second-country organic-share series (Denmark, Finland): none public
+Tried: search for municipal organic food-purchase shares by year (DK: SKI Indkøbsdatasamarbejdet, Økologisk Landsforening; FI: Ruralia).
+Failed: DK figures exist only in single-municipality reports (e.g. Copenhagen, Albertslund); FI only national/regional survey shares.
+Rule: Sweden (Kolada U07514) is the only open municipal panel; breadth must come from other outcomes, not other Nordic food series.
