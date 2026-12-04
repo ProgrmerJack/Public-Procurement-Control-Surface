@@ -1,0 +1,61 @@
+# mexico#1 — Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público (LAASSP), nueva Ley publicada en el DOF el 16 de abril de 2025
+
+- tool_id: mexico#1
+- Tool: Public Sector Acquisitions, Leases and Services Law (Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público)
+- Source URL (official, Cámara de Diputados – Leyes Federales Vigentes): https://www.diputados.gob.mx/LeyesBiblio/pdf/LAASSP.pdf (header: "Nueva Ley DOF 16-04-2025 — TEXTO VIGENTE"; 53 pages; no later reform listed in the header)
+- Retrieval date: 2026-12-04
+- Language: Spanish (English translations below)
+- Status evidence: Transitorio Primero: in force the day after publication in the DOF (i.e. 17 April 2025). Transitorio Segundo abrogates the LAASSP of 4 January 2000.
+
+---
+
+## Art. 1 (scope)
+
+> Artículo 1. La presente Ley es de orden público y tiene por objeto reglamentar la aplicación del artículo 134 de la Constitución Política de los Estados Unidos Mexicanos en materia de las adquisiciones, arrendamientos de bienes muebles y prestación de servicios de cualquier naturaleza, que realicen:
+> I. Las unidades administrativas de la Oficina de la Presidencia de la República;
+> II. Las dependencias de la Administración Pública Federal;
+> III. Los organismos descentralizados;
+> IV. Las empresas de participación estatal mayoritaria y los fideicomisos en los que el fideicomitente sea el Gobierno Federal o una entidad paraestatal, y
+> V. Las entidades federativas, los municipios, las demarcaciones territoriales de la Ciudad de México, y los entes públicos de unas y otros, con cargo total o parcial a recursos federales, conforme a los convenios que celebren con el Ejecutivo Federal. No quedan comprendidos para la aplicación de la presente Ley los fondos previstos en el Capítulo V de la Ley de Coordinación Fiscal.
+> Las personas de derecho público de carácter federal con autonomía derivada de la Constitución Política de los Estados Unidos Mexicanos, así como las entidades que cuenten con un régimen específico en materia de adquisiciones, arrendamientos y servicios, aplicarán los criterios y procedimientos previstos en esta Ley, sólo en lo no previsto en los ordenamientos que los rigen […].
+> Las adquisiciones, arrendamientos y servicios que contraten las empresas públicas del Estado, quedan excluidas de la aplicación de este ordenamiento. […]
+
+English: Art. 1. This law is of public order and regulates art. 134 of the Constitution regarding acquisitions, leases of movable goods and services of any kind carried out by: I. administrative units of the Office of the Presidency; II. dependencies (ministries) of the Federal Public Administration; III. decentralised bodies; IV. majority state-owned companies and trusts settled by the Federal Government or a parastatal entity; and V. the states, municipalities, Mexico City territorial demarcations and their public entities, when charged wholly or partly to federal funds, under agreements with the Federal Executive (excluding the funds in Chapter V of the Fiscal Coordination Law). Federal autonomous bodies and entities with a specific procurement regime apply this law only where their own rules are silent. State public companies (empresas públicas del Estado) are excluded.
+
+Art. 5 definitions (extract): "Dependencias: las señaladas en las fracciones I y II del artículo 1 de esta Ley; […] Entidades: las mencionadas en las fracciones III y IV del artículo 1 de esta Ley" — English: "Dependencies": those in items I and II of art. 1; "Entities": those in items III and IV of art. 1.
+
+## Art. 4 (policies including environmental sustainability)
+
+> Artículo 4. La Secretaría emitirá las políticas, bases y lineamientos para llevar a cabo los procedimientos de contratación a que se refiere esta Ley, así como para promover la estandarización de las contrataciones públicas, orientar el uso de las mejores condiciones para el Estado y aspectos de sustentabilidad ambiental, incluyendo la evaluación de las tecnologías que permitan la reducción de la emisión de gases de efecto invernadero y la eficiencia energética, que deberán observar las dependencias y entidades. […]
+
+English: Art. 4. The Secretariat [Secretaría Anticorrupción y Buen Gobierno] shall issue the policies, bases and guidelines for the contracting procedures under this Law, and to promote standardisation of public contracting, guide the use of the best conditions for the State and aspects of environmental sustainability, including evaluation of technologies that reduce greenhouse-gas emissions and energy efficiency, which the dependencies and entities shall observe. […]
+
+## Art. 18 (social responsibility and sustainability) — fractions I–III(e)
+
+> Artículo 18. A efecto de que los procedimientos de contratación sean efectuados con responsabilidad social y de manera sostenible, las dependencias y entidades deberán tomar en consideración, al menos, los siguientes aspectos:
+> I. Por lo que corresponde a las adquisiciones de papel para uso de oficina, estas deberán contener un mínimo de cincuenta por ciento de fibras de material reciclado o de fibras naturales no derivadas de la madera o de materias primas provenientes de aprovechamientos forestales manejados de manera sustentable en el territorio nacional que se encuentren certificadas conforme a lo dispuesto en las disposiciones jurídicas aplicables;
+> II. Tratándose de adquisiciones de madera, muebles y suministros de oficina fabricados con madera, deberán requerirse certificados otorgados por terceros previamente registrados ante la Secretaría de Medio Ambiente y Recursos Naturales, que garanticen el origen y el manejo sustentable de los aprovechamientos forestales de donde proviene dicha madera. En cuanto a los suministros de oficina fabricados con madera, se estará a lo dispuesto en el Reglamento de la presente Ley;
+> III. Cuando se utilice la evaluación de puntos y porcentajes, se otorgarán puntos adicionales en los términos de esta Ley, en los casos siguientes: a) A personas con discapacidad o a la empresa que cuente con trabajadores con discapacidad […]; b) Cooperativas, organismos del sector social de la economía […] así como a las Mipymes […]; c) A las empresas que apliquen políticas y prácticas de igualdad de género […]; d) A las empresas que acrediten contar con una política de integridad empresarial […], y
+> e) A las empresas que acrediten que cuentan con alguno de los certificados a que hace referencia el Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Autorregulación y Auditorías Ambientales, y
+> IV. Las dependencias y entidades podrán llevar a cabo licitaciones públicas de carácter nacional en las que únicamente puedan participar Mipymes, cooperativas […].
+
+English: Art. 18. So that contracting procedures are carried out with social responsibility and sustainably, dependencies and entities shall take into consideration at least the following: I. Purchases of office paper shall contain a minimum of fifty percent fibres from recycled material, or natural non-wood fibres, or raw materials from sustainably managed forest harvesting in national territory certified under applicable provisions; II. For purchases of wood, furniture and office supplies made of wood, certificates issued by third parties registered with the Ministry of Environment (SEMARNAT) guaranteeing the origin and sustainable management of the forest harvesting from which the wood comes shall be required; for wooden office supplies, the Regulation applies; III. Where points-and-percentages evaluation is used, additional points shall be awarded to: a) persons with disabilities/firms employing them […]; b) cooperatives, social-economy bodies, MSMEs […]; c) firms with gender-equality certification; d) firms with a business-integrity policy; and e) firms certified under the Regulation of the General Law on Ecological Balance and Environmental Protection on self-regulation and environmental audits; IV. Dependencies and entities may hold national tenders open only to MSMEs, cooperatives […].
+
+## Art. 35 (procedures; best conditions incl. energy efficiency and water) — extract
+
+> Artículo 35. Los procedimientos de contratación deberán asegurar al Estado las mejores condiciones disponibles en cuanto a precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes, siendo los siguientes: I. Licitación pública; II. Invitación a cuando menos tres personas; III. Adjudicación directa; […]
+> Las adquisiciones, arrendamientos y servicios se adjudicarán, por regla general, a través de licitaciones públicas, mediante convocatoria pública, para que libremente se presenten proposiciones, solventes en sobre digital, que será abierto públicamente, a fin de asegurar al Estado las mejores condiciones disponibles en cuanto a precio, calidad, financiamiento, oportunidad, crecimiento económico, generación de empleo, eficiencia energética, uso responsable del agua, optimización y uso sustentable de los recursos, así como la protección al medio ambiente y demás circunstancias pertinentes, de acuerdo con lo que establece la presente Ley.
+
+English: Art. 35. Contracting procedures shall secure for the State the best conditions available as to price, quality, financing, timeliness and other relevant circumstances, being: I. public tender; II. invitation to at least three persons; III. direct award; […] Acquisitions, leases and services shall as a rule be awarded through public tenders […] to secure for the State the best available conditions regarding price, quality, financing, timeliness, economic growth, job creation, energy efficiency, responsible water use, optimisation and sustainable use of resources, and environmental protection, and other relevant circumstances, as provided in this Law.
+
+## Transitorios Primero, Segundo, Décimo Quinto
+
+> Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+> Segundo.- Se abroga la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, publicada en el Diario Oficial de la Federación el 4 de enero de 2000 y sus modificaciones posteriores. […]
+> Décimo Quinto.- Para efectos de lo previsto en el artículo 18, fracciones I y II, de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, se mantienen con plenos efectos las disposiciones siguientes:
+> I. El Decreto por el que se establecen diversas medidas en materia de adquisiciones, uso de papel y de la certificación de manejo sustentable de bosques por la Administración Pública Federal, publicado en el Diario Oficial de la Federación el 5 de septiembre de 2007;
+> II. La Circular que contiene los Lineamientos generales relativos a los aspectos de sustentabilidad ambiental para las adquisiciones, arrendamientos y servicios del sector público, publicada en el Diario Oficial de la Federación el 31 de octubre de 2007;
+> III. El Oficio UNAOPSPF/309/AD/0725/2007, de fecha 31 de octubre de 2007, emitido por la entonces Unidad de Normatividad de Adquisiciones, Obras Públicas, Servicios y Patrimonio Federal de la Secretaría de la Función Pública, disponible en el Sistema Electrónico de Información Pública Gubernamental denominado CompraNet, y
+> IV. Los Lineamientos para las adquisiciones de papel para uso de oficina por parte de las dependencias y entidades de la Administración Pública Federal, publicados en el Diario Oficial de la Federación el 2 de octubre de 2009.
+
+English: First. The Decree enters into force the day after publication in the DOF. Second. The LAASSP of 4 January 2000 and its amendments are abrogated. […] Fifteenth. For art. 18(I) and (II), the following remain fully in effect: I. the Decree establishing measures on acquisitions, paper use and certification of sustainable forest management by the Federal Public Administration (DOF 5 Sep 2007); II. the Circular with general guidelines on environmental sustainability aspects for public-sector acquisitions, leases and services (DOF 31 Oct 2007); III. Official letter UNAOPSPF/309/AD/0725/2007 (31 Oct 2007); IV. the Guidelines for purchases of office paper by Federal Public Administration dependencies and entities (DOF 2 Oct 2009). (These instruments were not retrieved.)

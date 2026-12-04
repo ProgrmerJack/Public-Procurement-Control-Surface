@@ -1,0 +1,48 @@
+# colombia#4 — Ley 1715 de 2014 (integración de las energías renovables no convencionales al Sistema Energético Nacional), consolidated text
+
+- tool_id: colombia#4
+- Tool: Law 1715 of 2014 "Through which the integration of non-conventional renewable energies into the National Energy System is regulated."
+- Source URL (official, Secretaría General del Senado – Base documental, consolidated text with amendment notes): http://www.secretariasenado.gov.co/senado/basedoc/ley_1715_2014.html
+- Retrieval date: 2026-12-04
+- Language: Spanish (English translations below)
+- Status evidence: Diario Oficial No. 49.150 de 13 de mayo de 2014. The consolidated text shows Art. 1 "<Artículo modificado por el artículo 2 de la Ley 2099 de 2021>" and Art. 30 "<Artículo modificado por el artículo 237 de la Ley 2294 de 2023>". No repeal of the law is shown.
+
+---
+
+## Art. 1 (object) [as modified by Ley 2099 de 2021, art. 2]
+
+> ARTÍCULO 1o. OBJETO. La presente ley tiene por objeto promover el desarrollo y la utilización de las fuentes no convencionales de energía, sistemas de almacenamiento de tales fuentes y uso eficiente de la energía, principalmente aquellas de carácter renovable, en el sistema energético nacional, mediante su integración al mercado eléctrico, su participación en las zonas no interconectadas, en la prestación de servicios públicos domiciliarios, en la prestación del servicio de alumbrado público y en otros usos energéticos como medio necesario para el desarrollo económico sostenible, la reducción de emisiones de gases de efecto invernadero y la seguridad de abastecimiento energético. Con los mismos propósitos se busca promover la gestión eficiente de la energía y sistemas de medición inteligente, que comprenden tanto la eficiencia energética como la respuesta de la demanda.
+
+English: Art. 1. Object. This law aims to promote the development and use of non-conventional energy sources, their storage systems and efficient use of energy, mainly renewable, in the national energy system, through their integration into the electricity market, participation in non-interconnected zones, residential public utility services, public lighting and other energy uses, as a necessary means for sustainable economic development, GHG emission reduction and security of supply; and to promote efficient energy management and smart metering, covering energy efficiency and demand response.
+
+## Art. 3 (scope of application)
+
+> ARTÍCULO 3o. ÁMBITO DE APLICACIÓN. El ámbito de aplicación de la presente ley cobija a todos los agentes públicos y privados que intervengan en la definición de políticas sectoriales en el desarrollo y el aprovechamiento de las fuentes no convencionales de energía, principalmente aquellas de carácter renovable, en el fomento de le gestión eficiente de la energía, y en la prestación del servicio de energía eléctrica y sus actividades complementarias conforme a lo dispuesto en las Leyes 142 y 143 de 1994 y demás normas complementarias.
+
+English: Art. 3. Scope. The law covers all public and private agents involved in defining sectoral policies for developing and using non-conventional energy sources, mainly renewable, in promoting efficient energy management, and in providing electricity service and complementary activities under Laws 142 and 143 of 1994.
+
+## Art. 29 (good practices; public procurement)
+
+> ARTÍCULO 29. BUENAS PRÁCTICAS. El Ministerio de Minas y Energía y sus entidades adscritas, con la colaboración de otros Ministerios y de las Entidades Territoriales, posibilitarán y facilitarán un intercambio de conocimiento sobre buenas prácticas de eficiencia energética entre los organismos del sector público, incluyendo criterios y consideraciones a ser tenidas en cuenta en procesos de contratación pública, y pondrá a disposición de todas las administraciones las experiencias de que tenga conocimiento sobre buenas prácticas a nivel internacional.
+
+English: Art. 29. Good practices. The Ministry of Mines and Energy and its attached entities, with other Ministries and territorial entities, shall enable and facilitate knowledge exchange on energy-efficiency good practices among public-sector bodies, including criteria and considerations to be taken into account in public procurement processes, and shall make international good-practice experiences available to all administrations.
+
+## Art. 30 (buildings of public administrations) [as modified by Ley 2294 de 2023, art. 237]
+
+> ARTÍCULO 30. EDIFICIOS PERTENECIENTES A LAS ADMINISTRACIONES PÚBLICAS. <Artículo modificado por el artículo 237 de la Ley 2294 de 2023. El nuevo texto es el siguiente:> El Gobierno Nacional, y el resto de las administraciones públicas, en un término no superior a un (1) año, a partir de la entrada en vigencia de la presente ley realizarán una auditoría energética de sus instalaciones, con una periodicidad de cada cuatro (4) años y establecerán objetivos de ahorro de energía a ser alcanzados a través de medidas de eficiencia energética y la implementación de Fuentes No Convencionales de Energía Renovable (FNCER). Cada entidad deberá implementar en el siguiente año posterior a las auditorías energéticas, estrategias que permitan un ahorro en el consumo de energía de mínimo 15% respecto del consumo del año anterior, y partir del segundo año, metas sostenibles definidas por la auditoría y a ser alcanzadas a más tardar en el año 2026.
+> Para tal efecto, es responsabilidad de cada entidad destinar los recursos necesarios para cumplir con tales medidas de gestión eficiente de la energía. Las entidades públicas que implementen medidas de eficiencia energética, así como proyectos de autogeneración con Fuentes No Convencionales de Energía Renovable (FNCER), podrán utilizar los ahorros producto de dichos proyectos para pagar las inversiones realizadas y nuevas inversiones.
+> La Unidad de Planeación Minero-Energética determinará la metodología para el cálculo de la línea base de consumo y el ahorro estimado, los cuales deberán atender las entidades en la elaboración e implementación de sus medidas para dar cumplimiento a este artículo. Cada entidad deberá reportar a la Unidad de Planeación Minero Energética anualmente los resultados de la implementación de las medidas de eficiencia energética.
+
+English: Art. 30. Buildings belonging to public administrations [as amended by art. 237 of Law 2294 of 2023]. The National Government and the other public administrations shall, within no more than one (1) year from the entry into force of this law, carry out an energy audit of their facilities, every four (4) years, and set energy-saving objectives to be achieved through energy-efficiency measures and the implementation of non-conventional renewable energy sources (FNCER). Each entity shall implement, in the year following the energy audits, strategies achieving energy-consumption savings of at least 15% relative to the previous year's consumption and, from the second year, sustainable targets defined by the audit to be achieved by 2026 at the latest. Each entity is responsible for allocating the necessary resources; public entities implementing efficiency measures or FNCER self-generation may use the savings to pay for the investments. The Mining and Energy Planning Unit (UPME) shall set the methodology for the consumption baseline and estimated savings, which entities shall follow; each entity shall report results annually to UPME.
+
+## Art. 32 (efficient energy management plans)
+
+> ARTÍCULO 32. PLANES DE GESTIÓN EFICIENTE DE LA ENERGÍA. El Gobierno Nacional, y el resto de administraciones públicas, en el ámbito de sus respectivas competencias adoptarán planes de gestión eficiente de la energía, que incluirán acciones en eficiencia energética y mecanismos de respuesta de la demanda. Las administraciones públicas, en sus ámbitos territoriales, adoptarán planes de gestión eficiente de la energía así como de la utilización de FNCE para los edificios y equipos consumidores de energía de titularidad pública con análogos objetivos al del Gobierno Nacional.
+
+English: Art. 32. Efficient energy management plans. The National Government and the other public administrations, within their competences, shall adopt efficient energy management plans including energy-efficiency actions and demand-response mechanisms. Public administrations in their territories shall adopt efficient energy management plans and plans for the use of non-conventional energy sources for publicly owned energy-consuming buildings and equipment, with objectives analogous to those of the National Government.
+
+## Art. 28(a) (PROURE action plan content, first sentence)
+
+> ARTÍCULO 28. CONTENIDO DEL PLAN DE ACCIÓN INDICATIVO PARA EL DESARROLLO DEL PROURE. Como mínimo, el plan de acción indicativo para el desarrollo del PROURE deberá desarrollar el siguiente contenido: a) Responderá a una estructura sectorial que permita fijar objetivos específicos para los diferentes sectores o consumidores finales y contendrá una relación de medidas e instrumentos para su ejecución en cada uno de los sectores identificados. Dicho plan establecerá programas de renovación de equipos por otros de alto rendimiento energético, que se llevarán a cabo de manera periódica en todos los sectores consumidores finales […].
+
+English: Art. 28. The indicative action plan for PROURE (rational and efficient energy use programme) shall at least: (a) follow a sectoral structure setting specific objectives for sectors/end consumers, with measures and instruments; establish periodic programmes to replace equipment with high-energy-performance equipment in all end-use sectors […].
