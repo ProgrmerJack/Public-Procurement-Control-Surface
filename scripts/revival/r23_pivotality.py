@@ -1,0 +1,76 @@
+"""R23 — Pivotality: do green award criteria change WHO wins (winner is not the lowest tender), and at what premium over the
+lowest tender? A direct, contract-level measure of whether voluntary green criteria bind on selection.
+
+Specification (written 2026-12-04 before the full 2024-26 fetch completed; data-cleaning choices marked [prototype] were
+made after inspecting 2024-01..04 only):
+* Sample: eForms contract-award notices 2024-01..2026-11 with exactly one lot and one lot result, a reported lowest tender
+  value (BT-710, min over values) and exactly one winning tender value (BT-720).
+  r = winning / lowest. Excluded: r < 0.999 (winner below 'lowest': inconsistent reporting) and r > 3 (unit errors).
+  [prototype] Spain excluded: winning values reported incl. VAT (spikes at r = 1.21 / 1.10 in 932 + 133 of 2,005 notices).
+* Outcome A: non_lowest = 1{r > 1.001}. Outcome B: premium = log(r) (all awards; 0 when the lowest wins).
+* Treatment: green = any non-'none' BT-805 (green procurement criteria) or BT-774 (environmental impact) on the lot.
+* Main model (LPM / OLS): y ~ green | country x CPV2 x year + criteria type (price-only / quality-cost / missing),
+  CRV1 by buyer. Within-buyer variant: y ~ green + criteria type | buyer + CPV2 x year.
+  Key contrast: within quality/cost-criteria awards (where a non-price criterion can change the winner).
+* Placebo: price-only awards (a green flag should not change the winner when price alone decides; residual reflects
+  reporting noise).
+* Competition (reference): received tenders, from BT-759 'tenders'.
+Inputs: $PIVOT_DIR/*.jsonl (fields from r2_fetch_eforms_api.py FIELDS_MODE=pivot); $EFORMS_DIR and $EFORMS26_DIR jsonl for
+country, buyer and CPV (joined on publication-number). Output: results/revival/r23_pivotality.json
+"""
+import os, json, glob, platform, warnings
+from pathlib import Path
+import numpy as np, pandas as pd, pyfixest as pf
+warnings.filterwarnings("ignore")
+OUT = Path(__file__).resolve().parents[2]/"results"/"revival"
+meta = {}
+for d in [os.environ["EFORMS_DIR"], os.environ.get("EFORMS26_DIR", "")]:
+    for fn in glob.glob(f"{d}/*.jsonl") if d else []:
+        for line in open(fn):
+            x = json.loads(line)
+            cpv = (x.get("BT-262-Lot") or x.get("classification-cpv") or [""])[0]
+            meta[x["publication-number"]] = ((x.get("organisation-country-buyer") or [None])[0],
+                                             (x.get("buyer-identifier") or [None])[0] or json.dumps(x.get("buyer-name"), sort_keys=True),
+                                             cpv[:2], (x.get("dispatch-date") or "")[:4])
+rows = []
+for fn in sorted(glob.glob(os.environ["PIVOT_DIR"] + "/*.jsonl")):
+    for line in open(fn):
+        x = json.loads(line)
+        lots = set(x.get("BT-137-Lot") or []); res = x.get("BT-13713-LotResult") or []
+        if len(lots) != 1 or len(set(res)) > 1: continue
+        lo, win = x.get("BT-710-LotResult"), x.get("BT-720-Tender")
+        if not lo or not win: continue
+        try: lo = min(float(v) for v in lo); w = [float(v) for v in win]
+        except ValueError: continue
+        if len(w) != 1 or lo <= 0: continue
+        m = meta.get(x["publication-number"])
+        if not m: continue
+        crit = set(x.get("BT-539-Lot") or [])
+        types, vals = x.get("BT-760-LotResult") or [], x.get("BT-759-LotResult") or []
+        tv = [int(float(v)) for t, v in zip(types, vals) if t == "tenders"] if len(types) == len(vals) else []
+        rows.append(dict(pub=x["publication-number"], country=m[0], buyer=m[1], cpv2=m[2], yr=m[3], r=w[0]/lo,
+                         green=int(bool(set(x.get("BT-805-Lot") or []) - {"none"} or set(x.get("BT-774-Lot") or []) - {"none"})),
+                         crit="price-only" if crit == {"price"} else ("missing" if not crit else "quality/cost"),
+                         tenders=min(tv) if tv else np.nan))
+d = pd.DataFrame(rows); R = {"n_joined": len(d)}
+R["excluded"] = {"r_below_0.999": int((d.r < 0.999).sum()), "r_above_3": int((d.r > 3).sum()), "ESP": int((d.country == "ESP").sum())}
+d = d[(d.r >= 0.999) & (d.r <= 3) & (d.country != "ESP")].copy()
+d["non_lowest"] = (d.r > 1.001).astype(int); d["prem"] = np.log(d.r).clip(lower=0); d["cty"] = d.country + "_" + d.cpv2 + "_" + d.yr
+R["n_analysis"] = len(d); R["n_buyers"] = int(d.buyer.nunique()); R["countries"] = int(d.country.nunique())
+R["raw"] = {f"{c}|green={g}": {"n": int(len(s)), "non_lowest": round(s.non_lowest.mean(), 3), "mean_log_premium": round(s.prem.mean(), 4),
+            "median_premium_if_non_lowest": round(float(np.expm1(s.prem[s.non_lowest == 1].median())), 3) if s.non_lowest.sum() else None}
+            for (c, g), s in d.groupby(["crit", "green"])}
+def est(data, fml, var="green"):
+    f = pf.feols(fml, data=data, vcov={"CRV1": "buyer"}); t = f.tidy().loc[var]
+    return {"b": round(float(t.Estimate), 4), "se": round(float(t["Std. Error"]), 4), "p": round(float(t["Pr(>|t|)"]), 4), "N": int(f._N)}
+q = d[d.crit == "quality/cost"]; p = d[d.crit == "price-only"]
+R["quality_cost"] = {"non_lowest_cty_fe": est(q, "non_lowest ~ green | cty"), "non_lowest_buyer_fe": est(q, "non_lowest ~ green | buyer + cpv2^yr"),
+                     "log_premium_cty_fe": est(q, "prem ~ green | cty"), "log_premium_buyer_fe": est(q, "prem ~ green | buyer + cpv2^yr")}
+R["placebo_price_only"] = {"non_lowest_cty_fe": est(p, "non_lowest ~ green | cty"), "log_premium_cty_fe": est(p, "prem ~ green | cty")}
+R["all_with_crit_control"] = {"non_lowest": est(d, "non_lowest ~ green + C(crit) | cty"), "log_premium": est(d, "prem ~ green + C(crit) | cty")}
+t = q.dropna(subset=["tenders"]).query("tenders >= 1 and tenders <= 200").assign(lt=lambda z: np.log(z.tenders), sb=lambda z: (z.tenders == 1).astype(int))
+R["competition_reference_quality_cost"] = {"single_bid": est(t, "sb ~ green | cty"), "log_tenders": est(t, "lt ~ green | cty")}
+R["by_country_quality_cost_non_lowest"] = {c: {"n": int(len(s)), "green": int(s.green.sum()), "gap": round(s[s.green == 1].non_lowest.mean() - s[s.green == 0].non_lowest.mean(), 3)}
+                                           for c, s in q.groupby("country") if s.green.sum() >= 30 and (s.green == 0).sum() >= 30}
+R["versions"] = {"python": platform.python_version(), "pandas": pd.__version__, "pyfixest": pf.__version__}
+json.dump(R, open(OUT/"r23_pivotality.json", "w"), indent=1, default=str); print(json.dumps(R, indent=1, default=str))

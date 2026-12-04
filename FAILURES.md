@@ -139,3 +139,8 @@ Rule: check identifier coverage by year before building a treatment; R18b (name 
 Tried: country × category clean/ZE shares from OPT-155/156 (2024–26) vs Directive 2019/1161 Annex targets (legislation.gov.uk text).
 Failed: inconsistent reporting (ZE > clean in DNK; DEU service contracts report ~96k "vehicles"); FRA/ITA/POL nearly absent.
 Rule: judge CVD bindingness on registrations or national CVD reports, not on eForms vehicle counts.
+
+## 2026-12-04 — eForms winning vs lowest tender values carry national reporting conventions
+Tried: pivotality (winner ≠ lowest tender) from BT-720 / BT-710 in single-lot awards, pooled (Jan–Apr 2024 prototype).
+Failed: Spain reports winning values incl. VAT (932/2,005 at r = 1.21); DEU often winner < lowest. Raw "green 43% vs 64%" gap vanished within country × CPV × year (+3.6 pp, SE 5.8).
+Rule: compare only within country × market or buyer; drop r < 1 and countries with VAT-inclusive winning values.
