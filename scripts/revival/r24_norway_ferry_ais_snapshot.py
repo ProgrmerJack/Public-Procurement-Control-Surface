@@ -51,13 +51,14 @@ for sb, g in ep.groupby("samband"):
         for mmsi, eps in seen.items():
             if len(eps) >= 2: rows.append(dict(samband=sb, day=str(day), mmsi=mmsi))
 v = pd.DataFrame(rows)
-mm = sorted(v.mmsi.unique()); info = []
+mm = sorted(int(x) for x in v.mmsi.unique()); info = []  # plain ints: json cannot encode numpy int64
 for k in range(0, len(mm), 50):
     r = post("ship/data/nsr/for-mmsis-imos", {"mmsi": mm[k:k+50], "imo": [], "callsign": [], "shipIds": []})
     info += [dict(mmsi=x["mmsino"], imo=x["imono"], shipname=x["shipname"], nsr_type=x["shiptypeeng"]) for x in r.get("data") or []]
 info = pd.DataFrame(info).drop_duplicates("mmsi")
 reg = pd.read_csv(f"{D}/model_Qry_Ferjer__2.csv")[["Navn fartøy", "IMOnr", "Byggeår", "Primær energibærer", "Energibærer 2", "Batteri?"]]
 reg.columns = ["reg_name", "imo", "built", "energy1", "energy2", "battery"]
+reg["imo"] = pd.to_numeric(reg.imo, errors="coerce"); info["imo"] = pd.to_numeric(info.imo, errors="coerce")
 out = (v.groupby(["samband", "mmsi"]).day.nunique().rename("days_seen").reset_index()
        .merge(info, on="mmsi", how="left").merge(reg, on="imo", how="left"))
 out.to_csv(f"{D}/conn_vessels_2024.csv", index=False)
