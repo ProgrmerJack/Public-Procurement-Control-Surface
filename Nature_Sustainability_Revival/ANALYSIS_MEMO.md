@@ -690,3 +690,29 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
 * Conclusion: municipal metered electricity rises at re-tender dates whether or not the ferry is electric, and not
   by a charger-sized amount. It does NOT corroborate the electrification mechanism. The AIS-modelled ferry result
   stays uncorroborated by measured data. Closed: no re-slicing of 10314.
+
+### Path 1 gate (global carbon-weighted GPP integrity funnel), checkpoints run 2026-12-04
+* **CP1 Oxford Climate Policy Monitor 2026: PASS, with corrections.**
+  * 135 procurement tools across 39 jurisdictions (page counts), ≤ 250.
+  * The proposal's counts were partly wrong: South Africa 0 (not 9), Indonesia 5 (not 11), USA 4 (not 2).
+  * The data are per-firm completed survey forms (.docx, X-marked, machine-parsable) in ZIPs on each jurisdiction
+    page, not a single CSV.
+  * German sample (18 surveys = 6 tools × 3 law firms): field completeness 89–100% (tier, sector, opt-out,
+    sanctions, mandatory/voluntary). Several firms code each tool, which gives built-in independent multi-coding.
+  * Scores saturate: procurement Ambition = 100 in 19 of 36 scored jurisdictions; Comprehensiveness = 100 almost
+    everywhere.
+  * Example: the German VgV survey states it "does not … contain any mandatory environmental requirements", yet
+    the tool is coded mandatory for national agencies and Germany scores Ambition 100.
+* **CP2 MRIO denominator: feasible, but the proposal's route fails.** The OECD GHGFP 2025 expenditure dataflow
+  splits final demand only into CONS (all final consumption) and CAP (all capital formation); there is no
+  government split. The public footprint must be computed from the ICIO or EXIOBASE tables (EXIOBASE 3.8.2 on
+  Zenodo has a government final-consumption column), plus a public GFCF share. No peer-reviewed global estimate
+  was found (search level): only WEF/BCG 2022 (15%, consulting) and country studies (Norway, Denmark, Canada,
+  Austria, Germany).
+* **CP3 eForms: FAILS on pivotality, borderline on text.**
+  * 6,641 multi-bid green awards with BT-710/BT-720 in the cleaned frame, against ≥ 15,000 required.
+  * Substantive text (> 100 characters): 37% in BT-777 (the green-specific field), 61% in BT-777 or BT-540.
+* **CP4 scoop: partly checked.** OxGAP "Procurement for the Planet" (Oct 2026) is qualitative (60+ interviews plus
+  CPM tracking), and its key finding 3 calls for better data. There is no carbon-weighted or contract-microdata
+  audit, so it is complementary, not a scoop. Further OxGAP papers are announced. The e-mail to the CPM team is
+  for the author to send.
