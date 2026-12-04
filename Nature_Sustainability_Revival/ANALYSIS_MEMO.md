@@ -480,13 +480,15 @@ and limited effect".
 
 **Display items (planned):**
 * Fig. 1: slack atlas, ex-ante attainment vs delivery evidence, cost ring, slack valves (built: `results/revival/figures/fig1_slack_atlas.png`, R33);
-* Fig. 2: award-level pivotality and the 30% floor (R23/R29);
+* Fig. 2: award-level pivotality and the 30% floor (R23/R29; built: `results/revival/figures/fig2_floor_pivotality.png`, R34);
 * Fig. 3: Norway ferries, event study and placebos (R25/R27);
 * Fig. 4: cost side compressed (voluntary criteria; mandates);
 * Extended Data: erosion, price associations, stakes, dose-response, greener-winner tests, US federal ZEV.
 
-**Preprint:** Research Square rs-8767793 (the superseded predecessor with withdrawn claims) must be withdrawn or
-versioned and disclosed in the cover letter before submission.
+**Preprint (resolved 2026-12-04):** keep Research Square rs-8767793 (v1, CC BY 4.0, no Nature imprint). Do not withdraw
+it, and do not post the new paper as its v2. Disclose it, and the earlier NS submission, at submission. Cite it in Methods
+where its data processing is reused, and recycle no text. Draft wording: `Nature_Sustainability_Revival/PREPRINT_DISCLOSURE.md`.
+Optional: a corrective v2 of the same study that lists the claims since withdrawn (section 4).
 ## 4. Earlier claims withdrawn (unchanged)
 
 * Directive −7.2 pp: now +3.5 on clean data.
