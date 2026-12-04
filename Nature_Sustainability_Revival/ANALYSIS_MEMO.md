@@ -514,3 +514,16 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   tier, coded from the atlas and our own estimates. Data: `results/revival/fig1_slack_atlas_data.csv`.
 * Limitation, stated in the figure title and caption: delivery is measured for 9 of 37 cells, all chosen by data
   availability. The figure shows where the evidence sits; it is not a cross-instrument test.
+
+### Independent desk review, fresh context (2026-12-04, after R32–R34)
+* Reviewer setup: no memory of earlier reviews. Its package was cleaned of all earlier verdicts (sections 0, 2 and 3,
+  Figs 1–2, disclosure draft). It judged the work assuming all results are true.
+* Verdict: borderline, leaning decline; ~25–30% chance of being sent out, ~45–50% with the fixes below.
+* Main objection: the thesis is a conditional, and the atlas cannot test it. 28 of 37 cells have no delivery measured,
+  and no slack cell does. The slack-valve refinement looks like it can absorb any outcome.
+* Fixes, ranked:
+  1. Measure delivery for 3–4 slack cells (Buy Clean CO/NY/MN, CA state fleet) plus more binding cells, with one
+     outcome definition, and report the slack–delivery gradient.
+  2. Code valves open/closed for all cells before looking at delivery, using two coders; otherwise demote valves.
+  3. Use metered ferry energy and cut the retired material.
+* Fig. 1: put the size of the delivered change on the y-axis and plot unmeasured cells as a rug. Format: Analysis.
