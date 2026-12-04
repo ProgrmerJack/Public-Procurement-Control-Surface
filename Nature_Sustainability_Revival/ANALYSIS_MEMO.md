@@ -304,6 +304,20 @@ collapsed when it was revoked) are the closed-valve binding cases.
     contract 2010–26; county contract payments; operator connection budgets).
   * So for the paper's one causal binding case, slack (~0 electric pre-2015), delivery (−24% ITT) and a bounded cost
     are now measured together.
+* **Cross-country contrast: Finland (descriptive, 2026-12-04).**
+  * Finnish municipal ferry emissions (Syke ALas, subsector 'Lau', built from route-level fuel consumption supplied by
+    the tendering agency, Varsinais-Suomi ELY) were flat: 20.0 kt CO₂e (2019) → 20.0 kt (2024); 19–25 kt in
+    2005–2024.
+  * Finnish ferry tenders scored emissions (e.g. 30/100 points) but did not require them until the 2026 Lake
+    Finland contracts.
+  * Norway's car-ferry segment (MarU) fell 358 → 260 kt (2019 → 2024, −27%) under the binding requirement.
+  * No other country has a mature binding multi-connection ferry requirement:
+    * Denmark: 2 routes;
+    * Sweden/Västtrafik: from Dec 2025;
+    * Netherlands: from 2029;
+    * Scotland: state fleet purchase.
+  * Finland's 2026–27 contracts allow a future pre-registered replication. Data: `/home/user/zdata/second_case/`;
+    notes `second_case_ferries_elsewhere.md`.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data
