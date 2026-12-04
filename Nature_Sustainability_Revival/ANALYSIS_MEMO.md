@@ -6,47 +6,49 @@
 (held-out 2026 data). Each was committed *before* the data it governs were fetched.
 **Legal sources:** `LEGAL_DATES.md`, `MANDATES_RESEARCH.md`.
 
-## 0. Bottom line (v4: claim discipline after the second editor review, plus stringency and "teeth" tests)
+## 0. Bottom line (v5, 2026-12-04: restructured after the desk review; claims limited to what results support)
 
 ### Headline (Analysis framing)
-> **Voluntary green procurement criteria carry no detectable competition or price penalty, in Europe and the United States,
-> even when heavily weighted. Universal mandates may cost up to ~5 pp of single bidding.**
->
-> The paper **bounds the costs** of green procurement. It does **not** establish environmental benefits: delivered-outcome
-> tests are null. **New (R19, locked):** in Swedish municipalities, losing competition in food tenders does not reduce the
-> organic share of food actually bought (effects below −0.4 pp and above +1.4 pp ruled out).
+> **Green public procurement rules change outcomes only as far as they exceed what buyers and suppliers already do.**
+> Most rules we can measure sit at or below existing practice, which is why they cost little and deliver little. Where
+> a requirement exceeded practice and bound on the delivered attribute, emissions fell: Norwegian ferry contracts
+> re-tendered under a zero/low-emission requirement reduced modelled passenger-vessel CO₂e in affected municipalities
+> by **24% (ITT; robust estimators −24% to −26%)**, corroborated by metered coastal-transport electricity.
 
-* **Voluntary green award criteria** leave single bidding unchanged or lower in:
-  * 2.1 M EU awards, 2012–23 (0.0 pp within buyer × market);
-  * 0.4 M eForms awards under a locked plan (−2.2 pp);
-  * **0.23 M held-out 2026 awards, a pre-registered confirmation** (−1.0 pp, upper bound +0.4 pp);
-  * **US federal contracts** (−0.5 pp, SE 1.2).
-* **Price premium:** 0–1% in the EU; 0–3% cost growth in the US.
-* **Stringency dose-response (new):** in 2.1 M weighted awards (analysis sample; 3.59 M before filters), each +10 pp of environmental weight in the award
-  formula changes:
-  * single bidding by −0.07 pp (SE 0.07);
-  * bids by +0.2% (SE 0.15);
-  * price by −0.02% (SE 0.12).
-  * Even weights above 30% show no competition cost (−0.3 pp, SE 0.5).
-  * One bin, 20–30% weight, shows +2.8% price (p ≈ 0.01), with no overall gradient.
-  * The "costless because toothless" reading is therefore not supported: criteria with real weight in the award decision
-    are also costless.
-* **Universal mandates:** pooled across Italy CAM, the Clean Vehicles Directive and Lithuania, single bidding rises
-  **+2.5 pp (95% CI −0.2 to +5.1)**, so increases above ~5 pp are ruled out. Lithuania, which has the strongest first
-  stage, shows +2 to +7 pp: the one place where a modest trade-off appears.
+**Unifying quantity: ex-ante slack**, the share already compliant before a requirement applied (fixed coding rule;
+`results/revival/slack_atlas.csv`). It is measured three ways:
+* **Instrument level (atlas):**
+  * slack cells: Buy Clean California 80% compliant, California transit ICT 72%;
+  * binding cells: EGalim 31%, EU CVD buses 1/27 countries, US federal ZEV 0.5%, Norway ferries ~0;
+  * binding on a label: EPAct flex-fuel 1992.
+  * Expansion to 25–30 double-coded cells is in progress.
+* **Award level (pivotality, R23):**
+  * green criteria change the winner in at most ~2 pp more awards (upper bound ~3.5), at no premium;
+  * the proposed EU 30% quality floor (COM(2026) 590 Art. 98(4)) is already met by 77% of quality-weighted awards
+    but would bind on the 72% of awards below it, mostly price-only (R29: ~+6% winner changes, ~1% premium;
+    associational).
+* **Binding cases with delivered quantities:**
+  * Norway ferries (R25/R27, modelled emissions; placebos null);
+  * US federal ZEV order (R28): fleet ZEV share 0.6% → 3.9%, fleet electricity ×13. A petroleum reduction is not yet
+    visible.
 
-### Context (not the headline)
-* **Single bidding rose:**
-  * in the EU: 26% → 34–35% (2012 → 2026), within markets, plateauing since 2022;
-  * in US federal procurement: about half that rate;
-  * not in a mixed set of 14 other systems.
-  * The rise is supply-side: tender design explains ≈0%, and the entrant share is falling.
-  * In carbon-intensive sectors it is weakest: their 2017–23 trend CI includes zero.
-* **Single-bid awards are priced 13–17% above the buyer's estimate**, within buyer, in three EU datasets. That is
-  **an association, not an identified effect**. As an upper-bound illustration it implies €9–15 bn a year on
-  TED-visible contracts, against ~€1–3 bn for greening the same contracts.
-* **About a quarter of procurement-embodied emissions (~51 MtCO₂e a year, TED-visible)** are bought on a single bid. This
-  is the *stakes*, not an estimated effect.
+**Cost side, compressed to one display item:**
+* voluntary green criteria carry no detectable competition or price penalty in ~12 M EU and US awards, including a
+  pre-registered held-out 2026 confirmation and a flat weight dose-response;
+* universal mandates pooled: single bidding ≤ ~5 pp (+2.5 pp, CI −0.2 to +5.1).
+
+**Not yet shown, and the claim is worded accordingly:**
+* No single instrument yet has slack, cost and delivery all measured. The ferry cost per tonne is in progress.
+* The ferry outcome is AIS-based modelled emissions, corroborated by national metered electricity; the
+  connection-level metered energy request is pending.
+* "Three gates" is retired as a label: the label-slack type rests on one case (EPAct).
+
+**Extended Data only, not in the headline:**
+* single-bidding erosion 26% → 35%;
+* single-bid price associations (+12–15%);
+* € bn and MtCO₂e "stakes";
+* stringency dose-response detail;
+* greener-winner tests.
 
 ### What is NOT claimed (tested and null, reported transparently)
 * **Delivered environmental outcomes:** competition does not change the zero-emission or clean share of vehicles bought
