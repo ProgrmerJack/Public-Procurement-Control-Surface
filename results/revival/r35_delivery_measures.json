@@ -1,0 +1,156 @@
+{
+ "ntd_3": {
+  "label": "CA ICT large agencies",
+  "treated_agencies": 22,
+  "comparison_agencies": 76,
+  "start_MY": 2023,
+  "beta_pp": 1.42,
+  "se_crv1": 10.12,
+  "placebo_p_two_sided": 0.8761,
+  "treated_pre3_pp": 26.0,
+  "treated_post_pp": 23.6,
+  "post_buses": 539,
+  "outcome": "ze"
+ },
+ "ntd_35": {
+  "label": "NJ Transit",
+  "treated_agencies": 1,
+  "comparison_agencies": 76,
+  "start_MY": 2025,
+  "beta_pp": -1.52,
+  "se_crv1": 4.96,
+  "placebo_p_two_sided": 1.0,
+  "treated_pre3_pp": 4.3,
+  "treated_post_pp": 0.0,
+  "post_buses": 2,
+  "outcome": "ze",
+  "status": "not yet measurable (<30 post-rule buses)"
+ },
+ "ntd_37": {
+  "label": "CT DOT CTtransit",
+  "treated_agencies": 6,
+  "comparison_agencies": 76,
+  "start_MY": 2024,
+  "beta_pp": 51.64,
+  "se_crv1": 16.13,
+  "placebo_p_two_sided": 0.0115,
+  "treated_pre3_pp": 52.6,
+  "treated_post_pp": 100.0,
+  "post_buses": 56,
+  "outcome": "nondiesel"
+ },
+ "ntd_36": {
+  "label": "Maryland MTA",
+  "treated_agencies": 1,
+  "comparison_agencies": 76,
+  "start_MY": 2023,
+  "beta_pp": -12.24,
+  "se_crv1": 4.27,
+  "placebo_p_two_sided": 0.6598,
+  "treated_pre3_pp": 0.0,
+  "treated_post_pp": 0.0,
+  "post_buses": 138,
+  "outcome": "ze"
+ },
+ "ntd_anticipation_38": {
+  "label": "MBTA (law 2022, applies 2030)",
+  "beta_pp": -13.82,
+  "se": 5.06
+ },
+ "ntd_anticipation_39": {
+  "label": "CTA + Pace (law 2023, applies 2026)",
+  "beta_pp": -13.35,
+  "se": 5.4
+ },
+ "ca_fleet": {
+  "pre_trend_slope_pp_per_year": 5.0,
+  "forecast": [
+   30.3,
+   35.3
+  ],
+  "actual": [
+   30,
+   34
+  ],
+  "required": [
+   15,
+   20
+  ],
+  "mean_gap_pp": -0.83
+ },
+ "cvd": {
+  "eu27_change_pp": 9.43,
+  "ch_change_pp": 18.37,
+  "did_pp": -8.94,
+  "eu27_base_2019_20_pp": 5.2,
+  "within_eu_slope_change_on_headroom": 0.331,
+  "slope_se": 0.15,
+  "countries": 27
+ },
+ "japan_items": {
+  "stapler": {
+   "fy2000": 15.6,
+   "fy2017": 88.0,
+   "delta": 72.4,
+   "closed": 0.858
+  },
+  "plastic binder": {
+   "fy2000": 57.8,
+   "fy2017": 81.3,
+   "delta": 23.5,
+   "closed": 0.557
+  },
+  "fluorescent lamp": {
+   "fy2000": 37.0,
+   "fy2017": 72.4,
+   "delta": 35.4,
+   "closed": 0.562
+  },
+  "Hf fixture": {
+   "fy2000": 22.4,
+   "fy2017": 58.3,
+   "delta": 35.9,
+   "closed": 0.463
+  },
+  "plastic file": {
+   "fy2000": 29.0,
+   "fy2017": 51.6,
+   "delta": 22.6,
+   "closed": 0.318
+  },
+  "pencil lead": {
+   "fy2000": 4.5,
+   "fy2017": 43.5,
+   "delta": 39.0,
+   "closed": 0.408
+  },
+  "ballpoint pen": {
+   "fy2000": 13.0,
+   "fy2017": 25.5,
+   "delta": 12.5,
+   "closed": 0.144
+  },
+  "mechanical pencil": {
+   "fy2000": 15.6,
+   "fy2017": 24.0,
+   "delta": 8.4,
+   "closed": 0.1
+  },
+  "marking pen": {
+   "fy2000": 16.5,
+   "fy2017": 22.9,
+   "delta": 6.4,
+   "closed": 0.077
+  },
+  "ruler": {
+   "fy2000": 2.1,
+   "fy2017": 18.0,
+   "delta": 15.9,
+   "closed": 0.162
+  }
+ },
+ "japan_median": {
+  "delta_pp": 23.1,
+  "closed": 0.363
+ }
+}

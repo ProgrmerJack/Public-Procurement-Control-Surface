@@ -1,0 +1,12 @@
+cell_id,measure,delta_pp,se_pp,counterfactual,baseline_pp,target_pp,headroom_pp,headroom_closed,note
+3,"ze share of buses acquired (NTD), DiD vs 76 agencies",1.42,10.12,comparison,26.0,,,,CA ICT large agencies; MY>=2023; placebo p=0.8761
+37,"nondiesel share of buses acquired (NTD), DiD vs 76 agencies",51.64,16.13,comparison,52.6,100.0,47.4,1.089,CT DOT CTtransit; MY>=2024; placebo p=0.0115
+36,"ze share of buses acquired (NTD), DiD vs 76 agencies",-12.24,4.27,comparison,0.0,100.0,100.0,-0.122,Maryland MTA; MY>=2023; placebo p=0.6598
+40,LD ZEV share of state-fleet purchases (DGS) vs pre-rule trend,-0.83,,trend,23.0,,,,requirement 15-20% vs actual 30-34% (slack): no headroom
+6,"ZE share of new bus+coach registrations (Eurostat), EU27 vs Switzerland",-8.94,,comparison,5.2,19.574074074074073,14.37,-0.622,one comparison country; coaches included
+21,"market share of compliant goods FY2000->FY2017 (MOE fig. 1-3), median of 10 items",23.05,,before-after,16.1,100.0,83.9,0.363,"market-wide, 17 years, no counterfactual; headroom_closed = median of item ratios"
+7,"battery share of car-ferry energy (MarU), ITT staggered DiD",20.11,3.71,comparison,9.49,100.0,90.51,0.222,municipality ITT; also -24% modelled CO2e
+10,"ZEV share of federal acquisitions (GSA FFR), FY2021 -> FY2023-24",14.1,,before-after,0.3,100.0,99.7,0.141,on/off: falls to 2.4% after revocation (R28b)
+4,share of canteens meeting the organic target (EGalim declarations),6.0,,before-after,31.0,100.0,69.0,0.087,unbalanced declarant set
+5,share of canteens meeting both targets,12.0,,before-after,12.0,100.0,88.0,0.136,unbalanced declarant set
+11,share of procurements meeting the 30% rule (DFO),19.0,,before-after,56.0,100.0,44.0,0.432,2023 -> 2025; partly anticipatory
