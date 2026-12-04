@@ -16,8 +16,10 @@ outcomes**.
 1. **Europe's procurement markets are thinning.**
    * Single bidding rose ~1 pp a year within markets (2016→2022) and has stayed at **34–35% through 2026**. It rose in
      93% of EU/EEA countries and in every carbon tier.
-   * The rise is **absent outside the EU:** −0.4 pp a year across 14 non-EU systems, a difference of +1.6 pp a year
-     (p = 0.0001).
+   * The rise is **much weaker outside the EU:**
+     * −0.4 pp a year across 14 non-EU OCDS systems (difference +1.6 pp a year, p = 0.0001);
+     * +0.24 to +0.58 pp a year within office × product in **US federal procurement** (FPDS, FY2012–25), about half the
+       EU rate.
    * It is driven by the **supply side**:
      * tender design explains **0%** of the trend, and the trend persists within buyer;
      * the entrant share of awards falls 1.2 pp a year;
@@ -27,8 +29,10 @@ outcomes**.
 2. **Thin markets are expensive.** Single-bid awards cost **+13% (TED 2012–23), +16% (eForms 2024–25) and +17% (2026,
    pre-registered)** relative to the buyer's estimate. That is ~**€9–15 bn a year** in TED-visible contracts.
 3. **Green criteria are not the problem.**
-   * Voluntary green award criteria show **no competition cost** in three independent samples: 2.1 M legacy awards;
-     0.4 M eForms awards under a locked plan; and **0.23 M held-out 2026 awards (pre-registered, confirmed)**.
+   * Voluntary green award criteria show **no competition cost** in three independent EU samples (2.1 M legacy awards;
+     0.4 M eForms awards under a locked plan; **0.23 M held-out 2026 awards, pre-registered and confirmed**) **and in US
+     federal procurement**. US sustainability clauses change the single-offer probability by −0.5 pp (SE 1.2) within
+     office × product × year (N = 137 k), and add 0–3% post-award cost growth.
    * Their price premium is **0–1%**.
    * Universal green **mandates** have at most a modest competition cost. Pooling Italy CAM, the Clean Vehicles
      Directive and Lithuania gives **+2.5 pp (95% CI −0.2 to +5.1)**. Lithuania has the strongest first stage and shows
@@ -64,7 +68,7 @@ outcomes**.
 | Open Contracting registry (OCDS) | 14 non-EU series | ~4.7 M tenders | R9 |
 | Green-supplier registries: SBTi, EMAS (EC register), EU Ecolabel (ECAT), EU ETS Union Registry with verified emissions | 2026 snapshots | 38.5 k firms | R8, R12 |
 | National legislation (IT, LT, NO and 25 Clean Vehicles Directive transpositions) | — | — | R7, R15 |
-| US FPDS / USAspending | FY2012–25 | *running* | generality (pending) |
+| US FPDS / USAspending archive (all contracts) | FY2012–25 | 57 M actions; 200 k competed base awards ≥$250k (main sample) | generality (`results/revival/us/`) |
 
 ## 2. Results (all numbers taken from the JSON outputs)
 
@@ -115,6 +119,19 @@ outcomes**.
 | Norway (≥30% environmental weight, 2024; exploratory) | not observable (flags unreported) | −1.9 pp (p = 0.06) |
 | **Pooled (IT, CVD, LT)** | | **+2.5 pp (95% CI −0.2 to +5.1)** |
 
+### US generality (FPDS; `results/revival/us/us_results.json`)
+* **Single-offer trend** (within office × PSC4), pp/yr:
+  * main sample: +0.24 (SE 0.13);
+  * FY2012–23: +0.53 (SE 0.17);
+  * awards ≥$25k: +0.51 (SE 0.10);
+  * all standalone awards: +0.58 (SE 0.14).
+* **Sustainability clauses** (FAR 52.223 / energy-efficient / bio-based / environmentally preferable):
+  * single offer: −0.005 (SE 0.012) within office × PSC4 × FY; −0.022 (SE 0.006) with office FE + PSC4 × FY FE;
+  * log(offers): +0.007 to +0.050.
+* **Prices:** FPDS has no buyer estimate, so the bid-versus-estimate premium cannot be tested. Post-award cost growth
+  for single-offer awards is ≤1%.
+* **Carbon-intensive NAICS:** no interactions are significant.
+
 ### R11 — delivered clean-vehicle outcomes (null)
 * 4,240 notices (2,833 single-result) report the vehicles bought.
 * Effect of a contested tender:
@@ -136,7 +153,7 @@ outcomes**.
 **Strongest title:** "Thinning supplier markets, not green criteria, limit Europe's climate procurement".
 
 **Strengths an editor will see:**
-* breadth: ~12 M awards, six sources, Europe vs 14 systems;
+* breadth: ~12 M EU awards, six sources, 14 non-EU systems, and the US federal universe;
 * two pre-registrations, with the confirmatory replication on held-out 2026 data;
 * a counter-intuitive, policy-timed message ahead of the directive revision, NZIA and Clean Industrial Deal procurement
   rules: green criteria are not what makes procurement uncompetitive or expensive;
