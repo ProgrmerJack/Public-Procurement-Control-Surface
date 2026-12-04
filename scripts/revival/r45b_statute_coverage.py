@@ -76,7 +76,7 @@ def group_weights(groups, fleet=0.5):
         if k in g: w[k] = 1.0
     w["public_direct"] = min(1.0, w["public_direct"]); return w
 
-LAYERS = ["paper", "binding", "env", "numeric", "numeric_binds_beyond_practice"]
+LAYERS = ["paper", "binding", "env", "numeric", "numeric_binds_beyond_practice", "numeric_binds_or_partly"]
 def coverage(codes, P, col="proc_lo_Mt", fleet=0.5, sng_fallback=0.5, beyond=None):
     """codes: one row per tool with jurisdiction, in_force_ref, binding_on_buyers, env_requirement, numeric, scope_env,
     scope_numeric, tiers. beyond: set of tool_ids whose numeric threshold exceeds pre-rule practice."""
@@ -90,7 +90,12 @@ def coverage(codes, P, col="proc_lo_Mt", fleet=0.5, sng_fallback=0.5, beyond=Non
             if t.env_requirement == 1: spec.append(("env", t.scope_env))
             if t.env_requirement == 1 and t.numeric == 1:
                 spec.append(("numeric", t.scope_numeric))
-                if beyond is not None and t.tool_id in beyond: spec.append(("numeric_binds_beyond_practice", t.scope_numeric))
+                if beyond is not None:
+                    # only groups that are both in the numeric scope and carry a sourced baseline verdict
+                    num_g = {x.strip() for x in str(t.scope_numeric).split(";")}
+                    for lay, verd in [("numeric_binds_beyond_practice", ("binds",)), ("numeric_binds_or_partly", ("binds", "partly"))]:
+                        g_ = sorted(set().union(*[set(str(r.groups).split(";")) for r in beyond.itertuples() if r.tool_id == t.tool_id and r.verdict in verd] or [set()]) & (num_g | ({"vehicles", "energy", "buildings_ops", "construction", "equipment", "food", "other"} if "all" in num_g else set())))
+                        if g_: spec.append((lay, ";".join(g_)))
         for r in regions_of(t.jurisdiction):
             for tier in tiers:
                 tk = "sub_CA" if (t.jurisdiction == "california" and tier == "sub") else tier
@@ -135,7 +140,7 @@ def china_cov(P, scen, fleet=0.5):
 if __name__ == "__main__":
     C = pd.read_csv(RES/"r45_statute_codes_adjudicated.csv")
     BL = RES/"r45_binds_beyond_practice.csv"
-    beyond = set(pd.read_csv(BL).query("verdict == 'binds'").tool_id) if BL.exists() else None
+    beyond = pd.read_csv(BL) if BL.exists() else None
     def bound(which):
         d = C.copy()
         for c in ["in_force_ref", "binding_on_buyers", "env_requirement", "numeric"]:
@@ -160,7 +165,7 @@ if __name__ == "__main__":
             cn, cntot = china_cov(P, scen); world = res["denominators_Gt"]["world"]*1e3; ap = res["denominators_Gt"]["assessed"]*1e3 + cntot
             for layer in LAYERS:
                 cv = cn.get(layer, cn["numeric"] if layer == "numeric_binds_beyond_practice" else 0.0)
-                if layer == "numeric_binds_beyond_practice": cv = 0.0   # China: handled in baselines (NEV floor below market share)
+                if layer.startswith("numeric_binds"): cv = 0.0   # China: NEV 30% floor and star list are slack (baselines.csv)
                 res[layer]["incl_china_Gt"] = round((res[layer]["Gt"]*1e3 + cv)/1e3, 3)
                 res[layer]["pct_assessed_incl_china"] = round(100*(res[layer]["Gt"]*1e3 + cv)/ap, 1)
                 res[layer]["pct_world_incl_china"] = round(100*(res[layer]["Gt"]*1e3 + cv)/world, 1)

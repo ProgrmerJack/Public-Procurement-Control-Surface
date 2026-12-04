@@ -1,0 +1,815 @@
+{
+ "protocol": "R45_STATUTE_CODING_PROTOCOL.md",
+ "n_tools": 107,
+ "reference_date": "2025-12-31",
+ "icio": {
+  "central": {
+   "paper": {
+    "Gt": 1.197,
+    "pct_assessed": 39.2,
+    "pct_world": 16.2,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.085,
+     "elec_heat": 0.135,
+     "construction": 0.285,
+     "equipment": 0.11,
+     "food": 0.061,
+     "public_direct": 0.105,
+     "other": 0.417
+    },
+    "incl_china_Gt": 4.686,
+    "pct_assessed_incl_china": 71.7,
+    "pct_world_incl_china": 63.3
+   },
+   "binding": {
+    "Gt": 1.172,
+    "pct_assessed": 38.4,
+    "pct_world": 15.8,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.084,
+     "elec_heat": 0.131,
+     "construction": 0.28,
+     "equipment": 0.107,
+     "food": 0.059,
+     "public_direct": 0.104,
+     "other": 0.407
+    },
+    "incl_china_Gt": 1.765,
+    "pct_assessed_incl_china": 27.0,
+    "pct_world_incl_china": 23.9
+   },
+   "env": {
+    "Gt": 0.604,
+    "pct_assessed": 19.8,
+    "pct_world": 8.2,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.032,
+     "elec_heat": 0.066,
+     "construction": 0.124,
+     "equipment": 0.075,
+     "food": 0.021,
+     "public_direct": 0.043,
+     "other": 0.243
+    },
+    "incl_china_Gt": 1.197,
+    "pct_assessed_incl_china": 18.3,
+    "pct_world_incl_china": 16.2
+   },
+   "numeric": {
+    "Gt": 0.172,
+    "pct_assessed": 5.6,
+    "pct_world": 2.3,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.01,
+     "elec_heat": 0.012,
+     "construction": 0.023,
+     "equipment": 0.052,
+     "food": 0.003,
+     "public_direct": 0.008,
+     "other": 0.065
+    },
+    "incl_china_Gt": 0.383,
+    "pct_assessed_incl_china": 5.9,
+    "pct_world_incl_china": 5.2
+   },
+   "numeric_binds_beyond_practice": {
+    "Gt": 0.001,
+    "pct_assessed": 0.0,
+    "pct_world": 0.0,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.0,
+     "elec_heat": 0.001,
+     "construction": 0.0,
+     "equipment": 0.0,
+     "food": 0.0,
+     "public_direct": 0.0,
+     "other": 0.0
+    },
+    "incl_china_Gt": 0.001,
+    "pct_assessed_incl_china": 0.0,
+    "pct_world_incl_china": 0.0
+   },
+   "numeric_binds_or_partly": {
+    "Gt": 0.049,
+    "pct_assessed": 1.6,
+    "pct_world": 0.7,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.004,
+     "elec_heat": 0.001,
+     "construction": 0.0,
+     "equipment": 0.011,
+     "food": 0.001,
+     "public_direct": 0.002,
+     "other": 0.03
+    },
+    "incl_china_Gt": 0.049,
+    "pct_assessed_incl_china": 0.7,
+    "pct_world_incl_china": 0.7
+   },
+   "denominators_Gt": {
+    "world": 7.4,
+    "assessed": 3.05
+   },
+   "denominators_pct_world": {
+    "assessed": 41.2
+   },
+   "sng_fallback_regions": [
+    "ARE",
+    "EGY",
+    "RU",
+    "SAU",
+    "SGP",
+    "VNM"
+   ],
+   "china_Gt": 3.489,
+   "assessed_plus_china_pct_world": 88.4
+  },
+  "coder_lower": {
+   "paper": {
+    "Gt": 1.197,
+    "pct_assessed": 39.2,
+    "pct_world": 16.2,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.085,
+     "elec_heat": 0.135,
+     "construction": 0.285,
+     "equipment": 0.11,
+     "food": 0.061,
+     "public_direct": 0.105,
+     "other": 0.417
+    },
+    "incl_china_Gt": 4.686,
+    "pct_assessed_incl_china": 71.7,
+    "pct_world_incl_china": 63.3
+   },
+   "binding": {
+    "Gt": 1.172,
+    "pct_assessed": 38.4,
+    "pct_world": 15.8,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.084,
+     "elec_heat": 0.131,
+     "construction": 0.28,
+     "equipment": 0.107,
+     "food": 0.059,
+     "public_direct": 0.104,
+     "other": 0.407
+    },
+    "incl_china_Gt": 1.593,
+    "pct_assessed_incl_china": 24.4,
+    "pct_world_incl_china": 21.5
+   },
+   "env": {
+    "Gt": 0.599,
+    "pct_assessed": 19.6,
+    "pct_world": 8.1,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.03,
+     "elec_heat": 0.066,
+     "construction": 0.124,
+     "equipment": 0.074,
+     "food": 0.019,
+     "public_direct": 0.042,
+     "other": 0.243
+    },
+    "incl_china_Gt": 1.02,
+    "pct_assessed_incl_china": 15.6,
+    "pct_world_incl_china": 13.8
+   },
+   "numeric": {
+    "Gt": 0.172,
+    "pct_assessed": 5.6,
+    "pct_world": 2.3,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.01,
+     "elec_heat": 0.012,
+     "construction": 0.023,
+     "equipment": 0.052,
+     "food": 0.003,
+     "public_direct": 0.008,
+     "other": 0.065
+    },
+    "incl_china_Gt": 0.211,
+    "pct_assessed_incl_china": 3.2,
+    "pct_world_incl_china": 2.8
+   },
+   "numeric_binds_beyond_practice": {
+    "Gt": 0.001,
+    "pct_assessed": 0.0,
+    "pct_world": 0.0,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.0,
+     "elec_heat": 0.001,
+     "construction": 0.0,
+     "equipment": 0.0,
+     "food": 0.0,
+     "public_direct": 0.0,
+     "other": 0.0
+    },
+    "incl_china_Gt": 0.001,
+    "pct_assessed_incl_china": 0.0,
+    "pct_world_incl_china": 0.0
+   },
+   "numeric_binds_or_partly": {
+    "Gt": 0.049,
+    "pct_assessed": 1.6,
+    "pct_world": 0.7,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.004,
+     "elec_heat": 0.001,
+     "construction": 0.0,
+     "equipment": 0.011,
+     "food": 0.001,
+     "public_direct": 0.002,
+     "other": 0.03
+    },
+    "incl_china_Gt": 0.049,
+    "pct_assessed_incl_china": 0.7,
+    "pct_world_incl_china": 0.7
+   },
+   "denominators_Gt": {
+    "world": 7.4,
+    "assessed": 3.05
+   },
+   "denominators_pct_world": {
+    "assessed": 41.2
+   },
+   "sng_fallback_regions": [
+    "ARE",
+    "EGY",
+    "RU",
+    "SAU",
+    "SGP",
+    "VNM"
+   ],
+   "china_Gt": 3.489,
+   "assessed_plus_china_pct_world": 88.4
+  },
+  "coder_upper": {
+   "paper": {
+    "Gt": 1.197,
+    "pct_assessed": 39.2,
+    "pct_world": 16.2,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.085,
+     "elec_heat": 0.135,
+     "construction": 0.285,
+     "equipment": 0.11,
+     "food": 0.061,
+     "public_direct": 0.105,
+     "other": 0.417
+    },
+    "incl_china_Gt": 4.686,
+    "pct_assessed_incl_china": 71.7,
+    "pct_world_incl_china": 63.3
+   },
+   "binding": {
+    "Gt": 1.172,
+    "pct_assessed": 38.4,
+    "pct_world": 15.8,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.084,
+     "elec_heat": 0.131,
+     "construction": 0.28,
+     "equipment": 0.107,
+     "food": 0.059,
+     "public_direct": 0.104,
+     "other": 0.407
+    },
+    "incl_china_Gt": 1.832,
+    "pct_assessed_incl_china": 28.0,
+    "pct_world_incl_china": 24.8
+   },
+   "env": {
+    "Gt": 0.674,
+    "pct_assessed": 22.1,
+    "pct_world": 9.1,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.034,
+     "elec_heat": 0.072,
+     "construction": 0.158,
+     "equipment": 0.08,
+     "food": 0.025,
+     "public_direct": 0.046,
+     "other": 0.259
+    },
+    "incl_china_Gt": 1.334,
+    "pct_assessed_incl_china": 20.4,
+    "pct_world_incl_china": 18.0
+   },
+   "numeric": {
+    "Gt": 0.203,
+    "pct_assessed": 6.7,
+    "pct_world": 2.7,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.01,
+     "elec_heat": 0.032,
+     "construction": 0.023,
+     "equipment": 0.052,
+     "food": 0.003,
+     "public_direct": 0.018,
+     "other": 0.065
+    },
+    "incl_china_Gt": 0.481,
+    "pct_assessed_incl_china": 7.3,
+    "pct_world_incl_china": 6.5
+   },
+   "numeric_binds_beyond_practice": {
+    "Gt": 0.001,
+    "pct_assessed": 0.0,
+    "pct_world": 0.0,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.0,
+     "elec_heat": 0.001,
+     "construction": 0.0,
+     "equipment": 0.0,
+     "food": 0.0,
+     "public_direct": 0.0,
+     "other": 0.0
+    },
+    "incl_china_Gt": 0.001,
+    "pct_assessed_incl_china": 0.0,
+    "pct_world_incl_china": 0.0
+   },
+   "numeric_binds_or_partly": {
+    "Gt": 0.049,
+    "pct_assessed": 1.6,
+    "pct_world": 0.7,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.004,
+     "elec_heat": 0.001,
+     "construction": 0.0,
+     "equipment": 0.011,
+     "food": 0.001,
+     "public_direct": 0.002,
+     "other": 0.03
+    },
+    "incl_china_Gt": 0.049,
+    "pct_assessed_incl_china": 0.7,
+    "pct_world_incl_china": 0.7
+   },
+   "denominators_Gt": {
+    "world": 7.4,
+    "assessed": 3.05
+   },
+   "denominators_pct_world": {
+    "assessed": 41.2
+   },
+   "sng_fallback_regions": [
+    "ARE",
+    "EGY",
+    "RU",
+    "SAU",
+    "SGP",
+    "VNM"
+   ],
+   "china_Gt": 3.489,
+   "assessed_plus_china_pct_world": 88.4
+  },
+  "sens_fleet_share_0.3": {
+   "paper": 39.2,
+   "binding": 38.4,
+   "env": 19.9,
+   "numeric": 5.7,
+   "numeric_binds_beyond_practice": 0.0,
+   "numeric_binds_or_partly": 1.6
+  },
+  "sens_fleet_share_0.7": {
+   "paper": 39.2,
+   "binding": 38.4,
+   "env": 19.8,
+   "numeric": 5.8,
+   "numeric_binds_beyond_practice": 0.0,
+   "numeric_binds_or_partly": 1.6
+  },
+  "sens_sng_fallback_0.3": {
+   "paper": 39.2,
+   "binding": 38.4,
+   "env": 19.8,
+   "numeric": 5.6,
+   "numeric_binds_beyond_practice": 0.0,
+   "numeric_binds_or_partly": 1.6
+  },
+  "sens_sng_fallback_0.7": {
+   "paper": 39.2,
+   "binding": 38.4,
+   "env": 19.8,
+   "numeric": 5.6,
+   "numeric_binds_beyond_practice": 0.0,
+   "numeric_binds_or_partly": 1.6
+  },
+  "sens_public_investment_incl_PPP": {
+   "paper": 39.3,
+   "binding": 38.5,
+   "env": 19.8,
+   "numeric": 5.6,
+   "numeric_binds_beyond_practice": 0.0,
+   "numeric_binds_or_partly": 1.6
+  }
+ },
+ "exiobase": {
+  "central": {
+   "paper": {
+    "Gt": 1.5,
+    "pct_assessed": 40.1,
+    "pct_world": 18.5,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.122,
+     "elec_heat": 0.118,
+     "construction": 0.283,
+     "equipment": 0.117,
+     "food": 0.079,
+     "public_direct": 0.353,
+     "other": 0.428
+    },
+    "incl_china_Gt": 5.152,
+    "pct_assessed_incl_china": 69.7,
+    "pct_world_incl_china": 63.4
+   },
+   "binding": {
+    "Gt": 1.476,
+    "pct_assessed": 39.4,
+    "pct_world": 18.2,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.12,
+     "elec_heat": 0.117,
+     "construction": 0.277,
+     "equipment": 0.111,
+     "food": 0.079,
+     "public_direct": 0.351,
+     "other": 0.422
+    },
+    "incl_china_Gt": 2.097,
+    "pct_assessed_incl_china": 28.4,
+    "pct_world_incl_china": 25.8
+   },
+   "env": {
+    "Gt": 0.717,
+    "pct_assessed": 19.2,
+    "pct_world": 8.8,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.042,
+     "elec_heat": 0.053,
+     "construction": 0.127,
+     "equipment": 0.063,
+     "food": 0.016,
+     "public_direct": 0.167,
+     "other": 0.249
+    },
+    "incl_china_Gt": 1.338,
+    "pct_assessed_incl_china": 18.1,
+    "pct_world_incl_china": 16.5
+   },
+   "numeric": {
+    "Gt": 0.186,
+    "pct_assessed": 5.0,
+    "pct_world": 2.3,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.012,
+     "elec_heat": 0.016,
+     "construction": 0.027,
+     "equipment": 0.042,
+     "food": 0.008,
+     "public_direct": 0.007,
+     "other": 0.073
+    },
+    "incl_china_Gt": 0.665,
+    "pct_assessed_incl_china": 9.0,
+    "pct_world_incl_china": 8.2
+   },
+   "numeric_binds_beyond_practice": {
+    "Gt": 0.001,
+    "pct_assessed": 0.0,
+    "pct_world": 0.0,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.0,
+     "elec_heat": 0.0,
+     "construction": 0.0,
+     "equipment": 0.0,
+     "food": 0.0,
+     "public_direct": 0.0,
+     "other": 0.0
+    },
+    "incl_china_Gt": 0.001,
+    "pct_assessed_incl_china": 0.0,
+    "pct_world_incl_china": 0.0
+   },
+   "numeric_binds_or_partly": {
+    "Gt": 0.062,
+    "pct_assessed": 1.7,
+    "pct_world": 0.8,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.006,
+     "elec_heat": 0.0,
+     "construction": 0.0,
+     "equipment": 0.008,
+     "food": 0.004,
+     "public_direct": 0.003,
+     "other": 0.04
+    },
+    "incl_china_Gt": 0.062,
+    "pct_assessed_incl_china": 0.8,
+    "pct_world_incl_china": 0.8
+   },
+   "denominators_Gt": {
+    "world": 8.13,
+    "assessed": 3.74
+   },
+   "denominators_pct_world": {
+    "assessed": 46.1
+   },
+   "sng_fallback_regions": [
+    "ARE",
+    "EGY",
+    "RU",
+    "SAU",
+    "SGP",
+    "VNM"
+   ],
+   "china_Gt": 3.652,
+   "assessed_plus_china_pct_world": 90.9
+  },
+  "coder_lower": {
+   "paper": {
+    "Gt": 1.5,
+    "pct_assessed": 40.1,
+    "pct_world": 18.5,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.122,
+     "elec_heat": 0.118,
+     "construction": 0.283,
+     "equipment": 0.117,
+     "food": 0.079,
+     "public_direct": 0.353,
+     "other": 0.428
+    },
+    "incl_china_Gt": 5.152,
+    "pct_assessed_incl_china": 69.7,
+    "pct_world_incl_china": 63.4
+   },
+   "binding": {
+    "Gt": 1.476,
+    "pct_assessed": 39.4,
+    "pct_world": 18.2,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.12,
+     "elec_heat": 0.117,
+     "construction": 0.277,
+     "equipment": 0.111,
+     "food": 0.079,
+     "public_direct": 0.351,
+     "other": 0.422
+    },
+    "incl_china_Gt": 1.66,
+    "pct_assessed_incl_china": 22.5,
+    "pct_world_incl_china": 20.4
+   },
+   "env": {
+    "Gt": 0.712,
+    "pct_assessed": 19.0,
+    "pct_world": 8.8,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.042,
+     "elec_heat": 0.053,
+     "construction": 0.127,
+     "equipment": 0.062,
+     "food": 0.013,
+     "public_direct": 0.167,
+     "other": 0.249
+    },
+    "incl_china_Gt": 0.896,
+    "pct_assessed_incl_china": 12.1,
+    "pct_world_incl_china": 11.0
+   },
+   "numeric": {
+    "Gt": 0.186,
+    "pct_assessed": 5.0,
+    "pct_world": 2.3,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.012,
+     "elec_heat": 0.016,
+     "construction": 0.027,
+     "equipment": 0.042,
+     "food": 0.008,
+     "public_direct": 0.007,
+     "other": 0.073
+    },
+    "incl_china_Gt": 0.228,
+    "pct_assessed_incl_china": 3.1,
+    "pct_world_incl_china": 2.8
+   },
+   "numeric_binds_beyond_practice": {
+    "Gt": 0.001,
+    "pct_assessed": 0.0,
+    "pct_world": 0.0,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.0,
+     "elec_heat": 0.0,
+     "construction": 0.0,
+     "equipment": 0.0,
+     "food": 0.0,
+     "public_direct": 0.0,
+     "other": 0.0
+    },
+    "incl_china_Gt": 0.001,
+    "pct_assessed_incl_china": 0.0,
+    "pct_world_incl_china": 0.0
+   },
+   "numeric_binds_or_partly": {
+    "Gt": 0.062,
+    "pct_assessed": 1.7,
+    "pct_world": 0.8,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.006,
+     "elec_heat": 0.0,
+     "construction": 0.0,
+     "equipment": 0.008,
+     "food": 0.004,
+     "public_direct": 0.003,
+     "other": 0.04
+    },
+    "incl_china_Gt": 0.062,
+    "pct_assessed_incl_china": 0.8,
+    "pct_world_incl_china": 0.8
+   },
+   "denominators_Gt": {
+    "world": 8.13,
+    "assessed": 3.74
+   },
+   "denominators_pct_world": {
+    "assessed": 46.1
+   },
+   "sng_fallback_regions": [
+    "ARE",
+    "EGY",
+    "RU",
+    "SAU",
+    "SGP",
+    "VNM"
+   ],
+   "china_Gt": 3.652,
+   "assessed_plus_china_pct_world": 90.9
+  },
+  "coder_upper": {
+   "paper": {
+    "Gt": 1.5,
+    "pct_assessed": 40.1,
+    "pct_world": 18.5,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.122,
+     "elec_heat": 0.118,
+     "construction": 0.283,
+     "equipment": 0.117,
+     "food": 0.079,
+     "public_direct": 0.353,
+     "other": 0.428
+    },
+    "incl_china_Gt": 5.152,
+    "pct_assessed_incl_china": 69.7,
+    "pct_world_incl_china": 63.4
+   },
+   "binding": {
+    "Gt": 1.476,
+    "pct_assessed": 39.4,
+    "pct_world": 18.2,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.12,
+     "elec_heat": 0.117,
+     "construction": 0.277,
+     "equipment": 0.111,
+     "food": 0.079,
+     "public_direct": 0.351,
+     "other": 0.422
+    },
+    "incl_china_Gt": 2.17,
+    "pct_assessed_incl_china": 29.4,
+    "pct_world_incl_china": 26.7
+   },
+   "env": {
+    "Gt": 0.796,
+    "pct_assessed": 21.2,
+    "pct_world": 9.8,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.048,
+     "elec_heat": 0.059,
+     "construction": 0.144,
+     "equipment": 0.083,
+     "food": 0.018,
+     "public_direct": 0.175,
+     "other": 0.268
+    },
+    "incl_china_Gt": 1.49,
+    "pct_assessed_incl_china": 20.2,
+    "pct_world_incl_china": 18.3
+   },
+   "numeric": {
+    "Gt": 0.314,
+    "pct_assessed": 8.4,
+    "pct_world": 3.9,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.012,
+     "elec_heat": 0.031,
+     "construction": 0.027,
+     "equipment": 0.042,
+     "food": 0.008,
+     "public_direct": 0.12,
+     "other": 0.073
+    },
+    "incl_china_Gt": 0.866,
+    "pct_assessed_incl_china": 11.7,
+    "pct_world_incl_china": 10.6
+   },
+   "numeric_binds_beyond_practice": {
+    "Gt": 0.001,
+    "pct_assessed": 0.0,
+    "pct_world": 0.0,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.0,
+     "elec_heat": 0.0,
+     "construction": 0.0,
+     "equipment": 0.0,
+     "food": 0.0,
+     "public_direct": 0.0,
+     "other": 0.0
+    },
+    "incl_china_Gt": 0.001,
+    "pct_assessed_incl_china": 0.0,
+    "pct_world_incl_china": 0.0
+   },
+   "numeric_binds_or_partly": {
+    "Gt": 0.062,
+    "pct_assessed": 1.7,
+    "pct_world": 0.8,
+    "by_group_Gt": {
+     "vehicles_fuel": 0.006,
+     "elec_heat": 0.0,
+     "construction": 0.0,
+     "equipment": 0.008,
+     "food": 0.004,
+     "public_direct": 0.003,
+     "other": 0.04
+    },
+    "incl_china_Gt": 0.062,
+    "pct_assessed_incl_china": 0.8,
+    "pct_world_incl_china": 0.8
+   },
+   "denominators_Gt": {
+    "world": 8.13,
+    "assessed": 3.74
+   },
+   "denominators_pct_world": {
+    "assessed": 46.1
+   },
+   "sng_fallback_regions": [
+    "ARE",
+    "EGY",
+    "RU",
+    "SAU",
+    "SGP",
+    "VNM"
+   ],
+   "china_Gt": 3.652,
+   "assessed_plus_china_pct_world": 90.9
+  },
+  "sens_fleet_share_0.3": {
+   "paper": 40.1,
+   "binding": 39.4,
+   "env": 20.0,
+   "numeric": 5.0,
+   "numeric_binds_beyond_practice": 0.0,
+   "numeric_binds_or_partly": 1.6
+  },
+  "sens_fleet_share_0.7": {
+   "paper": 40.1,
+   "binding": 39.4,
+   "env": 18.3,
+   "numeric": 5.0,
+   "numeric_binds_beyond_practice": 0.0,
+   "numeric_binds_or_partly": 1.7
+  },
+  "sens_sng_fallback_0.3": {
+   "paper": 40.1,
+   "binding": 39.4,
+   "env": 19.2,
+   "numeric": 5.0,
+   "numeric_binds_beyond_practice": 0.0,
+   "numeric_binds_or_partly": 1.7
+  },
+  "sens_sng_fallback_0.7": {
+   "paper": 40.1,
+   "binding": 39.4,
+   "env": 19.2,
+   "numeric": 5.0,
+   "numeric_binds_beyond_practice": 0.0,
+   "numeric_binds_or_partly": 1.7
+  },
+  "sens_public_investment_incl_PPP": {
+   "paper": 40.0,
+   "binding": 39.4,
+   "env": 19.1,
+   "numeric": 4.9,
+   "numeric_binds_beyond_practice": 0.0,
+   "numeric_binds_or_partly": 1.6
+  }
+ }
+}

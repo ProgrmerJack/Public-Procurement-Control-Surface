@@ -1,0 +1,8 @@
+tool_id,groups,verdict,source,note
+european-union#1,vehicles,binds,baselines.csv (CVD buses; CVD light-duty),"2019 zero-emission city buses ~12% vs 22.5% ZE sub-target; clean LDV 38.5% vs ~3% plug-in market share (market proxy)"
+european-union#2,buildings_ops,binds,baselines.csv (EED Art. 6),"3%/yr renovation of all public bodies' buildings to nZEB vs ~0.2%/yr deep-renovation rate; old Art. 5 central government only"
+european-union#2,equipment,partly,baselines.csv (EED Art. 7/Annex IV),"top two well-populated label classes track the market; extends to ~84% of volume outside central government"
+denmark#2,vehicles,binds,baselines.csv (CVD; Danish transposition),"national transposition of 2019/1161 - same targets"
+denmark#3,buildings_ops,binds,baselines.csv (EED Art. 6; Danish transposition),"transposes EED public-sector obligations"
+denmark#3,equipment,partly,baselines.csv (EED Art. 7; Danish transposition),"transposes EED Annex IV purchasing"
+japan#2,vehicles;equipment;food;other,partly,baselines.csv (Green Purchasing Act),"FY2001 44% of items at >=95% procurement; near-saturated since - binds at introduction, slack now"
