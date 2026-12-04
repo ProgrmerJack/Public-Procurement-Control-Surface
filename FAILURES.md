@@ -94,3 +94,8 @@ Rule: with <~30 treated clusters, size and test with placebo/randomisation infer
 Tried: R18 gate (not run): Kolada U07488 (resid SD 20.8 pp) × single-bid in municipal waste tenders (57 treated).
 Failed: placebo half-width 6.0 pp vs 5 pp effect → ratio 0.83. Denmark: no municipal outcome series found (DST).
 Rule: do not pursue waste-fuel or Danish municipal designs without a less noisy outcome series.
+
+## 2026-12-04 — Norway municipal building energy (KOSTRA 13231) × energy-tender competition: closed at the gate
+Tried: gate only: KOSTRA kWh/m² (FGK6; resid SD 0.30 log) × single-bid municipal energy awards in TED (7 treated).
+Failed: placebo half-width 0.28 log vs 0.05 effect → ratio 0.18.
+Rule: KOSTRA building energy too noisy and too few treated municipalities; do not pursue with TED treatments.
