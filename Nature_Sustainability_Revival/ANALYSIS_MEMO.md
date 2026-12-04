@@ -866,3 +866,24 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   * Official statistics: 2025 government procurement 3.32 trillion yuan; energy- and water-saving products 38.5 bn
     yuan (90.9% of those categories); eco-label 81.3 bn yuan (87.4%); green building materials 380 bn yuan across
     1,080 projects.
+* **R44e — RoW jurisdictions resolved without GLORIA or ICIO** (IELab registration e-mail never arrived; the OECD
+  website and ICIO files sit behind a Cloudflare challenge, even in a browser, which was not bypassed):
+  * Source: the OECD GHG Footprints 2025 edition through the open SDMX API (consumption and capital-formation
+    footprints by product, 2022).
+  * Calibration on the 44 EXIOBASE countries: k_gov = EXIOBASE government-consumption footprint / OECD O–Q
+    consumption footprint (median 1.22, IQR 0.91–1.52); k_cap = 0.88 (0.75–1.04).
+  * **Two-model cross-check** on the 44 countries: the OECD-based procurement estimate differs from EXIOBASE by a
+    median 20% (IQR −19% to +22%); world sums agree (ratio 1.01).
+  * Now resolved: ARG, CHL, COL, CRI, EGY, NGA, SAU, ARE, SGP, VNM, PHL, THA (527 Mt). KEN, ETH, RWA, TZA are absent
+    from the OECD data and stay in the RoW remainder.
+  * Denominators (% of world procurement emissions): assessed 46.0; China 44.9 (statute supplement); unsurveyed
+    TR/ARG/THA/NGA 2.0; RoW remainder (non-CPM countries plus KEN/ETH/RWA/TZA) 6.2; outside the frame CH/NO/TW 0.7.
+  * **Funnel, central (lower–upper), % of assessed:**
+    * paper 94.4;
+    * mandatory 72.8;
+    * required, scope-weighted 26.2 (7.7–66.8);
+    * narrative-confirmed 21.6 (6.5–57.4);
+    * numeric 20.1 (4.4–47.5).
+  * Including China: narrative-confirmed 20.3 (5.9–42.2), numeric 17.6 (2.9–35.3), of 91% of world procurement
+    emissions.
+  * Z (central): 0.58 of 0.75 Gt numeric coverage has no measured ex-ante baseline.

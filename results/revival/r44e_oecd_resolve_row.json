@@ -1,0 +1,40 @@
+{
+ "calibration_countries": 44,
+ "k_gov_q25_med_q75": [
+  0.911,
+  1.217,
+  1.524
+ ],
+ "k_cap_q25_med_q75": [
+  0.754,
+  0.876,
+  1.037
+ ],
+ "cross_check_median_abs_pct_diff": 20.3,
+ "cross_check_iqr_pct_diff": [
+  -19.4,
+  21.9
+ ],
+ "cross_check_world_sum_ratio": 1.01,
+ "resolved_now": [
+  "ARG",
+  "CHL",
+  "COL",
+  "CRI",
+  "EGY",
+  "NGA",
+  "SAU",
+  "ARE",
+  "SGP",
+  "VNM",
+  "PHL",
+  "THA"
+ ],
+ "still_unresolved": [
+  "KEN",
+  "ETH",
+  "RWA",
+  "TZA"
+ ],
+ "resolved_Mt": 527.1
+}

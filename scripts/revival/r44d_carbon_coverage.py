@@ -28,15 +28,28 @@ S = pd.read_parquet(f"{ZD}/oxcpm/cpm_procurement_surveys.parquet")
 NC = pd.read_csv(RES/"r44_narrative_codes_adjudicated.csv")[["tool_id", "firm_n", "M"]]   # two blind coders, adjudicated
 S = S.merge(NC, on=["tool_id", "firm_n"], how="left"); S["narr_M"] = (S.env_required.eq(1) & S.M.eq(1)).astype(int)
 P = pd.read_csv(RES/"r44c_procurement_footprint.csv").set_index("region")
+# R44e: CPM jurisdictions inside EXIOBASE RoW regions resolved with OECD GHGFP 2025 (calibrated on EXIOBASE); taken out of
+# their RoW region and added as own regions, with the RoW region's product-group shares
+NR = pd.read_csv(RES/"r44e_oecd_resolve_row.csv"); NR = NR[NR.resolved == True]
+GRC = [c for c in P.columns if c.startswith("grp_")]
+for _, n in NR.iterrows():
+    reg = n.row_region; base = P.loc[reg]; f = n.proc_lo_Mt/base.proc_lo_Mt
+    new = {c: base[c]*f for c in ["proc_lo_Mt", "proc_hi_Mt", "proc_hiC_Mt", "total_fp_Mt"] + GRC}
+    new.update({"gov_cons_Mt": n.gov_cons_Mt, "iso3": n.iso3, "pub_lo": n.pub_share})
+    P.loc[n.iso3] = pd.Series(new)
+    for c in ["proc_lo_Mt", "proc_hi_Mt", "proc_hiC_Mt", "total_fp_Mt", "gov_cons_Mt"] + GRC: P.loc[reg, c] = P.loc[reg, c] - (new[c] if c != "gov_cons_Mt" else n.gov_cons_Mt)
 sh = pd.read_csv(f"{ZD}/mrio/sng_shares.csv"); sh = sh[sh.SECTOR == "S13M"].set_index("REF_AREA")
 SC = pd.read_csv(RES/"r44_tool_scope_codes.csv").set_index("tool_id").scope
 EU = ["AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU", "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SE", "SI", "SK"]
 JR = {"australia": "AU", "brazil": "BR", "canada": "CA", "china": "CN", "denmark": "DK", "france": "FR", "germany": "DE", "india": "IN", "indonesia": "ID",
       "italy": "IT", "japan": "JP", "republic-of-korea": "KR", "mexico": "MX", "netherlands": "NL", "poland": "PL", "russia": "RU", "south-africa": "ZA",
-      "sweden": "SE", "united-kingdom-of-great-britain-and-northern-ireland": "GB", "united-states-of-america": "US", "turkiye": "TR"}
-ROW = ["WA", "WE", "WF", "WL", "WM"]; UNASSESSED = ["CN", "TR"]
+      "sweden": "SE", "united-kingdom-of-great-britain-and-northern-ireland": "GB", "united-states-of-america": "US", "turkiye": "TR",
+      "chile": "CHL", "colombia": "COL", "costa-rica": "CRI", "egypt": "EGY", "saudi-arabia": "SAU", "united-arab-emirates": "ARE",
+      "singapore": "SGP", "viet-nam": "VNM", "philippines": "PHL", "argentina": "ARG", "thailand": "THA", "nigeria": "NGA"}
+ROW = ["WA", "WE", "WF", "WL", "WM"]; UNASSESSED = ["CN", "TR", "ARG", "THA", "NGA"]   # in frame, tools listed, no parseable survey
 ASSESSED = sorted(set(EU) | set(JR.values()) - set(UNASSESSED))
 OUTSIDE = sorted(set(P.index) - set(ASSESSED) - set(UNASSESSED) - set(ROW))
+assert abs(sum(1 for _ in P.index) - len(set(ASSESSED) | set(UNASSESSED) | set(ROW) | set(OUTSIDE))) == 0, "region partition broken"
 CA_SHARE = 0.14
 GR = ["vehicles_fuel", "elec_heat", "construction", "equipment", "food", "public_direct", "other"]
 THR = {"lower": lambda m: m > 0.5, "central": lambda m: m >= 0.5, "upper": lambda m: m > 0}
@@ -121,8 +134,8 @@ def coverage(col="proc_lo_Mt", drop_public_direct=False, us_cap=None, only_tools
                 name = layer + ("_scope_weighted" if weighted else "")
                 res[scen][name] = {"Gt": round(c/1e3, 3), "pct_world": round(100*c/world, 1), "pct_assessed": round(100*c/assessed, 1)}
     res["denominators_Gt"] = {"world": round(world/1e3, 2), "assessed": round(assessed/1e3, 2),
-        "china_unsurveyed": round(tot(["CN"])/1e3, 2), "turkiye_unsurveyed": round(tot(["TR"])/1e3, 3),
-        "RoW_unresolved": round(tot(ROW)/1e3, 2), "outside_frame": round(tot(OUTSIDE)/1e3, 2)}
+        "china_unsurveyed": round(tot(["CN"])/1e3, 2), "other_unsurveyed_TR_ARG_THA_NGA": round(tot(["TR", "ARG", "THA", "NGA"])/1e3, 3),
+        "RoW_remainder_nonCPM_and_KEN_ETH_RWA_TZA": round(tot(ROW)/1e3, 2), "outside_frame_resolved": round(tot(OUTSIDE)/1e3, 2)}
     res["denominators_pct_world"] = {k: round(100*v*1e3/world, 1) for k, v in res["denominators_Gt"].items()}
     return res
 R = {"main_proc_lo": coverage("proc_lo_Mt"), "construction_weighted_upper_denominator": coverage("proc_hiC_Mt"),
