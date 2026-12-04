@@ -1,0 +1,176 @@
+{
+ "replication_sb_within_market": {
+  "2012-2023": {
+   "per_year": 0.01039,
+   "se": 0.0012,
+   "p": 0.0
+  },
+  "2017-2023": {
+   "per_year": 0.0078,
+   "se": 0.00272,
+   "p": 0.0073
+  }
+ },
+ "mechanism_2017_2023": {
+  "mb": {
+   "per_year": -0.08005,
+   "se": 0.06886,
+   "p": 0.2539
+  },
+  "sme_bids": {
+   "per_year": -0.01895,
+   "se": 0.07341,
+   "p": 0.798
+  },
+  "nonsme_bids": {
+   "per_year": -0.01447,
+   "se": 0.04051,
+   "p": 0.7234
+  },
+  "foreign_bids": {
+   "per_year": -0.01138,
+   "se": 0.01092,
+   "p": 0.3055
+  }
+ },
+ "mechanism_distinct_winners_per_100_awards_2012_2023": {
+  "per_year": -0.8379,
+  "se": 0.26608,
+  "p": 0.0036
+ },
+ "bids_by_year_2017_2023": {
+  "2017": {
+   "mb": 4.686,
+   "sme_bids": 2.56,
+   "nonsme_bids": 1.308,
+   "foreign_bids": 0.253
+  },
+  "2018": {
+   "mb": 4.355,
+   "sme_bids": 2.488,
+   "nonsme_bids": 1.092,
+   "foreign_bids": 0.243
+  },
+  "2019": {
+   "mb": 4.324,
+   "sme_bids": 2.587,
+   "nonsme_bids": 1.342,
+   "foreign_bids": 0.236
+  },
+  "2020": {
+   "mb": 4.289,
+   "sme_bids": 2.623,
+   "nonsme_bids": 1.445,
+   "foreign_bids": 0.219
+  },
+  "2021": {
+   "mb": 4.598,
+   "sme_bids": 2.612,
+   "nonsme_bids": 1.451,
+   "foreign_bids": 0.26
+  },
+  "2022": {
+   "mb": 4.664,
+   "sme_bids": 2.969,
+   "nonsme_bids": 1.451,
+   "foreign_bids": 0.183
+  },
+  "2023": {
+   "mb": 4.251,
+   "sme_bids": 2.511,
+   "nonsme_bids": 1.32,
+   "foreign_bids": 0.157
+  }
+ },
+ "cost": {
+  "note": "award values capped at EUR 500m; notified values are noisy -> order of magnitude only",
+  "log_premium_central": 0.12346,
+  "log_premium_conservative": 0.0768,
+  "by_year": {
+   "2012": {
+    "value_bn": 154.71,
+    "sb_value_bn": 30.82,
+    "sb_highC_value_bn": 10.16,
+    "excess_cost_bn_central": 3.58,
+    "excess_cost_bn_conservative_2bids": 2.28
+   },
+   "2013": {
+    "value_bn": 151.06,
+    "sb_value_bn": 30.42,
+    "sb_highC_value_bn": 10.54,
+    "excess_cost_bn_central": 3.53,
+    "excess_cost_bn_conservative_2bids": 2.25
+   },
+   "2014": {
+    "value_bn": 158.04,
+    "sb_value_bn": 41.54,
+    "sb_highC_value_bn": 8.44,
+    "excess_cost_bn_central": 4.82,
+    "excess_cost_bn_conservative_2bids": 3.07
+   },
+   "2015": {
+    "value_bn": 148.85,
+    "sb_value_bn": 29.5,
+    "sb_highC_value_bn": 10.8,
+    "excess_cost_bn_central": 3.43,
+    "excess_cost_bn_conservative_2bids": 2.18
+   },
+   "2016": {
+    "value_bn": 241.67,
+    "sb_value_bn": 51.53,
+    "sb_highC_value_bn": 18.31,
+    "excess_cost_bn_central": 5.98,
+    "excess_cost_bn_conservative_2bids": 3.81
+   },
+   "2017": {
+    "value_bn": 313.43,
+    "sb_value_bn": 60.28,
+    "sb_highC_value_bn": 15.83,
+    "excess_cost_bn_central": 7.0,
+    "excess_cost_bn_conservative_2bids": 4.46
+   },
+   "2018": {
+    "value_bn": 352.96,
+    "sb_value_bn": 75.65,
+    "sb_highC_value_bn": 28.06,
+    "excess_cost_bn_central": 8.79,
+    "excess_cost_bn_conservative_2bids": 5.59
+   },
+   "2019": {
+    "value_bn": 508.86,
+    "sb_value_bn": 115.23,
+    "sb_highC_value_bn": 46.22,
+    "excess_cost_bn_central": 13.38,
+    "excess_cost_bn_conservative_2bids": 8.52
+   },
+   "2020": {
+    "value_bn": 496.09,
+    "sb_value_bn": 114.55,
+    "sb_highC_value_bn": 53.12,
+    "excess_cost_bn_central": 13.3,
+    "excess_cost_bn_conservative_2bids": 8.47
+   },
+   "2021": {
+    "value_bn": 476.54,
+    "sb_value_bn": 112.16,
+    "sb_highC_value_bn": 39.68,
+    "excess_cost_bn_central": 13.03,
+    "excess_cost_bn_conservative_2bids": 8.29
+   },
+   "2022": {
+    "value_bn": 532.67,
+    "sb_value_bn": 133.19,
+    "sb_highC_value_bn": 47.35,
+    "excess_cost_bn_central": 15.47,
+    "excess_cost_bn_conservative_2bids": 9.85
+   },
+   "2023": {
+    "value_bn": 833.25,
+    "sb_value_bn": 162.46,
+    "sb_highC_value_bn": 64.11,
+    "excess_cost_bn_central": 18.87,
+    "excess_cost_bn_conservative_2bids": 12.01
+   }
+  }
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "eu_series": 29,
+ "non_eu_series": 14,
+ "non_eu_list": [
+  "CAN_Quebec_SCT",
+  "CHL_ChileCompra_API",
+  "CHL_ChileCompra_hist",
+  "DOM_DGCP",
+  "ECU_SERCOP",
+  "GBR_FTS",
+  "GEO_SPA",
+  "GTM_Guatecompras",
+  "NGA_BPP",
+  "PAN_DGCP",
+  "PER_OSCE",
+  "PRY_DNCP",
+  "RWA_RPPA",
+  "XKX_PPRC"
+ ],
+ "eu_trend": {
+  "b_pp_per_yr": 1.164,
+  "se": 0.196,
+  "p": 0.0
+ },
+ "non_eu_trend": {
+  "b_pp_per_yr": -0.402,
+  "se": 0.328,
+  "p": 0.243
+ },
+ "difference_eu_minus_non_eu": {
+  "b_pp_per_yr": 1.566,
+  "se": 0.374,
+  "p": 0.0001
+ },
+ "difference_common_window_2012_2023": {
+  "b_pp_per_yr": 1.56,
+  "se": 0.47,
+  "p": 0.0019
+ },
+ "series_slopes": {
+  "AT": {
+   "slope_pp_per_yr": 2.098,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "BE": {
+   "slope_pp_per_yr": 1.208,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "BG": {
+   "slope_pp_per_yr": 2.151,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "CAN_Quebec_SCT": {
+   "slope_pp_per_yr": 0.395,
+   "eu": 0,
+   "years": "2011-2025"
+  },
+  "CHL_ChileCompra_API": {
+   "slope_pp_per_yr": 0.146,
+   "eu": 0,
+   "years": "2022-2025"
+  },
+  "CHL_ChileCompra_hist": {
+   "slope_pp_per_yr": 0.465,
+   "eu": 0,
+   "years": "2013-2022"
+  },
+  "CY": {
+   "slope_pp_per_yr": -0.131,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "CZ": {
+   "slope_pp_per_yr": 3.186,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "DE": {
+   "slope_pp_per_yr": 1.595,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "DK": {
+   "slope_pp_per_yr": 1.504,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "DOM_DGCP": {
+   "slope_pp_per_yr": -0.599,
+   "eu": 0,
+   "years": "2015-2025"
+  },
+  "ECU_SERCOP": {
+   "slope_pp_per_yr": -1.467,
+   "eu": 0,
+   "years": "2015-2025"
+  },
+  "EE": {
+   "slope_pp_per_yr": 0.838,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "ES": {
+   "slope_pp_per_yr": 1.276,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "FI": {
+   "slope_pp_per_yr": 0.337,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "FR": {
+   "slope_pp_per_yr": 0.647,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "GBR_FTS": {
+   "slope_pp_per_yr": -1.441,
+   "eu": 0,
+   "years": "2020-2025"
+  },
+  "GEO_SPA": {
+   "slope_pp_per_yr": -1.714,
+   "eu": 0,
+   "years": "2011-2019"
+  },
+  "GR": {
+   "slope_pp_per_yr": 2.384,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "GTM_Guatecompras": {
+   "slope_pp_per_yr": 0.998,
+   "eu": 0,
+   "years": "2020-2025"
+  },
+  "HR": {
+   "slope_pp_per_yr": -2.897,
+   "eu": 1,
+   "years": "2013-2023"
+  },
+  "HU": {
+   "slope_pp_per_yr": 1.08,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "IE": {
+   "slope_pp_per_yr": 1.291,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "IS": {
+   "slope_pp_per_yr": 1.768,
+   "eu": 1,
+   "years": "2018-2023"
+  },
+  "IT": {
+   "slope_pp_per_yr": 0.799,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "LT": {
+   "slope_pp_per_yr": 1.609,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "LU": {
+   "slope_pp_per_yr": 1.273,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "LV": {
+   "slope_pp_per_yr": 1.404,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "MT": {
+   "slope_pp_per_yr": 1.62,
+   "eu": 1,
+   "years": "2014-2023"
+  },
+  "NGA_BPP": {
+   "slope_pp_per_yr": 1.567,
+   "eu": 0,
+   "years": "2017-2025"
+  },
+  "NL": {
+   "slope_pp_per_yr": 1.336,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "NO": {
+   "slope_pp_per_yr": 0.424,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "PAN_DGCP": {
+   "slope_pp_per_yr": -2.593,
+   "eu": 0,
+   "years": "2020-2023"
+  },
+  "PER_OSCE": {
+   "slope_pp_per_yr": -1.946,
+   "eu": 0,
+   "years": "2004-2013"
+  },
+  "PL": {
+   "slope_pp_per_yr": 0.925,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "PRY_DNCP": {
+   "slope_pp_per_yr": -1.057,
+   "eu": 0,
+   "years": "2012-2025"
+  },
+  "PT": {
+   "slope_pp_per_yr": 0.805,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "RO": {
+   "slope_pp_per_yr": 0.646,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "RWA_RPPA": {
+   "slope_pp_per_yr": -0.573,
+   "eu": 0,
+   "years": "2017-2025"
+  },
+  "SE": {
+   "slope_pp_per_yr": 0.388,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "SI": {
+   "slope_pp_per_yr": 3.446,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "SK": {
+   "slope_pp_per_yr": 0.531,
+   "eu": 1,
+   "years": "2012-2023"
+  },
+  "XKX_PPRC": {
+   "slope_pp_per_yr": 1.162,
+   "eu": 0,
+   "years": "2017-2025"
+  }
+ },
+ "share_rising": {
+  "eu": 0.931,
+  "non_eu": 0.429
+ }
+}

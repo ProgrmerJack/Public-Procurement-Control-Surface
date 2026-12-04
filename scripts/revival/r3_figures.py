@@ -108,3 +108,22 @@ if r8p.exists():
     ax[1].set_ylim(-0.6, 1.6); ax[1].set_xlabel("Green-criteria effect on SBTi winner (pp)")
     ax[1].set_title("b  Criteria bite only with competition", loc="left", fontsize=8, color=INK)
     fig.savefig(FIG/"fig4_green_needs_competition.png", dpi=300); fig.savefig(FIG/"fig4_green_needs_competition.pdf"); print("fig4 ok")
+
+# ---- Fig 5: Europe vs the rest — per-series trends in single bidding ----
+r9p = RES/"r9_global_contrast.json"
+if r9p.exists():
+    r9 = json.load(open(r9p)); sl = r9["series_slopes"]
+    NAMES = {"CAN_Quebec_SCT": "Québec", "CHL_ChileCompra_API": "Chile (API)", "CHL_ChileCompra_hist": "Chile (hist.)", "DOM_DGCP": "Dominican Rep.",
+             "ECU_SERCOP": "Ecuador", "GBR_FTS": "UK (FTS)", "GEO_SPA": "Georgia", "GTM_Guatecompras": "Guatemala", "NGA_BPP": "Nigeria",
+             "PAN_DGCP": "Panama", "PER_OSCE": "Peru (≤2013)", "PRY_DNCP": "Paraguay", "RWA_RPPA": "Rwanda", "XKX_PPRC": "Kosovo"}
+    items = sorted(sl.items(), key=lambda kv: (-kv[1]["eu"], kv[1]["slope_pp_per_yr"]))
+    fig, ax = plt.subplots(figsize=(7.2, 3.0), constrained_layout=True)
+    x = np.arange(len(items)); v = [it[1]["slope_pp_per_yr"] for it in items]
+    cols = [C["low"] if it[1]["eu"] else C["high"] for it in items]
+    ax.bar(x, v, 0.8, color=cols); ax.axhline(0, color=INK2, lw=0.8)
+    ax.set_xticks(x, [it[0] if it[1]["eu"] else NAMES.get(it[0], it[0]) for it in items], rotation=90, fontsize=6)
+    ax.set_ylabel("Trend in single-bid share (pp per year)"); ax.grid(axis="x", visible=False)
+    e, n, dd = r9["eu_trend"], r9["non_eu_trend"], r9["difference_eu_minus_non_eu"]
+    ax.set_title(f"Europe (blue, {r9['eu_series']} countries): {e['b_pp_per_yr']:+.2f} pp/yr   ·   elsewhere (orange, {r9['non_eu_series']} series): "
+                 f"{n['b_pp_per_yr']:+.2f} pp/yr   ·   difference {dd['b_pp_per_yr']:+.2f} (p={dd['p']:.4f})", loc="left", fontsize=7, color=INK)
+    fig.savefig(FIG/"fig5_europe_vs_world.png", dpi=300); fig.savefig(FIG/"fig5_europe_vs_world.pdf"); print("fig5 ok")

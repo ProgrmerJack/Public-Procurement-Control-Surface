@@ -1,0 +1,38 @@
+publisher | years | N(bidcount) | SB first3 | SB last3 | diff pp | own slope pp/yr
+CAN_Quebec_SCT | 2011-2025 (15) | 111,644 | 16.2 (2011-2013) | 20.7 (2023-2025) | +4.5 | +0.39
+CHL_ChileCompra_API | 2022-2025 (4) | 416,663 | 20.9 (2022-2024) | 20.7 (2023-2025) | -0.2 | +0.15
+CHL_ChileCompra_hist | 2013-2021 (9) | 1,135,942 | 18.0 (2013-2015) | 20.3 (2019-2021) | +2.2 | +0.33
+DOM_DGCP | 2016-2025 (10) | 476,463 | 77.7 (2016-2018) | 66.4 (2023-2025) | -11.3 | -1.40
+ECU_SERCOP | 2015-2025 (11) | 236,135 | 34.3 (2015-2017) | 22.5 (2023-2025) | -11.8 | -1.47
+GBR_FTS | 2021-2025 (5) | 58,468 | 23.5 (2021-2023) | 14.1 (2023-2025) | -9.4 | -4.12
+GEO_SPA | 2011-2018 (8) | 174,875 | 57.0 (2011-2013) | 47.6 (2016-2018) | -9.5 | -1.95
+GTM_Guatecompras | 2020-2025 (6) | 1,049,028 | 55.0 (2020-2022) | 57.9 (2023-2025) | +2.9 | +1.00
+NGA_BPP | 2018-2024 (7) | 15,539 | 40.8 (2018-2020) | 46.5 (2022-2024) | +5.7 | +2.09
+PAN_DGCP | 2020-2022 (3) | 23,153 | 43.9 (2020-2022) | 43.9 (2020-2022) | +0.0 | +0.66
+PER_OSCE | 2005-2025 (21) | 1,406,636 | 78.9 (2005-2007) | 8.6 (2023-2025) | -70.3 | -4.61
+PRY_DNCP | 2013-2025 (13) | 120,618 | 39.8 (2013-2015) | 34.8 (2023-2025) | -5.0 | -0.86
+RWA_RPPA | 2017-2025 (9) | 30,161 | 17.7 (2017-2019) | 14.6 (2023-2025) | -3.2 | -0.57
+XKX_PPRC | 2017-2025 (9) | 36,731 | 21.0 (2017-2019) | 26.8 (2023-2025) | +5.8 | +1.16
+
+Pooled within-series trend, all usable series (Peru only old-SEACE 2005-2013; post-2014 counts are not comparable): -0.430 pp/yr (jackknife SE 0.398; series=14, obs=118); leave-one-out range -0.75..-0.30
+Excluding Peru: -0.332 pp/yr (jackknife SE 0.397; series=13, obs=109); leave-one-out range -0.64..-0.18
+Peru unsplit (break-contaminated): -2.259 pp/yr (jackknife SE 1.930; series=14, obs=130); leave-one-out range -2.78..-0.33
+Window 2012-2023 (EU comparison window): -0.401 pp/yr (jackknife SE 0.546; series=12, obs=86); leave-one-out range -0.81..-0.13
+Core national series with >=6 full years, no known breaks inside window: -0.470 pp/yr (jackknife SE 0.416; series=10, obs=99); leave-one-out range -0.83..-0.34
+
+Composition-adjusted (within procedure-type) slopes, pp/yr:  unweighted | n-weighted | #procedure cells
+  CAN_Quebec_SCT: +0.80 | +0.57 | 6
+  CHL_ChileCompra_API: -0.86 | -0.09 | 7
+  CHL_ChileCompra_hist: -0.04 | +0.19 | 8
+  DOM_DGCP: -1.25 | -0.55 | 5
+  ECU_SERCOP: -1.26 | -1.33 | 5
+  GBR_FTS: -1.33 | -4.53 | 3
+  GEO_SPA: -1.95 | -1.92 | 1
+  GTM_Guatecompras: +0.85 | +1.50 | 9
+  NGA_BPP: +1.93 | +2.21 | 3
+  PER_OSCE: +0.44 | -1.90 | 6
+  PRY_DNCP: -0.92 | -1.00 | 5
+  RWA_RPPA: +2.10 | +4.62 | 1
+  XKX_PPRC: +0.93 | +1.22 | 2
+  POOLED all: -0.209 | -0.470 | 61
+  Mean of publisher n-weighted slopes (equal weight per publisher): -0.079; median -0.090; #neg=7/13
