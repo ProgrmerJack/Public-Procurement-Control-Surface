@@ -109,3 +109,8 @@ Rule: federal fleet outcomes need sub-agency/bureau-level data with agency-run v
 Tried: text match (ekologisk/KRAV/eko) in titles and criteria of 2,244 municipal food awards (2013–23).
 Failed: 0.5% of awards, 8 municipalities — requirements sit in tender documents, not notices (C3/C4).
 Rule: use eForms green flags (2024+; 53 municipalities) for criteria treatments in Sweden.
+
+## 2026-12-04 — Sweden H2 (eForms green flags → organic share) gate miscounted, then failed
+Tried: placebo gate counting green-flagged municipalities from 2024–25 notices (53 → ratio 2.56) against a 2024-only plan.
+Failed: with the plan's own 2024 window only 23 treated → ratio 1.82; the 2.56 mixed in outcome-year notices.
+Rule: compute the gate on exactly the treatment definition written in the plan; H2 re-gated on Kolada 2026.
