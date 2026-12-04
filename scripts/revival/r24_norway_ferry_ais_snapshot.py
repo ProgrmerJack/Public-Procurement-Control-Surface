@@ -28,6 +28,14 @@ def second_wednesday(y, m):
     d = dt.date(y, m, 8); return d + dt.timedelta(days=(2 - d.weekday()) % 7)
 DAYS = [second_wednesday(2024, 3), second_wednesday(2024, 6), second_wednesday(2024, 9), second_wednesday(2025, 3)]
 ep = pd.read_csv(f"{D}/endpoint_coords.csv").dropna(subset=["lat"])
+from concurrent.futures import ThreadPoolExecutor
+def spec(sb, e, day):
+    s = day.strftime("%Y%m%d")
+    bbox = f"{e.lon-0.012:.5f},{e.lat-0.006:.5f},{e.lon+0.012:.5f},{e.lat+0.006:.5f}"
+    return ({"bbox": bbox, "start": s+"0400", "end": s+"2000", "minSpeed": 0}, hashlib.md5(f"{sb}|{e.endpoint}".encode()).hexdigest()[:12] + "_" + s)
+jobs = [spec(sb, e, day) for sb, g in ep.groupby("samband") if len(g) >= 2 for day in DAYS for e in g.itertuples()]
+with ThreadPoolExecutor(max_workers=4) as ex:   # moderate parallelism; responses cached so the run is resumable
+    list(ex.map(lambda j: post("ais/positions/within-bbox-time", j[0], key=j[1]), jobs))
 rows = []
 for sb, g in ep.groupby("samband"):
     if len(g) < 2: continue
