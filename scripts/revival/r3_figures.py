@@ -63,3 +63,27 @@ if r2:
     ax[1].set_title("b  Raw single-bid shares, eForms 2024–25", loc="left", fontsize=8, color=INK)
     ax[1].set_ylim(0, 56); ax[1].text(-0.45, 53, "pale: no green flag   solid: green-flagged", fontsize=6, color=INK2)
     fig.savefig(FIG/"fig2_green_vs_competition.png", dpi=300); fig.savefig(FIG/"fig2_green_vs_competition.pdf"); print("fig2 ok")
+
+# ---- Fig 3: the price of losing competition vs the price of green criteria ----
+r5p = RES/"r5_green_criteria_legacy.json"; r6p = RES/"r6_eforms_prices.json"
+if r5p.exists() and r6p.exists():
+    r5 = json.load(open(r5p)); r6 = json.load(open(r6p))
+    fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.8), constrained_layout=True)
+    for src, prof, col, lab in [(r5["price"]["bidder_count_profile"], None, C["low"], "TED 2012–23"), (r6["bidder_count_profile"], None, C["high"], "eForms 2024–25")]:
+        ks = sorted(int(k.split("T.")[1].rstrip("]")) for k in src if k.startswith("C(nb)"))
+        v = [0.0] + [100*(np.exp(src[f"C(nb)[T.{k}]"]["b"])-1) for k in ks]; x = [1] + ks
+        ax[0].plot(x, v, color=col, marker="o", ms=3, label=lab)
+    ax[0].axhline(0, color=INK2, lw=0.8); ax[0].set_xticks(range(1, 11), [str(i) for i in range(1, 10)]+["10+"])
+    ax[0].set_xlabel("Number of bids received"); ax[0].set_ylabel("Price vs single-bid award (%)"); ax[0].legend(frameon=False, fontsize=7)
+    ax[0].set_title("a  Each extra bidder lowers the price", loc="left", fontsize=8, color=INK)
+    rows = [("Single bid — TED 2012–23", r5["price"]["sb_buyer_FE"]["sb"], C["high"]), ("Single bid — eForms 2024–25", r6["sb"]["sb"], C["high"]),
+            ("Green criteria — TED 2012–23", r5["price"]["green_MEAT_buyer_FE"]["g"], C["low"]), ("Green criteria — eForms 2024–25", r6["green"]["g"], C["low"])]
+    y = np.arange(len(rows))[::-1]
+    for yi, (lab, r, col) in zip(y, rows):
+        b, se = 100*r["b"], 100*r["se"]
+        ax[1].plot([b-1.96*se, b+1.96*se], [yi, yi], color=col, lw=2); ax[1].plot(b, yi, "o", color=col, ms=6, mec="white", mew=1)
+        ax[1].text(b+1.96*se+0.6, yi, f"{b:+.1f}%", va="center", fontsize=7, color=INK)
+    ax[1].axvline(0, color=INK2, lw=0.8); ax[1].set_yticks(y, [r[0] for r in rows], fontsize=7); ax[1].grid(axis="y", visible=False)
+    ax[1].set_xlim(-3, 19); ax[1].set_xlabel("Price vs buyer's estimate (%), within buyer")
+    ax[1].set_title("b  Single bids cost ~10× the green premium", loc="left", fontsize=8, color=INK)
+    fig.savefig(FIG/"fig3_price_competition_vs_green.png", dpi=300); fig.savefig(FIG/"fig3_price_competition_vs_green.pdf"); print("fig3 ok")
