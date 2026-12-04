@@ -1,0 +1,162 @@
+{
+ "status": "decidability gate only; no outcome-treatment link estimated",
+ "food": {
+  "kpi": "U07514",
+  "years": "2015-2024",
+  "ever_treated_in_panel": 145,
+  "treated_by_year": {
+   "2015": 30,
+   "2016": 34,
+   "2017": 44,
+   "2018": 61,
+   "2019": 66,
+   "2020": 77,
+   "2021": 81,
+   "2022": 89,
+   "2023": 88,
+   "2024": 93
+  },
+  "effect_required": 3.0,
+  "placebo_half_width": 0.855,
+  "ratio": 3.51,
+  "coverage": {
+   "2012": {
+    "rows": 111,
+    "sb_rows": 15,
+    "sb_munis": 10
+   },
+   "2013": {
+    "rows": 147,
+    "sb_rows": 12,
+    "sb_munis": 10
+   },
+   "2014": {
+    "rows": 119,
+    "sb_rows": 17,
+    "sb_munis": 12
+   },
+   "2015": {
+    "rows": 188,
+    "sb_rows": 29,
+    "sb_munis": 17
+   },
+   "2016": {
+    "rows": 164,
+    "sb_rows": 39,
+    "sb_munis": 24
+   },
+   "2017": {
+    "rows": 177,
+    "sb_rows": 48,
+    "sb_munis": 30
+   },
+   "2018": {
+    "rows": 257,
+    "sb_rows": 39,
+    "sb_munis": 27
+   },
+   "2019": {
+    "rows": 277,
+    "sb_rows": 58,
+    "sb_munis": 39
+   },
+   "2020": {
+    "rows": 295,
+    "sb_rows": 55,
+    "sb_munis": 32
+   },
+   "2021": {
+    "rows": 253,
+    "sb_rows": 79,
+    "sb_munis": 41
+   },
+   "2022": {
+    "rows": 292,
+    "sb_rows": 79,
+    "sb_munis": 37
+   },
+   "2023": {
+    "rows": 253,
+    "sb_rows": 58,
+    "sb_munis": 38
+   }
+  }
+ },
+ "vehicles": {
+  "kpi": "U00502",
+  "years": "2020-2024",
+  "ever_treated_in_panel": 104,
+  "treated_by_year": {
+   "2020": 63,
+   "2021": 59,
+   "2022": 61,
+   "2023": 67,
+   "2024": 67
+  },
+  "effect_required": 5.0,
+  "placebo_half_width": 2.34,
+  "ratio": 2.14,
+  "coverage": {
+   "2012": {
+    "rows": 162,
+    "sb_rows": 16,
+    "sb_munis": 10
+   },
+   "2013": {
+    "rows": 82,
+    "sb_rows": 15,
+    "sb_munis": 15
+   },
+   "2014": {
+    "rows": 101,
+    "sb_rows": 13,
+    "sb_munis": 9
+   },
+   "2015": {
+    "rows": 121,
+    "sb_rows": 28,
+    "sb_munis": 18
+   },
+   "2016": {
+    "rows": 169,
+    "sb_rows": 54,
+    "sb_munis": 17
+   },
+   "2017": {
+    "rows": 187,
+    "sb_rows": 41,
+    "sb_munis": 28
+   },
+   "2018": {
+    "rows": 174,
+    "sb_rows": 34,
+    "sb_munis": 25
+   },
+   "2019": {
+    "rows": 148,
+    "sb_rows": 36,
+    "sb_munis": 27
+   },
+   "2020": {
+    "rows": 178,
+    "sb_rows": 48,
+    "sb_munis": 35
+   },
+   "2021": {
+    "rows": 168,
+    "sb_rows": 36,
+    "sb_munis": 26
+   },
+   "2022": {
+    "rows": 174,
+    "sb_rows": 61,
+    "sb_munis": 44
+   },
+   "2023": {
+    "rows": 197,
+    "sb_rows": 54,
+    "sb_munis": 31
+   }
+  }
+ }
+}

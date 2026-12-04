@@ -1,5 +1,5 @@
 org,name,n,kod,note
-2120001355,Göteborgs Stad Inköp och upphandling,2424,1480,
+2120001355,Göteborgs Stad Inköp och upphandling,2424,1480,manual fix -> 1480 Göteborg
 2120001967,Örebro kommun,1018,1880,
 2120000357,Eskilstuna kommun,1002,0484,
 2120001256,Kungsbacka kommun,915,1384,
@@ -11,7 +11,7 @@ org,name,n,kod,note
 2120000530,Jönköpings kommun,710,0680,
 2120001157,Helsingborgs stad,648,1283,
 2120001215,Halmstads kommun,647,1380,
-2120000803,Region Gotland,624,0980,
+2120000803,Region Gotland,624,0980,manual fix -> 0980 Gotland
 2120001546,Trollhättans kommun,604,1488,
 2120002411,Sundsvalls kommun,592,2281,
 2120001124,Malmö kommun,579,1280,
@@ -46,7 +46,7 @@ org,name,n,kod,note
 2120000084,Upphandling Södertörn,263,,excluded: joint body / unmapped
 2120000282,Enköpings kommun,263,0381,
 2120000779,Västerviks kommun,256,0883,
-2120000142,"Stockholms stad, Exploateringskontoret",253,0180,
+2120000142,"Stockholms stad, Exploateringskontoret",253,0180,manual fix -> 0180 Stockholm
 2120001199,Trelleborgs kommun,240,1287,
 2120001553,Alingsås kommun,239,1489,
 2120002890,Österåkers kommun,233,0117,
@@ -173,7 +173,7 @@ org,name,n,kod,note
 2120000399,Kinda kommun,40,0513,
 2120002171,Rättviks kommun,39,2031,
 2120002338,Gävle kommun,39,2180,
-2120001488,MELLERUS KOMMUN,39,1461,
+2120001488,MELLERUS KOMMUN,39,1461,manual fix -> 1461 Mellerud
 2120002718,Pajala kommun,38,2521,
 2120000886,Tomelilla kommun,38,1270,
 2120002783,Kiruna kommun,37,2584,

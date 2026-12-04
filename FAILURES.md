@@ -129,3 +129,8 @@ Rule: Swedish criteria treatments only from eForms (2024+); H2 waits for Kolada 
 Tried: search for municipal organic food-purchase shares by year (DK: SKI Indkøbsdatasamarbejdet, Økologisk Landsforening; FI: Ruralia).
 Failed: DK figures exist only in single-municipality reports (e.g. Copenhagen, Albertslund); FI only national/regional survey shares.
 Rule: Sweden (Kolada U07514) is the only open municipal panel; breadth must come from other outcomes, not other Nordic food series.
+
+## 2026-12-04 — Sweden gate (R18) built treatment from org nrs that TED lacks before 2017
+Tried: R18 gate and R19 draft script mapped only 10-digit buyer org nrs to municipalities.
+Failed: pre-2017 buyers are names ("lunds kommun|lund"): 2012–15 had 0–5 treated municipalities instead of 10–17; lead coded coverage start.
+Rule: check identifier coverage by year before building a treatment; R18b (name matching) gives ratio 3.51.

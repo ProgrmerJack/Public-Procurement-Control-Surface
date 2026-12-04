@@ -9,18 +9,26 @@ In years after a Swedish municipality's own food tenders drew a single bid, does
 change, relative to other municipalities in the same year and to the same municipality in other years?
 
 ## Sentence it changes (rule 13)
-* **Effect ≥ 3 pp (ratio 3.01 at 3 pp):** the memo's "delivered outcomes do not respond / untestable" becomes "single-bid
-  food procurement lowers delivered organic purchasing by X pp".
-* **Null with half-width ≤ 1 pp:** it becomes "delivered organic purchasing does not respond to competition, effects
-  above ~1 pp ruled out" (a bounded claim).
+* **Effect: |β| ≥ 3 pp and placebo p < 0.05** (gate ratio 3.51 at 3 pp, R18b): the memo's "delivered outcomes
+  untestable" becomes "single-bid food procurement lowers [or raises: sign reported as found] delivered organic
+  purchasing by X pp".
+* **Null: placebo p ≥ 0.05.** Report the bound B = |β| + placebo half-width. If B ≤ 1.5 pp: "delivered organic
+  purchasing does not respond to competition; effects above B pp ruled out". If B > 1.5 pp: "no detectable response;
+  effects above B pp ruled out" (weaker).
+* Anything between (p < 0.05, |β| < 3) is reported as found, without the effect sentence.
 
 ## Inputs
 * **Outcome (primary):** Kolada U07514, the organic share of the municipality's own food purchases (% by value; source
   Ekomatcentrum survey, largely pulled from Matilda FoodTech purchase records). Years 2015–2024. Municipalities only
   (4-digit kommunkod, not ending "00").
-* **Treatment:** TED legacy CSV 2012–2023, Sweden, CPV 15* / 553* / 555*, 1 ≤ n_offers ≤ 200. Buyer organisation number
-  212000xxxx is mapped to a kommunkod via `orgnr_kommun_map.csv`: name-based, with 4 manual fixes and joint bodies
-  excluded.
+* **Treatment:** TED legacy CSV 2012–2023, Sweden, CPV 15* / 553* / 555*, 1 ≤ n_offers ≤ 200. Built by
+  `scripts/revival/se_treatment.py` (amended 2026-12-04 after the fresh-context review):
+  * every 10-digit org nr in the buyer field (notices listing several municipalities count for each) → kommunkod via
+    `orgnr_kommun_map.csv` (4 manual fixes, flagged in its `note` column; joint bodies excluded);
+  * buyers recorded by name only (most notices before 2017) → "<X>[s] kommun/stad" matched to Kolada municipality
+    titles; "Göteborgs Stads Upphandlings AB" → 1480, "Region Gotland" → 0980; joint committees, kommunalförbund and
+    Upphandlingscenter excluded. Without this step 2012–16 treatment was mostly missing (FAILURES 2026-12-04).
+  * Single-bid municipalities by year after the fix: 10, 10, 12, 17, 24, 30, 27, 39, 32, 41, 37, 38 (2012–2023).
   * `treat_t = 1` if the municipality had ≥1 single-bid food award dated t−3..t−1, else 0.
   * Municipalities with no TED food award are in the panel with `treat = 0`.
 * **Secondary outcomes (pre-specified):**
@@ -44,11 +52,17 @@ change, relative to other municipalities in the same year and to the same munici
 * **Inference:** placebo reassignment, 1,000 draws. Real treatment patterns are reassigned to random municipalities and
   the two-sided p-value is the share of |β_placebo| ≥ |β|. CRV1 by municipality is reported alongside.
 * **Pre-trend test:** add `lead_mt = 1` if the first single-bid award falls in t+1..t+3. Report the lead coefficient;
-  any lead with p < 0.05 invalidates the design.
+  a lead with placebo p < 0.05 invalidates the design (CRV1 p reported alongside). Leads for t ≥ 2021 are
+  right-censored (awards observed to 2023).
+* **p-values:** placebo p = (1 + #{|β_placebo| ≥ |β|}) / (1 + 1,000). Each arm has its own seeded stream (seed
+  20261205, arm name).
 * **Robustness (pre-specified):**
-  * treatment = share of single-bid food awards in t−3..t−1 among municipalities with awards;
-  * add 2025 outcomes, with eForms 2024 awards in the window;
-  * exclude the 10 largest municipalities.
+  * treatment = share of single-bid food award rows in t−3..t−1, on municipality-years with ≥1 food award in the window
+    (the placebo sample moves with the reassigned patterns);
+  * add 2025 outcomes, with eForms 2024 awards in the window (notice-level single bid: min tenders = 1, BT-760
+    'tenders' else 't-esubm'; any food CPV). Known measurement break: 22 single-bid municipalities in 2024 vs 37–41
+    in 2021–23; reported as a robustness arm only;
+  * exclude the 10 largest municipalities by 2024 population (Kolada N01951).
 
 ## What would show the approach is wrong
 * A significant lead.
@@ -68,6 +82,10 @@ change, relative to other municipalities in the same year and to the same munici
 * Hand-check 20 org-nr → kommun mappings (sample already checked: 20/20 correct).
 * One fresh-context review of the analysis script before the result is reported.
 
-## Gate (R18)
-Organic food: residual SD 5.4 pp, 129 treated municipalities, placebo half-width 0.995 pp, **ratio 3.01**
-(`results/revival/r18_sweden_gate.json`).
+## Gate
+* R18 (superseded): ratio 3.01, but its treatment lost most 2012–16 awards (name-only buyers).
+* **R18b (corrected treatment, permutation of real municipality patterns, 300 draws):** organic food 145 treated
+  municipalities, placebo half-width 0.855 pp, **ratio 3.51**; vehicles (S1) 104 treated, half-width 2.34 pp, ratio
+  2.14 (`results/revival/r18b_sweden_gate_fixed.json`).
+* Fresh-context review of `r19_sweden_delivered.py` done 2026-12-04; defects fixed; script tested on synthetic outcomes
+  only. It refuses to run until this plan is LOCKED.

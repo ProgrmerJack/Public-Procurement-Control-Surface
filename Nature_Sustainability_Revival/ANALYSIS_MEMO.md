@@ -69,12 +69,15 @@
     8 councils). The only well-powered contrast is any energy contract (79 councils, ratio 3.9), which does not test
     competition or criteria: −0.9% CO₂/m², placebo half-width ±1.3%.
   * *Clean Vehicles Directive targets × bus registrations:* targets non-binding for most countries; ratio <1.
-* **New direction passing the gate (2026-12-04; R18, decidability only, not yet run):** Swedish municipalities are both the
-  buyer and the outcome unit, measured by Kolada.
-  * Organic food share (U07514; residual SD 5.4 pp; 129 treated municipalities): honest ratio **3.01** for a 3 pp effect.
-  * Fossil-independent fleet (U00502): ratio 2.25.
-  * Waste-collection fuel (U07488): ratio 0.83, closed.
-  * Norway KOSTRA table 13231 (municipal building energy) is an unchecked candidate.
+* **New direction passing the gate (2026-12-04; R18b, decidability only, not yet run):** Swedish municipalities are both
+  the buyer and the outcome unit, measured by Kolada.
+  * Organic food share (U07514; 145 treated municipalities): honest ratio **3.51** for a 3 pp effect. R18's 3.01 used
+    a treatment that missed pre-2017 name-only buyers.
+  * Fossil-independent fleet (U00502): ratio 2.14 (secondary).
+  * Waste-collection fuel (U07488): ratio 0.83, closed. Norway KOSTRA building energy: ratio 0.18, closed.
+  * Italy organic school canteens, Denmark/Finland organic series: closed or unavailable (FAILURES).
+  * Plan `results/revival/R19_SWEDEN_PLAN.md` (draft; to be locked on a later date), reviewed script
+    `scripts/revival/r19_sweden_delivered.py` (refuses to run until locked).
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data
