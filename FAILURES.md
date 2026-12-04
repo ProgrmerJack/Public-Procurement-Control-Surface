@@ -1,0 +1,76 @@
+# Failure log
+
+## 2026-06-11 — Processed TED extract carries a corrupted 2018 vintage
+Tried: pooled estimates on Data/processed/gprd_with_carbon.parquet (21.6M rows).
+Failed: 2018 = 5.79M rows (24× official CAN count); drove N and several DiD results (results/audit/).
+Rule: use the raw-CAN rebuild (Zenodo 21176249) or the official TED CSV; reconcile annual counts first.
+
+## 2026-06-11 — Placeholder supplier IDs inflate concentration
+Tried: supplier-level metrics on supplier_id.
+Failed: literal "nan" held 7.3M contracts; concentration/lock-in figures were artefacts.
+Rule: drop placeholder IDs (nan, empty, 0, ≤2 chars) before any supplier statistic.
+
+## 2026-06-11 — Degraded n_bidders field manufactured a −17 pp DiD
+Tried: coverage-stable not-yet-treated DiD on the old extract's n_bidders.
+Failed: rebuilt raw-TED panel gives +3.5 pp [−0.4, 7.4] (results/revival/r1_*.json).
+Rule: validate the outcome field against the raw source before identification.
+
+## 2026-06-11 — Value-threshold RDD picks up curvature, not legal jumps
+Tried: local-linear RDD of bidder counts at EU thresholds (incl. buyer-type cutoffs, diff-in-disc).
+Failed: real and placebo cutoffs all significant with inconsistent signs.
+Rule: no threshold RDD without placebo-cutoff nulls; treat value-running-variable RDDs as suspect.
+
+## 2026-06-11 — Facility-level emissions gap was a size artefact
+Tried: E-PRTR facility match of single- vs multi-bid winners (+65% CO2).
+Failed: gap collapses to ≈0 within emission deciles.
+Rule: compare emissions within size strata or as intensity; never raw levels.
+
+## 2026-06-11 — Subset significance collapses under reweighting and placebo
+Tried: high-carbon green × win interaction in eForms bid sets (asymptotic p=0.0035).
+Failed: reweighting reverses sign; random-flag placebo significant in 15/50 draws.
+Rule: pre-register; run placebo/permutation inference before any subset result is reported.
+
+## 2026-12-04 — Loose CPV mapping inflated the Italy CAM effect
+Tried: CAM categories mapped to CPV from memory.
+Failed: +4.5 pp shrank to +1.8 pp (perm p=0.61) with the sourced decree list.
+Rule: treatment code lists come from primary legal sources before estimation.
+
+## 2026-12-04 — Exploratory complementarity not confirmed out of sample
+Tried: green criteria × contested → SBTi winner (2024–25, p=0.04, within-buyer only).
+Failed: pre-registered 2026 replication: contested +0.12 pp, p1=0.23 (results/revival/r12_*.json).
+Rule: never headline an exploratory within-FE result; hold it until a held-out test.
+
+## 2026-12-04 — Mandate designs without an observable first stage
+Tried: Germany AVV Klima (federal) and Norway 30% rule (2024) via notice-level green flags/text.
+Failed: no first stage visible (AVV text; Norway leaves eForms green flags blank; eForms switch coincides).
+Rule: confirm the treatment is visible in the data before estimating its effect.
+
+## 2026-12-04 — Delivered vehicle outcomes do not respond to competition
+Tried: CVD vehicle counts (OPT-155/156) vs contested/single-bid, green flags (results/revival/r11_*.json).
+Failed: contested −0.3 pp (SE 1.5) ZEV share; unit price N=1,232, SE 12%.
+Rule: the buyer specification fixes vehicle type; seek outcomes not fixed ex ante by the spec.
+
+## 2026-12-04 — Locked plan put an emitter registry inside a "green" union
+Tried: R12 secondary outcome = SBTi ∪ EMAS ∪ Ecolabel ∪ EU ETS.
+Failed: EU ETS marks regulated emitters, not green firms; reported as specified and flagged.
+Rule: define each outcome signal's meaning before locking a plan.
+
+## 2026-12-04 — Left-censored "new entrant" measure trends mechanically
+Tried: entrant = first win in market since 2012.
+Failed: share falls by construction as history lengthens (43%→28%).
+Rule: use a fixed lookback window (here 2 years) for entry measures.
+
+## 2026-12-04 — Value-weighted aggregates dominated by notified-value outliers
+Tried: value-weighted single-bid shares and € totals from TED values.
+Failed: annual totals jump (e.g. 2023 €833bn); value-weighted trend unstable.
+Rule: trends on counts; € figures only as capped, order-of-magnitude bounds.
+
+## 2026-12-04 — Hosts that refuse automated access from this session
+Tried: ANAC open data (dati.anticorruzione.it), www/static.data.gouv.fr, Lithuanian legal portals.
+Failed: WAF rejection / connection resets; UA spoofing was correctly refused.
+Rule: do not route around; ask the user to provide files or change the environment's network policy.
+
+## 2026-12-04 — CVD targets vs zero-emission bus registrations: closed at the decidability gate
+Tried: plan for a country-level DiD of CVD zero-emission-bus targets on registrations (not run).
+Failed: targets non-binding for most states (ICCT: 18/27 met; NL 99.5% vs 22.5%); ~9 informative of 27 clusters; est. ratio <1.
+Rule: do not run country-level CVD outcome designs; would need operator- or concession-level fleet data.
