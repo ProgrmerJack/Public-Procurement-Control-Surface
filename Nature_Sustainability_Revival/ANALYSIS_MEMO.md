@@ -131,6 +131,8 @@
   * Binding on a label: US EPAct 1992 AFV mandate. Acquisitions were 1.0–2.6× the requirement in FY2003–20, but
     alternative fuel stayed at 0.5–5.3% of federal fleet fuel (DOE FEMP), and petroleum use rose 271M → 319M GGE.
     Compliance without delivery.
+  * US federal ENERGY STAR purchasing (EPAct 2005): 2005 market penetration median 23.5% across 42 sub-categories
+    (7 at ≥50%), so binding for most. Specifications are revised as penetration rises ("moving bar").
   * Emerging typology: slack (no cost, no delivery) / binding on the delivered attribute (delivery; cost where
     measured) / binding on a label (compliance, no delivery).
   * Descriptive; the cells are not yet comparable. Voluntary EU criteria await the pivotality test (R23: fetching
