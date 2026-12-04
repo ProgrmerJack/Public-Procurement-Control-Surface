@@ -208,7 +208,7 @@ requirements exceed existing practice" (v5), which claimed an untested dose-resp
 * Fig. 1: delivered change against headroom, cells plus units inside ICT and CVD (built: `results/revival/figures/fig1_headroom.png`, R39; R33 and R37 are superseded);
 * Extended Data: award-level pivotality and the 30% floor (R23/R29; `results/revival/figures/fig2_floor_pivotality.png`, R34), moved out of the main figures;
 * Fig. 2: Norway ferries, event study and placebos, mechanism, cost bound (R25/R27/R30/R31);
-* Fig. 4: cost side compressed (voluntary criteria; mandates);
+* Extended Data: cost side (voluntary criteria; mandates), formerly Fig. 4;
 * Extended Data: erosion, price associations, stakes, dose-response, greener-winner tests, US federal ZEV.
 
 **Preprint (resolved 2026-12-04):** keep Research Square rs-8767793 (v1, CC BY 4.0, no Nature imprint). Do not withdraw
