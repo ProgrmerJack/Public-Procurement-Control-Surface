@@ -115,6 +115,21 @@
     `Qry_Ferjer` (vessel × energy carrier), but the format was not decoded. Access requires a Skyttel API request.
   * Competition side held: 213 Norwegian ferry awards in TED 2012–23 (single-bid share 9–40% a year after 2017).
   * Scripts: `scripts/revival/r22_norway_ferry_*.py`; results `results/revival/r22_norway_ferry_gate*.json`.
+* **Slack atlas, first cells (2026-12-04; `results/revival/slack_atlas.csv`).** Slack = share already compliant before
+  the requirement applied.
+  * Slack:
+    * Buy Clean California 2022: 72/90 facilities (80%) already at or below the industry-average limits (DGS study,
+      Jan 2025); 68% after the 2025 adjustment.
+    * California ICT: 13/18 large agencies (72%) already compliant.
+  * Binding:
+    * EGalim: 31% of canteens at ≥20% organic in 2021; 12% met both targets.
+    * EU CVD: 1/27 countries at the ZE bus target in 2019–20 (EAFO, coaches included, a lower bound).
+    * Norway ferries: ~0 electric ferries before the 2015 decision.
+    * Lithuania: first stage +8 pp.
+  * Pattern so far: binding cells show delivery (CVD registrations up sharply in DNK/FIN/ROU/LTU; ferries electrified;
+    EGalim partial) and, where measured, cost (Lithuania +2–7 pp single bidding). Slack cells show neither.
+  * Descriptive; the cells are not yet comparable. Voluntary EU criteria await the pivotality test (R23: fetching
+    BT-720 winning and BT-710 lowest tender values, 2024–26).
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data
