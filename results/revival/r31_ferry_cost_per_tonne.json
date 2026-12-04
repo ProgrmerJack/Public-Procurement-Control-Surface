@@ -1,0 +1,42 @@
+{
+ "inputs_MNOK": {
+  "state_real_growth_2025NOK": 653.7,
+  "county_real_growth_2025NOK": 595.7,
+  "grants_nominal_total": 1716.5,
+  "enova_ferry": 442.9,
+  "hordaland_2016": 273.6,
+  "nox_paid": 1000.0
+ },
+ "tonnes_avoided_kt_per_year": {
+  "twfe": 175.8,
+  "imputation": 194.2,
+  "stacked": 183.7
+ },
+ "upper_bound_NOK_per_tonne": {
+  "life15_twfe": 7983.0,
+  "life15_imputation": 7230.0,
+  "life15_stacked": 7642.0,
+  "life30_twfe": 7670.0,
+  "life30_imputation": 6946.0,
+  "life30_stacked": 7342.0
+ },
+ "upper_bound_range_NOK_per_tonne": [
+  6946.0,
+  7983.0
+ ],
+ "published_ex_ante_NOK_per_tonne": {
+  "Menon/TOI/DNV 2018 battery avg": 199,
+  "same, dearest 10": 3138,
+  "Menon 2019": 2600,
+  "Menon 2023": "<5000",
+  "DNV 2021 Nordland": "2037-4524",
+  "regulation exception threshold": 6000,
+  "Menon 2025 excluded connections": "12000-49000"
+ },
+ "caveats": [
+  "upper bound: all real compensation growth attributed to the requirement",
+  "denominator uses AIS-modelled emissions (MarU electrification factors) and municipal passenger CO2e, which includes some non-ferry vessels",
+  "grants annuitised at 4% real (Milj\u00f8direktoratet M-1084 convention) over 15 or 30 years",
+  "connection-level compensation (needed for a DiD cost estimate) requires offentleglova requests to Statens vegvesen and counties"
+ ]
+}

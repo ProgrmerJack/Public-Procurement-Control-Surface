@@ -289,6 +289,21 @@ collapsed when it was revoked) are the closed-valve binding cases.
   * Norway 30% rule cell: ~57% of procurements met it in 2023 (pre-rule), 75% in 2025.
   * Preprint rs-8767793: keep, disclose with the earlier NS submission, explain the differences; do not post the new
     paper as v2. Notes: `research_notes/Binding green procurement evidence gaps/framing_scope_preprint.md`.
+* **R31, ferry cost per tonne: ex-post UPPER BOUND (2026-12-04).**
+  * Numerator (2025 NOK, real; sources in `research_notes/Binding green procurement evidence gaps/
+    norway_ferry_cost_energy_subsidy.md`; CPI SSB 03014):
+    * state ferry net-cost growth +654 MNOK/yr (Storting answer 687: 1,598 → 2,549 MNOK, 2021 → 2025 budget);
+    * county growth +596 MNOK/yr (~16% real 2019–24 after net→gross correction);
+    * grants 1,717 MNOK (Enova ferry 443 + Hordaland 2016 274 + NOx fund 1,000), annuitised at 4% over 15/30 years.
+  * Denominator: tonnes avoided 176–194 kt/yr (R27 ITT estimators × 741 kt pre-treatment passenger CO₂e in 79
+    treated municipalities).
+  * Result: ≤ 6,950–7,980 NOK/t, an upper bound because it attributes all real compensation growth (service,
+    capacity, price adjustment) to the requirement. Published ex-ante estimates: 199–5,000 NOK/t; the regulation's
+    exception threshold is 6,000 NOK/t.
+  * A point estimate needs connection-level compensation via offentleglova requests (Statens vegvesen post 72 by
+    contract 2010–26; county contract payments; operator connection budgets).
+  * So for the paper's one causal binding case, slack (~0 electric pre-2015), delivery (−24% ITT) and a bounded cost
+    are now measured together.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data
