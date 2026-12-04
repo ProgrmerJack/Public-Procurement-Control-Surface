@@ -13,7 +13,8 @@
 > even when heavily weighted. Universal mandates may cost up to ~5 pp of single bidding.**
 >
 > The paper **bounds the costs** of green procurement. It does **not** establish environmental benefits: delivered-outcome
-> tests are null.
+> tests are null. **New (R19, locked):** in Swedish municipalities, losing competition in food tenders does not reduce the
+> organic share of food actually bought (effects below −0.4 pp and above +1.4 pp ruled out).
 
 * **Voluntary green award criteria** leave single bidding unchanged or lower in:
   * 2.1 M EU awards, 2012–23 (0.0 pp within buyer × market);
@@ -69,15 +70,23 @@
     8 councils). The only well-powered contrast is any energy contract (79 councils, ratio 3.9), which does not test
     competition or criteria: −0.9% CO₂/m², placebo half-width ±1.3%.
   * *Clean Vehicles Directive targets × bus registrations:* targets non-binding for most countries; ratio <1.
-* **New direction passing the gate (2026-12-04; R18b, decidability only, not yet run):** Swedish municipalities are both
-  the buyer and the outcome unit, measured by Kolada.
-  * Organic food share (U07514; 145 treated municipalities): honest ratio **3.51** for a 3 pp effect. R18's 3.01 used
-    a treatment that missed pre-2017 name-only buyers.
-  * Fossil-independent fleet (U00502): ratio 2.14 (secondary).
-  * Waste-collection fuel (U07488): ratio 0.83, closed. Norway KOSTRA building energy: ratio 0.18, closed.
-  * Italy organic school canteens, Denmark/Finland organic series: closed or unavailable (FAILURES).
-  * Plan `results/revival/R19_SWEDEN_PLAN.md` (draft; to be locked on a later date), reviewed script
-    `scripts/revival/r19_sweden_delivered.py` (refuses to run until locked).
+* **R19, Sweden, locked plan, run once on 2026-12-04 (cool-off waived by the user):** does single bidding in a
+  municipality's own food tenders change the organic share of the food it actually buys (Kolada U07514, 2015–24,
+  286 municipalities, 143 treated, 141 switchers)?
+  * **Bounded null.** β = +0.50 pp (CRV1 SE 0.43; placebo p = 0.28); placebo interval [−0.39, +1.40] pp, mean share ≈ 27%.
+    Single bidding does not lower delivered organic purchasing by more than ~0.4 pp, and effects above 1.4 pp in
+    either direction are ruled out.
+  * Validity checks all pass: lead +0.66 pp (placebo p = 0.26); placebo outcome (staff sick leave) p = 0.55; mapping
+    check same sign; 141 switchers.
+  * Secondary: fossil-independent fleet (U00502, 2020–24) +0.01 pp, placebo interval ±2.2 pp; meal cost per pupil
+    −0.1% (±2.1%).
+  * Robustness: share treatment +1.39 pp (p = 0.08); with 2025 outcomes +0.67 pp (p = 0.12; 2024 eForms coverage break);
+    without the 10 largest +0.42 pp. None changes the conclusion.
+  * The lead has the same sign and size as the main estimate, so the small positive point estimate is not interpreted.
+  * Files: `results/revival/R19_SWEDEN_PLAN.md` (locked, commit 5e5d4a7), `scripts/revival/r19_sweden_delivered.py`,
+    `results/revival/r19_sweden_delivered.json`; gate `r18b_sweden_gate_fixed.json` (ratio 3.51).
+  * Closed at the gate or unavailable: waste fuel (0.83), Norway building energy (0.18), Italy organic canteens,
+    Denmark/Finland organic series (FAILURES).
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data

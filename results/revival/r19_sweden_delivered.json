@@ -1,0 +1,315 @@
+{
+ "plan": "results/revival/R19_SWEDEN_PLAN.md (LOCKED)",
+ "seed": 20261205,
+ "draws": 1000,
+ "notes": [
+  "lead uses TED legacy awards observed through 2023, so leads for outcome years 2021-2024 are right-censored",
+  "Kolada series restricted to municipality codes (4 digits, not 00xx regions, not xx00 county aggregates)"
+ ],
+ "coverage_food": {
+  "2012": {
+   "rows": 111,
+   "sb_rows": 15,
+   "sb_munis": 10
+  },
+  "2013": {
+   "rows": 147,
+   "sb_rows": 12,
+   "sb_munis": 10
+  },
+  "2014": {
+   "rows": 119,
+   "sb_rows": 17,
+   "sb_munis": 12
+  },
+  "2015": {
+   "rows": 188,
+   "sb_rows": 29,
+   "sb_munis": 17
+  },
+  "2016": {
+   "rows": 164,
+   "sb_rows": 39,
+   "sb_munis": 24
+  },
+  "2017": {
+   "rows": 177,
+   "sb_rows": 48,
+   "sb_munis": 30
+  },
+  "2018": {
+   "rows": 257,
+   "sb_rows": 39,
+   "sb_munis": 27
+  },
+  "2019": {
+   "rows": 277,
+   "sb_rows": 58,
+   "sb_munis": 39
+  },
+  "2020": {
+   "rows": 295,
+   "sb_rows": 55,
+   "sb_munis": 32
+  },
+  "2021": {
+   "rows": 253,
+   "sb_rows": 79,
+   "sb_munis": 41
+  },
+  "2022": {
+   "rows": 292,
+   "sb_rows": 79,
+   "sb_munis": 37
+  },
+  "2023": {
+   "rows": 253,
+   "sb_rows": 58,
+   "sb_munis": 38
+  }
+ },
+ "coverage_vehicles": {
+  "2012": {
+   "rows": 162,
+   "sb_rows": 16,
+   "sb_munis": 10
+  },
+  "2013": {
+   "rows": 82,
+   "sb_rows": 15,
+   "sb_munis": 15
+  },
+  "2014": {
+   "rows": 101,
+   "sb_rows": 13,
+   "sb_munis": 9
+  },
+  "2015": {
+   "rows": 121,
+   "sb_rows": 28,
+   "sb_munis": 18
+  },
+  "2016": {
+   "rows": 169,
+   "sb_rows": 54,
+   "sb_munis": 17
+  },
+  "2017": {
+   "rows": 187,
+   "sb_rows": 41,
+   "sb_munis": 28
+  },
+  "2018": {
+   "rows": 174,
+   "sb_rows": 34,
+   "sb_munis": 25
+  },
+  "2019": {
+   "rows": 148,
+   "sb_rows": 36,
+   "sb_munis": 27
+  },
+  "2020": {
+   "rows": 178,
+   "sb_rows": 48,
+   "sb_munis": 35
+  },
+  "2021": {
+   "rows": 168,
+   "sb_rows": 36,
+   "sb_munis": 26
+  },
+  "2022": {
+   "rows": 174,
+   "sb_rows": 61,
+   "sb_munis": 44
+  },
+  "2023": {
+   "rows": 197,
+   "sb_rows": 54,
+   "sb_munis": 31
+  }
+ },
+ "primary_U07514": {
+  "beta": 0.5028,
+  "se_crv1": 0.4275,
+  "ci95_crv1": [
+   -0.335,
+   1.341
+  ],
+  "p_placebo": 0.2757,
+  "p_crv1": 0.2395,
+  "placebo_half_width": 0.896,
+  "draws": 1000,
+  "n_obs": 2401,
+  "n_munis": 286,
+  "treated_munis": 143,
+  "switchers": 141
+ },
+ "pretrend_lead": {
+  "beta": 0.6632,
+  "se_crv1": 0.4844,
+  "ci95_crv1": [
+   -0.286,
+   1.613
+  ],
+  "p_placebo": 0.2647,
+  "p_crv1": 0.1709,
+  "placebo_half_width": 1.1533,
+  "draws": 1000,
+  "n_obs": 2401,
+  "n_munis": 286,
+  "treated_munis": 94,
+  "switchers": 94
+ },
+ "S1_U00502_vehicles": {
+  "beta": 0.0077,
+  "se_crv1": 1.1381,
+  "ci95_crv1": [
+   -2.223,
+   2.238
+  ],
+  "p_placebo": 0.996,
+  "p_crv1": 0.9946,
+  "placebo_half_width": 2.2248,
+  "draws": 1000,
+  "n_obs": 1450,
+  "n_munis": 290,
+  "treated_munis": 104,
+  "switchers": 78
+ },
+ "S2_N15013_log_meal_cost": {
+  "beta": -0.0011,
+  "se_crv1": 0.0096,
+  "ci95_crv1": [
+   -0.02,
+   0.018
+  ],
+  "p_placebo": 0.9201,
+  "p_crv1": 0.9059,
+  "placebo_half_width": 0.0209,
+  "draws": 1000,
+  "n_obs": 2895,
+  "n_munis": 290,
+  "treated_munis": 145,
+  "switchers": 143
+ },
+ "placebo_outcome_N00090_sick_leave": {
+  "beta": 0.0306,
+  "se_crv1": 0.05,
+  "ci95_crv1": [
+   -0.067,
+   0.129
+  ],
+  "p_placebo": 0.5475,
+  "p_crv1": 0.5409,
+  "placebo_half_width": 0.0961,
+  "draws": 1000,
+  "n_obs": 2762,
+  "n_munis": 290,
+  "treated_munis": 145,
+  "switchers": 143
+ },
+ "rob_share_treatment": {
+  "beta": 1.3886,
+  "se_crv1": 1.1166,
+  "ci95_crv1": [
+   -0.8,
+   3.577
+  ],
+  "p_placebo": 0.0789,
+  "p_crv1": 0.2137,
+  "placebo_half_width": 1.5507,
+  "draws": 1000,
+  "n_obs": 1124,
+  "n_munis": 194,
+  "treated_munis": null,
+  "switchers": null
+ },
+ "rob_add_2025": {
+  "beta": 0.6711,
+  "se_crv1": 0.4276,
+  "ci95_crv1": [
+   -0.167,
+   1.509
+  ],
+  "p_placebo": 0.1199,
+  "p_crv1": 0.1166,
+  "placebo_half_width": 0.8385,
+  "draws": 1000,
+  "n_obs": 2663,
+  "n_munis": 286,
+  "treated_munis": 148,
+  "switchers": 146,
+  "eforms_2024_coverage": {
+   "2024": {
+    "rows": 116,
+    "sb_rows": 39,
+    "sb_munis": 22
+   }
+  }
+ },
+ "rob_excl_10_largest": {
+  "beta": 0.4227,
+  "se_crv1": 0.4512,
+  "ci95_crv1": [
+   -0.462,
+   1.307
+  ],
+  "p_placebo": 0.3656,
+  "p_crv1": 0.3488,
+  "placebo_half_width": 0.9257,
+  "draws": 1000,
+  "n_obs": 2308,
+  "n_munis": 276,
+  "treated_munis": 133,
+  "switchers": 132,
+  "excluded": [
+   "0180",
+   "0380",
+   "0580",
+   "0581",
+   "0680",
+   "1280",
+   "1283",
+   "1480",
+   "1880",
+   "1980"
+  ]
+ },
+ "mapping_check_excl_manual_and_multiorg": {
+  "beta": 0.5342,
+  "se_crv1": 0.4335,
+  "ci95_crv1": [
+   -0.315,
+   1.384
+  ],
+  "p_placebo": 0.2647,
+  "p_crv1": 0.2178,
+  "placebo_half_width": 0.9127,
+  "draws": 1000,
+  "n_obs": 2303,
+  "n_munis": 274,
+  "treated_munis": 131,
+  "switchers": 130
+ },
+ "design_validity": {
+  "lead_significant(p_placebo<0.05)": false,
+  "placebo_outcome_responds(p_placebo<0.05)": false,
+  "mapping_check_sign_flip": false,
+  "switchers_lt_50": false
+ },
+ "sentence_rule": {
+  "effect": false,
+  "sign": "raises",
+  "bounded_null": true,
+  "ruled_out_above_pp": 1.4,
+  "strong_null_sentence(bound_le_1.5pp)": true
+ },
+ "versions": {
+  "python": "3.13.18",
+  "pandas": "3.0.5",
+  "pyfixest": "0.70.1",
+  "duckdb": "2.0.1"
+ }
+}
