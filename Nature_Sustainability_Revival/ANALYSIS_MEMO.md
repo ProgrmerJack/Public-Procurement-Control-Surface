@@ -60,6 +60,12 @@
   * mandate → green criteria used (+8 pp, p = 0.002) → single bidding (+2 to +7 pp);
   * the price step is not identified (sparse estimates);
   * the delivered step is not observable.
+* **Delivered-outcome designs closed at the decidability gate (2026-12-04; not run; details in `FAILURES.md`):**
+  * *French canteen organic share × catering competition/criteria:* SD 15.1 pp; 586 matched buyers; ratio 0.6–1.5. It
+    becomes decidable (~3.5) with the 2025 canteen campaign plus DECP 2024–26.
+  * *UK DEC measured energy × energy-contract competition/criteria:* there is no owner field, so the link is at local
+    authority level only; ~10 treated awards; ratio ~0.75.
+  * *Clean Vehicles Directive targets × bus registrations:* targets non-binding for most countries; ratio <1.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data
