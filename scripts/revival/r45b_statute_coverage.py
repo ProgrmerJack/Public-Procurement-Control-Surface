@@ -142,9 +142,13 @@ if __name__ == "__main__":
             a, b = d[c + "_A"].fillna(0), d[c + "_B"].fillna(0)
             d[c] = (a*b) if which == "lower" else np.maximum(a, b)
         for c in ["scope_env", "scope_numeric"]:
+            ALLG = {"vehicles", "energy", "buildings_ops", "construction", "equipment", "food", "other"}
             def comb(x, y):
-                sx = {s.strip() for s in str(x).split(";") if s.strip() and s.strip() != "nan"}; sy = {s.strip() for s in str(y).split(";") if s.strip() and s.strip() != "nan"}
-                s = (sx & sy) if which == "lower" else (sx | sy); return ";".join(sorted(s))
+                def gs(v):
+                    s_ = {t.strip().lower() for t in str(v).split(";") if t.strip() and t.strip().lower() != "nan"}
+                    return ALLG if "all" in s_ else s_
+                sx, sy = gs(x), gs(y)
+                s_ = (sx & sy) if which == "lower" else (sx | sy); return "all" if s_ == ALLG else ";".join(sorted(s_))
             d[c] = [comb(x, y) for x, y in zip(d[c + "_A"], d[c + "_B"])]
         return d
     R = {"protocol": "R45_STATUTE_CODING_PROTOCOL.md", "n_tools": int(len(C)), "reference_date": "2025-12-31"}

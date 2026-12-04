@@ -1,0 +1,5 @@
+tool_id,field,value,reason
+brazil#2,scope_env,all,"IN 01/2010 art. 1: specifications for goods, services and works of the federal administration 'deverão conter' environmental sustainability criteria - explicitly every purchase (protocol 'all' rule)"
+united-states-of-america#4,scope_numeric,equipment,"42 USC 8253(a) building reduction table ends FY2015 (expired); 8253(f) is procedural; current numeric content is FEMP/ENERGY STAR top-25% products (equipment)"
+mexico#1,tiers,central,"LAASSP art. 1: federal bodies; states/municipalities only when spending federal funds - crediting all sub-national procurement would overstate"
+united-states-of-america#2,tiers,central,"IRA appropriations are spent by federal agencies; tool not binding, tier affects only the paper layer"
