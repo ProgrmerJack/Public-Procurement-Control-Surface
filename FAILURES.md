@@ -154,3 +154,8 @@ Rule: connection × year energy/CO₂ needs Ferjedatabanken (Skyttel access requ
 Tried: quality share = 100 − price weight; any lowest/winning pair; all countries (R23 first full run).
 Failed: weights come as fractions or points; 'cost' counted as quality; CHE reports winning = lowest always; 26% of non-lowest rows had winner > highest tender.
 Rule: normalise weights to shares, treat cost as price-like, require one result/one lowest, drop winner > highest and no-variation countries.
+
+## 2026-12-04 — NaN join keys and name-vote geocoding silently corrupt a treatment
+Tried: vessel register joined on coerced IMO; ferry endpoints mapped to municipalities by place-name votes (R24/R22).
+Failed: pandas matched NaN IMOs to one electric vessel (15 connections falsely electrified); ~11 endpoints mapped to same-named places elsewhere.
+Rule: drop NaN keys before merges; map locations by coordinates (point-in-polygon), never by name votes.

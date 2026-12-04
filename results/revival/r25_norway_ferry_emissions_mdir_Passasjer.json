@@ -1,82 +1,105 @@
 {
  "mode": "run",
  "munis": 177,
- "electrified_connections": 51,
- "non_electrified_retenders": 22,
- "treated_munis_electrified": 61,
- "treated_munis_placebo": 29,
+ "electrified_connections": 42,
+ "non_electrified_retenders": 31,
+ "treated_munis_electrified": 52,
+ "treated_munis_placebo": 35,
  "electrified": {
-  "beta_log": -0.2675,
-  "pct": -23.5,
-  "se_crv1": 0.0826,
+  "beta_log": -0.3505,
+  "pct": -29.6,
+  "se_crv1": 0.091,
   "p_placebo": 0.001,
-  "placebo_half_width": 0.133,
+  "placebo_half_width": 0.144,
   "event_study": {
-   "-3": [
-    -0.013,
-    0.054
+   "<=-4": [
+    -0.023,
+    0.064
    ],
-   "-2": [
-    0.022,
+   "-3": [
+    -0.036,
     0.051
    ],
+   "-2": [
+    -0.014,
+    0.035
+   ],
    "0": [
-    -0.018,
-    0.067
+    -0.108,
+    0.064
    ],
    "1": [
-    -0.219,
-    0.092
+    -0.378,
+    0.096
    ],
    "2": [
-    -0.287,
-    0.112
+    -0.455,
+    0.121
    ],
    "3": [
-    -0.323,
-    0.116
+    -0.499,
+    0.122
    ],
    "4": [
-    -0.393,
-    0.116
+    -0.576,
+    0.127
+   ],
+   ">=+5": [
+    -0.473,
+    0.114
    ]
   }
  },
  "placebo_non_electrified": {
-  "beta_log": 0.0391,
-  "pct": 4.0,
-  "se_crv1": 0.0813,
-  "p_placebo": 0.6913,
-  "placebo_half_width": 0.189,
+  "beta_log": 0.0149,
+  "pct": 1.5,
+  "se_crv1": 0.0771,
+  "p_placebo": 0.8841,
+  "placebo_half_width": 0.173,
   "event_study": {
+   "<=-4": [
+    -0.068,
+    0.106
+   ],
    "-3": [
-    0.013,
-    0.042
+    -0.069,
+    0.044
    ],
    "-2": [
-    0.055,
-    0.06
+    -0.02,
+    0.046
    ],
    "0": [
-    0.113,
-    0.068
+    0.009,
+    0.044
    ],
    "1": [
-    0.028,
-    0.099
+    -0.037,
+    0.09
    ],
    "2": [
-    -0.015,
-    0.105
+    -0.055,
+    0.097
    ],
    "3": [
-    -0.056,
-    0.111
+    -0.048,
+    0.106
    ],
    "4": [
-    -0.086,
-    0.143
+    -0.074,
+    0.138
+   ],
+   ">=+5": [
+    0.061,
+    0.182
    ]
   }
+ },
+ "itt_all_retenders": {
+  "treated_munis": 79,
+  "beta_log": -0.271,
+  "pct": -23.7,
+  "se_crv1": 0.0695,
+  "p_placebo": 0.001
  }
 }

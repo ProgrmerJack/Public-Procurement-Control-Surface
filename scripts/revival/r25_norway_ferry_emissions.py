@@ -22,6 +22,9 @@ Specification (fixed 2026-12-04 before the AIS snapshot finished and before any 
   'Stykkgods' (all non-transit). MarU municipality names carry the municipality number, e.g. 'Alta (5601)'.
   Known limitation: MarU assigns current register power systems; retrofitted ferries may appear electric before
   conversion, biasing effects toward zero.
+* Post-hoc fixes after the fresh-context review (2026-12-04, labelled): IMO join no longer matches missing IMOs (r24);
+  endpoint municipalities from coordinates (r22b); event study bins relative time <= -4 and >= +5; MarU units must
+  be present in every year; ITT of all 2017-24 re-tenders saved (MODE=run).
 Inputs: $NOF_DIR/{passenger_muni.parquet, conn_vessels_2024.csv, conn_muni.csv}; vegvesen workbook for contract dates.
 Output: results/revival/r25_norway_ferry_{gate,emissions}.json"""
 import os, json, warnings
@@ -39,7 +42,8 @@ if OUTCOME == "maru":
     mu = mu.groupby(["municipality_name", "year"]).sum_co2e_tonnes.sum().reset_index()
     mu["m"] = pd.to_numeric(mu.municipality_name.str.extract(r"\((\d{4})\)")[0], errors="coerce")  # MarU names carry the number
     p = mu.dropna(subset=["m"]).rename(columns={"year": "yr", "sum_co2e_tonnes": "y"}).astype({"m": int})[["m", "yr", "y"]]
-keep = p.groupby("m").y.min() > 10; y = p[p.m.isin(keep[keep].index)].assign(ly=lambda d: np.log(d.y))
+nyr = p.yr.nunique(); g = p.groupby("m").y
+keep = (g.min() > 10) & (g.count() == nyr); y = p[p.m.isin(keep[keep].index)].assign(ly=lambda d: np.log(d.y))
 cm = pd.read_csv(f"{D}/conn_muni.csv"); cm["m"] = cm.m.astype(int); cm["sy"] = pd.to_datetime(cm.start).dt.year
 v = pd.read_csv(f"{D}/conn_vessels_2024.csv")
 v["electric"] = (v.energy1.eq("Elektrisitet") | v.battery.eq("Ja")).astype(int)
@@ -68,9 +72,18 @@ else:
         R[lab] = {"beta_log": round(b, 4), "pct": round(float(np.expm1(b))*100, 1), "se_crv1": round(float(t["Std. Error"]), 4),
                   "p_placebo": round(float((1+np.sum(np.abs(pl) >= abs(b)))/(1+len(pl))), 4), "placebo_half_width": round(float(1.96*np.std(pl)), 3)}
         e = {m: ev.get(m, np.nan) for m in munis}; d["rel"] = [t - e[m] if not np.isnan(e[m]) else -99 for m, t in zip(d.m, d.yr)]
+        tr = d.rel != -99
+        d["kL"] = (tr & (d.rel <= -4)).astype(int); d["kH"] = (tr & (d.rel >= 5)).astype(int)   # binned endpoints
         for k in range(-3, 5):
-            if k != -1: d[f"k{k+3}"] = (d.rel == k).astype(int)
-        es = pf.feols("ly ~ " + " + ".join(f"k{k+3}" for k in range(-3, 5) if k != -1) + " | m + yr", data=d, vcov={"CRV1": "m"}).tidy()
-        R[lab]["event_study"] = {str(int(i[1:])-3): [round(float(r.Estimate), 3), round(float(r["Std. Error"]), 3)] for i, r in es.iterrows()}
+            if k != -1: d[f"k{k+3}"] = (tr & (d.rel == k)).astype(int)
+        terms = ["kL"] + [f"k{k+3}" for k in range(-3, 5) if k != -1] + ["kH"]
+        es = pf.feols("ly ~ " + " + ".join(terms) + " | m + yr", data=d, vcov={"CRV1": "m"}).tidy()
+        lab_of = lambda i: "<=-4" if i == "kL" else (">=+5" if i == "kH" else str(int(i[1:])-3))
+        R[lab]["event_study"] = {lab_of(i): [round(float(r.Estimate), 3), round(float(r["Std. Error"]), 3)] for i, r in es.iterrows()}
+    ev_all = events(cm)  # ITT: all 2017-24 re-tenders observed in the snapshot, electrified or not
+    d = panel(ev_all); f = pf.feols("ly ~ post | m + yr", data=d, vcov={"CRV1": "m"}); t = f.tidy().loc["post"]; b = float(t.Estimate)
+    pl = [beta(panel(ev_all, dict(zip(munis, rng.permutation(munis))))) for _ in range(1000)]
+    R["itt_all_retenders"] = {"treated_munis": int(sum(m in ev_all.index for m in munis)), "beta_log": round(b, 4), "pct": round(float(np.expm1(b))*100, 1),
+                              "se_crv1": round(float(t["Std. Error"]), 4), "p_placebo": round(float((1+np.sum(np.abs(pl) >= abs(b)))/(1+len(pl))), 4)}
     json.dump(R, open(OUT/f"r25_norway_ferry_emissions_{OUTCOME}_{VTYPE}.json", "w"), indent=1)
 print(json.dumps(R, indent=1))

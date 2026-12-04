@@ -59,6 +59,7 @@ info = pd.DataFrame(info).drop_duplicates("mmsi")
 reg = pd.read_csv(f"{D}/model_Qry_Ferjer__2.csv")[["Navn fartøy", "IMOnr", "Byggeår", "Primær energibærer", "Energibærer 2", "Batteri?"]]
 reg.columns = ["reg_name", "imo", "built", "energy1", "energy2", "battery"]
 reg["imo"] = pd.to_numeric(reg.imo, errors="coerce"); info["imo"] = pd.to_numeric(info.imo, errors="coerce")
+reg = reg.dropna(subset=["imo"])  # review fix: NaN keys matched each other (all no-IMO vessels joined MF Rødvendfjord)
 out = (v.groupby(["samband", "mmsi"]).day.nunique().rename("days_seen").reset_index()
        .merge(info, on="mmsi", how="left").merge(reg, on="imo", how="left"))
 out.to_csv(f"{D}/conn_vessels_2024.csv", index=False)

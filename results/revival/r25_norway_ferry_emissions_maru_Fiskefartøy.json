@@ -1,82 +1,105 @@
 {
  "mode": "run",
  "munis": 157,
- "electrified_connections": 51,
- "non_electrified_retenders": 22,
- "treated_munis_electrified": 50,
- "treated_munis_placebo": 26,
+ "electrified_connections": 42,
+ "non_electrified_retenders": 31,
+ "treated_munis_electrified": 43,
+ "treated_munis_placebo": 30,
  "electrified": {
-  "beta_log": 0.0454,
-  "pct": 4.6,
-  "se_crv1": 0.0719,
-  "p_placebo": 0.5295,
-  "placebo_half_width": 0.141,
+  "beta_log": 0.0402,
+  "pct": 4.1,
+  "se_crv1": 0.0768,
+  "p_placebo": 0.6154,
+  "placebo_half_width": 0.15,
   "event_study": {
+   "<=-4": [
+    -0.022,
+    0.103
+   ],
    "-3": [
-    -0.028,
-    0.073
-   ],
-   "-2": [
-    -0.047,
-    0.055
-   ],
-   "0": [
-    0.005,
-    0.072
-   ],
-   "1": [
-    0.028,
-    0.087
-   ],
-   "2": [
-    0.055,
+    -0.054,
     0.101
    ],
+   "-2": [
+    -0.01,
+    0.064
+   ],
+   "0": [
+    0.045,
+    0.066
+   ],
+   "1": [
+    0.04,
+    0.071
+   ],
+   "2": [
+    0.057,
+    0.104
+   ],
    "3": [
-    0.036,
-    0.094
+    0.014,
+    0.111
    ],
    "4": [
-    0.004,
-    0.104
+    -0.077,
+    0.115
+   ],
+   ">=+5": [
+    -0.164,
+    0.241
    ]
   }
  },
  "placebo_non_electrified": {
-  "beta_log": 0.0493,
-  "pct": 5.1,
-  "se_crv1": 0.0667,
-  "p_placebo": 0.6024,
-  "placebo_half_width": 0.187,
+  "beta_log": 0.0357,
+  "pct": 3.6,
+  "se_crv1": 0.0727,
+  "p_placebo": 0.7023,
+  "placebo_half_width": 0.177,
   "event_study": {
+   "<=-4": [
+    0.069,
+    0.08
+   ],
    "-3": [
-    -0.05,
-    0.054
+    0.068,
+    0.077
    ],
    "-2": [
-    -0.029,
-    0.064
+    0.023,
+    0.056
    ],
    "0": [
-    -0.136,
-    0.075
+    -0.061,
+    0.057
    ],
    "1": [
-    0.032,
-    0.069
+    0.106,
+    0.071
    ],
    "2": [
-    0.164,
-    0.09
+    0.222,
+    0.099
    ],
    "3": [
-    0.23,
-    0.117
+    0.241,
+    0.13
    ],
    "4": [
-    0.248,
-    0.128
+    0.114,
+    0.185
+   ],
+   ">=+5": [
+    0.175,
+    0.113
    ]
   }
+ },
+ "itt_all_retenders": {
+  "treated_munis": 65,
+  "beta_log": 0.0124,
+  "pct": 1.3,
+  "se_crv1": 0.0607,
+  "p_placebo": 0.8501
  }
 }

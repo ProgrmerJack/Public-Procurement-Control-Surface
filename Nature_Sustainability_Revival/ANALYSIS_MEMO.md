@@ -183,23 +183,29 @@
   * Reading (Gate 2, award-stage slack): quality criteria decide ~8% of awards beyond noise. Green criteria add ~2 pp
     (upper bound ~3.5) at no premium, which is why they are costless. The proposed 30% floor would change winners in
     ~5–6 pp more awards at ~0.8% price.
-* **R25, Norway ferries: a binding green procurement requirement → measured emissions (2026-12-04; fresh-context
-  review pending).**
+* **R25, Norway ferries: a binding green procurement requirement → measured emissions (2026-12-04).**
+  * A fresh-context review found 3 defects. All three are fixed and labelled post-hoc in r24/r22b/r25 before the final
+    run; all were diluting the effect:
+    * no-IMO vessels joined one electric register row;
+    * name-vote municipality mapping;
+    * unbinned event-study endpoints.
   * Design:
     * 2017–24 re-tenders under the post-2015 low/zero-emission requirement.
-    * Electrification from a 2024–25 AIS snapshot of serving vessels, joined to the vegvesen vessel register.
+    * Electrification from a 2024–25 AIS snapshot × the vegvesen vessel register: 42 electrified and 31
+      non-electrified re-tendered connections.
     * Outcome: municipal passenger-ship CO₂e (Miljødirektoratet / Kystverket AIS model), 2016–24; TWFE with 1,000
       permutation draws.
-  * First stage: 80% of connections with 2017–20 contracts are electrified vs 17% of pre-2017 contracts.
-  * Electrified re-tender: passenger CO₂e −23.5% (log −0.268, SE 0.083, placebo p = 0.001; 177 municipalities, 61
+  * First stage: re-tenders under the requirement are mostly electrified (2017–20 contracts) vs few pre-2017 contracts.
+  * Electrified re-tender: passenger CO₂e −29.6% (log −0.350, SE 0.091, placebo p = 0.001; 177 municipalities, 52
     treated).
-    * Leads −0.01 / +0.02; lags −0.22 (yr 1) to −0.39 (yr 4).
-    * MarU car-ferry segment (400–4,999 GT, non-transit): −43% (log −0.564, SE 0.154, p = 0.001).
+    * Event study, binned: leads −0.02 / −0.04 / −0.01; lags −0.11 (yr 0), −0.38, −0.46, −0.50, −0.58 (yr 4), −0.47
+      (≥5).
+    * MarU car-ferry segment (400–4,999 GT, non-transit): −58.6% (log −0.881, SE 0.165, p = 0.001).
   * Placebos:
-    * non-electrified re-tenders +4% (p = 0.69) / +9% (p = 0.67);
-    * fishing +4.6% (p = 0.53) and cargo +2.2% (p = 0.74) in the same municipalities.
-  * Policy effect (ITT, all 2017–24 re-tenders): −21.5% (log −0.241, SE 0.070, p = 0.001; 78 treated
-    municipalities).
+    * non-electrified re-tenders +1.5% (p = 0.88) / +19.7% (p = 0.26);
+    * fishing +4.1% (ns) and cargo +7.9% (ns) in the same municipalities (ITT +1.3% / −3.4%, ns).
+  * Policy effect (ITT, all 2017–24 re-tenders): −23.7% (log −0.271, SE 0.070, p = 0.001; 79 treated
+    municipalities); car-ferry segment −45.3% (p = 0.001).
   * National context (MarU, car-ferry segment): battery share of energy 13% → 37%; CO₂e 383 → 260 kt (−32%),
     2016–2024.
   * Independent metered check (SSB energy balance, table 11561, row 12.2.4 "Kysttransport", electricity):
