@@ -6,78 +6,82 @@
 (held-out 2026 data). Each was committed *before* the data it governs were fetched.
 **Legal sources:** `LEGAL_DATES.md`, `MANDATES_RESEARCH.md`.
 
-## 0. Bottom line (v5, 2026-12-04: restructured after the desk review; claims limited to what results support)
+## 0. Bottom line (v6, 2026-12-04: the atlas is now a test; claims limited to what it supports)
 
-### Headline (Analysis framing)
-> **Green public procurement rules change outcomes only as far as they exceed what buyers and suppliers already do.**
-> Most rules we can measure sit at or below existing practice, which is why they cost little and deliver little. Where
-> a requirement exceeded practice and bound on the delivered attribute, emissions fell: Norwegian ferry contracts
-> re-tendered under a zero/low-emission requirement reduced modelled passenger-vessel CO₂e in affected municipalities
-> by **24% (ITT; robust estimators −24% to −26%)**, corroborated by metered coastal-transport electricity.
+### Headline (Analysis)
+> **Green public procurement rules deliver little beyond existing practice.**
+> * Across 39 green procurement requirements in the EU, the US, Norway and Japan, rules that existing purchases
+>   already met changed nothing measurable.
+> * Rules that exceeded practice closed a median of **14%** of the gap to their own target in their first years
+>   (7 binding cells). Two of them moved backwards against their comparison.
+> * 38 of the 39 rules carry a legal escape clause, so escape clauses cannot explain which rules delivered.
+> * The clearest delivery is Norway's zero- and low-emission ferry tenders: battery share of car-ferry energy
+>   **+20 pp**, and modelled passenger-vessel CO₂e **−24%** (ITT; six robust estimators −24% to −27%;
+>   randomisation p = 0.0001).
 
-**Refinement from the EU/Asia atlas (2026-12-04):** every EU and Asian rule coded so far binds ex-ante (none is
-slack), but most write in a **slack valve**:
-* competition or cost-effectiveness escape clauses (EED Annex III);
-* alternative compliance (Norway's 30% rule via specifications: 7% met the weighting ex-ante, 57% with the
-  alternative);
-* national self-definition (EPBD nZEB, e.g. France = existing code);
-* supply-availability floors (Japan's "multiple suppliers", Reference Value 2).
-The thesis to test is therefore two-part: delivery requires the requirement to exceed practice AND the escape valve to
-be closed. Norway's ferries (requirement written into the buyer's specification) and the US ZEV order (purchases
-collapsed when it was revoked) are the closed-valve binding cases.
+**Working title:** "Green public procurement rules deliver little beyond existing practice".
+Alternative: "Most green public procurement rules ask for what is already bought, or close little of the gap".
 
-**Unifying quantity: ex-ante slack**, the share already compliant before a requirement applied (fixed coding rule;
-`results/revival/slack_atlas_adjudicated.csv`). It is measured three ways:
-* **Instrument level (atlas, R32/R33, Fig. 1):** 39 cells in the EU, US (federal and state), Norway and Japan, coded
-  by two coders (the second blind to the first).
-  * Agreement before adjudication: 85% on class (Krippendorff's α nominal 0.744, 40 cells); α interval 0.946 on the
-    ex-ante share (37 pairs). Disagreements were settled by written rules, recorded cell by cell.
-  * Final classes: 23 binding, 7 slack, 6 intermediate, 2 binding only on a label attribute, 1 not codable.
-  * Slack cells: Buy Clean Colorado CDOT (3 cells, ~90% by construction), Buy Clean New York concrete (~100%), Buy Clean
-    California 2025 (68%), Minnesota rebar (67%), California state-fleet ZEV escalator (fleet already above the first
-    quota).
-  * Adjudicated to intermediate: Buy Clean California 2022 (coder 1 had used an ex-post baseline; by statute the limit
-    equals the industry average) and California ICT (64% of agency-years in 2020–22).
-  * Binding cells: Norway ferries (~0–7%), US federal ZEV (0.5%), EU CVD buses (1/27 countries), EGalim (31% and
-    12%), the EU EED annex products (0–26%), Japan's designated items (median ~16–21%), US federal ENERGY STAR, EPEAT,
-    WaterSense and FEMP products, and state ZEB-only bus laws (0–6%).
-  * Binding on a label: EPAct 1992 (flex-fuel vehicles).
-  * Fig. 1 pattern: all five cells with a measured change in the required quantity are binding (4) or intermediate
-    (1, the Norway 30% rule), and the only causal estimate (Norway ferries) is binding. All three cells measured with no change beyond practice
-    sit at 50–64% ex-ante attainment. No slack cell has delivery evidence, and 28 of 37 plotted cells have none
-    measured, so the figure is a map of the evidence and of the gaps, not a test.
-  * Slack valves (explicit legal escape clauses) cluster in binding EU and Japanese cells (EED "sufficient
-    competition", CVD national aggregation, Japan "multiple suppliers nationwide"): on paper they are binding, but
-    the valve caps how far they bind.
-* **Award level (pivotality, R23):**
-  * green criteria change the winner in at most ~2 pp more awards (upper bound ~3.5), at no premium;
-  * the proposed EU 30% quality floor (COM(2026) 590 Art. 98(4)) is already met by 77% of quality-weighted awards
-    but would bind on the 72% of awards below it, mostly price-only (R29: ~+6% winner changes, ~1% premium;
-    associational).
-* **Binding cases with delivered quantities:**
-  * Norway ferries (R25/R27, modelled emissions; placebos null);
-  * US federal ZEV order (R28): fleet ZEV share 0.6% → 3.9%, fleet electricity ×13. A petroleum reduction is not yet
-    visible.
+### Evidence, in the order of the paper
+1. **The atlas as a test (Fig. 1; R32, R33, R35–R37).**
+   * Coding: 39 requirements, two coders (the second blind to the first). Class agreement before adjudication 85%
+     (α 0.744); ex-ante share α 0.946.
+   * Classes: 23 binding, 7 slack, 6 intermediate, 2 binding only on a label, 1 not codable.
+   * Delivery measure: one definition, the change in the required quantity beyond a counterfactual (comparison
+     group, pre-rule trend, or before–after, flagged). Measured for 11 cells.
+   * No-headroom cells:
+     * California state fleet (slack): −0.8 pp against its pre-rule trend. The quota (15–20%) sat below actual
+       purchases (30–34%).
+     * California ICT: +1.4 pp (SE 10.1) against 76 comparison transit agencies.
+   * Binding cells, share of headroom closed:
+     * Japan Green Purchasing Act items: median 36% (before–after, FY2000→FY2017, market-wide);
+     * Norway ferries: 22% (staggered DiD);
+     * US federal ZEV: 14% (before–after; the share fell back to 2.4% after revocation);
+     * EGalim: 9% and 14% (before–after);
+     * Maryland MTA: −12%. The ZEB-only rule was replaced in 2024 before it bit.
+     * EU CVD buses: −62% against Switzerland (one comparison country). Within the EU, the change does scale with
+       headroom (slope 0.33, SE 0.15).
+   * Intermediate cells: Connecticut non-diesel buses +52 pp (placebo p = 0.01; the diesel ban was repealed in
+     2026); Norway 30% rule 43% (before–after).
+   * Pre-specified valve test (R35_VALVE_RULE.md, committed before measurement): two blind coders found a legal
+     valve in 38 of 39 cells (α 0.48 at 95% raw agreement, a near-constant variable). The test could not run (0
+     closed binding cells), so valves are reported descriptively in the Discussion. This retracts the earlier
+     "closed valve" refinement.
+   * Limits: 26 of 37 cells remain unmeasured, shown as a rug. Five of the 11 measured cells are before–after only.
+     NJ Transit is not yet measurable (2 buses after the rule).
+2. **The binding case in depth (Fig. 3; R25, R27, R30, R30b, R31).** Norwegian ferry re-tenders under the
+   zero/low-emission requirement (2017–24, 80 treated municipalities):
+   * effect: −24% modelled CO₂e (ITT), from six estimators including Callaway–Sant'Anna; randomisation inference
+     B = 9,999, p = 0.0001;
+   * mechanism: battery share +20 pp, with energy demand unchanged;
+   * robustness: electrification-factor sensitivity −33% to −48% (car-ferry segment); −22% for cohorts after Enova
+     support closed;
+   * cost: an upper bound of 6,950–7,980 NOK per tonne, against published ex-ante estimates of 2,000–5,000 and the
+     regulation's 6,000 exception threshold;
+   * contrast: Finnish ferries, without a binding requirement, show flat fuel-based emissions.
+3. **Award level (Fig. 2; R23, R29).** Green award criteria change the winner in at most ~2 pp more awards, at no
+   premium. The proposed EU 30% quality floor (COM(2026) 590 Art. 98(4)) would bind on 72% of awards with reported
+   criteria, mostly price-only: about +6 pp winner changes at about 1% premium (associational).
+4. **Cost side (one Extended Data item):**
+   * voluntary green criteria show no detectable competition or price penalty in ~12 M awards, including a
+     pre-registered 2026 confirmation;
+   * mandates pooled: single bidding +2.5 pp (CI −0.2 to +5.1).
 
-**Cost side, compressed to one display item:**
-* voluntary green criteria carry no detectable competition or price penalty in ~12 M EU and US awards, including a
-  pre-registered held-out 2026 confirmation and a flat weight dose-response;
-* universal mandates pooled: single bidding ≤ ~5 pp (+2.5 pp, CI −0.2 to +5.1).
+### Not shown, and worded accordingly
+* Five of the 11 measured cells have no counterfactual. The cross-instrument pattern is descriptive. Causal
+  identification rests on the ferry design (and the NTD bus comparisons).
+* The ferry outcome is modelled (AIS and MarU factors), corroborated by national metered electricity. The
+  connection-level metered energy and compensation requests are drafted (`INNSYN_REQUESTS.md`) but not yet sent.
+* The ferry cost is an upper bound, not an estimate.
 
-**Not yet shown, and the claim is worded accordingly:**
-* No single instrument yet has slack, cost and delivery all measured. The ferry cost per tonne is in progress.
-* The ferry outcome is AIS-based modelled emissions, corroborated by national metered electricity; the
-  connection-level metered energy request is pending.
-* "Three gates" is retired as a label: the label-slack type rests on one case (EPAct).
-
-**Extended Data only, not in the headline:**
-* single-bidding erosion 26% → 35%;
-* single-bid price associations (+12–15%);
-* € bn and MtCO₂e "stakes";
+### Removed from the paper
+These are in the ledger (section 6) only, not in the main text or Extended Data:
+* single-bidding erosion;
+* single-bid price associations;
+* € and MtCO₂e "stakes";
 * stringency dose-response detail;
-* greener-winner tests.
-
-*Detail of every design tested, including the nulls, is in section 6 (ledger).*
+* greener-winner tests;
+* the "three gates" and "closed valve" framings.
 
 ## 1. Data
 
@@ -189,9 +193,9 @@ collapsed when it was revoked) are the closed-valve binding cases.
 
 ## 3. Framing and venue (honest)
 
-**Working title (Analysis):** "Green public procurement delivers only as far as its requirements exceed existing
-practice". Desk-review proposal, 2026-12-04; fallback: "Slack in green public procurement rules explains their low cost
-and limited effect".
+**Working title (Analysis):** "Green public procurement rules deliver little beyond existing practice". This v6 title
+follows the atlas test. It replaces "Green public procurement delivers only as far as its requirements exceed existing
+practice", which claimed a tested dose-response that does not exist.
 
 **Strengths an editor will see:**
 * one measurable quantity (ex-ante slack) linking instrument-, award- and outcome-level evidence;
@@ -208,7 +212,7 @@ and limited effect".
   binding case (R28 partial); a 25–30-cell double-coded atlas.
 
 **Display items (planned):**
-* Fig. 1: slack atlas, ex-ante attainment vs delivery evidence, cost ring, slack valves (built: `results/revival/figures/fig1_slack_atlas.png`, R33);
+* Fig. 1: the atlas as a test: ex-ante attainment vs delivered change, headroom closed (built: `results/revival/figures/fig1_atlas_test.png`, R37; the earlier map version R33 is superseded);
 * Fig. 2: award-level pivotality and the 30% floor (R23/R29; built: `results/revival/figures/fig2_floor_pivotality.png`, R34);
 * Fig. 3: Norway ferries, event study and placebos (R25/R27);
 * Fig. 4: cost side compressed (voluntary criteria; mandates);
@@ -532,3 +536,31 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   * Finland's 2026–27 contracts allow a future pre-registered replication. Data: `/home/user/zdata/second_case/`;
     notes `second_case_ferries_elsewhere.md`.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
+
+
+### R35–R37 — Delivery measures, pre-specified valve test, Fig. 1 v2 (2026-12-04)
+* Order of work:
+  * The valve rule and test were committed first (`R35_VALVE_RULE.md`, 473fe8a).
+  * The headroom-units amendment A1 followed (b2617a2), still before any new delivery measure.
+  * Then the delivery measures (415e665): NTD bus DiD for CA ICT, CT, MD and NJ (NJ not yet measurable), with 2,000
+    placebo reassignments; the CA state fleet against its pre-rule trend; the CVD against Switzerland and the
+    within-EU headroom slope; the Japanese items digitised from the ministry figure.
+* Valve coding: two coders, blind to shares and delivery.
+  * Coder 1: 38 OPEN, 1 CLOSED. Coder 2: 36 OPEN, 3 CLOSED. Raw agreement 94.9%, α 0.48 (low because the
+    variable is near-constant).
+  * Two disagreements (EGalim organic, NJ Transit) were settled by the literal V3 text ("across ... contracts").
+    Final: 38 OPEN, 1 CLOSED (MBTA, applies from 2030).
+  * Valve types: V1 (buyer-judged qualifier) in 25–26 cells; aggregation (V3) in 9–16; deferral, suspension or
+    repeal (V4) in 5–8, including the EO 14057 revocation, the Connecticut repeal (2026) and the Maryland
+    replacement (2024).
+* H2 not testable (0 closed binding cells with measured delivery). Valves are demoted to the Discussion, as the rule
+  requires.
+* Exploratory, not claimed: the two binding cells that moved backwards have the strongest valve types. These are
+  national aggregation (CVD) and replacement before application (Maryland). This is post-hoc.
+* Files:
+  * `results/revival/r35_delivery_measures.{csv,json}`
+  * `r36_valve_coder{1,2}.csv`
+  * `r36_valve_adjudicated.csv`
+  * `r36_valve_agreement.json`
+  * `r36_valve_test.json`
+  * `figures/fig1_atlas_test.{png,svg}`

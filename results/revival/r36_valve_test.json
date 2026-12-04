@@ -1,0 +1,122 @@
+{
+ "measured_cells": [
+  {
+   "cell_id": 3,
+   "instrument": "California ICT zero-emission bus purchases (large agencies)",
+   "class_final": "intermediate",
+   "valve_final": "OPEN",
+   "delta_pp": 1.42,
+   "headroom_closed": NaN,
+   "counterfactual": "comparison"
+  },
+  {
+   "cell_id": 37,
+   "instrument": "Connecticut 4a-67d (2022)",
+   "class_final": "intermediate",
+   "valve_final": "OPEN",
+   "delta_pp": 51.64,
+   "headroom_closed": 1.089,
+   "counterfactual": "comparison"
+  },
+  {
+   "cell_id": 36,
+   "instrument": "Maryland MTA ZEB-only (Ch.693 2021)",
+   "class_final": "binding",
+   "valve_final": "OPEN",
+   "delta_pp": -12.24,
+   "headroom_closed": -0.122,
+   "counterfactual": "comparison"
+  },
+  {
+   "cell_id": 40,
+   "instrument": "California state fleet ZEV escalator (SAM 4121 / MM16-07)",
+   "class_final": "slack",
+   "valve_final": "OPEN",
+   "delta_pp": -0.83,
+   "headroom_closed": NaN,
+   "counterfactual": "trend"
+  },
+  {
+   "cell_id": 6,
+   "instrument": "EU Clean Vehicles Directive ZE buses",
+   "class_final": "binding",
+   "valve_final": "OPEN",
+   "delta_pp": -8.94,
+   "headroom_closed": -0.622,
+   "counterfactual": "comparison"
+  },
+  {
+   "cell_id": 21,
+   "instrument": "Japan Green Purchasing Act (designated items)",
+   "class_final": "binding",
+   "valve_final": "OPEN",
+   "delta_pp": 23.05,
+   "headroom_closed": 0.363,
+   "counterfactual": "before-after"
+  },
+  {
+   "cell_id": 7,
+   "instrument": "Norway ferry low/zero-emission tender requirement",
+   "class_final": "binding",
+   "valve_final": "OPEN",
+   "delta_pp": 20.11,
+   "headroom_closed": 0.222,
+   "counterfactual": "comparison"
+  },
+  {
+   "cell_id": 10,
+   "instrument": "US federal ZEV acquisitions (EO 14057)",
+   "class_final": "binding",
+   "valve_final": "OPEN",
+   "delta_pp": 14.1,
+   "headroom_closed": 0.141,
+   "counterfactual": "before-after"
+  },
+  {
+   "cell_id": 4,
+   "instrument": "France EGalim organic target",
+   "class_final": "binding",
+   "valve_final": "OPEN",
+   "delta_pp": 6.0,
+   "headroom_closed": 0.087,
+   "counterfactual": "before-after"
+  },
+  {
+   "cell_id": 5,
+   "instrument": "France EGalim quality+organic target",
+   "class_final": "binding",
+   "valve_final": "OPEN",
+   "delta_pp": 12.0,
+   "headroom_closed": 0.136,
+   "counterfactual": "before-after"
+  },
+  {
+   "cell_id": 11,
+   "instrument": "Norway 30% environmental weighting rule",
+   "class_final": "intermediate",
+   "valve_final": "OPEN",
+   "delta_pp": 19.0,
+   "headroom_closed": 0.432,
+   "counterfactual": "before-after"
+  }
+ ],
+ "H1_no_headroom_delta_pp": {
+  "3": 1.42,
+  "40": -0.83
+ },
+ "H2": {
+  "n_closed": 0,
+  "n_open": 7,
+  "closed": [],
+  "open": [
+   -0.622,
+   -0.122,
+   0.087,
+   0.136,
+   0.141,
+   0.222,
+   0.363
+  ],
+  "decision": "too few cells (<3 in a group): valves demoted to Discussion per rule"
+ }
+}
