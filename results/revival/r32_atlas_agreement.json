@@ -1,0 +1,89 @@
+{
+ "cells": 40,
+ "class_agreement_pct": 85.0,
+ "alpha_nominal_class": 0.744,
+ "share_pairs": 37,
+ "alpha_interval_share": 0.946,
+ "confusion": {
+  "binding": {
+   "binding": 23,
+   "intermediate": 1,
+   "label": 0,
+   "slack": 0
+  },
+  "intermediate": {
+   "binding": 1,
+   "intermediate": 3,
+   "label": 0,
+   "slack": 2
+  },
+  "label": {
+   "binding": 0,
+   "intermediate": 0,
+   "label": 2,
+   "slack": 0
+  },
+  "not codable": {
+   "binding": 0,
+   "intermediate": 1,
+   "label": 0,
+   "slack": 0
+  },
+  "slack": {
+   "binding": 0,
+   "intermediate": 1,
+   "label": 0,
+   "slack": 6
+  }
+ },
+ "disagreements": [
+  {
+   "cell_id": 1,
+   "instrument": "Buy Clean California GWP limits (2022)",
+   "c1": "slack",
+   "c2": "intermediate",
+   "s1": 0.8,
+   "s2": 0.5
+  },
+  {
+   "cell_id": 3,
+   "instrument": "California ICT zero-emission bus purchases (large agencies)",
+   "c1": "slack",
+   "c2": "intermediate",
+   "s1": 0.72,
+   "s2": 0.64
+  },
+  {
+   "cell_id": 11,
+   "instrument": "Norway 30% environmental weighting rule",
+   "c1": "binding",
+   "c2": "intermediate",
+   "s1": 0.07,
+   "s2": 0.56
+  },
+  {
+   "cell_id": 22,
+   "instrument": "EPBD 2010/31 Art.9 nZEB public buildings",
+   "c1": "intermediate",
+   "c2": "not codable",
+   "s1": 0.33,
+   "s2": NaN
+  },
+  {
+   "cell_id": 30,
+   "instrument": "Minnesota Buy Clean rebar",
+   "c1": "intermediate",
+   "c2": "slack",
+   "s1": 0.5,
+   "s2": 0.667
+  },
+  {
+   "cell_id": 35,
+   "instrument": "NJ Transit ZEB (P.L.2019 c.362)",
+   "c1": "intermediate",
+   "c2": "binding",
+   "s1": 0.063,
+   "s2": 0.063
+  }
+ ]
+}

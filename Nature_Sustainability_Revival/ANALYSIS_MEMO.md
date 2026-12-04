@@ -27,12 +27,28 @@ be closed. Norway's ferries (requirement written into the buyer's specification)
 collapsed when it was revoked) are the closed-valve binding cases.
 
 **Unifying quantity: ex-ante slack**, the share already compliant before a requirement applied (fixed coding rule;
-`results/revival/slack_atlas.csv`). It is measured three ways:
-* **Instrument level (atlas):**
-  * slack cells: Buy Clean California 80% compliant, California transit ICT 72%;
-  * binding cells: EGalim 31%, EU CVD buses 1/27 countries, US federal ZEV 0.5%, Norway ferries ~0;
-  * binding on a label: EPAct flex-fuel 1992.
-  * Expansion to 25–30 double-coded cells is in progress.
+`results/revival/slack_atlas_adjudicated.csv`). It is measured three ways:
+* **Instrument level (atlas, R32/R33, Fig. 1):** 39 cells in the EU, US (federal and state), Norway and Japan, coded
+  by two coders (the second blind to the first).
+  * Agreement before adjudication: 85% on class (Krippendorff's α nominal 0.744, 40 cells); α interval 0.946 on the
+    ex-ante share (37 pairs). Disagreements were settled by written rules, recorded cell by cell.
+  * Final classes: 23 binding, 7 slack, 6 intermediate, 2 binding only on a label attribute, 1 not codable.
+  * Slack cells: Buy Clean Colorado CDOT (3 cells, ~90% by construction), Buy Clean New York concrete (~100%), Buy Clean
+    California 2025 (68%), Minnesota rebar (67%), California state-fleet ZEV escalator (fleet already above the first
+    quota).
+  * Adjudicated to intermediate: Buy Clean California 2022 (coder 1 had used an ex-post baseline; by statute the limit
+    equals the industry average) and California ICT (64% of agency-years in 2020–22).
+  * Binding cells: Norway ferries (~0–7%), US federal ZEV (0.5%), EU CVD buses (1/27 countries), EGalim (31% and
+    12%), the EU EED annex products (0–26%), Japan's designated items (median ~16–21%), US federal ENERGY STAR, EPEAT,
+    WaterSense and FEMP products, and state ZEB-only bus laws (0–6%).
+  * Binding on a label: EPAct 1992 (flex-fuel vehicles).
+  * Fig. 1 pattern: all five cells with a measured change in the required quantity are binding (4) or intermediate
+    (1, the Norway 30% rule), and the only causal estimate (Norway ferries) is binding. All three cells measured with no change beyond practice
+    sit at 50–64% ex-ante attainment. No slack cell has delivery evidence, and 28 of 37 plotted cells have none
+    measured, so the figure is a map of the evidence and of the gaps, not a test.
+  * Slack valves (explicit legal escape clauses) cluster in binding EU and Japanese cells (EED "sufficient
+    competition", CVD national aggregation, Japan "multiple suppliers nationwide"): on paper they are binding, but
+    the valve caps how far they bind.
 * **Award level (pivotality, R23):**
   * green criteria change the winner in at most ~2 pp more awards (upper bound ~3.5), at no premium;
   * the proposed EU 30% quality floor (COM(2026) 590 Art. 98(4)) is already met by 77% of quality-weighted awards
@@ -463,7 +479,7 @@ and limited effect".
   binding case (R28 partial); a 25–30-cell double-coded atlas.
 
 **Display items (planned):**
-* Fig. 1: slack atlas, ex-ante compliance vs delivery and cost;
+* Fig. 1: slack atlas, ex-ante attainment vs delivery evidence, cost ring, slack valves (built: `results/revival/figures/fig1_slack_atlas.png`, R33);
 * Fig. 2: award-level pivotality and the 30% floor (R23/R29);
 * Fig. 3: Norway ferries, event study and placebos (R25/R27);
 * Fig. 4: cost side compressed (voluntary criteria; mandates);
@@ -485,3 +501,14 @@ Order: `r1` → `r2_fetch` / `r2_parse` / `r2_green` → `r4` (download + build)
 `r10` → `r11` (fetch + analysis) → `r12` (after the 2026 fetch with `YEARS=2026`) → `r13` → `r14` → `r15` → `r3_figures`.
 Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGISTRY`. The registry build script is in
 `scripts/revival/registries/`.
+
+### R32/R33 — Slack atlas double coding and organising figure (2026-12-04)
+* Coder 2 recoded 40 cells blind to coder 1 (instrument, requirement and window only). Agreement: 85% class,
+  α nominal 0.744; α interval 0.946 on share (37 pairs). NJ duplicate (cell 12) was dropped, leaving 39 cells.
+* Adjudication rules: (i) a baseline measured after the rule applied is not slack evidence (timing amendment);
+  (ii) the unit follows the requirement; (iii) the last 1–2 years before application; (iv) aggregate quotas use
+  baseline/target. Each change is recorded in the `adjudication` column.
+* The figure plots x = adjudicated attainment (mean of the two coders where not adjudicated). y = delivery evidence
+  tier, coded from the atlas and our own estimates. Data: `results/revival/fig1_slack_atlas_data.csv`.
+* Limitation, stated in the figure title and caption: delivery is measured for 9 of 37 cells, all chosen by data
+  availability. The figure shows where the evidence sits; it is not a cross-instrument test.

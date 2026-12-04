@@ -1,0 +1,38 @@
+cell_id,instrument,jurisdiction,class_final,x,tier,valve,cost
+1,Buy Clean California GWP limits (2022),US-CA,intermediate,0.5,1,False,False
+2,Buy Clean California GWP limits (2025 adjustment),US-CA,slack,0.68,0,False,False
+3,California ICT zero-emission bus purchases (large agencies),US-CA,intermediate,0.64,1,False,False
+4,France EGalim organic target,FR,binding,0.31,2,False,False
+5,France EGalim quality+organic target,FR,binding,0.12,2,False,False
+6,EU Clean Vehicles Directive ZE buses,EU27,binding,0.04,2,False,True
+7,Norway ferry low/zero-emission tender requirement,NO,binding,0.035,3,False,True
+8,EPAct 1992 federal AFV acquisition requirement,US-federal,label,0.58,1,False,False
+9,"US federal ENERGY STAR purchasing requirement (EPAct 2005 s.104, FAR 23.2)",US-federal,binding,0.24,0,False,False
+10,US federal ZEV acquisitions (EO 14057),US-federal,binding,0.005,2,False,False
+11,Norway 30% environmental weighting rule,NO,intermediate,0.56,2,True,True
+13,EU EED Art.6/Annex III: fridges in highest label class,EU,binding,0.03,0,True,False
+14,EU EED Art.6/Annex III: washing machines,EU,binding,0.255,0,True,False
+15,EU EED Art.6/Annex III: dishwashers,EU,binding,0.03,0,True,False
+16,EU EED Art.6/Annex III: tumble driers,EU,binding,0.0,0,True,False
+17,EU EED Art.6/Annex III: tyres class A fuel efficiency,EU,binding,0.0075,0,True,False
+18,EU Clean Vehicles Directive: light-duty targets,EU27,binding,0.0,0,True,False
+19,EU Clean Vehicles Directive: truck targets,EU27,binding,0.0,0,True,False
+20,EU CVD public-buyer basis (Commission IA),EU,binding,0.004,0,True,False
+21,Japan Green Purchasing Act (designated items),JP,binding,0.21,0,True,False
+24,Buy Clean Colorado - CDOT concrete (Class B/D/P),US,slack,0.9,0,False,False
+25,Buy Clean Colorado - CDOT asphalt (4 subcats),US,slack,0.9,0,False,False
+26,Buy Clean Colorado - CDOT rebar,US,slack,0.9,0,False,False
+27,Buy Clean Colorado - OSA buildings,US,intermediate,0.5,0,False,False
+28,"New York Buy Clean Concrete (SFL 136-d, OGS)",US,slack,0.995,0,False,False
+29,Minnesota Buy Clean concrete (16B.312),US,intermediate,0.5,0,False,False
+30,Minnesota Buy Clean rebar,US,slack,0.667,0,False,False
+31,Federal GSA IRA LEC concrete,US,binding,0.2,0,False,False
+32,"Federal EPEAT (EO 13423, FAR 23.7)",US,binding,0.21,0,False,False
+33,Federal WaterSense (EO 13514 water-efficient 2009; EO 13693 2015 names WaterSense),US,binding,0.088,0,False,False
+34,Federal FEMP-designated products (42 USC 8259b),US,binding,0.25,0,False,False
+35,NJ Transit ZEB (P.L.2019 c.362),US,binding,0.063,0,False,False
+36,Maryland MTA ZEB-only (Ch.693 2021),US,binding,0.0,0,False,False
+37,Connecticut 4a-67d (2022),US,intermediate,0.515,0,False,False
+38,Massachusetts MBTA ZEB-only 2030 (Ch.179 Acts 2022),US,binding,0.0,0,False,False
+39,"Illinois RTA service boards ZEB-only (70 ILCS 3615/2.10a, P.A.103-0281)",US,binding,0.0,0,False,False
+40,California state fleet ZEV escalator (SAM 4121 / MM16-07),US,slack,1.0,0,False,False
