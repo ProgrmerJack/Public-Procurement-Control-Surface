@@ -206,6 +206,15 @@
     * fishing +4.1% (ns) and cargo +7.9% (ns) in the same municipalities (ITT +1.3% / −3.4%, ns).
   * Policy effect (ITT, all 2017–24 re-tenders): −23.7% (log −0.271, SE 0.070, p = 0.001; 79 treated
     municipalities); car-ferry segment −45.3% (p = 0.001).
+  * Heterogeneity-robust estimators (R27, `results/revival/r27_ferry_robust.json`), primary outcome, log
+    passenger-ship CO₂e:
+    * ITT: TWFE −0.271 (SE 0.070); Gardner imputation −0.304 (0.074); LP-DiD −0.294 (0.084); stacked clean-control
+      −0.285 (0.071).
+    * Electrified: TWFE −0.350; imputation −0.374; LP-DiD −0.400; stacked −0.367 (SEs 0.09–0.10).
+    * Sun–Abraham leads flat (−0.03 / −0.02 at −3 / −2); lags −0.28 (yr 1) to −0.50 (yr 4).
+  * Caveat for the MarU car-ferry segment: Sun–Abraham long leads trend upward (+0.19 to +0.45 at −5 to −7, late
+    cohorts only). That segment fell before treatment for 2023–24 cohorts (shared-quay spillovers or MarU early-year
+    artefact). It is secondary only; the pre-specified Miljødirektoratet outcome is the headline.
   * National context (MarU, car-ferry segment): battery share of energy 13% → 37%; CO₂e 383 → 260 kt (−32%),
     2016–2024.
   * Independent metered check (SSB energy balance, table 11561, row 12.2.4 "Kysttransport", electricity):
