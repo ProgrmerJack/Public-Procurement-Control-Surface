@@ -781,3 +781,46 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
     * among numeric coverage, only the EU CVD and EED have measured ex-ante baselines (atlas).
   * Limits: the scope codes are a single coder's (flagged); the BR (broad) scope drives the lower–upper width;
     California is weighted by an assumed 14% GDP share.
+
+### R44 — Fresh code review (10 defects) fixed, and the funnel re-reported (2026-12-04)
+* Defects fixed:
+  * #1 in-force decided per tool by scenario threshold;
+  * #2 public-sector direct weights additive across V and B scopes;
+  * #3 tier rules as documented;
+  * #4 firm identity from survey Q1, first distinctive word plus alias, byte-identical copies dropped (20 files);
+  * #5 relative Wayback links stripped; different legal numbers never merged by word overlap;
+  * #6 auto-numbered survey excluded (logged);
+  * #7 audit shares computed with one scenario throughout;
+  * #8 unknown-baseline band valued in Gt; 50% sub-national fallback regions listed;
+  * #9 F-gases added (SF6 × 23,500; HFC and PFC in CO2-eq), peat decay excluded;
+  * #10 purchases among public-service sectors booked under "other".
+* Still not implemented: the A1 lower-scenario sector exclusion (needs COFOG shares); the narrative-confirmed layer.
+* Input anomaly: EXIOBASE gives US public services 735 Mt of direct emissions, ~10× peers. A sensitivity caps it at
+  the peer median.
+* **Denominator (corrected): 8.13–8.21 Gt (16.4–16.6% of 49.5 Gt); construction-weighted upper 8.88 Gt (17.9%).**
+  China 44.9%.
+* **Corrected funnel** (lower / central / upper; % of world | % of assessed):
+
+| Layer | Lower | Central | Upper |
+|---|---|---|---|
+| Paper | 23.5 \| 57.0 | 38.5 \| 93.7 | 38.5 \| 93.7 |
+| Mandatory | 21.6 \| 52.6 | 28.6 \| 69.6 | 28.6 \| 69.6 |
+| Required content, scope-weighted | 3.4 \| 8.2 | 10.8 \| 26.3 | 27.1 \| 65.9 |
+| Numeric, scope-weighted | 1.9 \| 4.5 | 8.2 \| 20.0 | 18.7 \| 45.5 |
+
+  * Assessed = 41.1% of world. Not assessed: China 44.9% (no survey), RoW 12.7%, Türkiye 0.5%, outside the frame
+    0.7%.
+  * Central sensitivities (% of assessed):
+    * without public-sector direct emissions: numeric 14.8, required 20.4;
+    * US public-direct capped: numeric 18.3, required 23.8.
+  * **Unknown-baseline band Z (central): 0.50 of 0.67 Gt numeric coverage (74%) is under rules with no measured
+    ex-ante baseline.**
+* **Inter-firm agreement:**
+  * all 62 multi-firm tools: α 0.36 required, 0.34 numeric, 0.49 mandatory;
+  * robust subset (33 tools: exact statute match, substantive answers from every firm): α 0.79 mandatory, but
+    0.14 required (64% raw agreement) and 0.30 numeric.
+  * So firms agree that a law applies but disagree on whether it requires anything environmental. This is real
+    legal ambiguity, not a matching artefact. Typical splits are "may include" vs "must include" (Egypt, Law
+    182/2018), and planning obligations such as France's SPASER and Brazil's sustainable logistics plans.
+* Checkbox inflation (consistent scenarios): 37% (upper) – 53% (lower) of mandatory-applying tools require no
+  environmental content.

@@ -1,7 +1,7 @@
 """R44c — Stage 1: GHG footprint of public procurement by region, EXIOBASE 3.9.6 (2022, industry x industry;
 Zenodo 15689391), design results/revival/R44_PATH1_DESIGN.md + amendment A1.
-GHG = CO2 (fossil: all CO2 rows except CO2_bio and 'CO2 - waste - biogenic') + 28 x CH4 + 265 x N2O (AR5 GWP100;
-F-gases not in EXIOBASE air_emissions F -> omitted, stated). Intensities s = GHG / x; multipliers m = s (I - A)^-1
+GHG = CO2 (fossil: all CO2 rows except CO2_bio, 'CO2 - waste - biogenic' and peat decay [LULUCF]) + 28 x CH4 + 265 x N2O
++ 23500 x SF6 + HFC + PFC (kg CO2-eq in EXIOBASE) (AR5 GWP100) - F-gases added after code review #9. Intensities s = GHG / x; multipliers m = s (I - A)^-1
 (one transposed solve). Footprint of a demand vector y = m . y.
 Procurement demand per region = government final consumption + public share x gross fixed capital formation, where
 public share = IMF ICSD mean 2015-2019 of general-government GFCF / total GFCF (lower) or (general government + PPP)
@@ -20,9 +20,11 @@ F = rd("air_emissions/F.txt", [0, 1], 0); FY = rd("air_emissions/F_Y.txt", [0, 1
 def ghg_weights(idx):
     w = pd.Series(0.0, index=idx)
     for n in idx:
-        if n.startswith("CO2") and not n.startswith("CO2_bio") and "biogenic" not in n: w[n] = 1.0
+        if n.startswith("CO2") and not n.startswith("CO2_bio") and "biogenic" not in n and "peat decay" not in n: w[n] = 1.0   # peat decay = LULUCF, excluded
         elif n.startswith("CH4"): w[n] = 28.0
         elif n.startswith("N2O"): w[n] = 265.0
+        elif n.startswith("SF6"): w[n] = 23500.0                  # kg SF6, AR5 GWP100
+        elif n.startswith(("HFC", "PFC")): w[n] = 1.0             # already kg CO2-eq
     return w
 w = ghg_weights(F.index); g = (F.mul(w, axis=0)).sum()                 # kg CO2e by (region, sector)
 g = g.reindex(A.index).fillna(0.0)
@@ -60,8 +62,10 @@ def decompose(y):
     c = np.where(GRP == "public_direct", 0.0, m*y)                 # direct final purchases of non-public products
     c = c + m*(A.values[:, PUBS] @ y[PUBS])                      # inputs bought by public-service sectors
     inter = m[PUBS]*(A.values[np.ix_(PUBS, PUBS)] @ y[PUBS])   # purchases among public-service sectors (full footprint)
-    c[PUBS] = s[PUBS]*y[PUBS] + inter                          # public sectors' own (scope-1) emissions + inter-public purchases
-    return {g_: float(c[GRP == g_].sum())/1e9 for g_ in GROUPS}
+    c[PUBS] = s[PUBS]*y[PUBS]                                   # public sectors' own (scope-1) emissions only
+    out = {g_: float(c[GRP == g_].sum())/1e9 for g_ in GROUPS}
+    out["other"] += float(inter.sum())/1e9                      # inter-public purchases booked under 'other' (review #10)
+    return out
 # public share of GFCF, IMF ICSD 2015-2019
 ic = pd.read_csv(f"{ZD}/mrio/icsd.csv"); ic["yr"] = ic.TIME_PERIOD.astype(int); ic = ic[ic.yr.between(2015, 2019)]
 pv = ic.pivot_table(index=["COUNTRY", "yr"], columns="INDICATOR", values="v").reset_index()
@@ -102,7 +106,7 @@ R = {"world_total_footprint_Gt": round(T.total_fp_Mt/1e3, 2), "world_production_
      "decomposition_max_abs_error_Mt": round(float(P.grp_check.abs().max()), 4),
      "china_share_of_procurement_pct": round(100*float(P[P.region == "CN"].proc_lo_Mt.iloc[0])/T.proc_lo_Mt, 1),
      "public_share_median_imputed": [round(med_lo, 3), round(med_hi, 3)], "regions_imputed_share": P[P.pub_share_imputed].region.tolist(),
-     "notes": ["EXIOBASE 3.9.6 2022 ixi; GHG = fossil CO2 + 28 CH4 + 265 N2O (no F-gases, no LULUCF)",
+     "notes": ["EXIOBASE 3.9.6 2022 ixi; GHG = fossil CO2 + 28 CH4 + 265 N2O + 23500 SF6 + HFC + PFC (AR5); no LULUCF (peat decay excluded)",
                "public GFCF share from IMF ICSD 2015-2019 applied to 2022 (stability assumed)",
                "government final consumption includes purchases of market output and the cost of non-market output (SNA); "
                "its footprint is the supply-chain footprint of that output - wages carry no direct emissions"]}

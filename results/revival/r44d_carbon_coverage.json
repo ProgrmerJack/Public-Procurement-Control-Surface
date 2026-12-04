@@ -1,202 +1,537 @@
 {
- "unresolved_jurisdictions_RoW": [
-  "chile",
-  "colombia",
-  "costa-rica",
-  "egypt",
-  "ethiopia",
-  "kenya",
-  "philippines",
-  "saudi-arabia",
-  "singapore",
-  "united-arab-emirates",
-  "viet-nam"
- ],
- "unsurveyed": [
-  "china (1 tool listed; scoping form only)",
-  "turkiye (4 tools listed; no survey files)"
- ],
- "proc_lo_Mt": {
+ "main_proc_lo": {
   "lower": {
    "paper": {
-    "Gt": 2.48,
-    "pct_of_world_procurement": 31.7
+    "Gt": 1.906,
+    "pct_world": 23.5,
+    "pct_assessed": 57.0
    },
    "mandatory": {
-    "Gt": 1.67,
-    "pct_of_world_procurement": 21.4
-   },
-   "env_required": {
-    "Gt": 1.6,
-    "pct_of_world_procurement": 20.5
-   },
-   "numeric": {
-    "Gt": 1.0,
-    "pct_of_world_procurement": 12.8
-   }
-  },
-  "central": {
-   "paper": {
-    "Gt": 2.97,
-    "pct_of_world_procurement": 38.0
-   },
-   "mandatory": {
-    "Gt": 1.84,
-    "pct_of_world_procurement": 23.5
-   },
-   "env_required": {
-    "Gt": 1.82,
-    "pct_of_world_procurement": 23.3
-   },
-   "numeric": {
-    "Gt": 1.41,
-    "pct_of_world_procurement": 18.0
-   }
-  },
-  "upper": {
-   "paper": {
-    "Gt": 2.97,
-    "pct_of_world_procurement": 38.0
-   },
-   "mandatory": {
-    "Gt": 2.23,
-    "pct_of_world_procurement": 28.5
-   },
-   "env_required": {
-    "Gt": 2.21,
-    "pct_of_world_procurement": 28.2
-   },
-   "numeric": {
-    "Gt": 1.79,
-    "pct_of_world_procurement": 22.9
-   }
-  },
-  "world_procurement_Gt": 7.82,
-  "china_pct": 45.6,
-  "RoW_regions_pct": 12.5
- },
- "proc_hiC_Mt": {
-  "lower": {
-   "paper": {
-    "Gt": 2.58,
-    "pct_of_world_procurement": 30.2
-   },
-   "mandatory": {
-    "Gt": 1.74,
-    "pct_of_world_procurement": 20.4
+    "Gt": 1.758,
+    "pct_world": 21.6,
+    "pct_assessed": 52.6
    },
    "env_required": {
     "Gt": 1.67,
-    "pct_of_world_procurement": 19.6
+    "pct_world": 20.6,
+    "pct_assessed": 50.0
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.273,
+    "pct_world": 3.4,
+    "pct_assessed": 8.2
    },
    "numeric": {
-    "Gt": 1.03,
-    "pct_of_world_procurement": 12.0
+    "Gt": 1.038,
+    "pct_world": 12.8,
+    "pct_assessed": 31.1
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.152,
+    "pct_world": 1.9,
+    "pct_assessed": 4.5
    }
   },
   "central": {
    "paper": {
-    "Gt": 3.12,
-    "pct_of_world_procurement": 36.4
+    "Gt": 3.132,
+    "pct_world": 38.5,
+    "pct_assessed": 93.7
    },
    "mandatory": {
-    "Gt": 1.92,
-    "pct_of_world_procurement": 22.5
+    "Gt": 2.326,
+    "pct_world": 28.6,
+    "pct_assessed": 69.6
    },
    "env_required": {
-    "Gt": 1.9,
-    "pct_of_world_procurement": 22.2
+    "Gt": 2.303,
+    "pct_world": 28.3,
+    "pct_assessed": 68.9
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.878,
+    "pct_world": 10.8,
+    "pct_assessed": 26.3
    },
    "numeric": {
-    "Gt": 1.46,
-    "pct_of_world_procurement": 17.1
+    "Gt": 1.845,
+    "pct_world": 22.7,
+    "pct_assessed": 55.2
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.668,
+    "pct_world": 8.2,
+    "pct_assessed": 20.0
    }
   },
   "upper": {
    "paper": {
-    "Gt": 3.12,
-    "pct_of_world_procurement": 36.4
+    "Gt": 3.132,
+    "pct_world": 38.5,
+    "pct_assessed": 93.7
    },
    "mandatory": {
-    "Gt": 2.35,
-    "pct_of_world_procurement": 27.5
+    "Gt": 2.326,
+    "pct_world": 28.6,
+    "pct_assessed": 69.6
    },
    "env_required": {
-    "Gt": 2.33,
-    "pct_of_world_procurement": 27.2
+    "Gt": 2.303,
+    "pct_world": 28.3,
+    "pct_assessed": 68.9
+   },
+   "env_required_scope_weighted": {
+    "Gt": 2.204,
+    "pct_world": 27.1,
+    "pct_assessed": 65.9
    },
    "numeric": {
-    "Gt": 1.89,
-    "pct_of_world_procurement": 22.0
+    "Gt": 2.016,
+    "pct_world": 24.8,
+    "pct_assessed": 60.3
+   },
+   "numeric_scope_weighted": {
+    "Gt": 1.52,
+    "pct_world": 18.7,
+    "pct_assessed": 45.5
    }
   },
-  "world_procurement_Gt": 8.56,
-  "china_pct": 47.4,
-  "RoW_regions_pct": 12.4
- },
- "Z_rule": "numeric-layer emissions minus those covered only through EU CVD (2019/1161) or EED (2023/1791), the numeric tools with a measured ex-ante baseline (atlas cells 6, 13-20)",
- "numeric_tools_central": [
-  "Australian Government Fleet Vehicle Procurement Guidelines",
-  "The Canada Green Buildings Strategy (CGBS) and related funding initiatives",
-  "Law 1964 of 2019 \"By which the use of electric vehicles in Colombia is promoted ",
-  "Danish Regulation on Minimum Requirements for the Public Procurement of Greener ",
-  "Danish Regulation on Energy Efficiency in the Public Sector (Bekendtg\u00f8relse nr 1",
-  "Sovereign Sustainable Financing Framework Guideline",
-  "Ethiopia E-Mobility Strategy and Implementation Plan 2025\u20132030",
-  "Ethiopia Federal Public Procurement Regulatory Framework (Proclamation No. 1333/",
-  "Directive (EU) 2019/1161 amending Directive 2009/33/EC on the promotion of clean",
-  "Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 Sep",
-  "Public Procurement Code (as modified by Ordinance n\u00b0 2025-979 of 14 October 2025",
-  "National Plan for Sustainable Purchases (Plan national pour des achats durables ",
-  "Presidential Regulation No. 16 of 2018 on Government Procurement of Goods/Servic",
-  "Legislative Decree (\u201cDecreto legislativo\u201d) of 4 July 2014, no. 102",
-  "Standards for Environmental Conservation of Government Buildings (2025 Revision)",
-  "Public Sector Acquisitions, Leases and Services Law (Ley de Adquisiciones, Arren",
-  "Green Public Procurement (GPP) Roadmap and the Technical Specifications Annex",
-  "Instructions and Guidelines on Fuel Efficiency in the Government and Semi-Govern",
-  "PPN 006: Taking account of Carbon Reduction Plans in the procurement of major go",
-  "EPA and GSA Low Embodied Carbon Construction Materials Initiative",
-  "FAR Case No. 2022-006: Sustainable Procurement",
-  "Inflation Reduction Act",
-  "National Energy Conservation Policy Act",
-  "Decree No. 08/2022/ND-CP Detailing a Number of Articles of the Law on Environmen",
-  "National Green Growth Strategy for the 2021\u20132030 Period, with a Vision to 2050 ("
- ],
- "numeric_tools_with_measured_baseline": [
-  "Directive (EU) 2019/1161 amending Directive 2009/33/EC on the promotion of clean",
-  "Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 Sep"
- ],
- "scope_weighted_A2": {
-  "lower": {
-   "env_required": {
-    "Gt": 0.25,
-    "pct_of_world_procurement": 3.2
-   },
-   "numeric": {
-    "Gt": 0.15,
-    "pct_of_world_procurement": 1.9
-   }
+  "denominators_Gt": {
+   "world": 8.13,
+   "assessed": 3.34,
+   "china_unsurveyed": 3.65,
+   "turkiye_unsurveyed": 0.041,
+   "RoW_unresolved": 1.03,
+   "outside_frame": 0.06
   },
-  "central": {
-   "env_required": {
-    "Gt": 0.63,
-    "pct_of_world_procurement": 8.0
-   },
-   "numeric": {
-    "Gt": 0.47,
-    "pct_of_world_procurement": 6.1
-   }
-  },
-  "upper": {
-   "env_required": {
-    "Gt": 1.87,
-    "pct_of_world_procurement": 23.9
-   },
-   "numeric": {
-    "Gt": 1.01,
-    "pct_of_world_procurement": 13.0
-   }
+  "denominators_pct_world": {
+   "world": 100.1,
+   "assessed": 41.1,
+   "china_unsurveyed": 44.9,
+   "turkiye_unsurveyed": 0.5,
+   "RoW_unresolved": 12.7,
+   "outside_frame": 0.7
   }
  },
- "scope_codes_note": "single coder (flagged); results/revival/r44_tool_scope_codes.csv; uncoded tools default BR"
+ "construction_weighted_upper_denominator": {
+  "lower": {
+   "paper": {
+    "Gt": 1.995,
+    "pct_world": 22.5,
+    "pct_assessed": 56.9
+   },
+   "mandatory": {
+    "Gt": 1.834,
+    "pct_world": 20.6,
+    "pct_assessed": 52.3
+   },
+   "env_required": {
+    "Gt": 1.745,
+    "pct_world": 19.7,
+    "pct_assessed": 49.7
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.281,
+    "pct_world": 3.2,
+    "pct_assessed": 8.0
+   },
+   "numeric": {
+    "Gt": 1.068,
+    "pct_world": 12.0,
+    "pct_assessed": 30.4
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.157,
+    "pct_world": 1.8,
+    "pct_assessed": 4.5
+   }
+  },
+  "central": {
+   "paper": {
+    "Gt": 3.287,
+    "pct_world": 37.0,
+    "pct_assessed": 93.7
+   },
+   "mandatory": {
+    "Gt": 2.457,
+    "pct_world": 27.7,
+    "pct_assessed": 70.0
+   },
+   "env_required": {
+    "Gt": 2.434,
+    "pct_world": 27.4,
+    "pct_assessed": 69.4
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.915,
+    "pct_world": 10.3,
+    "pct_assessed": 26.1
+   },
+   "numeric": {
+    "Gt": 1.947,
+    "pct_world": 21.9,
+    "pct_assessed": 55.5
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.698,
+    "pct_world": 7.9,
+    "pct_assessed": 19.9
+   }
+  },
+  "upper": {
+   "paper": {
+    "Gt": 3.287,
+    "pct_world": 37.0,
+    "pct_assessed": 93.7
+   },
+   "mandatory": {
+    "Gt": 2.457,
+    "pct_world": 27.7,
+    "pct_assessed": 70.0
+   },
+   "env_required": {
+    "Gt": 2.434,
+    "pct_world": 27.4,
+    "pct_assessed": 69.4
+   },
+   "env_required_scope_weighted": {
+    "Gt": 2.332,
+    "pct_world": 26.3,
+    "pct_assessed": 66.4
+   },
+   "numeric": {
+    "Gt": 2.122,
+    "pct_world": 23.9,
+    "pct_assessed": 60.5
+   },
+   "numeric_scope_weighted": {
+    "Gt": 1.609,
+    "pct_world": 18.1,
+    "pct_assessed": 45.9
+   }
+  },
+  "denominators_Gt": {
+   "world": 8.88,
+   "assessed": 3.51,
+   "china_unsurveyed": 4.15,
+   "turkiye_unsurveyed": 0.043,
+   "RoW_unresolved": 1.11,
+   "outside_frame": 0.07
+  },
+  "denominators_pct_world": {
+   "world": 100.0,
+   "assessed": 39.5,
+   "china_unsurveyed": 46.7,
+   "turkiye_unsurveyed": 0.5,
+   "RoW_unresolved": 12.5,
+   "outside_frame": 0.8
+  }
+ },
+ "sensitivity_without_public_direct": {
+  "lower": {
+   "paper": {
+    "Gt": 1.504,
+    "pct_world": 21.1,
+    "pct_assessed": 59.5
+   },
+   "mandatory": {
+    "Gt": 1.362,
+    "pct_world": 19.1,
+    "pct_assessed": 53.8
+   },
+   "env_required": {
+    "Gt": 1.279,
+    "pct_world": 17.9,
+    "pct_assessed": 50.5
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.273,
+    "pct_world": 3.8,
+    "pct_assessed": 10.8
+   },
+   "numeric": {
+    "Gt": 0.752,
+    "pct_world": 10.5,
+    "pct_assessed": 29.7
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.152,
+    "pct_world": 2.1,
+    "pct_assessed": 6.0
+   }
+  },
+  "central": {
+   "paper": {
+    "Gt": 2.337,
+    "pct_world": 32.7,
+    "pct_assessed": 92.4
+   },
+   "mandatory": {
+    "Gt": 1.906,
+    "pct_world": 26.7,
+    "pct_assessed": 75.3
+   },
+   "env_required": {
+    "Gt": 1.886,
+    "pct_world": 26.4,
+    "pct_assessed": 74.6
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.516,
+    "pct_world": 7.2,
+    "pct_assessed": 20.4
+   },
+   "numeric": {
+    "Gt": 1.525,
+    "pct_world": 21.4,
+    "pct_assessed": 60.3
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.373,
+    "pct_world": 5.2,
+    "pct_assessed": 14.8
+   }
+  },
+  "upper": {
+   "paper": {
+    "Gt": 2.337,
+    "pct_world": 32.7,
+    "pct_assessed": 92.4
+   },
+   "mandatory": {
+    "Gt": 1.906,
+    "pct_world": 26.7,
+    "pct_assessed": 75.3
+   },
+   "env_required": {
+    "Gt": 1.886,
+    "pct_world": 26.4,
+    "pct_assessed": 74.6
+   },
+   "env_required_scope_weighted": {
+    "Gt": 1.787,
+    "pct_world": 25.0,
+    "pct_assessed": 70.6
+   },
+   "numeric": {
+    "Gt": 1.627,
+    "pct_world": 22.8,
+    "pct_assessed": 64.3
+   },
+   "numeric_scope_weighted": {
+    "Gt": 1.131,
+    "pct_world": 15.8,
+    "pct_assessed": 44.7
+   }
+  },
+  "denominators_Gt": {
+   "world": 7.14,
+   "assessed": 2.53,
+   "china_unsurveyed": 3.6,
+   "turkiye_unsurveyed": 0.036,
+   "RoW_unresolved": 0.92,
+   "outside_frame": 0.06
+  },
+  "denominators_pct_world": {
+   "world": 100.0,
+   "assessed": 35.4,
+   "china_unsurveyed": 50.4,
+   "turkiye_unsurveyed": 0.5,
+   "RoW_unresolved": 12.9,
+   "outside_frame": 0.8
+  }
+ },
+ "sensitivity_US_public_direct_capped": {
+  "cap_share": 0.131,
+  "us_raw_share": 0.513,
+  "lower": {
+   "paper": {
+    "Gt": 1.906,
+    "pct_world": 23.5,
+    "pct_assessed": 57.0
+   },
+   "mandatory": {
+    "Gt": 1.758,
+    "pct_world": 21.6,
+    "pct_assessed": 52.6
+   },
+   "env_required": {
+    "Gt": 1.67,
+    "pct_world": 20.6,
+    "pct_assessed": 50.0
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.349,
+    "pct_world": 4.3,
+    "pct_assessed": 10.4
+   },
+   "numeric": {
+    "Gt": 1.038,
+    "pct_world": 12.8,
+    "pct_assessed": 31.1
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.221,
+    "pct_world": 2.7,
+    "pct_assessed": 6.6
+   }
+  },
+  "central": {
+   "paper": {
+    "Gt": 3.132,
+    "pct_world": 38.5,
+    "pct_assessed": 93.7
+   },
+   "mandatory": {
+    "Gt": 2.326,
+    "pct_world": 28.6,
+    "pct_assessed": 69.6
+   },
+   "env_required": {
+    "Gt": 2.303,
+    "pct_world": 28.3,
+    "pct_assessed": 68.9
+   },
+   "env_required_scope_weighted": {
+    "Gt": 0.795,
+    "pct_world": 9.8,
+    "pct_assessed": 23.8
+   },
+   "numeric": {
+    "Gt": 1.845,
+    "pct_world": 22.7,
+    "pct_assessed": 55.2
+   },
+   "numeric_scope_weighted": {
+    "Gt": 0.613,
+    "pct_world": 7.5,
+    "pct_assessed": 18.3
+   }
+  },
+  "upper": {
+   "paper": {
+    "Gt": 3.132,
+    "pct_world": 38.5,
+    "pct_assessed": 93.7
+   },
+   "mandatory": {
+    "Gt": 2.326,
+    "pct_world": 28.6,
+    "pct_assessed": 69.6
+   },
+   "env_required": {
+    "Gt": 2.303,
+    "pct_world": 28.3,
+    "pct_assessed": 68.9
+   },
+   "env_required_scope_weighted": {
+    "Gt": 2.176,
+    "pct_world": 26.8,
+    "pct_assessed": 65.1
+   },
+   "numeric": {
+    "Gt": 2.016,
+    "pct_world": 24.8,
+    "pct_assessed": 60.3
+   },
+   "numeric_scope_weighted": {
+    "Gt": 1.492,
+    "pct_world": 18.4,
+    "pct_assessed": 44.6
+   }
+  },
+  "denominators_Gt": {
+   "world": 8.13,
+   "assessed": 3.34,
+   "china_unsurveyed": 3.65,
+   "turkiye_unsurveyed": 0.041,
+   "RoW_unresolved": 1.03,
+   "outside_frame": 0.06
+  },
+  "denominators_pct_world": {
+   "world": 100.1,
+   "assessed": 41.1,
+   "china_unsurveyed": 44.9,
+   "turkiye_unsurveyed": 0.5,
+   "RoW_unresolved": 12.7,
+   "outside_frame": 0.7
+  }
+ },
+ "unknown_baseline_band_Z": {
+  "lower": {
+   "numeric_scope_weighted_Gt_total": 0.152,
+   "with_measured_baseline_Gt": 0.034,
+   "Z_Gt": 0.118
+  },
+  "central": {
+   "numeric_scope_weighted_Gt_total": 0.668,
+   "with_measured_baseline_Gt": 0.173,
+   "Z_Gt": 0.495
+  },
+  "upper": {
+   "numeric_scope_weighted_Gt_total": 1.52,
+   "with_measured_baseline_Gt": 0.248,
+   "Z_Gt": 1.272
+  }
+ },
+ "tools_with_measured_baseline": [
+  "european-union#1",
+  "european-union#2"
+ ],
+ "subnational_share_fallback_50pct_regions": [
+  "CN",
+  "RU",
+  "TW",
+  "WA",
+  "WE",
+  "WF",
+  "WL",
+  "WM"
+ ],
+ "assessed_regions": [
+  "AT",
+  "AU",
+  "BE",
+  "BG",
+  "BR",
+  "CA",
+  "CY",
+  "CZ",
+  "DE",
+  "DK",
+  "EE",
+  "ES",
+  "FI",
+  "FR",
+  "GB",
+  "GR",
+  "HR",
+  "HU",
+  "ID",
+  "IE",
+  "IN",
+  "IT",
+  "JP",
+  "KR",
+  "LT",
+  "LU",
+  "LV",
+  "MT",
+  "MX",
+  "NL",
+  "PL",
+  "PT",
+  "RO",
+  "RU",
+  "SE",
+  "SI",
+  "SK",
+  "US",
+  "ZA"
+ ],
+ "outside_frame_regions": [
+  "CH",
+  "NO",
+  "TW"
+ ]
 }

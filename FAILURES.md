@@ -189,3 +189,8 @@ Rule: use DEC metered kWh with current factors; size gates with clustered SEs fr
 Tried: R42, staggered DiD of log services electricity on electrified ferry contract starts (52 units, flat leads, RI p=0.005).
 Failed: non-electrified re-tenders show the same +8% rise; GWh level effect −0.7 (SE 2.6) vs ~5–7 expected.
 Rule: a municipal aggregate needs a specificity placebo and a level check before any log effect is read as a mechanism.
+
+## 2026-12-04 — Policy-tracker ZIPs are not one-jurisdiction-one-firm
+Tried: R44a took jurisdiction and firm from the ZIP file name on each Oxford CPM jurisdiction page.
+Failed: multi-country firms' ZIPs appear on several pages (a French survey under Poland); one ZIP was a byte-identical copy; firm names vary across editions, so 12 surveys were silently dropped.
+Rule: take jurisdiction and firm from each survey's own answers; deduplicate by file hash; log every drop.

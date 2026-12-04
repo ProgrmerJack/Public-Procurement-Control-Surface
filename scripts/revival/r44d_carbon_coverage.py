@@ -1,132 +1,145 @@
-"""R44d — Carbon-weighted coverage of public-procurement emissions by climate-procurement rules (design R44 + A1).
-Inputs: $ZD/oxcpm/cpm_procurement_surveys.parquet (r44a), results/revival/r44c_procurement_footprint.csv (EXIOBASE
-2022 procurement footprint by region), $ZD/mrio/sng_shares.csv (OECD SNG-WOFI: state+local share of general
-government intermediate consumption E112 and direct investment E121, latest year).
-Layers per jurisdiction x tier (central / sub-national): paper (tool in force targeting the tier, mandatory or
-voluntary) > mandatory (tier marked Mandatory) > env_required (+ required environmental content) > numeric
-(+ numeric requirement). Scenarios: lower (tier-specific marks; firm majority > 0.5), central (majority >= 0.5;
-'unspecified' tier mandatory covers both tiers), upper (any firm; unspecified/sectoral cover both tiers).
-EU-level tools apply to all 27 EU members; Member-State tools to that state. California tools cover California's
-share of US sub-national procurement = its GDP share (14%, assumed, flagged). Jurisdictions inside EXIOBASE RoW
-regions are listed as unresolved (GLORIA needed). Unsurveyed: China (tool listed, scoping form only), Tuerkiye.
-Unknowable band Z: emissions covered at the numeric layer by tools with no measured pre-rule baseline in the atlas
-(R33 cells with a measured ex-ante share: EU CVD, EU EED annex products, US federal ZEV (EO 14057; revoked)).
+"""R44d — Carbon-weighted coverage of public-procurement emissions by climate-procurement rules (design R44, A1, A2).
+Rewritten after the fresh code review (defects #1-#3, #8): tool-level in-force decision, docstring tier rules,
+additive public-direct weights, emissions-valued unknown band, conditional (assessed) shares, sensitivity rows.
+Inputs: $ZD/oxcpm/cpm_procurement_surveys.parquet (r44a); results/revival/r44c_procurement_footprint.csv (r44c);
+$ZD/mrio/sng_shares.csv (OECD SNG-WOFI state+local share of GG intermediate consumption E112 / direct investment E121);
+results/revival/r44_tool_scope_codes.csv (adjudicated scope codes, two coders).
+Scenario thresholds on a tool's firm-majority (share of firms marking): lower > 0.5, central >= 0.5, upper > 0.
+In force: the same threshold on status_in_force, decided per tool; all surveys of an in-force tool are then used.
+Tiers: national -> central government; regional/local -> sub-national. lower: tier-specific marks only. central:
+'unspecified' covers both tiers. upper: 'unspecified', 'sectoral' and 'supranational' cover both tiers.
+Layers: paper (tier marked mandatory or voluntary) > mandatory > env_required > numeric; A2 product-scope weighting
+for env_required and numeric (public_direct: V and B scopes add 0.5 each in central, 1 each in upper, capped at 1).
+Denominators: (i) world procurement emissions; (ii) assessed = CPM jurisdictions resolved in EXIOBASE with surveys
+(EU27 via EU and Member-State tools; JR jurisdictions; Russia counted as assessed with 0 tools listed);
+unassessed slices reported: China (tool listed, no survey), Tuerkiye (no files), CPM jurisdictions inside EXIOBASE
+RoW regions, and non-CPM countries (outside the frame).
+Unknown-baseline band Z (governance blindness): A2 numeric coverage from tools without a measured ex-ante baseline in
+the atlas (only EU CVD 2019/1161 and EED 2023/1791 have one).
+Sensitivities: without public-sector direct emissions (numerator and denominator); US public_direct share capped at
+the median of peer high-income regions (EXIOBASE gives US public services 735 Mt direct emissions, ~10x peers).
 Output: results/revival/r44d_carbon_coverage.json"""
 import os, json
 from pathlib import Path
 import numpy as np, pandas as pd
 ZD = os.environ["ZD"]; RES = Path(__file__).resolve().parents[2]/"results"/"revival"
 S = pd.read_parquet(f"{ZD}/oxcpm/cpm_procurement_surveys.parquet")
-S = S[S.status_in_force == 1].copy()
-P = pd.read_csv(RES/"r44c_procurement_footprint.csv")
+P = pd.read_csv(RES/"r44c_procurement_footprint.csv").set_index("region")
 sh = pd.read_csv(f"{ZD}/mrio/sng_shares.csv"); sh = sh[sh.SECTOR == "S13M"].set_index("REF_AREA")
+SC = pd.read_csv(RES/"r44_tool_scope_codes.csv").set_index("tool_id").scope
 EU = ["AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU", "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SE", "SI", "SK"]
 JR = {"australia": "AU", "brazil": "BR", "canada": "CA", "china": "CN", "denmark": "DK", "france": "FR", "germany": "DE", "india": "IN", "indonesia": "ID",
       "italy": "IT", "japan": "JP", "republic-of-korea": "KR", "mexico": "MX", "netherlands": "NL", "poland": "PL", "russia": "RU", "south-africa": "ZA",
       "sweden": "SE", "united-kingdom-of-great-britain-and-northern-ireland": "GB", "united-states-of-america": "US", "turkiye": "TR"}
+ROW = ["WA", "WE", "WF", "WL", "WM"]; UNASSESSED = ["CN", "TR"]
+ASSESSED = sorted(set(EU) | set(JR.values()) - set(UNASSESSED))
+OUTSIDE = sorted(set(P.index) - set(ASSESSED) - set(UNASSESSED) - set(ROW))
 CA_SHARE = 0.14
-# emissions by region x tier (central scenario uses proc_lo; bounds reported separately)
-def split(r, col):
-    row = P[P.region == r].iloc[0]; iso = row.iso3
-    s_ic = sh.E112.get(iso, np.nan)/100; s_iv = sh.E121.get(iso, np.nan)/100
-    s_ic = 0.5 if np.isnan(s_ic) else s_ic; s_iv = 0.5 if np.isnan(s_iv) else s_iv
-    pub = row[col] - row.gov_cons_Mt
-    return {"central": row.gov_cons_Mt*(1 - s_ic) + pub*(1 - s_iv), "sub": row.gov_cons_Mt*s_ic + pub*s_iv}
-TIERS = {"national": "central", "regional": "sub", "local": "sub"}
-def cov(g, layer, scen):
-    """g: surveys of one tool (several firms). returns set of tiers covered at this layer"""
-    out = set()
-    thr = {"lower": lambda m: m > 0.5, "central": lambda m: m >= 0.5, "upper": lambda m: m > 0}[scen]
+GR = ["vehicles_fuel", "elec_heat", "construction", "equipment", "food", "public_direct", "other"]
+THR = {"lower": lambda m: m > 0.5, "central": lambda m: m >= 0.5, "upper": lambda m: m > 0}
+fallback = []
+def split_shares(r):
+    iso = P.loc[r, "iso3"] if isinstance(P.loc[r, "iso3"], str) else None
+    a, b = (sh.E112.get(iso, np.nan)/100, sh.E121.get(iso, np.nan)/100) if iso else (np.nan, np.nan)
+    if np.isnan(a) or np.isnan(b): fallback.append(r)
+    return (0.5 if np.isnan(a) else a), (0.5 if np.isnan(b) else b)
+def tier_emissions(r, col, drop_public_direct=False, us_cap=None):
+    row = P.loc[r]; s_ic, s_iv = split_shares(r)
+    gov, pub = row.gov_cons_Mt, row[col] - row.gov_cons_Mt
+    shares = row[["grp_" + g for g in GR]]/row.proc_lo_Mt
+    if us_cap is not None and r == "US":
+        shares = shares.copy(); shares["grp_public_direct"] = us_cap; shares = shares/shares.sum()
+    scale = 1.0
+    if drop_public_direct: scale = 1 - shares["grp_public_direct"]
+    return {"central": (gov*(1 - s_ic) + pub*(1 - s_iv))*scale, "sub": (gov*s_ic + pub*s_iv)*scale}, shares
+def tiers_covered(g, layer, scen):
+    thr = THR[scen]; out = set()
     flag = {"paper": None, "mandatory": None, "env_required": "env_required", "numeric": "numeric"}[layer]
     if flag is not None and not thr(g[flag].mean()): return out
     want = ["mandatory", "voluntary"] if layer == "paper" else ["mandatory"]
-    for t, tier in TIERS.items():
+    for t, tier in {"national": "central", "regional": "sub", "local": "sub"}.items():
         if thr(g[f"tier_{t}"].isin(want).mean()): out.add(tier)
-    for t in ["unspecified", "sectoral", "supranational"]:
-        if thr(g[f"tier_{t}"].isin(want).mean()):
-            out |= ({"central"} if scen == "lower" else {"central", "sub"})
+    both = [] if scen == "lower" else (["unspecified"] if scen == "central" else ["unspecified", "sectoral", "supranational"])
+    for t in both:
+        if thr(g[f"tier_{t}"].isin(want).mean()): out |= {"central", "sub"}
     return out
-LAY = ["paper", "mandatory", "env_required", "numeric"]
-covered = {}   # (region, tier, layer, scen) -> bool ; plus tool lists
-tools = S.groupby(["jurisdiction", "tool_id"])
-for (jur, tid), g in tools:
-    regs = EU if jur == "european-union" else ([JR[jur]] if jur in JR else (["US"] if jur == "california" else []))
-    for scen in ["lower", "central", "upper"]:
-        for layer in LAY:
-            for tier in cov(g, layer, scen):
-                for r in regs:
-                    key = (r, tier if jur != "california" else "sub_CA", layer, scen); covered[key] = True
-R = {"unresolved_jurisdictions_RoW": sorted(set(S.jurisdiction) - set(JR) - {"european-union", "california"}),
-     "unsurveyed": ["china (1 tool listed; scoping form only)", "turkiye (4 tools listed; no survey files)"]}
-for col in ["proc_lo_Mt", "proc_hiC_Mt"]:
-    E = {r: split(r, col) for r in P.region}
-    tot = sum(v["central"] + v["sub"] for v in E.values())
-    res = {}
-    for scen in ["lower", "central", "upper"]:
-        res[scen] = {}
-        for layer in LAY:
-            c = 0.0
-            for r, v in E.items():
-                c += v["central"]*covered.get((r, "central", layer, scen), False)
-                sub = v["sub"]*covered.get((r, "sub", layer, scen), False)
-                if r == "US" and not covered.get((r, "sub", layer, scen), False):
-                    sub = v["sub"]*CA_SHARE*covered.get((r, "sub_CA", layer, scen), False)
-                c += sub
-            res[scen][layer] = {"Gt": round(c/1e3, 2), "pct_of_world_procurement": round(100*c/tot, 1)}
-    res["world_procurement_Gt"] = round(tot/1e3, 2)
-    res["china_pct"] = round(100*(E["CN"]["central"] + E["CN"]["sub"])/tot, 1)
-    res["RoW_regions_pct"] = round(100*sum(E[r]["central"] + E[r]["sub"] for r in ["WA", "WE", "WF", "WL", "WM"])/tot, 1)
-    R[col] = res
-# unknowable band: numeric-covered emissions whose tools have a measured baseline (atlas) vs not
-known_regs_tools = {"european-union": ["2019/1161", "2023/1791"], "united-states-of-america": []}   # EO 14057 revoked -> not in force
-R["Z_rule"] = "numeric-layer emissions minus those covered only through EU CVD (2019/1161) or EED (2023/1791), the numeric tools with a measured ex-ante baseline (atlas cells 6, 13-20)"
-num = S.groupby(["jurisdiction", "tool_id"]).filter(lambda g: g.numeric.mean() >= 0.5)
-num_known = num[num.tool.str.contains("2019/1161|2023/1791", regex=True)]
-R["numeric_tools_central"] = num.groupby(["jurisdiction", "tool_id"]).tool.first().str.slice(0, 80).tolist()
-R["numeric_tools_with_measured_baseline"] = num_known.groupby(["jurisdiction", "tool_id"]).tool.first().str.slice(0, 80).tolist()
-# ---- Amendment A2: product-scope weighting (post-hoc correction) ----
-SC = pd.read_csv(RES/"r44_tool_scope_codes.csv").set_index("tool_id").scope
-GR = ["vehicles_fuel", "elec_heat", "construction", "equipment", "food", "public_direct", "other"]
 def wts(scope, scen):
-    w = dict.fromkeys(GR, 0.0); pd_ = {"lower": 0.0, "central": 0.5, "upper": 1.0}[scen]
-    if "V" in scope: w["vehicles_fuel"] = 1.0; w["public_direct"] = max(w["public_direct"], pd_)
+    w = dict.fromkeys(GR, 0.0); pdw = {"lower": 0.0, "central": 0.5, "upper": 1.0}[scen]
+    if "V" in scope: w["vehicles_fuel"] = 1.0; w["public_direct"] += pdw
     if "C" in scope: w["construction"] = 1.0
     if scope == "E": w["elec_heat"] = 1.0
     if scope == "B":
-        w["elec_heat"] = w["equipment"] = 1.0; w["public_direct"] = max(w["public_direct"], pd_)
+        w["elec_heat"] = w["equipment"] = 1.0; w["public_direct"] += pdw
         if scen == "upper": w["construction"] = 1.0
     if scope == "BR":
         if scen == "central": w["equipment"] = w["food"] = 1.0
         if scen == "upper": w = dict.fromkeys(GR, 1.0)
     return w
-GS = P.set_index("region")[["grp_" + g for g in GR]].div(P.set_index("region").proc_lo_Mt, axis=0)   # group shares per region
-cover_w = {}   # (region, tier, layer, scen) -> {group: weight}
-for (jur, tid), g in tools:
-    regs = EU if jur == "european-union" else ([JR[jur]] if jur in JR else (["US"] if jur == "california" else []))
-    scope = SC.get(tid, "BR")
-    for scen in ["lower", "central", "upper"]:
-        for layer in ["env_required", "numeric"]:
-            w = wts(scope, scen)
-            for tier in cov(g, layer, scen):
-                for r in regs:
-                    key = (r, tier if jur != "california" else "sub_CA", layer, scen)
-                    cur = cover_w.setdefault(key, dict.fromkeys(GR, 0.0))
-                    for k in GR: cur[k] = max(cur[k], w[k])
-E = {r: split(r, "proc_lo_Mt") for r in P.region}; tot = sum(v["central"] + v["sub"] for v in E.values())
-RW = {}
-for scen in ["lower", "central", "upper"]:
-    RW[scen] = {}
-    for layer in ["env_required", "numeric"]:
-        c = 0.0
-        for r, v in E.items():
-            shr = GS.loc[r]
-            for tier in ["central", "sub"]:
-                w = cover_w.get((r, tier, layer, scen))
-                f = 1.0
-                if w is None and r == "US" and tier == "sub":
-                    w = cover_w.get((r, "sub_CA", layer, scen)); f = CA_SHARE
-                if w: c += f*v[tier]*sum(w[k]*shr["grp_" + k] for k in GR)
-        RW[scen][layer] = {"Gt": round(c/1e3, 2), "pct_of_world_procurement": round(100*c/tot, 1)}
-R["scope_weighted_A2"] = RW
-R["scope_codes_note"] = "single coder (flagged); results/revival/r44_tool_scope_codes.csv; uncoded tools default BR"
-json.dump(R, open(RES/"r44d_carbon_coverage.json", "w"), indent=1, default=str); print(json.dumps(R, indent=1, default=str))
+def regions_of(jur): return EU if jur == "european-union" else ([JR[jur]] if jur in JR else (["US"] if jur == "california" else []))
+def coverage(col="proc_lo_Mt", drop_public_direct=False, us_cap=None, only_tools=None, exclude_tools=None):
+    cov_flag, cov_w = {}, {}
+    for (jur, tid), g in S.groupby(["jurisdiction", "tool_id"]):
+        if only_tools is not None and tid not in only_tools: continue
+        if exclude_tools is not None and tid in exclude_tools: continue
+        scope = SC.get(tid, "BR")
+        for scen in THR:
+            if not THR[scen](g.status_in_force.mean()): continue          # in force decided per tool (review #1)
+            for layer in ["paper", "mandatory", "env_required", "numeric"]:
+                tiers = tiers_covered(g, layer, scen)
+                for r in regions_of(jur):
+                    for tier in tiers:
+                        key = (r, tier if jur != "california" else "sub_CA", layer, scen)
+                        cov_flag[key] = True
+                        if layer in ("env_required", "numeric"):
+                            cur = cov_w.setdefault(key, {"public_direct_add": 0.0, **dict.fromkeys(GR, 0.0)}); w = wts(scope, scen)
+                            for k in GR:
+                                if k != "public_direct": cur[k] = max(cur[k], w[k])
+                            cur["public_direct_add"] = min(1.0, cur["public_direct_add"] + w["public_direct"])   # review #2: additive
+    res, E, SHR = {}, {}, {}
+    for r in P.index: E[r], SHR[r] = tier_emissions(r, col, drop_public_direct, us_cap)
+    def tot(regs): return sum(E[r]["central"] + E[r]["sub"] for r in regs)
+    world = tot(P.index); assessed = tot(ASSESSED)
+    for scen in THR:
+        res[scen] = {}
+        for layer in ["paper", "mandatory", "env_required", "numeric"]:
+            for weighted in ([False, True] if layer in ("env_required", "numeric") else [False]):
+                c = 0.0
+                for r in ASSESSED:
+                    for tier in ["central", "sub"]:
+                        key = (r, tier, layer, scen); f = 1.0
+                        if key not in cov_flag and r == "US" and tier == "sub" and (r, "sub_CA", layer, scen) in cov_flag:
+                            key = (r, "sub_CA", layer, scen); f = CA_SHARE
+                        if key not in cov_flag: continue
+                        if not weighted: c += f*E[r][tier]; continue
+                        w = cov_w[key]; shr = SHR[r]
+                        frac = sum(w[k]*shr["grp_" + k] for k in GR if k != "public_direct") + w["public_direct_add"]*shr["grp_public_direct"]
+                        if drop_public_direct: frac = frac - w["public_direct_add"]*shr["grp_public_direct"]; frac /= max(1e-9, 1 - shr["grp_public_direct"])
+                        c += f*E[r][tier]*frac
+                name = layer + ("_scope_weighted" if weighted else "")
+                res[scen][name] = {"Gt": round(c/1e3, 3), "pct_world": round(100*c/world, 1), "pct_assessed": round(100*c/assessed, 1)}
+    res["denominators_Gt"] = {"world": round(world/1e3, 2), "assessed": round(assessed/1e3, 2),
+        "china_unsurveyed": round(tot(["CN"])/1e3, 2), "turkiye_unsurveyed": round(tot(["TR"])/1e3, 3),
+        "RoW_unresolved": round(tot(ROW)/1e3, 2), "outside_frame": round(tot(OUTSIDE)/1e3, 2)}
+    res["denominators_pct_world"] = {k: round(100*v*1e3/world, 1) for k, v in res["denominators_Gt"].items()}
+    return res
+R = {"main_proc_lo": coverage("proc_lo_Mt"), "construction_weighted_upper_denominator": coverage("proc_hiC_Mt"),
+     "sensitivity_without_public_direct": coverage("proc_lo_Mt", drop_public_direct=True)}
+peers = ["DE", "FR", "GB", "JP", "IT", "CA", "AU"]
+cap = float((P.loc[peers, "grp_public_direct"]/P.loc[peers, "proc_lo_Mt"]).median())
+R["sensitivity_US_public_direct_capped"] = {"cap_share": round(cap, 3), "us_raw_share": round(float(P.loc["US", "grp_public_direct"]/P.loc["US", "proc_lo_Mt"]), 3),
+                                            **coverage("proc_lo_Mt", us_cap=cap)}
+known = set(S[S.tool.str.contains("2019/1161|2023/1791", regex=True, na=False)].tool_id)
+kn = coverage("proc_lo_Mt", only_tools=known)
+R["unknown_baseline_band_Z"] = {scen: {"numeric_scope_weighted_Gt_total": R["main_proc_lo"][scen]["numeric_scope_weighted"]["Gt"],
+                                       "with_measured_baseline_Gt": kn[scen]["numeric_scope_weighted"]["Gt"],
+                                       "Z_Gt": round(R["main_proc_lo"][scen]["numeric_scope_weighted"]["Gt"] - kn[scen]["numeric_scope_weighted"]["Gt"], 3)}
+                                for scen in THR}
+R["tools_with_measured_baseline"] = sorted(known)
+R["subnational_share_fallback_50pct_regions"] = sorted(set(fallback))
+R["assessed_regions"] = ASSESSED; R["outside_frame_regions"] = OUTSIDE
+json.dump(R, open(RES/"r44d_carbon_coverage.json", "w"), indent=1, default=str)
+m = R["main_proc_lo"]
+print(json.dumps({s: {k: (v["pct_world"], v["pct_assessed"]) for k, v in m[s].items()} for s in THR}, indent=1))
+print(m["denominators_pct_world"]); print(json.dumps(R["unknown_baseline_band_Z"])); print("fallback:", R["subnational_share_fallback_50pct_regions"])
+for k in ["sensitivity_without_public_direct", "sensitivity_US_public_direct_capped"]:
+    print(k, {s: {l: R[k][s][l]["pct_assessed"] for l in ["numeric_scope_weighted", "env_required_scope_weighted"]} for s in THR})

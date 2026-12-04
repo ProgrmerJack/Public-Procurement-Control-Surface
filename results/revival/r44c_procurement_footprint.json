@@ -1,29 +1,29 @@
 {
- "world_total_footprint_Gt": 48.28,
- "world_production_Gt_check": 48.33,
- "gov_consumption_Gt": 4.12,
- "gfcf_all_Gt": 14.18,
+ "world_total_footprint_Gt": 49.54,
+ "world_production_Gt_check": 49.59,
+ "gov_consumption_Gt": 4.31,
+ "gfcf_all_Gt": 14.64,
  "procurement_Gt": [
-  7.82,
-  7.9
+  8.13,
+  8.21
  ],
  "procurement_share_pct": [
-  16.2,
-  16.4
+  16.4,
+  16.6
  ],
- "procurement_construction_weighted_upper_Gt": 8.56,
- "procurement_construction_weighted_upper_share_pct": 17.7,
+ "procurement_construction_weighted_upper_Gt": 8.88,
+ "procurement_construction_weighted_upper_share_pct": 17.9,
  "world_group_shares_pct": {
-  "vehicles_fuel": 8.9,
-  "elec_heat": 7.4,
-  "construction": 35.5,
+  "vehicles_fuel": 8.8,
+  "elec_heat": 7.2,
+  "construction": 35.2,
   "equipment": 6.2,
-  "food": 4.8,
-  "public_direct": 13.3,
-  "other": 23.8
+  "food": 4.7,
+  "public_direct": 12.1,
+  "other": 25.9
  },
  "decomposition_max_abs_error_Mt": 0.0,
- "china_share_of_procurement_pct": 45.6,
+ "china_share_of_procurement_pct": 44.9,
  "public_share_median_imputed": [
   0.161,
   0.17
@@ -36,7 +36,7 @@
   "WM"
  ],
  "notes": [
-  "EXIOBASE 3.9.6 2022 ixi; GHG = fossil CO2 + 28 CH4 + 265 N2O (no F-gases, no LULUCF)",
+  "EXIOBASE 3.9.6 2022 ixi; GHG = fossil CO2 + 28 CH4 + 265 N2O + 23500 SF6 + HFC + PFC (AR5); no LULUCF (peat decay excluded)",
   "public GFCF share from IMF ICSD 2015-2019 applied to 2022 (stability assumed)",
   "government final consumption includes purchases of market output and the cost of non-market output (SNA); its footprint is the supply-chain footprint of that output - wages carry no direct emissions"
  ]

@@ -1,97 +1,95 @@
 {
- "surveys": 185,
- "tools": 113,
+ "surveys": 183,
+ "tools": 107,
  "jurisdictions": 31,
  "inter_firm_agreement": {
   "status_in_force": {
-   "tools": 55,
-   "pct_agree": 91.0,
-   "alpha": 0.169
+   "tools": 62,
+   "pct_agree": 91.1,
+   "alpha": 0.174
   },
   "applies_mandatory": {
-   "tools": 55,
-   "pct_agree": 83.1,
-   "alpha": 0.4
+   "tools": 62,
+   "pct_agree": 88.9,
+   "alpha": 0.493
   },
   "env_required": {
-   "tools": 55,
-   "pct_agree": 67.4,
-   "alpha": 0.366
+   "tools": 62,
+   "pct_agree": 68.9,
+   "alpha": 0.356
   },
   "env_allowed_only": {
-   "tools": 55,
-   "pct_agree": 75.3,
-   "alpha": 0.413
+   "tools": 62,
+   "pct_agree": 67.8,
+   "alpha": 0.262
   },
   "numeric": {
-   "tools": 55,
-   "pct_agree": 83.1,
-   "alpha": 0.44
+   "tools": 62,
+   "pct_agree": 77.8,
+   "alpha": 0.339
   },
   "optout": {
-   "tools": 55,
-   "pct_agree": 92.1,
-   "alpha": 0.407
+   "tools": 62,
+   "pct_agree": 88.9,
+   "alpha": 0.275
   },
   "sanction_any": {
-   "tools": 55,
-   "pct_agree": 82.0,
-   "alpha": 0.651
+   "tools": 62,
+   "pct_agree": 81.1,
+   "alpha": 0.594
   },
   "implemented": {
-   "tools": 55,
-   "pct_agree": 62.9,
-   "alpha": 0.153
+   "tools": 62,
+   "pct_agree": 66.7,
+   "alpha": 0.373
   },
   "enforced": {
-   "tools": 55,
-   "pct_agree": 74.2,
-   "alpha": 0.435
+   "tools": 62,
+   "pct_agree": 68.9,
+   "alpha": 0.314
   }
  },
- "tools_in_force": 108,
+ "tools_in_force": {
+  "lower": 97,
+  "upper": 103
+ },
  "share_tools_pct": {
-  "applies_mandatory": [
-   74.1,
-   79.6
-  ],
-  "env_required": [
-   44.4,
-   54.6
-  ],
-  "env_allowed_only": [
-   28.7,
-   37.0
-  ],
-  "numeric": [
-   14.8,
-   23.1
-  ],
-  "optout": [
-   6.5,
-   9.3
-  ],
-  "sanction_any": [
-   36.1,
-   41.7
-  ],
-  "implemented": [
-   45.4,
-   58.3
-  ],
-  "enforced": [
-   23.1,
-   33.3
-  ]
+  "lower": {
+   "applies_mandatory": 82.5,
+   "env_required": 44.3,
+   "env_allowed_only": 28.9,
+   "numeric": 14.4,
+   "optout": 5.2,
+   "sanction_any": 35.1,
+   "implemented": 51.5,
+   "enforced": 20.6
+  },
+  "upper": {
+   "applies_mandatory": 87.4,
+   "env_required": 60.2,
+   "env_allowed_only": 41.7,
+   "numeric": 26.2,
+   "optout": 10.7,
+   "sanction_any": 43.7,
+   "implemented": 61.2,
+   "enforced": 36.9
+  }
  },
  "checkbox_inflation": {
-  "mandatory_tools": 86,
-  "mandatory_without_required_env_content_pct": 51.2,
-  "mandatory_with_numeric_pct": 24.4
+  "lower": {
+   "mandatory_tools": 80,
+   "mandatory_without_required_env_content_pct": 52.5,
+   "mandatory_with_numeric_pct": 15.0
+  },
+  "upper": {
+   "mandatory_tools": 90,
+   "mandatory_without_required_env_content_pct": 36.7,
+   "mandatory_with_numeric_pct": 26.7
+  }
  },
- "jurisdictions_with": {
-  "any_mandatory": 29,
-  "any_env_required": 25,
+ "jurisdictions_with_upper": {
+  "any_mandatory": 30,
+  "any_env_required": 26,
   "any_numeric": 17
  },
  "jurisdiction_table": {
@@ -144,7 +142,7 @@
    "any_numeric": 1
   },
   "egypt": {
-   "tools": 4,
+   "tools": 3,
    "any_mandatory": 1,
    "any_env_required": 1,
    "any_numeric": 1
@@ -174,13 +172,13 @@
    "any_numeric": 0
   },
   "india": {
-   "tools": 3,
-   "any_mandatory": 0,
+   "tools": 2,
+   "any_mandatory": 1,
    "any_env_required": 1,
-   "any_numeric": 0
+   "any_numeric": 1
   },
   "indonesia": {
-   "tools": 1,
+   "tools": 2,
    "any_mandatory": 1,
    "any_env_required": 1,
    "any_numeric": 1
@@ -192,22 +190,22 @@
    "any_numeric": 1
   },
   "japan": {
-   "tools": 3,
+   "tools": 2,
    "any_mandatory": 1,
    "any_env_required": 1,
    "any_numeric": 1
   },
   "kenya": {
-   "tools": 2,
+   "tools": 1,
    "any_mandatory": 1,
    "any_env_required": 0,
    "any_numeric": 0
   },
   "mexico": {
-   "tools": 5,
+   "tools": 3,
    "any_mandatory": 1,
    "any_env_required": 1,
-   "any_numeric": 1
+   "any_numeric": 0
   },
   "netherlands": {
    "tools": 2,
@@ -224,7 +222,7 @@
   "poland": {
    "tools": 2,
    "any_mandatory": 1,
-   "any_env_required": 0,
+   "any_env_required": 1,
    "any_numeric": 0
   },
   "republic-of-korea": {
@@ -240,7 +238,7 @@
    "any_numeric": 1
   },
   "singapore": {
-   "tools": 2,
+   "tools": 1,
    "any_mandatory": 1,
    "any_env_required": 1,
    "any_numeric": 0
@@ -270,10 +268,58 @@
    "any_numeric": 1
   },
   "viet-nam": {
-   "tools": 5,
+   "tools": 6,
    "any_mandatory": 1,
    "any_env_required": 1,
    "any_numeric": 1
   }
- }
+ },
+ "inter_firm_agreement_robust": {
+  "status_in_force": {
+   "tools": 33,
+   "pct_agree": 95.7,
+   "alpha": -0.014
+  },
+  "applies_mandatory": {
+   "tools": 33,
+   "pct_agree": 97.9,
+   "alpha": 0.788
+  },
+  "env_required": {
+   "tools": 33,
+   "pct_agree": 63.8,
+   "alpha": 0.143
+  },
+  "env_allowed_only": {
+   "tools": 33,
+   "pct_agree": 70.2,
+   "alpha": 0.168
+  },
+  "numeric": {
+   "tools": 33,
+   "pct_agree": 72.3,
+   "alpha": 0.298
+  },
+  "optout": {
+   "tools": 33,
+   "pct_agree": 87.2,
+   "alpha": 0.375
+  },
+  "sanction_any": {
+   "tools": 33,
+   "pct_agree": 76.6,
+   "alpha": 0.514
+  },
+  "implemented": {
+   "tools": 33,
+   "pct_agree": 61.7,
+   "alpha": 0.336
+  },
+  "enforced": {
+   "tools": 33,
+   "pct_agree": 61.7,
+   "alpha": 0.186
+  }
+ },
+ "robust_rule": "tools coded by >= 2 firms, all surveys matched by first occurrence, shared legal number or identical cited source (no word-overlap merges), and every survey with >= 30 answered section-3 cells"
 }
