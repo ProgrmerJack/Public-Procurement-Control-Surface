@@ -45,7 +45,11 @@ for _, r in d.iterrows():
     tx, ty = TXT[r.cell_id]; y0 = -8.9 if r.cell_id == 6 else r.delta_pp
     ax.annotate(LAB[r.cell_id], (r.headroom_pp, y0), xytext=(tx, ty), textcoords="data", fontsize=6.8, ha="left" if tx > r.headroom_pp else "right",
                 va="center", color="#191919", arrowprops=dict(arrowstyle="-", color="#aaaaaa", lw=0.5, shrinkA=1, shrinkB=4))
-ax.set_xlim(-25, 105); ax.set_ylim(-42, 95)
+allx = pd.read_csv(RES/"fig1_slack_atlas_data.csv")   # all codable rules: headroom proxy 100 x (1 - ex-ante attainment)
+for _, r in allx.iterrows():
+    ax.plot([100*(1 - r.x)]*2, [-50, -45], color=COL.get(r.class_final, "#8c8c8c"), lw=1.1, alpha=0.85, clip_on=False)
+ax.text(104, -40, f"rug: headroom of all {len(allx)} coded rules", fontsize=6.3, color="#666666", ha="right", va="center")
+ax.set_xlim(-25, 105); ax.set_ylim(-50, 95)
 ax.set_xlabel("Headroom: target minus pre-rule level of the required quantity (percentage points)")
 ax.set_ylabel("Delivered change beyond the\ncounterfactual (percentage points)")
 for sp in ["top", "right"]: ax.spines[sp].set_visible(False)

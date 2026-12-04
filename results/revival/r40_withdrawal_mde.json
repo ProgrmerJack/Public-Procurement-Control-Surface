@@ -1,0 +1,51 @@
+{
+ "withdrawn_cells": [
+  {
+   "cell_id": 1,
+   "instrument": "Buy Clean California GWP limits (2022)",
+   "class_final": "intermediate",
+   "head": 50.0
+  },
+  {
+   "cell_id": 10,
+   "instrument": "US federal ZEV acquisitions (EO 14057)",
+   "class_final": "binding",
+   "head": 99.5
+  },
+  {
+   "cell_id": 31,
+   "instrument": "Federal GSA IRA LEC concrete",
+   "class_final": "binding",
+   "head": 80.0
+  },
+  {
+   "cell_id": 36,
+   "instrument": "Maryland MTA ZEB-only (Ch.693 2021)",
+   "class_final": "binding",
+   "head": 100.0
+  },
+  {
+   "cell_id": 37,
+   "instrument": "Connecticut 4a-67d (2022)",
+   "class_final": "intermediate",
+   "head": 48.5
+  }
+ ],
+ "n_withdrawn": 5,
+ "n_cells": 37,
+ "mean_headroom_withdrawn": 75.6,
+ "mean_headroom_other": 66.5,
+ "perm_p_one_sided": 0.3044,
+ "permutations": 435897,
+ "withdrawal_rate_binding": 0.13,
+ "withdrawal_rate_other": 0.143,
+ "fisher_p_two_sided": 1.0,
+ "mde_pp": {
+  "CA_ICT_cell": 28.3,
+  "CA_ICT_slack_agencies": 66.2,
+  "CA_ICT_binding_agencies": 47.3,
+  "CA_fleet_trend_residual_sd_pp": 0.82,
+  "CA_fleet_note": "trend fitted on 3 pre-rule years; the residual SD is not a sampling SE",
+  "ferry_battery_share": 10.4
+ }
+}

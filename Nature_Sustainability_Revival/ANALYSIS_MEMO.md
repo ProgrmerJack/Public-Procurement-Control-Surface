@@ -16,14 +16,16 @@
 >   * 38 of 39 carry a legal escape clause;
 >   * 5 of 39 were deferred, revoked, replaced, repealed or rescinded within three years (both coders).
 > * Delivered (Fig. 1):
->   * Rules that asked for no more than existing practice changed nothing measurable: the California state fleet
->     against its trend, and California ICT against 76 comparison agencies, also unit by unit.
+>   * Where a rule asked for no more than existing practice, we detect no change. The California state fleet ran on
+>     its pre-rule trend (within ~1 pp); California ICT is uninformative (minimum detectable effect 28 pp).
 >   * Every binding rule with a measured outcome fell well short of full compliance.
 >   * The best-identified case is Norway's zero/low-emission ferry tenders. They closed 22% of the headroom in
 >     battery energy share (+20 pp) and cut modelled passenger-vessel CO₂e by **24%** (ITT; six estimators −24% to
 >     −27%; randomisation p = 0.0001).
 
 **Working title:** "Green public procurement rules often ask for what is already bought".
+* Tested and rejected (R40): more demanding rules are not withdrawn more often (5 withdrawals; binding 13% vs
+  other 14%; permutation p = 0.30).
 
 ### Evidence, in the order of the paper
 1. **Fig. 1: delivered change against headroom (R35, R38, R39).**
@@ -193,7 +195,8 @@ requirements exceed existing practice" (v5), which claimed an untested dose-resp
 **Strengths an editor will see:**
 * one measurable quantity (ex-ante slack) linking instrument-, award- and outcome-level evidence;
 * a binding case with a delivered outcome and null placebos (Norwegian ferries), plus a US federal binding case;
-* a live legislative hook: COM(2026) 590 Art. 98(4), quantified;
+* a policy-relevant measure (headroom) that legislators can compute before adopting a rule; the COM(2026) 590
+  quality floor is quantified in Extended Data;
 * breadth and two pre-registrations on the cost side.
 
 **Remaining desk weaknesses** (independent desk review, 2026-12-04: ~40% sent out as is, 55–60% if restructured):
@@ -574,3 +577,25 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   TR/UA −0.9 (SE 6.1). The comparison slope cannot be identified, because most non-EU baselines are about 0.
 * Files: `scripts/revival/r38_unit_headroom.py`, `r39_headroom_figure.py`,
   `results/revival/r38_unit_headroom.{json,csv}`, `figures/fig1_headroom.{png,svg}`.
+
+
+### R40 — Withdrawal against headroom, and minimum detectable effects (2026-12-04)
+* Hypothesis from the third fresh desk review: demanding rules are withdrawn more often. It is not supported:
+  * the withdrawn rules' mean headroom is 75.6 against 66.5 for the others (exact permutation p = 0.30);
+  * withdrawal rates are 13% for binding rules and 14% for the others (Fisher p = 1.0).
+* Minimum detectable effects (80% power): California ICT cell 28 pp; ICT slack agencies 66 pp; ICT binding agencies
+  47 pp; ferry battery share 10 pp. The California ICT nulls are uninformative. The slack evidence rests on the
+  California fleet trend: 3 pre-years, residual SD 0.8 pp.
+* The same review also found inconsistencies, now fixed:
+  * the cover letter listed Extended Data items as core evidence (rewritten);
+  * the strengths list cited a hook that has moved to Extended Data (updated);
+  * California ICT is coloured "intermediate" but described as asking for no more than practice: both are true,
+    since its 25% target was below its 26% baseline. The figure label now says so.
+* Fig. 1 now shows the headroom of all 37 coded rules as a marginal rug.
+* Verdicts of the three fresh-context reviews (25–30%, then 15–20%, then 15–20%) agree on the binding constraint:
+  the evidence base, that is, one clean causal case with a modelled outcome, a non-sampled atlas and few
+  counterfactual cells. Presentation is not the constraint.
+* Remaining fixes need:
+  * metered ferry data (requests drafted, to be sent by the author);
+  * a defined sampling frame for the atlas (months);
+  * a second identified binding case.

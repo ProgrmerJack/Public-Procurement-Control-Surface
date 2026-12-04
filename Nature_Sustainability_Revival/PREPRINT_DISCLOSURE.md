@@ -11,11 +11,11 @@ the DOI and licence, related manuscripts, and any prior contact with an NS edito
 ## Cover-letter paragraph (fill in the bracketed items from the earlier NS decision letter)
 > An earlier manuscript from this project, "Competition in Public Procurement Reduces Supply Chain Carbon Intensity"
 > ([NS manuscript number], submitted [date], [outcome]), was posted as a preprint (Research Square,
-> doi:10.21203/rs.3.rs-8767793/v1). The present manuscript is a different study. It asks when green procurement rules
-> change what is bought, using the share of purchases that already met each rule before it applied. Its evidence comes
-> from four sources: a two-coder atlas of 39 green procurement requirements; award-level data on 91,740 eForms
-> contracts; a staggered difference-in-differences on Norway's zero- and low-emission ferry tender requirement; and the
-> US federal zero-emission vehicle acquisition order. The two papers share only data infrastructure (procurement-notice
+> doi:10.21203/rs.3.rs-8767793/v1). The present manuscript is a different study. It asks how far green
+> procurement rules ask buyers to move beyond what they already buy, and what they deliver when they do. It uses a
+> two-coder atlas of 39 green procurement requirements in four jurisdictions, delivered-change measures against
+> comparison groups or pre-rule trends, and a staggered difference-in-differences on Norway's zero- and
+> low-emission ferry tender requirement. The two papers share only data infrastructure (procurement-notice
 > processing), which the Methods cite. Several results of the earlier preprint did not survive our re-analysis on
 > cleaned data, including the threshold regression-discontinuity design and the 21.6 million contract count. We
 > report these corrections in the Supplementary Information and no longer rely on them. [Prior discussions with an
