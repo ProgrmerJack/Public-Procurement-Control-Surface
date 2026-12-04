@@ -627,3 +627,19 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
     * risks: meter-holder group (industry vs services), aquaculture shore power, the break between 10314 and 14490.
   * Sentence it would change: "corroborated by national metered electricity" → "by municipal metered electricity
     at contract start". This leaves the headline and the desk-level limit (breadth) unchanged.
+
+### Five-day gate on the UK / census / text proposal (2026-12-04, day 1)
+* **Gate 1, UK metered buildings:**
+  * NHS ERIC is not reachable from this environment: digital.nhs.uk returns a Cloudflare challenge, and the fetch
+    tool gets HTTP 403. Not bypassed. It needs the author's browser.
+  * The held DECs substitute: 23,533 English public buildings with ≥ 6 annual metered certificates; robust
+    within-building SD of log heating CO2 0.21 (raw 0.43).
+  * PSDS: 87 distinct NHS recipients in Phases 3a–4. The project summaries name buildings, so they can be linked.
+  * Ratio ≈ 2.4–12 → PASS, conditional on ≥ 150 matched buildings. Plan: `results/revival/R41_PSDS_DEC_PLAN.md`.
+  * Grant-free CEF energy-performance-contract trusts: no open list (only scattered notices) → the money-vs-rule
+    separation is not available.
+  * Novelty: the DESNZ PSDS impact evaluation with quasi-experimental analysis is planned but not found published.
+* **Gate 2, eForms:** pivotality is already done (R23/R29). The text audit needs a new fetch of BT-777/BT-540 and
+  human double-coding (κ ≥ 0.85), which cannot be done here.
+* **Gate 3, census:** COM(2026) 590 lists a finite set of EU acts (recital 63 and Art. 1); with FAR 23.1 and ~15
+  US state mandates it comes to ~35 instruments. Feasible in 2–3 weeks.
