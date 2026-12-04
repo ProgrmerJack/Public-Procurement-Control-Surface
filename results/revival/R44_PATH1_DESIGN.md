@@ -77,3 +77,31 @@ and for what share is it unknowable whether the rule exceeds existing practice?
   "not applicable" remove that share, using the COFOG function share where available.
 * Stage 1 public GFCF share: IMF ICSD, mean 2015–2019 (latest available), applied to EXIOBASE 2022. This assumes the
   share is stable from 2019 to 2022, which is flagged.
+
+## Amendment A2 (2026-12-04, POST-HOC: found on inspecting the first coverage run)
+* Defect: the first linking run counted a jurisdiction-tier's whole procurement footprint as covered whenever one
+  numeric (or required) rule existed, e.g. all EU procurement under the clean-vehicles directive. That overstates
+  coverage. Both versions are reported.
+* Correction:
+  * Coverage at the env_required and numeric layers is weighted by each rule's product scope.
+  * Procurement emissions are decomposed by an exact first-tier unrolling of m.y: public-service output sectors
+    (public administration, education, health) contribute their direct emissions; every other sector contributes
+    the full footprint of what it sells, whether to the public sectors or directly to government final demand.
+  * Product groups:
+    * vehicles and fuel (EXIOBASE industries 56, 90, 91, 114, 115);
+    * electricity and heat (95–110);
+    * construction and materials (67–72, 112, 113);
+    * equipment (84–89, 92);
+    * food (0–16, 34–45, 118);
+    * public-sector direct emissions (135–137 own emissions: mostly heating and fleet fuel combustion);
+    * other.
+  * Tool scope codes (single coder; flagged; table in r44d):
+    * vehicles;
+    * buildings and energy;
+    * construction materials;
+    * broad (targets over all purchases, e.g. "% of contracts with green criteria").
+  * Scenarios for the weighting:
+    * **lower:** product-specific scopes only; broad = 0; public-sector direct emissions not counted;
+    * **central:** broad = equipment + food; vehicles and buildings scopes take half of public-sector direct
+      emissions each;
+    * **upper:** broad = all groups; vehicles and buildings scopes take all public-sector direct emissions.
