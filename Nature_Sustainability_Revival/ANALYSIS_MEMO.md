@@ -245,8 +245,14 @@
   * Petroleum per vehicle flat (548–590 GGE) as the fleet grew; stock turnover is slow and the order was revoked.
   * Agency dose-response (FY2016–25, agency + FY FE): +1 pp BEV share → −3.0% petroleum per vehicle (SE 0.6). This is
     ~3× mechanical substitution, so it is confounded and not causal. PHEV −1.0% (SE 0.7, ns).
-  * Reading: a binding requirement on the drivetrain moved purchases and electricity use; a fleet-level petroleum
-    effect is not yet visible. FY2012 edition looks incomplete (fleet 455k vs ~640k).
+  * On/off test (acquisitions table 5-4, reproducing GSA's official totals exactly). ZEV share of purchases excluding
+    USPS: 0.3% (FY21), 3.3% (FY22), 14.4% (FY23), 13.1% (FY24), 2.4% (FY25, after revocation by EO 14148 and a GSA
+    pause on ZEV orders).
+    * USPS bought 3,224 / 5,053 ZEVs in FY24/25 with its own IRA funding, so the all-agency FY25 share stays 13.5%.
+    * A second researcher's file gave FY23 7.3%: its agency sum double counts subtotal rows (173,745 vs the official
+      57,915 acquisitions).
+  * Reading: a binding requirement on the drivetrain moved purchases and electricity use, and purchases collapsed when
+    it was withdrawn. A fleet-level petroleum effect is not yet visible (claim vehicles and electricity, not tonnes). FY2012 edition looks incomplete (fleet 455k vs ~640k).
   * Scripts: `scripts/revival/us/r28_federal_fleet_panel.py`, `r28b_federal_zev_delivery.py`.
 * **R29, the proposed EU 30% quality floor (COM(2026) 590 Art. 98(4)): policy display (2026-12-04).**
   * Data: R23 frame, 91,740 single-lot eForms awards 2024–26.
