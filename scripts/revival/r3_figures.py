@@ -87,3 +87,24 @@ if r5p.exists() and r6p.exists():
     ax[1].set_xlim(-3, 19); ax[1].set_xlabel("Price vs buyer's estimate (%), within buyer")
     ax[1].set_title("b  Single bids cost ~10× the green premium", loc="left", fontsize=8, color=INK)
     fig.savefig(FIG/"fig3_price_competition_vs_green.png", dpi=300); fig.savefig(FIG/"fig3_price_competition_vs_green.pdf"); print("fig3 ok")
+
+# ---- Fig 4: green criteria select greener suppliers only where there is competition (exploratory) ----
+r8p = RES/"r8_green_criteria_select_greener.json"
+if r8p.exists():
+    r8 = json.load(open(r8p)); fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.6), constrained_layout=True)
+    raw = r8["raw"]; xs = np.arange(2); w = 0.38
+    for i, g in enumerate([0, 1]):
+        v = [100*raw[f"green={g},single_bid=0"], 100*raw[f"green={g},single_bid=1"]]
+        bars = ax[0].bar(xs+(i-0.5)*w, v, w*0.92, color=C["low"] if g else "#b8b8b8")
+        for b_, vv in zip(bars, v): ax[0].text(b_.get_x()+b_.get_width()/2, vv+0.03, f"{vv:.2f}", ha="center", fontsize=6.5, color=INK)
+    ax[0].set_xticks(xs, ["Contested (≥2 bids)", "Single bid"]); ax[0].set_ylabel("Awards won by SBTi-validated firm (%)")
+    ax[0].set_ylim(0, 2.0); ax[0].text(-0.45, 1.85, "grey: no green criteria   blue: green criteria", fontsize=6, color=INK2)
+    ax[0].set_title("a  Raw shares, eForms 2024–25", loc="left", fontsize=8, color=INK)
+    rows = [("Contested tenders", r8["green_contested_only"]["g"]), ("Single-bid tenders", r8["green_single_bid_only"]["g"])]
+    for yi, (lab, r) in zip([1, 0], rows):
+        b, se = 100*r["b"], 100*r["se"]; col = C["low"] if yi else C["high"]
+        ax[1].plot([b-1.96*se, b+1.96*se], [yi, yi], color=col, lw=2); ax[1].plot(b, yi, "o", color=col, ms=6, mec="white", mew=1)
+    ax[1].axvline(0, color=INK2, lw=0.8); ax[1].set_yticks([1, 0], [r[0] for r in rows], fontsize=7); ax[1].grid(axis="y", visible=False)
+    ax[1].set_ylim(-0.6, 1.6); ax[1].set_xlabel("Green-criteria effect on SBTi winner (pp)")
+    ax[1].set_title("b  Criteria bite only with competition", loc="left", fontsize=8, color=INK)
+    fig.savefig(FIG/"fig4_green_needs_competition.png", dpi=300); fig.savefig(FIG/"fig4_green_needs_competition.pdf"); print("fig4 ok")
