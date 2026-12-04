@@ -1,0 +1,11 @@
+{
+ "mode": "gate",
+ "munis": 121,
+ "electrified_connections": 51,
+ "non_electrified_retenders": 22,
+ "treated_munis_electrified": 53,
+ "treated_munis_placebo": 25,
+ "placebo_half_width_log": 0.276,
+ "ratio_at_minus20": 0.81,
+ "ratio_at_minus40": 1.85
+}

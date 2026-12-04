@@ -19,7 +19,7 @@ Specification (fixed 2026-12-04 before the AIS snapshot finished and before any 
 * Added 2026-12-04 before any real link (MarU option, OUTCOME=maru): outcome = log CO2e of MarU 'Passasjer' vessels in
   GT bands 400-4,999 (car-ferry size), voyage types Local / Departure-or-destination / Berthed (Transit excluded), from
   $MARU_DIR/maru_muni_year.parquet; vessel-type placebo outcomes in the same municipalities: 'Fiskefartøy' and
-  'Stykkgods' (all non-transit). MarU municipality names mapped to numbers via the Miljødirektoratet file.
+  'Stykkgods' (all non-transit). MarU municipality names carry the municipality number, e.g. 'Alta (5601)'.
   Known limitation: MarU assigns current register power systems; retrofitted ferries may appear electric before
   conversion, biasing effects toward zero.
 Inputs: $NOF_DIR/{passenger_muni.parquet, conn_vessels_2024.csv, conn_muni.csv}; vegvesen workbook for contract dates.
@@ -37,7 +37,7 @@ if OUTCOME == "maru":
     mu = mu[(mu.vessel_type == VTYPE) & (mu.municipality_voyage_type != "Transit")]
     if VTYPE == "Passasjer": mu = mu[mu.gt_group.isin(["gt2, 400-999", "gt3, 1000-2999", "gt4, 3000-4999"])]
     mu = mu.groupby(["municipality_name", "year"]).sum_co2e_tonnes.sum().reset_index()
-    mu["m"] = mu.municipality_name.map(names)
+    mu["m"] = pd.to_numeric(mu.municipality_name.str.extract(r"\((\d{4})\)")[0], errors="coerce")  # MarU names carry the number
     p = mu.dropna(subset=["m"]).rename(columns={"year": "yr", "sum_co2e_tonnes": "y"}).astype({"m": int})[["m", "yr", "y"]]
 keep = p.groupby("m").y.min() > 10; y = p[p.m.isin(keep[keep].index)].assign(ly=lambda d: np.log(d.y))
 cm = pd.read_csv(f"{D}/conn_muni.csv"); cm["m"] = cm.m.astype(int); cm["sy"] = pd.to_datetime(cm.start).dt.year

@@ -183,6 +183,31 @@
   * Reading (Gate 2, award-stage slack): quality criteria decide ~8% of awards beyond noise. Green criteria add ~2 pp
     (upper bound ~3.5) at no premium, which is why they are costless. The proposed 30% floor would change winners in
     ~5–6 pp more awards at ~0.8% price.
+* **R25, Norway ferries: a binding green procurement requirement → measured emissions (2026-12-04; fresh-context
+  review pending).**
+  * Design:
+    * 2017–24 re-tenders under the post-2015 low/zero-emission requirement.
+    * Electrification from a 2024–25 AIS snapshot of serving vessels, joined to the vegvesen vessel register.
+    * Outcome: municipal passenger-ship CO₂e (Miljødirektoratet / Kystverket AIS model), 2016–24; TWFE with 1,000
+      permutation draws.
+  * First stage: 80% of connections with 2017–20 contracts are electrified vs 17% of pre-2017 contracts.
+  * Electrified re-tender: passenger CO₂e −23.5% (log −0.268, SE 0.083, placebo p = 0.001; 177 municipalities, 61
+    treated).
+    * Leads −0.01 / +0.02; lags −0.22 (yr 1) to −0.39 (yr 4).
+    * MarU car-ferry segment (400–4,999 GT, non-transit): −43% (log −0.564, SE 0.154, p = 0.001).
+  * Placebos:
+    * non-electrified re-tenders +4% (p = 0.69) / +9% (p = 0.67);
+    * fishing +4.6% (p = 0.53) and cargo +2.2% (p = 0.74) in the same municipalities.
+  * Policy effect (ITT, all 2017–24 re-tenders): −21.5% (log −0.241, SE 0.070, p = 0.001; 78 treated
+    municipalities).
+  * National context (MarU, car-ferry segment): battery share of energy 13% → 37%; CO₂e 383 → 260 kt (−32%),
+    2016–2024.
+  * Limitations:
+    * MarU models electric vessels with a fixed electrification factor, so this is AIS-verified electric operation
+      with modelled emissions;
+    * MarU applies current power-system data, so retrofits may appear early (bias toward zero);
+    * electrification status is observed in 2024 (first stage), so the ITT is the policy estimate;
+    * gate was 1.77 at −20% / 4.05 at −40%.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data
