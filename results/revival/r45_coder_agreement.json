@@ -1,108 +1,118 @@
 {
  "n_tools_frame": 107,
  "coded_A": 84,
- "coded_B": 61,
+ "coded_B": 84,
  "agreement": {
   "text_found": {
-   "n": 61,
+   "n": 84,
    "pct_agree": 100.0,
    "kappa": 1.0
   },
   "in_force_ref": {
-   "n": 54,
+   "n": 70,
    "pct_agree": 100.0,
    "kappa": 1.0
   },
   "binding_on_buyers": {
-   "n": 54,
+   "n": 70,
    "pct_agree": 100.0,
    "kappa": 1.0
   },
   "env_requirement": {
-   "n": 54,
-   "pct_agree": 100.0,
-   "kappa": 1.0
+   "n": 70,
+   "pct_agree": 98.6,
+   "kappa": 0.97
   },
   "numeric": {
-   "n": 54,
+   "n": 70,
    "pct_agree": 100.0,
    "kappa": 1.0
   },
   "scope_env": {
    "vehicles": {
-    "n": 18,
+    "n": 26,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "energy": {
+    "n": 26,
     "pct_agree": 100.0,
     "kappa": 1.0
    },
    "buildings_ops": {
-    "n": 18,
-    "pct_agree": 94.4,
-    "kappa": 0.85
+    "n": 26,
+    "pct_agree": 96.2,
+    "kappa": 0.9
    },
    "construction": {
-    "n": 18,
-    "pct_agree": 94.4,
-    "kappa": 0.89
+    "n": 26,
+    "pct_agree": 96.2,
+    "kappa": 0.92
    },
    "equipment": {
-    "n": 18,
-    "pct_agree": 94.4,
-    "kappa": 0.87
+    "n": 26,
+    "pct_agree": 96.2,
+    "kappa": 0.91
    },
    "food": {
-    "n": 18,
+    "n": 26,
     "pct_agree": 100.0,
     "kappa": 1.0
    },
    "other": {
-    "n": 18,
-    "pct_agree": 94.4,
-    "kappa": 0.85
+    "n": 26,
+    "pct_agree": 96.2,
+    "kappa": 0.9
    },
    "all": {
-    "n": 18,
-    "pct_agree": 94.4,
-    "kappa": 0.64
+    "n": 26,
+    "pct_agree": 96.2,
+    "kappa": 0.84
    }
   },
   "scope_numeric": {
    "vehicles": {
-    "n": 13,
+    "n": 17,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "energy": {
+    "n": 17,
     "pct_agree": 100.0,
     "kappa": 1.0
    },
    "buildings_ops": {
-    "n": 13,
-    "pct_agree": 92.3,
-    "kappa": 0.81
+    "n": 17,
+    "pct_agree": 94.1,
+    "kappa": 0.85
    },
    "construction": {
-    "n": 13,
-    "pct_agree": 100.0,
-    "kappa": 1.0
+    "n": 17,
+    "pct_agree": 94.1,
+    "kappa": 0.87
    },
    "equipment": {
-    "n": 13,
+    "n": 17,
     "pct_agree": 100.0,
     "kappa": 1.0
    },
    "food": {
-    "n": 13,
+    "n": 17,
     "pct_agree": 100.0,
     "kappa": 1.0
    },
    "other": {
-    "n": 13,
+    "n": 17,
     "pct_agree": 100.0,
     "kappa": 1.0
    }
   },
   "tiers": {
-   "n": 54,
-   "pct_agree": 96.3
+   "n": 65,
+   "pct_agree": 96.9
   }
  },
- "n_disagreements": 5,
+ "n_disagreements": 7,
  "n_unadjudicated": 0,
- "n_adjudicated": 5
+ "n_adjudicated": 7
 }

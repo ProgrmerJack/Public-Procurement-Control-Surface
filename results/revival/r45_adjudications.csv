@@ -4,3 +4,5 @@ united-states-of-america#4,scope_numeric,equipment,"42 USC 8253(a) building redu
 mexico#1,tiers,central,"LAASSP art. 1: federal bodies; states/municipalities only when spending federal funds - crediting all sub-national procurement would overstate"
 united-states-of-america#2,tiers,central,"IRA appropriations are spent by federal agencies; tool not binding, tier affects only the paper layer"
 ethiopia#2,scope_env,construction;other,"Directive 1073/2025 art. 45(3) names recycled-content paper, plastic, rubber and construction materials - materials, not manufactured equipment; paper is in other (protocol)"
+viet-nam#1,env_requirement,0,"Decree 08/2022 art. 136(2) 'cần được đưa vào' = 'need/should be included' (not 'phải', must); art. 136(4)-(5) defer detailed rules to ministries - protocol: 'should' = 0"
+japan#2,scope_numeric,vehicles;equipment;food;other,"Basic Policy 21 (public works): judgement criterion obliges use of listed Table 1 materials/methods - a specification, not a quantified threshold; target-setting deferred ('to be considered')"
