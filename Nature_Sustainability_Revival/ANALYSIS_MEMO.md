@@ -887,3 +887,8 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   * Including China: narrative-confirmed 20.3 (5.9–42.2), numeric 17.6 (2.9–35.3), of 91% of world procurement
     emissions.
   * Z (central): 0.58 of 0.75 Gt numeric coverage has no measured ex-ante baseline.
+* **Figure (R44f):** `results/revival/figures/fig_funnel.{png,svg}`.
+  * Panel a: world procurement emissions by evidence status.
+  * Panel b: coverage layers, central scenario with lower–upper ranges, tracker-assessed vs adding China; the
+    no-baseline share is annotated.
+  * The caption must give the 6.3–8.9 Gt denominator range across China's public-investment boundary.
