@@ -1,0 +1,119 @@
+{
+ "n_tools_text_found": 93,
+ "tracker_in_force_but_statute_not": [
+  "california#1",
+  "colombia#1",
+  "poland#1",
+  "united-states-of-america#3"
+ ],
+ "binding": {
+  "n": 88,
+  "tracker_yes": 75,
+  "statute_yes": 58,
+  "both_yes": 54,
+  "tracker_yes_statute_no": [
+   "chile#7",
+   "chile#8",
+   "colombia#3",
+   "costa-rica#1",
+   "costa-rica#2",
+   "egypt#3",
+   "france#4",
+   "france#6",
+   "italy#1",
+   "italy#4",
+   "kenya#2",
+   "mexico#2",
+   "mexico#3",
+   "mexico#4",
+   "philippines#2",
+   "singapore#1",
+   "united-arab-emirates#2",
+   "united-states-of-america#2",
+   "viet-nam#4",
+   "viet-nam#5",
+   "viet-nam#6"
+  ],
+  "tracker_no_statute_yes": [
+   "colombia#4",
+   "india#1",
+   "united-kingdom-of-great-britain-and-northern-ireland#3",
+   "united-kingdom-of-great-britain-and-northern-ireland#4"
+  ],
+  "pct_agree": 71.6,
+  "precision_of_tracker_yes": 0.72
+ },
+ "env": {
+  "n": 88,
+  "tracker_yes": 53,
+  "statute_yes": 33,
+  "both_yes": 29,
+  "tracker_yes_statute_no": [
+   "brazil#1",
+   "california#3",
+   "canada#2",
+   "chile#1",
+   "chile#2",
+   "egypt#1",
+   "egypt#2",
+   "egypt#3",
+   "european-union#3",
+   "france#3",
+   "france#5",
+   "france#6",
+   "germany#5",
+   "italy#4",
+   "netherlands#1",
+   "philippines#2",
+   "poland#2",
+   "singapore#1",
+   "united-kingdom-of-great-britain-and-northern-ireland#3",
+   "united-states-of-america#2",
+   "viet-nam#1",
+   "viet-nam#4",
+   "viet-nam#5",
+   "viet-nam#6"
+  ],
+  "tracker_no_statute_yes": [
+   "colombia#4",
+   "germany#3",
+   "germany#4",
+   "india#1"
+  ],
+  "pct_agree": 68.2,
+  "precision_of_tracker_yes": 0.55
+ },
+ "numeric": {
+  "n": 88,
+  "tracker_yes": 23,
+  "statute_yes": 22,
+  "both_yes": 12,
+  "tracker_yes_statute_no": [
+   "canada#2",
+   "egypt#3",
+   "ethiopia#2",
+   "france#5",
+   "indonesia#1",
+   "indonesia#2",
+   "philippines#2",
+   "united-kingdom-of-great-britain-and-northern-ireland#4",
+   "united-states-of-america#2",
+   "viet-nam#1",
+   "viet-nam#4"
+  ],
+  "tracker_no_statute_yes": [
+   "canada#1",
+   "canada#3",
+   "colombia#4",
+   "france#1",
+   "germany#2",
+   "india#1",
+   "italy#2",
+   "japan#2",
+   "mexico#1",
+   "united-kingdom-of-great-britain-and-northern-ireland#2"
+  ],
+  "pct_agree": 76.1,
+  "precision_of_tracker_yes": 0.52
+ }
+}
