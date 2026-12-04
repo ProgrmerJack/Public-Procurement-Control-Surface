@@ -1,0 +1,37 @@
+{
+ "cvd_comparison_note": "UK excluded: 2019-20 ZE registrations recorded as 0 after 1.9% in 2018 (series break)",
+ "ICT": {
+  "n_treated": 12,
+  "n_comparison": 64,
+  "n_treated_slack": 7,
+  "n_treated_binding": 5,
+  "slope_comparison": 0.398,
+  "slope_comparison_se": 0.225,
+  "slope_difference_treated_minus_comparison": -0.028,
+  "slope_difference_se": 0.324,
+  "slack_treated_minus_comparison_pp": -15.4,
+  "slack_se": 23.66,
+  "slack_treated_mean_change_pp": -24.38,
+  "slack_treated_mean_headroom_pp": -40.95,
+  "binding_treated_minus_comparison_pp": 15.24,
+  "binding_se": 16.9,
+  "binding_treated_mean_change_pp": 22.59,
+  "binding_treated_mean_headroom_pp": 17.78
+ },
+ "CVD": {
+  "n_treated": 27,
+  "n_comparison": 13,
+  "n_treated_slack": 2,
+  "n_treated_binding": 25,
+  "slope_comparison": -2.358,
+  "slope_comparison_se": 1.174,
+  "slope_difference_treated_minus_comparison": 2.472,
+  "slope_difference_se": 1.19,
+  "slack_treated_mean_change_pp": -6.06,
+  "slack_treated_mean_headroom_pp": -19.79,
+  "binding_treated_minus_comparison_pp": 6.66,
+  "binding_se": 2.89,
+  "binding_treated_mean_change_pp": 10.85,
+  "binding_treated_mean_headroom_pp": 17.22
+ }
+}
