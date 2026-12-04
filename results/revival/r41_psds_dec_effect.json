@@ -1,0 +1,149 @@
+{
+ "treated_buildings": 222,
+ "treated_recipients": 112,
+ "control_buildings": 26660,
+ "cohorts": {
+  "2024": 83,
+  "2023": 82,
+  "2026": 57
+ },
+ "twfe_ly_w": {
+  "b": -0.2081,
+  "se": 0.0565,
+  "pct": -18.8
+ },
+ "twfe_ly": {
+  "b": -0.2615,
+  "se": 0.0685,
+  "pct": -23.0
+ },
+ "twfe_lt_w": {
+  "b": -0.0031,
+  "se": 0.0275,
+  "pct": -0.3
+ },
+ "twfe_lt": {
+  "b": -0.0167,
+  "se": 0.0316,
+  "pct": -1.7
+ },
+ "twfe_le_w": {
+  "b": 0.0841,
+  "se": 0.0526,
+  "pct": 8.8
+ },
+ "twfe_nogas": {
+  "b": 0.0848,
+  "se": 0.0234,
+  "pct": 8.8
+ },
+ "twfe_lth_w": {
+  "b": -0.1792,
+  "se": 0.0535,
+  "pct": -16.4
+ },
+ "twfe_lel_w": {
+  "b": 0.0826,
+  "se": 0.0526,
+  "pct": 8.6
+ },
+ "twfe_len_w": {
+  "b": -0.0541,
+  "se": 0.0309,
+  "pct": -5.3
+ },
+ "twfe_lc_w": {
+  "b": -0.0632,
+  "se": 0.0314,
+  "pct": -6.1
+ },
+ "twfe_lc": {
+  "b": -0.079,
+  "se": 0.0359,
+  "pct": -7.6
+ },
+ "did2s_ly_w": "First-stage predictions contain NaN values for 14 observations. Check for missing first-stage regressors or fixed-effect",
+ "did2s_lc_w": "First-stage predictions contain NaN values for 14 observations. Check for missing first-stage regressors or fixed-effect",
+ "did2s_lel_w": "First-stage predictions contain NaN values for 14 observations. Check for missing first-stage regressors or fixed-effect",
+ "event_ly_w": {
+  "-5": [
+   0.092,
+   0.054
+  ],
+  "-4": [
+   0.142,
+   0.049
+  ],
+  "-3": [
+   0.116,
+   0.05
+  ],
+  "-2": [
+   0.129,
+   0.051
+  ],
+  "0": [
+   -0.107,
+   0.06
+  ],
+  "1": [
+   -0.13,
+   0.071
+  ],
+  "2": [
+   -0.115,
+   0.076
+  ],
+  "3": [
+   -0.116,
+   0.155
+  ]
+ },
+ "event_lc_w": {
+  "-5": [
+   0.055,
+   0.036
+  ],
+  "-4": [
+   0.104,
+   0.036
+  ],
+  "-3": [
+   0.064,
+   0.038
+  ],
+  "-2": [
+   0.093,
+   0.04
+  ],
+  "0": [
+   0.011,
+   0.039
+  ],
+  "1": [
+   -0.03,
+   0.046
+  ],
+  "2": [
+   -0.001,
+   0.046
+  ],
+  "3": [
+   -0.022,
+   0.091
+  ]
+ },
+ "median_change_treated": -0.172,
+ "median_change_control_2023": -0.148,
+ "twfe_ly_w_hospitals": {
+  "b": -0.0183,
+  "se": 0.0823,
+  "pct": -1.8
+ },
+ "twfe_lc_w_hospitals": {
+  "b": -0.0411,
+  "se": 0.0611,
+  "pct": -4.0
+ },
+ "hospital_treated": 63
+}

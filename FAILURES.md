@@ -179,3 +179,8 @@ Rule: after three failed framings, stop and report (CLAUDE.md §8); reviewer sug
 Tried: gate check of private-market spillover from Norway ferries, China Ten Cities and Japan GPA (literature plus data access).
 Failed: Norway and Japan have one treated country; county-level Norway is grant-driven (ratio < 2); China needs paid registration data.
 Rule: a lead-market test needs many treated jurisdictions with private/public buyer splits; check that before any work.
+
+## 2026-12-04 — DEC CO2 fields hide heat-pump effects; gate noise underestimated
+Tried: R41, PSDS-linked DEC buildings (222 treated), outcome DEC heating_co2 and total CO2, gate SE predicted 0.015–0.03.
+Failed: DEC converts electricity at a fixed 0.55 kgCO2/kWh (all years), so total CO2 cannot fall with heat pumps; realised SE 0.06–0.11 (recipient clustering, heavy tails).
+Rule: use DEC metered kWh with current factors; size gates with clustered SEs from a placebo run, not from residual SD alone.

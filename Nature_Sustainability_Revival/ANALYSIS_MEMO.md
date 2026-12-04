@@ -643,3 +643,33 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   human double-coding (κ ≥ 0.85), which cannot be done here.
 * **Gate 3, census:** COM(2026) 590 lists a finite set of EU acts (recital 63 and Art. 1); with FAR 23.1 and ~15
   US state mandates it comes to ~35 instruments. Feasible in 2–3 weeks.
+
+### R41 — PSDS grants (binding low-carbon heat plus capex) → metered energy of English public buildings (2026-12-04)
+* Linkage (r41_psds_dec_link.py; no outcomes read). Summaries parsed per phase: 1: 315, 2: 41, 3a: 149, 3b: 150,
+  3c: 208.
+  * Fixes F1–F3, all made before outcomes were read: organisation names, streets and places, generic phrases.
+  * Hand check of 20 links: all errors came from generic phrases, now dropped.
+  * Gate: 223 buildings with ≥ 2 pre and ≥ 1 post years (≥ 150 required) → PASS. 222 used (112 recipients;
+    cohorts 2023: 82, 2024: 83, 2026: 57; 63 hospital buildings). 26,660 control buildings.
+* **DEC accounting artefact (found, then used post-hoc):** every certificate 2016–2026 converts electricity at a
+  fixed 0.55 kgCO2/kWh, against gas 0.194. A heat pump with COP ~3 therefore shows no CO2 benefit in DEC's own
+  figures. Metered kWh and CO2 at DESNZ 2025 factors (gas 0.18296; electricity 0.177 + 0.0185) were added.
+* Results, log points (SE clustered by recipient):
+
+| Outcome | TWFE uprn + type×year | TWFE uprn + year | CS, no covariates (plan primary) | CS + property type (na_rm) |
+|---|---|---|---|---|
+| Heating CO2 (fuel), winsorised | −0.208 (0.057) | −0.133 (0.063) | −0.083 (0.090) | −0.338 (0.110) |
+| CO2 at 2025 factors, winsorised (post-hoc) | −0.063 (0.031) | −0.013 (0.034) | +0.048 (0.076) | −0.155 (0.095) |
+
+  * Also (TWFE type×year): thermal kWh −0.179 (0.054); electricity kWh +0.083 (0.053); total kWh −0.054 (0.031);
+    heating fuel switched off gas +8.5 pp (2.3).
+  * Hospitals (63): heating −0.018 (0.082).
+  * Event study (TWFE): leads −5..−2 flat relative to each other; year −1 already lower (installation during the
+    year before the deadline).
+* Reading:
+  * On-site fossil heating fuel fell in every specification, from −8% to −29%, significant in three of four.
+  * Total emissions at today's factors: −14% to +5%, significant only in the TWFE type×year specification.
+  * The pre-specified primary (CS) is undecided. The realised SE (0.06–0.11) is 2–4× the gate's prediction
+    (0.015–0.03), because the gate omitted clustering by recipient and the heavy DEC tails.
+  * Measured against the proposal's own Gate-1 rule (ratio ≥ 3.5, flat pre-trends), the realised ratio is about 1.5–3
+    for fuel and below 1.5 for total CO2 → Gate 1 FAILS in realised terms.
