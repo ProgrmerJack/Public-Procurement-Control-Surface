@@ -1,60 +1,60 @@
-tool_id,scope,note
-australia#2,V,fleet vehicle guidelines
-australia#4,BR,sustainable procurement policy
-brazil#1,BR,national strategy
-brazil#2,BR,federal decree sustainable criteria
-brazil#3,C,federal highway infrastructure sustainability
-california#1,V,Advanced Clean Fleets
-california#2,V,Advanced Clean Cars III
-california#3,BR,EO N-19-19 state operations
-canada#1,C,Buy Clean materials
-canada#2,V,low-carbon fuel procurement
-canada#3,B,green buildings strategy
-canada#4,C,Buy Clean
-chile#1,BR,sustainable criteria guide
-chile#2,BR,framework procurement law
-colombia#1,C,social infrastructure tender documents
-colombia#5,V,electric vehicles law
-denmark#2,V,greener motorised vehicles
-denmark#3,B,energy efficiency public sector
-egypt#1,BR,procurement executive regulations
-egypt#2,BR,public procurement law
-egypt#3,BR,sovereign sustainable financing
-ethiopia#1,V,e-mobility strategy
-ethiopia#2,BR,federal procurement framework
-european-union#1,V,Clean Vehicles Directive 2019/1161
-european-union#2,B,Energy Efficiency Directive 2023/1791
-european-union#3,BR,Directive 2014/24/EU
-france#1,BR,Green Industry law
-france#2,BR,Public Procurement Code
-france#3,BR,SPASER obligation
-france#5,BR,PNAD 2022-2025
-france#6,BR,PNAD
-germany#2,BR,Climate Protection Act s.13
-germany#5,BR,Sector regulation
-india#3,E,Renewable Purchase Obligations
-indonesia#1,BR,Presidential Regulation 16/2018
-italy#2,BR,Legislative Decree 36/2023 (CAM)
-italy#3,B,Legislative Decree 102/2014 (energy efficiency)
-italy#4,BR,quality supplies guidelines
-japan#1,B,government buildings standard
-japan#3,BR,Green Purchasing basic policy
-mexico#2,BR,acquisitions law
-mexico#3,BR,acquisitions law
-netherlands#1,BR,procurement act
-philippines#2,BR,GPP roadmap and technical specifications
-philippines#3,BR,new government procurement act
-republic-of-korea#1,BR,green products purchase act
-saudi-arabia#1,V,fuel efficiency government sector
-singapore#1,BR,LEDS
-united-kingdom-of-great-britain-and-northern-ireland#2,BR,Government Buying Standards
-united-kingdom-of-great-britain-and-northern-ireland#3,BR,social value PPN
-united-kingdom-of-great-britain-and-northern-ireland#4,BR,carbon reduction plans PPN
-united-states-of-america#1,C,low embodied carbon materials
-united-states-of-america#2,BR,FAR sustainable procurement
-united-states-of-america#3,CV,IRA (LEC materials and federal EVs)
-united-states-of-america#4,B,NECPA federal energy management
-viet-nam#1,BR,Decree 08/2022 green procurement
-viet-nam#3,BR,banking action plan
-viet-nam#4,BR,green growth strategy
-viet-nam#5,BR,climate change strategy
+tool_id,scope,note,scope_coder1
+australia#2,V,fleet vehicle guidelines,V
+australia#4,BR,sustainable procurement policy,BR
+brazil#1,BR,national strategy,BR
+brazil#2,BR,federal decree sustainable criteria,BR
+brazil#3,C,federal highway infrastructure sustainability,C
+california#1,V,Advanced Clean Fleets,V
+california#2,V,Advanced Clean Cars III,V
+california#3,V,EO N-19-19 state operations | adjudicated: implemented via DGS fleet ZEV purchasing (coder 2),BR
+canada#1,C,Buy Clean materials,C
+canada#2,V,low-carbon fuel procurement,V
+canada#3,B,"green buildings strategy | adjudicated: kept coder 1 (coder 2 C, low confidence)",B
+canada#4,C,Buy Clean,C
+chile#1,BR,sustainable criteria guide,BR
+chile#2,BR,framework procurement law,BR
+colombia#1,C,social infrastructure tender documents,C
+colombia#5,V,electric vehicles law,V
+denmark#2,V,greener motorised vehicles,V
+denmark#3,B,energy efficiency public sector,B
+egypt#1,BR,procurement executive regulations,BR
+egypt#2,BR,public procurement law,BR
+egypt#3,BR,sovereign sustainable financing,BR
+ethiopia#1,V,e-mobility strategy,V
+ethiopia#2,BR,federal procurement framework,BR
+european-union#1,V,Clean Vehicles Directive 2019/1161,V
+european-union#2,B,Energy Efficiency Directive 2023/1791,B
+european-union#3,BR,Directive 2014/24/EU,BR
+france#1,BR,Green Industry law,BR
+france#2,BR,Public Procurement Code,BR
+france#3,BR,SPASER obligation,BR
+france#5,BR,PNAD 2022-2025,BR
+france#6,BR,PNAD,BR
+germany#2,BR,Climate Protection Act s.13,BR
+germany#5,B,Sector regulation | adjudicated: s.58 energy efficiency of energy-related purchases (coder 2),BR
+india#3,E,Renewable Purchase Obligations,E
+indonesia#1,BR,Presidential Regulation 16/2018,BR
+italy#2,BR,Legislative Decree 36/2023 (CAM),BR
+italy#3,B,Legislative Decree 102/2014 (energy efficiency),B
+italy#4,BR,quality supplies guidelines,BR
+japan#1,B,government buildings standard,B
+japan#3,BR,Green Purchasing basic policy,BR
+mexico#2,BR,acquisitions law,BR
+mexico#3,BR,acquisitions law,BR
+netherlands#1,BR,procurement act,BR
+philippines#2,BR,GPP roadmap and technical specifications,BR
+philippines#3,BR,new government procurement act,BR
+republic-of-korea#1,BR,green products purchase act,BR
+saudi-arabia#1,B,"fuel efficiency government sector | adjudicated: SBC 602 buildings energy (coder 2, high)",V
+singapore#1,BR,LEDS,BR
+united-kingdom-of-great-britain-and-northern-ireland#2,BR,Government Buying Standards,BR
+united-kingdom-of-great-britain-and-northern-ireland#3,BR,social value PPN,BR
+united-kingdom-of-great-britain-and-northern-ireland#4,BR,carbon reduction plans PPN,BR
+united-states-of-america#1,C,low embodied carbon materials,C
+united-states-of-america#2,BR,FAR sustainable procurement,BR
+united-states-of-america#3,CV,IRA (LEC materials and federal EVs),CV
+united-states-of-america#4,B,NECPA federal energy management,B
+viet-nam#1,BR,Decree 08/2022 green procurement,BR
+viet-nam#3,BR,banking action plan,BR
+viet-nam#4,BR,green growth strategy,BR
+viet-nam#5,BR,climate change strategy,BR

@@ -1,0 +1,60 @@
+tool_id,scope,reason,confidence
+australia#2,V,Fleet vehicle selection policy requiring low/zero emission passenger vehicles,high
+australia#4,BR,ESP covers construction plus furniture/ICT/textiles categories; multi-category high-value procurement,medium
+brazil#1,BR,National sustainable procurement strategy guiding public purchasing generally,high
+brazil#2,BR,"General sustainability criteria for works, services and purchases across federal administration",high
+brazil#3,C,ANTT sustainability program for federal highway and railway infrastructure,medium
+california#1,V,Advanced Clean Fleets: government medium/heavy-duty fleets transition to ZEVs,high
+california#2,V,Directs DGS vehicle-manufacturer purchasing restrictions for government vehicle procurement,high
+california#3,V,Whole-of-government climate order; procurement implemented mainly via DGS state fleet ZEV purchasing rules,medium
+canada#1,C,Buy Clean: low-carbon construction materials and embodied carbon in federal infrastructure,high
+canada#2,V,Low-carbon liquid fuels for federal air and marine fleets,high
+canada#3,C,Green Buildings Strategy procurement lever is Buy Clean low-carbon materials,low
+canada#4,C,Buy Clean: reduce embodied carbon in federal infrastructure procurement,high
+chile#1,BR,Guide applying sustainability criteria across procurement cycle and categories,high
+chile#2,BR,General procurement framework law with transversal sustainability criteria,high
+colombia#1,C,Standard bidding documents for social infrastructure public works with sustainability factor,high
+colombia#5,V,Minimum electric vehicle quotas for government entities and public transport,high
+denmark#2,V,Minimum clean vehicle procurement requirements for road transport vehicles,high
+denmark#3,B,Energy efficiency of public buildings and energy-efficient procurement of products,high
+egypt#1,BR,Executive regulation of general public procurement law,high
+egypt#2,BR,General public procurement law for all public entities,high
+egypt#3,BR,Sovereign green financing framework spanning many project categories,low
+ethiopia#1,V,E-mobility strategy mandating government fleet electrification,high
+ethiopia#2,BR,General procurement framework requiring green criteria in bidding documents,high
+european-union#1,V,Clean Vehicles Directive: minimum clean road vehicle procurement targets,high
+european-union#2,B,"EED recast Art. 7: energy-efficient products, services, buildings purchased by public bodies",high
+european-union#3,BR,General EU procurement directive enabling green criteria across contracts,high
+france#1,BR,Green Industry law extending green public procurement scope generally,medium
+france#2,BR,Public procurement code mandating environmental criteria in contracts generally,high
+france#3,BR,SPASER: buyer-level responsible purchasing schemes across categories,high
+france#5,BR,National sustainable purchasing plan with cross-cutting objectives,high
+france#6,BR,Non-binding national sustainable purchasing plan across purchases,high
+germany#2,BR,"Climate Protection Act: climate-neutral federal administration, climate consideration in procurement generally",medium
+germany#5,B,Sector procurement rules; only mandatory environmental rule is energy efficiency of energy-related purchases (s.58),medium
+india#3,E,Renewable purchase obligation: minimum share of electricity from renewables,high
+indonesia#1,BR,General government procurement regulation requiring environmentally friendly products,high
+italy#2,BR,Procurement code with minimum environmental criteria (CAM) across categories,high
+italy#3,B,Energy efficiency decree: energy efficiency requirements in public tenders and buildings,high
+italy#4,BR,Quality supplies guidelines for public administrations across product categories,medium
+japan#1,B,Environmental standards requiring ZEB-level energy performance for government buildings,medium
+japan#3,BR,Green purchasing basic policy covering 287 items across 22 product types,high
+mexico#2,BR,General federal procurement law with GHG and energy efficiency policy provisions,high
+mexico#3,BR,New federal procurement law promoting environmental sustainability across purchases,high
+netherlands#1,BR,General procurement act permitting sustainability considerations,high
+philippines#2,BR,GPP roadmap with green specifications for multiple product groups,high
+philippines#3,BR,New Government Procurement Act requiring green criteria across procurement,high
+republic-of-korea#1,BR,Mandatory green product purchasing across goods procured by public institutions,high
+saudi-arabia#1,B,Mandatory energy efficiency requirements for government buildings (SBC 602),high
+singapore#1,BR,LT-LEDS; GreenGov.SG sustainability considerations across government procurement,medium
+united-kingdom-of-great-britain-and-northern-ireland#2,BR,Government Buying Standards covering a range of products and services,high
+united-kingdom-of-great-britain-and-northern-ireland#3,BR,Social Value Model applied across central government contracts,high
+united-kingdom-of-great-britain-and-northern-ireland#4,BR,Supplier-level Carbon Reduction Plans for major government contracts,high
+united-states-of-america#1,C,Low embodied carbon construction materials in federal procurement,high
+united-states-of-america#2,BR,FAR rule requiring sustainable products and services generally,high
+united-states-of-america#3,CV,IRA funds low-embodied-carbon materials (GSA/FHWA) and USPS zero-emission vehicles,medium
+united-states-of-america#4,B,NECPA: federal building energy management and energy-efficient product procurement,high
+viet-nam#1,BR,Environmental protection decree including general green procurement provisions,medium
+viet-nam#3,BR,Banking sector green growth action plan; no product-specific procurement scope,low
+viet-nam#4,BR,National green growth strategy including general green public procurement,low
+viet-nam#5,BR,Climate strategy integrating GHG reduction into public procurement generally,medium

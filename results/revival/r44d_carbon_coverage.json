@@ -179,8 +179,8 @@
   },
   "central": {
    "env_required": {
-    "Gt": 0.64,
-    "pct_of_world_procurement": 8.1
+    "Gt": 0.63,
+    "pct_of_world_procurement": 8.0
    },
    "numeric": {
     "Gt": 0.47,
@@ -189,8 +189,8 @@
   },
   "upper": {
    "env_required": {
-    "Gt": 1.91,
-    "pct_of_world_procurement": 24.4
+    "Gt": 1.87,
+    "pct_of_world_procurement": 23.9
    },
    "numeric": {
     "Gt": 1.01,
