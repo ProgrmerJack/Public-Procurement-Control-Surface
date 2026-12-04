@@ -1,0 +1,64 @@
+{
+ "design": {
+  "N_sample_30pct": 1981659,
+  "base_trend_pp_per_yr": 0.926,
+  "+procedure": {
+   "trend_pp_per_yr": 0.951,
+   "share_explained": -0.027
+  },
+  "+price_only": {
+   "trend_pp_per_yr": 0.954,
+   "share_explained": -0.03
+  },
+  "+fw_eauction_EUfunds": {
+   "trend_pp_per_yr": 0.917,
+   "share_explained": 0.01
+  },
+  "+value_multilot": {
+   "trend_pp_per_yr": 0.947,
+   "share_explained": -0.023
+  },
+  "+buyer_type": {
+   "trend_pp_per_yr": 0.95,
+   "share_explained": -0.026
+  },
+  "+buyer_FE": {
+   "trend_pp_per_yr": 0.921,
+   "share_explained": 0.006
+  }
+ },
+ "supply": {
+  "entrant_share_trend": {
+   "per_yr": -0.01164,
+   "se": 0.00202,
+   "p": 0.0
+  },
+  "winners_per_100_awards_trend": {
+   "per_yr": -0.70035,
+   "se": 0.15354,
+   "p": 0.0001
+  },
+  "sb_trend": {
+   "per_yr": 0.01001,
+   "se": 0.00143,
+   "p": 0.0
+  },
+  "entrant_share_by_year": {
+   "2014": 0.304,
+   "2015": 0.2815,
+   "2016": 0.3047,
+   "2017": 0.2977,
+   "2018": 0.304,
+   "2019": 0.2778,
+   "2020": 0.2392,
+   "2021": 0.2298,
+   "2022": 0.2265,
+   "2023": 0.2257
+  },
+  "sb_on_entrant_share_within_market": {
+   "Estimate": -0.0045,
+   "Std. Error": 0.0372,
+   "Pr(>|t|)": 0.9037
+  }
+ }
+}

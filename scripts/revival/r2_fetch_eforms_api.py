@@ -31,5 +31,8 @@ def month(y,m):
             if not tok or not r.get("notices"): break
             body["iterationNextToken"]=tok
     open(fn+".done","w").write(str(n)); print(y,m,n,flush=True)
-for y in (2024,2025):
-    for m in range(1,13): month(y,m)
+YM=os.environ.get('YEARS','2024,2025')
+for y in [int(v) for v in YM.split(',')]:
+    for m in range(1,13):
+        if y==2026 and m>11: continue
+        month(y,m)
