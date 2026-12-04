@@ -1,0 +1,198 @@
+{
+ "agencies": 53,
+ "agency_years": 723,
+ "federal_totals": {
+  "2011": {
+   "fleet": 659858.0,
+   "bev": 3941.0,
+   "phev": 9.0,
+   "zev": 3950.0,
+   "petro": 399317170.0,
+   "electricity": 89863.0,
+   "gasoline": 321065651.0,
+   "zev_share": 0.006,
+   "petro_per_vehicle": 605.2,
+   "elec_per_bev": 22.8
+  },
+  "2012": {
+   "fleet": 454623.0,
+   "bev": 3979.0,
+   "phev": 167.0,
+   "zev": 4146.0,
+   "petro": 375317659.0,
+   "electricity": 85443.0,
+   "gasoline": 302089296.0,
+   "zev_share": 0.0091,
+   "petro_per_vehicle": 825.6,
+   "elec_per_bev": 21.5
+  },
+  "2013": {
+   "fleet": 635748.0,
+   "bev": 3848.0,
+   "phev": 509.0,
+   "zev": 4357.0,
+   "petro": 362407269.0,
+   "electricity": 87718.0,
+   "gasoline": 295075647.0,
+   "zev_share": 0.0069,
+   "petro_per_vehicle": 570.0,
+   "elec_per_bev": 22.8
+  },
+  "2014": {
+   "fleet": 633851.0,
+   "bev": 4023.0,
+   "phev": 622.0,
+   "zev": 4645.0,
+   "petro": 361251467.0,
+   "electricity": 141712.0,
+   "gasoline": 296083128.0,
+   "zev_share": 0.0073,
+   "petro_per_vehicle": 569.9,
+   "elec_per_bev": 35.2
+  },
+  "2015": {
+   "fleet": 640304.0,
+   "bev": 3896.0,
+   "phev": 760.0,
+   "zev": 4656.0,
+   "petro": 377151980.0,
+   "electricity": 196740.0,
+   "gasoline": 310415783.0,
+   "zev_share": 0.0073,
+   "petro_per_vehicle": 589.0,
+   "elec_per_bev": 50.5
+  },
+  "2016": {
+   "fleet": 661628.0,
+   "bev": 3476.0,
+   "phev": 595.0,
+   "zev": 4071.0,
+   "petro": 385395561.0,
+   "electricity": 85974.0,
+   "gasoline": 315039903.0,
+   "zev_share": 0.0062,
+   "petro_per_vehicle": 582.5,
+   "elec_per_bev": 24.7
+  },
+  "2017": {
+   "fleet": 640918.0,
+   "bev": 3449.0,
+   "phev": 70.0,
+   "zev": 3519.0,
+   "petro": 378328575.0,
+   "electricity": 64308.0,
+   "gasoline": 305977893.0,
+   "zev_share": 0.0055,
+   "petro_per_vehicle": 590.3,
+   "elec_per_bev": 18.6
+  },
+  "2018": {
+   "fleet": 644545.0,
+   "bev": 3337.0,
+   "phev": 1046.0,
+   "zev": 4383.0,
+   "petro": 365153615.7,
+   "electricity": 31310.2,
+   "gasoline": 307560670.0,
+   "zev_share": 0.0068,
+   "petro_per_vehicle": 566.5,
+   "elec_per_bev": 9.4
+  },
+  "2019": {
+   "fleet": 645047.0,
+   "bev": 3215.0,
+   "phev": 1260.0,
+   "zev": 4475.0,
+   "petro": 374463214.3,
+   "electricity": 39243.9,
+   "gasoline": 312172139.0,
+   "zev_share": 0.0069,
+   "petro_per_vehicle": 580.5,
+   "elec_per_bev": 12.2
+  },
+  "2020": {
+   "fleet": 657506.0,
+   "bev": 3170.0,
+   "phev": 1271.0,
+   "zev": 4441.0,
+   "petro": 364032373.2,
+   "electricity": 42486.4,
+   "gasoline": 297381512.0,
+   "zev_share": 0.0068,
+   "petro_per_vehicle": 553.7,
+   "elec_per_bev": 13.4
+  },
+  "2021": {
+   "fleet": 656724.0,
+   "bev": 2935.0,
+   "phev": 1285.0,
+   "zev": 4220.0,
+   "petro": 360006501.6,
+   "electricity": 37857.7,
+   "gasoline": 306815290.0,
+   "zev_share": 0.0064,
+   "petro_per_vehicle": 548.2,
+   "elec_per_bev": 12.9
+  },
+  "2022": {
+   "fleet": 656494.0,
+   "bev": 2909.0,
+   "phev": 1937.0,
+   "zev": 4846.0,
+   "petro": 371516713.1,
+   "electricity": 41838.1,
+   "gasoline": 311260688.0,
+   "zev_share": 0.0074,
+   "petro_per_vehicle": 565.9,
+   "elec_per_bev": 14.4
+  },
+  "2023": {
+   "fleet": 671078.0,
+   "bev": 4610.0,
+   "phev": 6110.0,
+   "zev": 10721.0,
+   "petro": 393043912.7,
+   "electricity": 97325.8,
+   "gasoline": 333743129.0,
+   "zev_share": 0.016,
+   "petro_per_vehicle": 585.7,
+   "elec_per_bev": 21.1
+  },
+  "2024": {
+   "fleet": 685888.0,
+   "bev": 9722.0,
+   "phev": 10441.0,
+   "zev": 20165.0,
+   "petro": 389722373.1,
+   "electricity": 219925.3,
+   "gasoline": 329466185.0,
+   "zev_share": 0.0294,
+   "petro_per_vehicle": 568.2,
+   "elec_per_bev": 22.6
+  },
+  "2025": {
+   "fleet": 688443.0,
+   "bev": 15615.0,
+   "phev": 11108.0,
+   "zev": 26725.0,
+   "petro": 392748129.4,
+   "electricity": 491747.5,
+   "gasoline": 321337520.0,
+   "zev_share": 0.0388,
+   "petro_per_vehicle": 570.5,
+   "elec_per_bev": 31.5
+  }
+ },
+ "dose_response_ln_petro_per_vehicle": {
+  "bev_sh": {
+   "b_per_pp": -0.0304,
+   "se": 0.0062
+  },
+  "phev_sh": {
+   "b_per_pp": -0.0098,
+   "se": 0.0072
+  },
+  "N": 482
+ },
+ "note": "b_per_pp: change in log petroleum GGE per vehicle per +1 pp of fleet share; a BEV displacing a vehicle's fuel fully would give about -0.01 per pp"
+}

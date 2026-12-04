@@ -228,6 +228,18 @@
     * MarU applies current power-system data, so retrofits may appear early (bias toward zero);
     * electrification status is observed in 2024 (first stage), so the ITT is the policy estimate;
     * gate was 1.77 at −20% / 4.05 at −40%.
+* **R28, second binding case: US federal ZEV order (EO 14057, Dec 2021; revoked Jan 2025) (2026-12-04).**
+  * Data: GSA Federal Fleet Report open data FY2011–2025, agency × FY tables 5-1 (fuel by agency incl. electricity,
+    GGE), 5-3 (inventory by fuel type), 5-4 (acquisitions). Two-row headers fixed; low-speed EVs included consistently.
+  * Binds: ZEV share of fleet 0.55–0.69% in FY2016–21 against a 100% light-duty acquisition target.
+  * Delivered vehicles and energy: ZEV fleet share 1.6% (FY23), 2.9% (FY24), 3.9% (FY25); federal fleet electricity
+    38k → 492k GGE (FY21–25, ×13).
+  * Petroleum per vehicle flat (548–590 GGE) as the fleet grew; stock turnover is slow and the order was revoked.
+  * Agency dose-response (FY2016–25, agency + FY FE): +1 pp BEV share → −3.0% petroleum per vehicle (SE 0.6). This is
+    ~3× mechanical substitution, so it is confounded and not causal. PHEV −1.0% (SE 0.7, ns).
+  * Reading: a binding requirement on the drivetrain moved purchases and electricity use; a fleet-level petroleum
+    effect is not yet visible. FY2012 edition looks incomplete (fleet 455k vs ~640k).
+  * Scripts: `scripts/revival/us/r28_federal_fleet_panel.py`, `r28b_federal_zev_delivery.py`.
 * "Europe-specific erosion" and "thinning markets limit climate procurement" are **withdrawn**.
 
 ## 1. Data
