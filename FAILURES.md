@@ -239,3 +239,8 @@ Rule: notices cannot assign a contract or price to small communes; measure reali
 Tried: scouting for operator, entrustment form/expiry and collection-system data covering all municipalities (ARERA, ISPRA, ANAC, ReOPEN, regional observatories).
 Failed: ARERA's operator registry is login-only, ANAC's entrustment reports are blocked here, ReOPEN does not resolve, regional data are PDF snapshots; ISPRA has costs and aggregations but no operator.
 Rule: needs a data request to ARERA or ANAC (or a browser download of ANAC's entrustment reports); note Lear/AGCM (June 2026) already ran a cross-section of 2,400 municipalities on tender vs no tender.
+
+## 2026-12-05 — Lighting × realised electricity price: closed in the outcome-blind design phase; limit now treated as real
+Tried: R51; price = commune electricity spending ÷ metered use (grid operators' open data, activity code 84).
+Failed: code 84 covers only supply points above 36 kVA and public lighting is not a published category, so the ratio is not a price (median EUR 381/MWh vs tariff 128).
+Rule: three designs (R49–R51) hit the same wall: commune-level electricity price or tariff status is not in open data. Do not try a fourth without supplier, syndicate or grid-operator data.

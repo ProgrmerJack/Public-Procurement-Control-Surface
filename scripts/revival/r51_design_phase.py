@@ -155,7 +155,7 @@ def load_enedis():
     if pq.exists():
         return pd.read_parquet(pq)
     fs = sorted((MET / "enedis_raw").glob("enedis_*.csv"))
-    d = pd.concat([pd.read_csv(f, sep=";", dtype={"code_commune": str, "code_departement": str, "code_secteur_naf2": str},
+    d = pd.concat([pd.read_csv(f, sep=";", dtype={"code_commune": str, "code_departement": str, "code_secteur_naf2": str, "code_epci": str},
                                encoding="utf-8-sig") for f in fs], ignore_index=True)
     d.to_parquet(pq)
     return d

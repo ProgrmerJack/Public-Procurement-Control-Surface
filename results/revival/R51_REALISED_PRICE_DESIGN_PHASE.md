@@ -37,3 +37,16 @@ the exposure. Its cause (tariff status, contract timing, syndicate cycle) need n
 * Exposure is not just size: within headcount band and département, the change in log price correlates with 2021
   population, receipts and personnel spending at no more than 0.2 in absolute value; and the fixed-quantity
   exposure correlates with the main one at 0.6 or more.
+
+## Design-phase result (2026-12-05; outcome never loaded; `results/revival/r51_design_phase.json`): rules 1 and 2 fail
+* The metered data cannot give a commune's price. Activity code 84 is filled only for supply points above 36 kVA;
+  street lighting at or below 36 kVA is filed under small-professional use with no public-lighting category. Spending
+  covers all supply points, the denominator only the large ones.
+* Implied "price" in 2021: median EUR 381 per MWh against a regulated tariff of about 128; spread 1.29 times the
+  median (bar 0.5). Only 4,571 classifiable communes have a value in all four years (bar 5,000).
+* Rules 3 and 4 pass (variation exists and does not track size within cells), but they describe a ratio that is not
+  a price.
+* Closed. This is the third design stopped by the same limit: a commune's electricity price or tariff status cannot
+  be observed in open data. Under the project's own rule, that limit is now treated as real for these data. What
+  would lift it: tariff status and contract prices from suppliers or energy syndicates, or the grid operator's
+  public-lighting consumption by commune, which communes can see but which is not published.

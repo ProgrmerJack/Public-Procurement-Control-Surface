@@ -1,0 +1,2429 @@
+{
+ "labels": "FILE = computed by this script from files on disk. Documentation quotes are in the notes file (OPENED).",
+ "inputs": {
+  "ofgl_communes_2021": 34965,
+  "cerema_rows": 34875,
+  "cerema_ht": 12102,
+  "base_in_cerema": 34863,
+  "base_classifiable": 22765
+ },
+ "ore_file_facts": {
+  "naf84_categories": {
+   "ENT": 109126,
+   "PRO": 17
+  },
+  "naf84_grand_secteur": {
+   "TERTIAIRE": 109143
+  },
+  "naf2_present_by_category_2021": {
+   "ENT": 169327
+  },
+  "naf84_rows_by_year": {
+   "2018": 12820,
+   "2019": 13040,
+   "2020": 13559,
+   "2021": 13853,
+   "2022": 13944,
+   "2023": 14076,
+   "2024": 13988,
+   "2025": 13863
+  },
+  "naf84_rows_conso_na_or_zero_by_year": {
+   "2018": 0,
+   "2019": 0,
+   "2020": 1,
+   "2021": 0,
+   "2022": 0,
+   "2023": 2,
+   "2024": 1,
+   "2025": 1
+  },
+  "naf84_nb_sites_quantiles_2021": {
+   "0.0": 1.0,
+   "0.25": 1.0,
+   "0.5": 2.0,
+   "0.75": 4.0,
+   "0.9": 11.0,
+   "1.0": 2262.0
+  },
+  "naf84_share_rows_lt10_sites_2021": 0.8792319353208691,
+  "naf84_share_mwh_non_enedis_2021": 0.05520786578481026,
+  "naf84_non_enedis_operators_2021": 54,
+  "naf2_year_range_with_values": [
+   2018,
+   2025
+  ],
+  "all_years_in_file": [
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "operators_total": 113,
+  "rows_2021_by_category_sector": {
+   "ENT|AGRICULTURE": {
+    "rows": 12067,
+    "conso_na": 0
+   },
+   "ENT|INCONNU": {
+    "rows": 1437,
+    "conso_na": 0
+   },
+   "ENT|INDUSTRIE": {
+    "rows": 47596,
+    "conso_na": 0
+   },
+   "ENT|TERTIAIRE": {
+    "rows": 109695,
+    "conso_na": 0
+   },
+   "ENT_PRO|AGRICULTURE": {
+    "rows": 10,
+    "conso_na": 9
+   },
+   "ENT_PRO|INCONNU": {
+    "rows": 25,
+    "conso_na": 2
+   },
+   "ENT_PRO|INDUSTRIE": {
+    "rows": 15,
+    "conso_na": 0
+   },
+   "ENT_PRO|TERTIAIRE": {
+    "rows": 19,
+    "conso_na": 2
+   },
+   "PRO|AGRICULTURE": {
+    "rows": 31791,
+    "conso_na": 13992
+   },
+   "PRO|INCONNU": {
+    "rows": 21286,
+    "conso_na": 15763
+   },
+   "PRO|INDUSTRIE": {
+    "rows": 23798,
+    "conso_na": 14380
+   },
+   "PRO|TERTIAIRE": {
+    "rows": 34805,
+    "conso_na": 6489
+   },
+   "RES|RESIDENTIEL": {
+    "rows": 35064,
+    "conso_na": 140
+   }
+  },
+  "duplicate_keys_naf84": 0
+ },
+ "enedis_crosscheck": {
+  "years_in_enedis_files": [
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "naf84_by_year": {
+   "2018": {
+    "enedis_rows": 12886,
+    "ore_enedis_rows": 12819,
+    "enedis_communes_with_value": 12886,
+    "ore_enedis_communes_with_value": 12819,
+    "in_both": 12790,
+    "max_abs_diff_mwh": 24864.05002203521,
+    "n_diff_gt_0.01_mwh": 63,
+    "enedis_total_mwh": 11785244.586549953,
+    "ore_enedis_total_mwh": 11785244.586549953
+   },
+   "2019": {
+    "enedis_rows": 12858,
+    "ore_enedis_rows": 12850,
+    "enedis_communes_with_value": 12858,
+    "ore_enedis_communes_with_value": 12850,
+    "in_both": 12832,
+    "max_abs_diff_mwh": 25359.76479398949,
+    "n_diff_gt_0.01_mwh": 17,
+    "enedis_total_mwh": 11089464.671250977,
+    "ore_enedis_total_mwh": 11089464.671250975
+   },
+   "2020": {
+    "enedis_rows": 12792,
+    "ore_enedis_rows": 12783,
+    "enedis_communes_with_value": 12792,
+    "ore_enedis_communes_with_value": 12783,
+    "in_both": 12763,
+    "max_abs_diff_mwh": 27143.656328986886,
+    "n_diff_gt_0.01_mwh": 16,
+    "enedis_total_mwh": 10224258.23043875,
+    "ore_enedis_total_mwh": 10224258.23043875
+   },
+   "2021": {
+    "enedis_rows": 12986,
+    "ore_enedis_rows": 12978,
+    "enedis_communes_with_value": 12986,
+    "ore_enedis_communes_with_value": 12978,
+    "in_both": 12958,
+    "max_abs_diff_mwh": 26648.640256064155,
+    "n_diff_gt_0.01_mwh": 15,
+    "enedis_total_mwh": 10827652.80262179,
+    "ore_enedis_total_mwh": 10827652.80262179
+   },
+   "2022": {
+    "enedis_rows": 13060,
+    "ore_enedis_rows": 13053,
+    "enedis_communes_with_value": 13060,
+    "ore_enedis_communes_with_value": 13053,
+    "in_both": 13037,
+    "max_abs_diff_mwh": 24859.123,
+    "n_diff_gt_0.01_mwh": 14,
+    "enedis_total_mwh": 10741396.649,
+    "ore_enedis_total_mwh": 10741396.649
+   },
+   "2023": {
+    "enedis_rows": 13114,
+    "ore_enedis_rows": 13107,
+    "enedis_communes_with_value": 13114,
+    "ore_enedis_communes_with_value": 13107,
+    "in_both": 13092,
+    "max_abs_diff_mwh": 24697.242,
+    "n_diff_gt_0.01_mwh": 14,
+    "enedis_total_mwh": 10243978.138999999,
+    "ore_enedis_total_mwh": 10243978.139
+   },
+   "2024": {
+    "enedis_rows": 12971,
+    "ore_enedis_rows": 12964,
+    "enedis_communes_with_value": 12971,
+    "ore_enedis_communes_with_value": 12964,
+    "in_both": 12952,
+    "max_abs_diff_mwh": 8267.635999999999,
+    "n_diff_gt_0.01_mwh": 11,
+    "enedis_total_mwh": 10115043.013,
+    "ore_enedis_total_mwh": 10115043.013
+   },
+   "2025": {
+    "enedis_rows": 12879,
+    "ore_enedis_rows": 12879,
+    "enedis_communes_with_value": 12879,
+    "ore_enedis_communes_with_value": 12879,
+    "in_both": 12879,
+    "max_abs_diff_mwh": 0.0,
+    "n_diff_gt_0.01_mwh": 0,
+    "enedis_total_mwh": 9105850.452,
+    "ore_enedis_total_mwh": 9105850.452
+   }
+  },
+  "enedis_naf84_rows_blank_consumption": {
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0
+  },
+  "enedis_2021_rows_by_category_sector": {
+   "ENT|AGRICULTURE": {
+    "rows": 11058,
+    "blank_consumption": 0
+   },
+   "ENT|INCONNU": {
+    "rows": 455,
+    "blank_consumption": 0
+   },
+   "ENT|INDUSTRIE": {
+    "rows": 44120,
+    "blank_consumption": 0
+   },
+   "ENT|TERTIAIRE": {
+    "rows": 101881,
+    "blank_consumption": 0
+   },
+   "PRO|AGRICULTURE": {
+    "rows": 29777,
+    "blank_consumption": 12820
+   },
+   "PRO|INCONNU": {
+    "rows": 18636,
+    "blank_consumption": 14822
+   },
+   "PRO|INDUSTRIE": {
+    "rows": 22116,
+    "blank_consumption": 13368
+   },
+   "PRO|TERTIAIRE": {
+    "rows": 32190,
+    "blank_consumption": 5653
+   },
+   "RES|RESIDENTIEL": {
+    "rows": 32202,
+    "blank_consumption": 46
+   }
+  },
+  "enedis_naf2_present_in_categories_2021": {
+   "ENT": 157059
+  }
+ },
+ "spending_coverage": {
+  "2019": {
+   "communes_ofgl_2021": 34965,
+   "principal_row": 29048,
+   "principal_row_positive": 29048,
+   "by_band_share_with_principal_row": {
+    "0-5": 0.6834685463492486,
+    "6-9": 0.8221144519883609,
+    "10-19": 0.9618441971383148,
+    "20-49": 0.9965006175380815,
+    "50+": 0.9983537158984007
+   },
+   "by_band_share_with_annex_row": {
+    "0-5": 0.003856895863811677,
+    "6-9": 0.012027158098933075,
+    "10-19": 0.03638933050697757,
+    "20-49": 0.0708110333470564,
+    "50+": 0.1528692380056444
+   }
+  },
+  "2020": {
+   "communes_ofgl_2021": 34965,
+   "principal_row": 29071,
+   "principal_row_positive": 29070,
+   "by_band_share_with_principal_row": {
+    "0-5": 0.683668040962894,
+    "6-9": 0.8236663433559651,
+    "10-19": 0.9630807277866101,
+    "20-49": 0.9971181556195965,
+    "50+": 0.998824082784572
+   },
+   "by_band_share_with_annex_row": {
+    "0-5": 0.0033914084319723366,
+    "6-9": 0.013191076624636276,
+    "10-19": 0.035152799858682214,
+    "20-49": 0.0716344174557431,
+    "50+": 0.15569143932267168
+   }
+  },
+  "2021": {
+   "communes_ofgl_2021": 34965,
+   "principal_row": 29007,
+   "principal_row_positive": 29007,
+   "by_band_share_with_principal_row": {
+    "0-5": 0.6802101343263732,
+    "6-9": 0.8207565470417071,
+    "10-19": 0.9634340222575517,
+    "20-49": 0.9973240016467683,
+    "50+": 0.998824082784572
+   },
+   "by_band_share_with_annex_row": {
+    "0-5": 0.003457906636520814,
+    "6-9": 0.01396702230843841,
+    "10-19": 0.034976152623211444,
+    "20-49": 0.06937011115685467,
+    "50+": 0.15780809031044216
+   }
+  },
+  "2022": {
+   "communes_ofgl_2021": 34965,
+   "principal_row": 25896,
+   "principal_row_positive": 25896,
+   "by_band_share_with_principal_row": {
+    "0-5": 0.5994813140045219,
+    "6-9": 0.7194956353055286,
+    "10-19": 0.8450803744921392,
+    "20-49": 0.8750514615067929,
+    "50+": 0.9727187206020697
+   },
+   "by_band_share_with_annex_row": {
+    "0-5": 0.0033914084319723366,
+    "6-9": 0.012027158098933075,
+    "10-19": 0.029500088323617734,
+    "20-49": 0.0607245780156443,
+    "50+": 0.1528692380056444
+   }
+  },
+  "2023": {
+   "communes_ofgl_2021": 34965,
+   "principal_row": 33112,
+   "principal_row_positive": 33104,
+   "by_band_share_with_principal_row": {
+    "0-5": 0.902314137518287,
+    "6-9": 0.9441319107662464,
+    "10-19": 0.9862215156332803,
+    "20-49": 0.9969123095924248,
+    "50+": 0.9992944496707432
+   },
+   "by_band_share_with_annex_row": {
+    "0-5": 0.0048543689320388345,
+    "6-9": 0.014354995150339476,
+    "10-19": 0.036742624977919094,
+    "20-49": 0.0732811856731165,
+    "50+": 0.15028222013170273
+   }
+  }
+ },
+ "naf84": {
+  "label": "PRIMARY: metered NAF2 = 84 (public administration), all distributors in the ORE file",
+  "task1": {
+   "label": "PRIMARY: metered NAF2 = 84 (public administration), all distributors in the ORE file",
+   "n_communes_ofgl_2021": 34965,
+   "band_sizes": {
+    "0-5": 15038,
+    "6-9": 5155,
+    "10-19": 5661,
+    "20-49": 4858,
+    "50+": 4252,
+    "missing": 1
+   },
+   "by_year": {
+    "2018": {
+     "communes_with_row": 12809,
+     "communes_row_but_masked_or_zero": 0,
+     "communes_non_masked_positive": 12809,
+     "communes_no_row": 22156
+    },
+    "2019": {
+     "communes_with_row": 13029,
+     "communes_row_but_masked_or_zero": 0,
+     "communes_non_masked_positive": 13029,
+     "communes_no_row": 21936
+    },
+    "2020": {
+     "communes_with_row": 13526,
+     "communes_row_but_masked_or_zero": 1,
+     "communes_non_masked_positive": 13525,
+     "communes_no_row": 21439
+    },
+    "2021": {
+     "communes_with_row": 13813,
+     "communes_row_but_masked_or_zero": 0,
+     "communes_non_masked_positive": 13813,
+     "communes_no_row": 21152
+    },
+    "2022": {
+     "communes_with_row": 13908,
+     "communes_row_but_masked_or_zero": 0,
+     "communes_non_masked_positive": 13908,
+     "communes_no_row": 21057
+    },
+    "2023": {
+     "communes_with_row": 14035,
+     "communes_row_but_masked_or_zero": 2,
+     "communes_non_masked_positive": 14033,
+     "communes_no_row": 20930
+    }
+   },
+   "share_non_masked_by_band": {
+    "2019": {
+     "0-5": {
+      "communes": 15038,
+      "with_row": 1274,
+      "non_masked": 1274,
+      "share_non_masked": 0.08471871259475994
+     },
+     "6-9": {
+      "communes": 5155,
+      "with_row": 1282,
+      "non_masked": 1282,
+      "share_non_masked": 0.2486905916585839
+     },
+     "10-19": {
+      "communes": 5661,
+      "with_row": 2731,
+      "non_masked": 2731,
+      "share_non_masked": 0.4824236000706589
+     },
+     "20-49": {
+      "communes": 4858,
+      "with_row": 3744,
+      "non_masked": 3744,
+      "share_non_masked": 0.7706875257307534
+     },
+     "50+": {
+      "communes": 4252,
+      "with_row": 3997,
+      "non_masked": 3997,
+      "share_non_masked": 0.9400282220131703
+     },
+     "missing": {
+      "communes": 1,
+      "with_row": 1,
+      "non_masked": 1,
+      "share_non_masked": 1.0
+     },
+     "all": {
+      "communes": 34965,
+      "with_row": 13029,
+      "non_masked": 13029,
+      "share_non_masked": 0.37262977262977265
+     }
+    },
+    "2020": {
+     "0-5": {
+      "communes": 15038,
+      "with_row": 1313,
+      "non_masked": 1313,
+      "share_non_masked": 0.08731214257215056
+     },
+     "6-9": {
+      "communes": 5155,
+      "with_row": 1312,
+      "non_masked": 1312,
+      "share_non_masked": 0.2545101842870999
+     },
+     "10-19": {
+      "communes": 5661,
+      "with_row": 2865,
+      "non_masked": 2864,
+      "share_non_masked": 0.5059176823882706
+     },
+     "20-49": {
+      "communes": 4858,
+      "with_row": 3920,
+      "non_masked": 3920,
+      "share_non_masked": 0.8069164265129684
+     },
+     "50+": {
+      "communes": 4252,
+      "with_row": 4115,
+      "non_masked": 4115,
+      "share_non_masked": 0.9677798682972719
+     },
+     "missing": {
+      "communes": 1,
+      "with_row": 1,
+      "non_masked": 1,
+      "share_non_masked": 1.0
+     },
+     "all": {
+      "communes": 34965,
+      "with_row": 13526,
+      "non_masked": 13525,
+      "share_non_masked": 0.3868153868153868
+     }
+    },
+    "2021": {
+     "0-5": {
+      "communes": 15038,
+      "with_row": 1359,
+      "non_masked": 1359,
+      "share_non_masked": 0.09037105998138051
+     },
+     "6-9": {
+      "communes": 5155,
+      "with_row": 1358,
+      "non_masked": 1358,
+      "share_non_masked": 0.26343355965082443
+     },
+     "10-19": {
+      "communes": 5661,
+      "with_row": 2942,
+      "non_masked": 2942,
+      "share_non_masked": 0.5196961667549903
+     },
+     "20-49": {
+      "communes": 4858,
+      "with_row": 4002,
+      "non_masked": 4002,
+      "share_non_masked": 0.8237958007410457
+     },
+     "50+": {
+      "communes": 4252,
+      "with_row": 4151,
+      "non_masked": 4151,
+      "share_non_masked": 0.9762464722483537
+     },
+     "missing": {
+      "communes": 1,
+      "with_row": 1,
+      "non_masked": 1,
+      "share_non_masked": 1.0
+     },
+     "all": {
+      "communes": 34965,
+      "with_row": 13813,
+      "non_masked": 13813,
+      "share_non_masked": 0.3950521950521951
+     }
+    }
+   },
+   "median_kwh_per_inhabitant_by_band": {
+    "2019": {
+     "0-5": {
+      "n": 1274,
+      "median_kwh_per_inhabitant": 105.42260773734138,
+      "p25": 46.39946606967703,
+      "p75": 297.71025266578556
+     },
+     "6-9": {
+      "n": 1281,
+      "median_kwh_per_inhabitant": 80.05428847054392,
+      "p25": 39.074178597317726,
+      "p75": 165.41092633462898
+     },
+     "10-19": {
+      "n": 2731,
+      "median_kwh_per_inhabitant": 68.13302973803336,
+      "p25": 35.87136009925161,
+      "p75": 130.70988703704649
+     },
+     "20-49": {
+      "n": 3742,
+      "median_kwh_per_inhabitant": 69.3078000378297,
+      "p25": 37.42649077173332,
+      "p75": 129.49423310555403
+     },
+     "50+": {
+      "n": 3996,
+      "median_kwh_per_inhabitant": 117.00561574921716,
+      "p25": 68.62367606517977,
+      "p75": 195.45309858053668
+     },
+     "missing": {
+      "n": 1,
+      "median_kwh_per_inhabitant": 246.77596476544088,
+      "p25": 246.77596476544088,
+      "p75": 246.77596476544088
+     },
+     "all": {
+      "n": 13025,
+      "median_kwh_per_inhabitant": 86.80655951213511,
+      "p25": 44.496611667809006,
+      "p75": 165.50164526912673
+     }
+    },
+    "2020": {
+     "0-5": {
+      "n": 1313,
+      "median_kwh_per_inhabitant": 80.15883625494737,
+      "p25": 33.99047519238294,
+      "p75": 249.14093959731542
+     },
+     "6-9": {
+      "n": 1311,
+      "median_kwh_per_inhabitant": 65.24488612104668,
+      "p25": 31.14842179205832,
+      "p75": 142.29993649988427
+     },
+     "10-19": {
+      "n": 2864,
+      "median_kwh_per_inhabitant": 57.59342933781613,
+      "p25": 27.926866072211986,
+      "p75": 112.96154712046682
+     },
+     "20-49": {
+      "n": 3920,
+      "median_kwh_per_inhabitant": 59.01941333349368,
+      "p25": 30.961870087157394,
+      "p75": 113.94163479532736
+     },
+     "50+": {
+      "n": 4115,
+      "median_kwh_per_inhabitant": 102.15905600100307,
+      "p25": 58.57452851557917,
+      "p75": 176.47789738613386
+     },
+     "missing": {
+      "n": 1,
+      "median_kwh_per_inhabitant": 254.80161148628883,
+      "p25": 254.80161148628883,
+      "p75": 254.80161148628883
+     },
+     "all": {
+      "n": 13524,
+      "median_kwh_per_inhabitant": 73.55781335937368,
+      "p25": 36.5732135200467,
+      "p75": 145.47257659447502
+     }
+    },
+    "2021": {
+     "0-5": {
+      "n": 1359,
+      "median_kwh_per_inhabitant": 87.21356318563326,
+      "p25": 36.77426273462619,
+      "p75": 252.06930088180943
+     },
+     "6-9": {
+      "n": 1358,
+      "median_kwh_per_inhabitant": 74.94861581734594,
+      "p25": 34.23168964905638,
+      "p75": 161.06658995924107
+     },
+     "10-19": {
+      "n": 2942,
+      "median_kwh_per_inhabitant": 65.97084416484776,
+      "p25": 31.45662255619881,
+      "p75": 127.55368056021628
+     },
+     "20-49": {
+      "n": 4002,
+      "median_kwh_per_inhabitant": 66.37607269524763,
+      "p25": 34.49434838961883,
+      "p75": 124.87550103804054
+     },
+     "50+": {
+      "n": 4151,
+      "median_kwh_per_inhabitant": 112.61668372726518,
+      "p25": 63.97332436943334,
+      "p75": 189.03979530484554
+     },
+     "missing": {
+      "n": 1,
+      "median_kwh_per_inhabitant": 265.6263033103742,
+      "p25": 265.6263033103742,
+      "p75": 265.6263033103742
+     },
+     "all": {
+      "n": 13813,
+      "median_kwh_per_inhabitant": 81.95918186213908,
+      "p25": 40.26527708693273,
+      "p75": 158.37340395034852
+     }
+    }
+   }
+  },
+  "task2": {
+   "2019": {
+    "communes_with_spending_row": 29048,
+    "communes_spending_positive": 29048,
+    "communes_metered_usable": 13029,
+    "N_price_both_positive": 12446,
+    "median": 360.7944286947004,
+    "q1": 199.68687789152852,
+    "q3": 645.5600103420193,
+    "iqr_over_median": 1.2358093612021455,
+    "share_in_50_600": 0.6811827093041941,
+    "N_in_50_600": 8478,
+    "in_range_median": 282.2452550936706,
+    "in_range_q1": 175.84015956596795,
+    "in_range_q3": 401.5440198578982,
+    "N_in_50_600_classifiable": 7595,
+    "annex_60612_positive_all_communes": 1310,
+    "annex_60612_row_exists_all_communes": 1321,
+    "annex_60612_positive_among_price_communes": 1058,
+    "by_band": {
+     "0-5": {
+      "N": 965,
+      "median": 309.5062753750498
+     },
+     "6-9": {
+      "N": 1109,
+      "median": 375.0826061323744
+     },
+     "10-19": {
+      "N": 2648,
+      "median": 422.30990915153563
+     },
+     "20-49": {
+      "N": 3732,
+      "median": 419.8210886684262
+     },
+     "50+": {
+      "N": 3991,
+      "median": 293.46628670600757
+     }
+    },
+    "spending_row_coverage_by_band": {
+     "0-5": 0.6834685463492486,
+     "6-9": 0.8221144519883609,
+     "10-19": 0.9618441971383148,
+     "20-49": 0.9965006175380815,
+     "50+": 0.9983537158984007
+    },
+    "price_N_per_band_share_of_band": {
+     "0-5": 0.06417076738928049,
+     "6-9": 0.2151309408341416,
+     "10-19": 0.46776187952658543,
+     "20-49": 0.7682173734046933,
+     "50+": 0.9386171213546566
+    }
+   },
+   "2020": {
+    "communes_with_spending_row": 29071,
+    "communes_spending_positive": 29070,
+    "communes_metered_usable": 13525,
+    "N_price_both_positive": 12925,
+    "median": 410.32455586151536,
+    "q1": 223.10271757050646,
+    "q3": 770.8862533006445,
+    "iqr_over_median": 1.3350006181814162,
+    "share_in_50_600": 0.6286266924564797,
+    "N_in_50_600": 8125,
+    "in_range_median": 296.24840424604247,
+    "in_range_q1": 182.974875,
+    "in_range_q3": 419.79381485642693,
+    "N_in_50_600_classifiable": 7303,
+    "annex_60612_positive_all_communes": 1324,
+    "annex_60612_row_exists_all_communes": 1329,
+    "annex_60612_positive_among_price_communes": 1115,
+    "by_band": {
+     "0-5": {
+      "N": 985,
+      "median": 428.719443276808
+     },
+     "6-9": {
+      "N": 1136,
+      "median": 446.8870283430498
+     },
+     "10-19": {
+      "N": 2783,
+      "median": 494.5327415968878
+     },
+     "20-49": {
+      "N": 3910,
+      "median": 481.112479260447
+     },
+     "50+": {
+      "N": 4110,
+      "median": 318.56869947387395
+     }
+    },
+    "spending_row_coverage_by_band": {
+     "0-5": 0.683668040962894,
+     "6-9": 0.8236663433559651,
+     "10-19": 0.9630807277866101,
+     "20-49": 0.9971181556195965,
+     "50+": 0.998824082784572
+    },
+    "price_N_per_band_share_of_band": {
+     "0-5": 0.06550073148025003,
+     "6-9": 0.22036857419980602,
+     "10-19": 0.4916092563151387,
+     "20-49": 0.8048579662412515,
+     "50+": 0.9666039510818438
+    }
+   },
+   "2021": {
+    "communes_with_spending_row": 29007,
+    "communes_spending_positive": 29007,
+    "communes_metered_usable": 13813,
+    "N_price_both_positive": 13177,
+    "median": 380.8580657591318,
+    "q1": 209.9296067746318,
+    "q3": 702.1652564601321,
+    "iqr_over_median": 1.292438558979627,
+    "share_in_50_600": 0.6559156105335053,
+    "N_in_50_600": 8643,
+    "in_range_median": 286.1136066195786,
+    "in_range_q1": 179.3946752924161,
+    "in_range_q3": 409.3819158161217,
+    "N_in_50_600_classifiable": 7782,
+    "annex_60612_positive_all_communes": 1329,
+    "annex_60612_row_exists_all_communes": 1331,
+    "annex_60612_positive_among_price_communes": 1130,
+    "by_band": {
+     "0-5": {
+      "N": 1012,
+      "median": 399.5597153263925
+     },
+     "6-9": {
+      "N": 1171,
+      "median": 415.3818316894498
+     },
+     "10-19": {
+      "N": 2854,
+      "median": 457.8957213357376
+     },
+     "20-49": {
+      "N": 3993,
+      "median": 438.14071836464626
+     },
+     "50+": {
+      "N": 4146,
+      "median": 300.3735805198555
+     }
+    },
+    "spending_row_coverage_by_band": {
+     "0-5": 0.6802101343263732,
+     "6-9": 0.8207565470417071,
+     "10-19": 0.9634340222575517,
+     "20-49": 0.9973240016467683,
+     "50+": 0.998824082784572
+    },
+    "price_N_per_band_share_of_band": {
+     "0-5": 0.06729618300305892,
+     "6-9": 0.22715809893307468,
+     "10-19": 0.504151210033563,
+     "20-49": 0.8219431864965007,
+     "50+": 0.9750705550329257
+    }
+   },
+   "2022": {
+    "communes_with_spending_row": 25896,
+    "communes_spending_positive": 25896,
+    "communes_metered_usable": 13908,
+    "N_price_both_positive": 12013,
+    "median": 441.7712432632053,
+    "q1": 243.07890286805875,
+    "q3": 791.3874891222958,
+    "iqr_over_median": 1.2411595245631624,
+    "share_in_50_600": 0.6090069091817198,
+    "N_in_50_600": 7316,
+    "in_range_median": 312.1724765798697,
+    "in_range_q1": 193.39410766163246,
+    "in_range_q3": 433.0241630616688,
+    "N_in_50_600_classifiable": 6624,
+    "annex_60612_positive_all_communes": 1220,
+    "annex_60612_row_exists_all_communes": 1226,
+    "annex_60612_positive_among_price_communes": 1048,
+    "by_band": {
+     "0-5": {
+      "N": 869,
+      "median": 425.9354647720545
+     },
+     "6-9": {
+      "N": 1046,
+      "median": 485.6038680013888
+     },
+     "10-19": {
+      "N": 2520,
+      "median": 541.3806330688694
+     },
+     "20-49": {
+      "N": 3532,
+      "median": 504.25148075719505
+     },
+     "50+": {
+      "N": 4045,
+      "median": 356.48245879488906
+     }
+    },
+    "spending_row_coverage_by_band": {
+     "0-5": 0.5994813140045219,
+     "6-9": 0.7194956353055286,
+     "10-19": 0.8450803744921392,
+     "20-49": 0.8750514615067929,
+     "50+": 0.9727187206020697
+    },
+    "price_N_per_band_share_of_band": {
+     "0-5": 0.05778693975262668,
+     "6-9": 0.202909796314258,
+     "10-19": 0.4451510333863275,
+     "20-49": 0.7270481679703582,
+     "50+": 0.9513170272812794
+    }
+   },
+   "2023": {
+    "communes_with_spending_row": 33112,
+    "communes_spending_positive": 33104,
+    "communes_metered_usable": 14033,
+    "N_price_both_positive": 13808,
+    "median": 564.3238724476391,
+    "q1": 296.5059454866457,
+    "q3": 1007.6304137293496,
+    "iqr_over_median": 1.2601353636845936,
+    "share_in_50_600": 0.4927578215527231,
+    "N_in_50_600": 6804,
+    "in_range_median": 327.16253399931867,
+    "in_range_q1": 198.25559591334832,
+    "in_range_q3": 452.9539519792637,
+    "N_in_50_600_classifiable": 6061,
+    "annex_60612_positive_all_communes": 1342,
+    "annex_60612_row_exists_all_communes": 1351,
+    "annex_60612_positive_among_price_communes": 1118,
+    "by_band": {
+     "0-5": {
+      "N": 1284,
+      "median": 488.0478027365049
+     },
+     "6-9": {
+      "N": 1354,
+      "median": 595.9992322335927
+     },
+     "10-19": {
+      "N": 2953,
+      "median": 649.8885203462503
+     },
+     "20-49": {
+      "N": 4042,
+      "median": 646.407320586991
+     },
+     "50+": {
+      "N": 4174,
+      "median": 467.6884540980474
+     }
+    },
+    "spending_row_coverage_by_band": {
+     "0-5": 0.902314137518287,
+     "6-9": 0.9441319107662464,
+     "10-19": 0.9862215156332803,
+     "20-49": 0.9969123095924248,
+     "50+": 0.9992944496707432
+    },
+    "price_N_per_band_share_of_band": {
+     "0-5": 0.08538369464024471,
+     "6-9": 0.2626576139670223,
+     "10-19": 0.5216392863451687,
+     "20-49": 0.8320296418279127,
+     "50+": 0.9816556914393226
+    }
+   }
+  },
+  "task3_task4": {
+   "label": "PRIMARY: metered NAF2 = 84 (public administration), all distributors in the ORE file",
+   "exposures": {
+    "2021_to_2022": {
+     "y2": 2022,
+     "N": 6629,
+     "N_classifiable": 6031,
+     "dlogP": {
+      "n": 6629,
+      "mean": 0.12891206259857127,
+      "sd": 0.3555943101396985,
+      "p1": -0.9179485298753974,
+      "p5": -0.42484326344688045,
+      "p10": -0.24358854978128563,
+      "p25": -0.04135907474802987,
+      "p50": 0.12679759015750808,
+      "p75": 0.30373764846956547,
+      "p90": 0.5130661828635235,
+      "p95": 0.6720157867638135,
+      "p99": 1.1614115486231922
+     },
+     "n_departements_with_any": 100,
+     "n_departements_ge30": 86,
+     "n_departements_ge30_classifiable": 78,
+     "between_departement": {
+      "groups": 100,
+      "n": 6629,
+      "ss_total": 838.0927932399097,
+      "ss_between": 77.24073327147897,
+      "eta2": 0.09216250741505695,
+      "eta2_adjusted": 0.07839686003170443
+     },
+     "between_departement_classifiable": {
+      "groups": 100,
+      "n": 6031,
+      "ss_total": 758.6593973415372,
+      "ss_between": 77.76519543431968,
+      "eta2": 0.10250343659726782,
+      "eta2_adjusted": 0.087522462094339
+     },
+     "sd_dlogP_classifiable": 0.3547029208786656,
+     "mean_dlogP_by_band": {
+      "0-5": {
+       "n": 349,
+       "mean": 0.06867799524049602,
+       "sd": 0.3657118658481285,
+       "p1": -0.9721998104147925,
+       "p5": -0.41408264243080123,
+       "p10": -0.3335219932441199,
+       "p25": -0.1160994666290591,
+       "p50": 0.07321906971341915,
+       "p75": 0.25875441369318036,
+       "p90": 0.4246639012485595,
+       "p95": 0.5715166221116698,
+       "p99": 1.1748241594767854
+      },
+      "6-9": {
+       "n": 459,
+       "mean": 0.1000939925597891,
+       "sd": 0.3715322503656671,
+       "p1": -1.0454976858827432,
+       "p5": -0.4921274398773185,
+       "p10": -0.3221177664415257,
+       "p25": -0.06842732278254107,
+       "p50": 0.11922191821708085,
+       "p75": 0.26600777777351925,
+       "p90": 0.45017219892599736,
+       "p95": 0.6339323871351531,
+       "p99": 1.2654146104321782
+      },
+      "10-19": {
+       "n": 1126,
+       "mean": 0.10945247518227187,
+       "sd": 0.3764815787029354,
+       "p1": -1.0996464109893826,
+       "p5": -0.4973500740089971,
+       "p10": -0.2714506681289568,
+       "p25": -0.04927145633916345,
+       "p50": 0.11500083572172193,
+       "p75": 0.293249948784535,
+       "p90": 0.4663657474499252,
+       "p95": 0.6246960062644362,
+       "p99": 1.3005735376570737
+      },
+      "20-49": {
+       "n": 1776,
+       "mean": 0.12300231294457184,
+       "sd": 0.37507727487668974,
+       "p1": -1.0789555788771674,
+       "p5": -0.4499126640619277,
+       "p10": -0.2581409515645171,
+       "p25": -0.04271892003906301,
+       "p50": 0.1260197082845344,
+       "p75": 0.29866705069321337,
+       "p90": 0.5116449276791863,
+       "p95": 0.6840142102939641,
+       "p99": 1.2036596101944006
+      },
+      "50+": {
+       "n": 2918,
+       "mean": 0.1516513559938602,
+       "sd": 0.32883605849219644,
+       "p1": -0.7330958054177398,
+       "p5": -0.36459146054455027,
+       "p10": -0.19910504362096784,
+       "p25": -0.026367532893384563,
+       "p50": 0.13930630322009432,
+       "p75": 0.3204564121621595,
+       "p90": 0.5412323408285127,
+       "p95": 0.6867713433465551,
+       "p99": 1.0749976554492486
+      },
+      "missing": {
+       "n": 1,
+       "mean": 0.4320484071708428,
+       "sd": null,
+       "p1": 0.4320484071708428,
+       "p5": 0.4320484071708428,
+       "p10": 0.4320484071708428,
+       "p25": 0.4320484071708428,
+       "p50": 0.4320484071708428,
+       "p75": 0.4320484071708428,
+       "p90": 0.4320484071708428,
+       "p95": 0.4320484071708428,
+       "p99": 0.4320484071708428
+      }
+     },
+     "within_band_departement_cell_corr": {
+      "log_pop2021": {
+       "r": 0.05789185660655806,
+       "n_communes": 6603,
+       "n_cells": 413
+      },
+      "log_receipts2021": {
+       "r": 0.047146764750795,
+       "n_communes": 6603,
+       "n_cells": 413
+      },
+      "log_personnel2021": {
+       "r": 0.044569006955457166,
+       "n_communes": 6596,
+       "n_cells": 413
+      }
+     },
+     "division_bias": {
+      "corr_dlogP_dlogQ": -0.7301652793230345,
+      "corr_dlogP_dlogS": 0.5942393076681902,
+      "sd_dlogQ": 0.28793247772012875,
+      "sd_dlogS": 0.24460854447577346,
+      "N": 6629,
+      "fixed_quantity": {
+       "N_with_2019_2021_quantities": 6244,
+       "corr_alt_log_with_main_dlogP": 0.5940417868982734,
+       "corr_alt_level_with_main_level": 0.5585467916932109,
+       "corr_alt_level_with_main_dlogP": 0.47477085625216225,
+       "alt_log_desc": {
+        "n": 6244,
+        "mean": 0.11584268235300128,
+        "sd": 0.24476086212676887,
+        "p1": -0.5010543549579045,
+        "p5": -0.2635675653407406,
+        "p10": -0.16809910256869645,
+        "p25": -0.028225638152063727,
+        "p50": 0.10991561822153056,
+        "p75": 0.2523605035885056,
+        "p90": 0.4025125882538287,
+        "p95": 0.5260778761376531,
+        "p99": 0.7675337331702832
+       },
+       "main_dlogP_on_same_sample_desc": {
+        "n": 6244,
+        "mean": 0.13281182779939307,
+        "sd": 0.35613254775801867,
+        "p1": -0.9127173655571899,
+        "p5": -0.42319239088607774,
+        "p10": -0.24312100033703263,
+        "p25": -0.038267545815705635,
+        "p50": 0.13011073928085654,
+        "p75": 0.30977792892105827,
+        "p90": 0.518016552814174,
+        "p95": 0.6749862439660513,
+        "p99": 1.1767555597501256
+       },
+       "N_classifiable": 5711,
+       "corr_alt_log_with_main_dlogP_classifiable": 0.5953743104970912
+      }
+     }
+    },
+    "2021_to_2023": {
+     "y2": 2023,
+     "N": 5808,
+     "N_classifiable": 5282,
+     "dlogP": {
+      "n": 5808,
+      "mean": 0.29519103940282077,
+      "sd": 0.44993086797720533,
+      "p1": -1.1348835213486734,
+      "p5": -0.44765095144974953,
+      "p10": -0.2321563092422729,
+      "p25": 0.05594143316643255,
+      "p50": 0.32485988316138464,
+      "p75": 0.5692899653959874,
+      "p90": 0.799118520857195,
+      "p95": 0.941201169832728,
+      "p99": 1.3611998287023424
+     },
+     "n_departements_with_any": 100,
+     "n_departements_ge30": 80,
+     "n_departements_ge30_classifiable": 73,
+     "between_departement": {
+      "groups": 100,
+      "n": 5808,
+      "ss_total": 1175.556223062295,
+      "ss_between": 165.3126701426685,
+      "eta2": 0.14062506488378163,
+      "eta2_adjusted": 0.12571999855993687
+     },
+     "between_departement_classifiable": {
+      "groups": 100,
+      "n": 5282,
+      "ss_total": 1088.5574293329591,
+      "ss_between": 162.45717216872842,
+      "eta2": 0.1492407913363635,
+      "eta2_adjusted": 0.13298738306586955
+     },
+     "sd_dlogP_classifiable": 0.45401226918084603,
+     "mean_dlogP_by_band": {
+      "0-5": {
+       "n": 344,
+       "mean": 0.14538445439893086,
+       "sd": 0.42157850364011107,
+       "p1": -0.980986349737121,
+       "p5": -0.5116758197547931,
+       "p10": -0.33710403015357565,
+       "p25": -0.0760986006564223,
+       "p50": 0.16047471708035302,
+       "p75": 0.38953755642287463,
+       "p90": 0.6351928910266796,
+       "p95": 0.7944013661024447,
+       "p99": 1.0896096219142282
+      },
+      "6-9": {
+       "n": 439,
+       "mean": 0.20479000390743335,
+       "sd": 0.4666152279681518,
+       "p1": -1.1361604787518447,
+       "p5": -0.5866026560714659,
+       "p10": -0.2946832032809863,
+       "p25": -0.03840705881673004,
+       "p50": 0.24050453584036868,
+       "p75": 0.4568114065566764,
+       "p90": 0.7136325373861606,
+       "p95": 0.8507863382897541,
+       "p99": 1.3327966418691644
+      },
+      "10-19": {
+       "n": 1041,
+       "mean": 0.22752564367409958,
+       "sd": 0.451633494797543,
+       "p1": -1.1757246965552777,
+       "p5": -0.5319332503348622,
+       "p10": -0.2938960239825405,
+       "p25": 0.007748650381433026,
+       "p50": 0.25962482249895646,
+       "p75": 0.48939283661489363,
+       "p90": 0.7187453442644564,
+       "p95": 0.8660761828674569,
+       "p99": 1.3852667200900046
+      },
+      "20-49": {
+       "n": 1548,
+       "mean": 0.25788931461053427,
+       "sd": 0.47185838046954115,
+       "p1": -1.2572398404306977,
+       "p5": -0.5384287897526266,
+       "p10": -0.276895782500541,
+       "p25": 0.024386306259830837,
+       "p50": 0.29913129238150227,
+       "p75": 0.5299073429989544,
+       "p90": 0.762092300251663,
+       "p95": 0.9313016839573539,
+       "p99": 1.3731533415583077
+      },
+      "50+": {
+       "n": 2435,
+       "mean": 0.3852079614477612,
+       "sd": 0.41769337625735703,
+       "p1": -0.8909788184209579,
+       "p5": -0.3176665950633715,
+       "p10": -0.11485866654173278,
+       "p25": 0.15714450855649453,
+       "p50": 0.41091330773435264,
+       "p75": 0.6476315546335987,
+       "p90": 0.8523052551762099,
+       "p95": 0.9800771610412625,
+       "p99": 1.3309653667307406
+      },
+      "missing": {
+       "n": 1,
+       "mean": 0.5062526158440822,
+       "sd": null,
+       "p1": 0.5062526158440822,
+       "p5": 0.5062526158440822,
+       "p10": 0.5062526158440822,
+       "p25": 0.5062526158440822,
+       "p50": 0.5062526158440822,
+       "p75": 0.5062526158440822,
+       "p90": 0.5062526158440822,
+       "p95": 0.5062526158440822,
+       "p99": 0.5062526158440822
+      }
+     },
+     "within_band_departement_cell_corr": {
+      "log_pop2021": {
+       "r": 0.08142685491649301,
+       "n_communes": 5778,
+       "n_cells": 414
+      },
+      "log_receipts2021": {
+       "r": 0.06706348556109083,
+       "n_communes": 5778,
+       "n_cells": 414
+      },
+      "log_personnel2021": {
+       "r": 0.06495471701562172,
+       "n_communes": 5769,
+       "n_cells": 414
+      }
+     },
+     "division_bias": {
+      "corr_dlogP_dlogQ": -0.6209316486425059,
+      "corr_dlogP_dlogS": 0.6911995772003395,
+      "sd_dlogQ": 0.3282567874613679,
+      "sd_dlogS": 0.35605612022733263,
+      "N": 5808,
+      "fixed_quantity": {
+       "N_with_2019_2021_quantities": 5438,
+       "corr_alt_log_with_main_dlogP": 0.6968567894703077,
+       "corr_alt_level_with_main_level": 0.5914899408350545,
+       "corr_alt_level_with_main_dlogP": 0.515278287604474,
+       "alt_log_desc": {
+        "n": 5438,
+        "mean": 0.2548433867928517,
+        "sd": 0.3582460160866166,
+        "p1": -0.7697117513709378,
+        "p5": -0.3191240911919775,
+        "p10": -0.17527007054182583,
+        "p25": 0.056165358265064934,
+        "p50": 0.26787919684776074,
+        "p75": 0.48137958206485587,
+        "p90": 0.6768398662194931,
+        "p95": 0.7960017386422849,
+        "p99": 1.0177849526683
+       },
+       "main_dlogP_on_same_sample_desc": {
+        "n": 5438,
+        "mean": 0.30557652611184466,
+        "sd": 0.4476798637145622,
+        "p1": -1.1142681610183023,
+        "p5": -0.43798921385181583,
+        "p10": -0.2202958339725672,
+        "p25": 0.06561957423185168,
+        "p50": 0.33389218871184656,
+        "p75": 0.5785762284761139,
+        "p90": 0.8052027288708434,
+        "p95": 0.9450119848113818,
+        "p99": 1.361955673000199
+       },
+       "N_classifiable": 4982,
+       "corr_alt_log_with_main_dlogP_classifiable": 0.7058531179035624
+      }
+     }
+    }
+   }
+  },
+  "stop_rules": {
+   "rule1": {
+    "text": ">= 5,000 classifiable communes with price in EUR 50-600/MWh in each of 2019-2021 and 2023",
+    "n_classifiable_per_year": {
+     "2019": 7595,
+     "2020": 7303,
+     "2021": 7782,
+     "2023": 6061
+    },
+    "n_classifiable_in_all_four_years": 4571,
+    "n_all_communes_in_all_four_years": 4981,
+    "pass_reading_per_year": true,
+    "pass_reading_all_four_years_same_communes": false,
+    "verdict": "FAIL"
+   },
+   "rule2": {
+    "text": "2021 median between EUR 100 and 250/MWh and IQR <= half the median (all communes with both positive, untrimmed)",
+    "N": 13177,
+    "median": 380.8580657591318,
+    "iqr": 492.23564968550033,
+    "iqr_over_median": 1.292438558979627,
+    "in_range_median": 286.1136066195786,
+    "in_range_iqr_over_median": 0.8038318877630327,
+    "classifiable_median": 375.1370276568121,
+    "classifiable_iqr_over_median": 1.2905734196131355,
+    "median_condition": false,
+    "iqr_condition": false,
+    "verdict": "FAIL"
+   },
+   "rule3": {
+    "text": "SD of dlogP 2021->2023 >= 0.25 and >= 60 departements with >= 30 usable communes",
+    "N": 5808,
+    "sd": 0.44993086797720533,
+    "n_departements_ge30": 80,
+    "sd_classifiable": 0.45401226918084603,
+    "n_departements_ge30_classifiable": 73,
+    "sd_condition": true,
+    "dep_condition": true,
+    "verdict": "PASS"
+   },
+   "rule4": {
+    "text": "within band x departement |corr(dlogP 2021->2023, log pop / receipts / personnel 2021)| <= 0.2 each, and corr(fixed-quantity exposure, main exposure) >= 0.6",
+    "within_cell_r": {
+     "log_pop2021": 0.08142685491649301,
+     "log_receipts2021": 0.06706348556109083,
+     "log_personnel2021": 0.06495471701562172
+    },
+    "fixed_quantity_corr_log": 0.6968567894703077,
+    "same_for_2021_to_2022": {
+     "log_pop2021": 0.05789185660655806,
+     "log_receipts2021": 0.047146764750795,
+     "log_personnel2021": 0.044569006955457166
+    },
+    "fixed_quantity_corr_log_2021_to_2022": 0.5940417868982734,
+    "size_condition": true,
+    "fixed_quantity_condition": true,
+    "verdict": "PASS"
+   }
+  }
+ },
+ "alt_tertiaire": {
+  "label": "ALTERNATIVE: all metered grand secteur TERTIAIRE (PRO + ENT, every NAF2), all distributors",
+  "task1": {
+   "label": "ALTERNATIVE: all metered grand secteur TERTIAIRE (PRO + ENT, every NAF2), all distributors",
+   "n_communes_ofgl_2021": 34965,
+   "band_sizes": {
+    "0-5": 15038,
+    "6-9": 5155,
+    "10-19": 5661,
+    "20-49": 4858,
+    "50+": 4252,
+    "missing": 1
+   },
+   "by_year": {
+    "2018": {
+     "communes_with_row": 33913,
+     "communes_row_but_masked_or_zero": 8157,
+     "communes_non_masked_positive": 25756,
+     "communes_no_row": 1052
+    },
+    "2019": {
+     "communes_with_row": 33858,
+     "communes_row_but_masked_or_zero": 7864,
+     "communes_non_masked_positive": 25994,
+     "communes_no_row": 1107
+    },
+    "2020": {
+     "communes_with_row": 34302,
+     "communes_row_but_masked_or_zero": 6543,
+     "communes_non_masked_positive": 27759,
+     "communes_no_row": 663
+    },
+    "2021": {
+     "communes_with_row": 34719,
+     "communes_row_but_masked_or_zero": 6486,
+     "communes_non_masked_positive": 28233,
+     "communes_no_row": 246
+    },
+    "2022": {
+     "communes_with_row": 34729,
+     "communes_row_but_masked_or_zero": 6363,
+     "communes_non_masked_positive": 28366,
+     "communes_no_row": 236
+    },
+    "2023": {
+     "communes_with_row": 34756,
+     "communes_row_but_masked_or_zero": 6472,
+     "communes_non_masked_positive": 28284,
+     "communes_no_row": 209
+    }
+   },
+   "share_non_masked_by_band": {
+    "2019": {
+     "0-5": {
+      "communes": 15038,
+      "with_row": 14224,
+      "non_masked": 7249,
+      "share_non_masked": 0.48204548477191117
+     },
+     "6-9": {
+      "communes": 5155,
+      "with_row": 5017,
+      "non_masked": 4394,
+      "share_non_masked": 0.852376333656644
+     },
+     "10-19": {
+      "communes": 5661,
+      "with_row": 5550,
+      "non_masked": 5327,
+      "share_non_masked": 0.9409998233527646
+     },
+     "20-49": {
+      "communes": 4858,
+      "with_row": 4829,
+      "non_masked": 4791,
+      "share_non_masked": 0.9862083161794978
+     },
+     "50+": {
+      "communes": 4252,
+      "with_row": 4237,
+      "non_masked": 4232,
+      "share_non_masked": 0.9952963311382879
+     },
+     "missing": {
+      "communes": 1,
+      "with_row": 1,
+      "non_masked": 1,
+      "share_non_masked": 1.0
+     },
+     "all": {
+      "communes": 34965,
+      "with_row": 33858,
+      "non_masked": 25994,
+      "share_non_masked": 0.7434291434291435
+     }
+    },
+    "2020": {
+     "0-5": {
+      "communes": 15038,
+      "with_row": 14588,
+      "non_masked": 8521,
+      "share_non_masked": 0.5666312009575741
+     },
+     "6-9": {
+      "communes": 5155,
+      "with_row": 5087,
+      "non_masked": 4737,
+      "share_non_masked": 0.918913676042677
+     },
+     "10-19": {
+      "communes": 5661,
+      "with_row": 5582,
+      "non_masked": 5491,
+      "share_non_masked": 0.96996996996997
+     },
+     "20-49": {
+      "communes": 4858,
+      "with_row": 4813,
+      "non_masked": 4793,
+      "share_non_masked": 0.9866200082338411
+     },
+     "50+": {
+      "communes": 4252,
+      "with_row": 4231,
+      "non_masked": 4216,
+      "share_non_masked": 0.9915333960489181
+     },
+     "missing": {
+      "communes": 1,
+      "with_row": 1,
+      "non_masked": 1,
+      "share_non_masked": 1.0
+     },
+     "all": {
+      "communes": 34965,
+      "with_row": 34302,
+      "non_masked": 27759,
+      "share_non_masked": 0.7939081939081939
+     }
+    },
+    "2021": {
+     "0-5": {
+      "communes": 15038,
+      "with_row": 14842,
+      "non_masked": 8817,
+      "share_non_masked": 0.5863146695039234
+     },
+     "6-9": {
+      "communes": 5155,
+      "with_row": 5139,
+      "non_masked": 4816,
+      "share_non_masked": 0.9342386032977692
+     },
+     "10-19": {
+      "communes": 5661,
+      "with_row": 5646,
+      "non_masked": 5546,
+      "share_non_masked": 0.979685567920862
+     },
+     "20-49": {
+      "communes": 4858,
+      "with_row": 4849,
+      "non_masked": 4830,
+      "share_non_masked": 0.9942363112391931
+     },
+     "50+": {
+      "communes": 4252,
+      "with_row": 4242,
+      "non_masked": 4223,
+      "share_non_masked": 0.9931796801505174
+     },
+     "missing": {
+      "communes": 1,
+      "with_row": 1,
+      "non_masked": 1,
+      "share_non_masked": 1.0
+     },
+     "all": {
+      "communes": 34965,
+      "with_row": 34719,
+      "non_masked": 28233,
+      "share_non_masked": 0.8074646074646075
+     }
+    }
+   },
+   "median_kwh_per_inhabitant_by_band": {
+    "2019": {
+     "0-5": {
+      "n": 7249,
+      "median_kwh_per_inhabitant": 452.9026160000465,
+      "p25": 268.120342858135,
+      "p75": 866.5153587161477
+     },
+     "6-9": {
+      "n": 4393,
+      "median_kwh_per_inhabitant": 424.555799938573,
+      "p25": 257.0027274583115,
+      "p75": 820.977940239703
+     },
+     "10-19": {
+      "n": 5326,
+      "median_kwh_per_inhabitant": 530.1296113337382,
+      "p25": 297.8397451026171,
+      "p75": 1078.952892333245
+     },
+     "20-49": {
+      "n": 4789,
+      "median_kwh_per_inhabitant": 811.6006603649646,
+      "p25": 442.7240098774628,
+      "p75": 1575.9566155413756
+     },
+     "50+": {
+      "n": 4231,
+      "median_kwh_per_inhabitant": 1566.6031069341693,
+      "p25": 943.9440947427258,
+      "p75": 2537.80294539393
+     },
+     "missing": {
+      "n": 1,
+      "median_kwh_per_inhabitant": 3937.000273864018,
+      "p25": 3937.000273864018,
+      "p75": 3937.000273864018
+     },
+     "all": {
+      "n": 25989,
+      "median_kwh_per_inhabitant": 630.2838435404911,
+      "p25": 328.1415507959965,
+      "p75": 1363.3786848072561
+     }
+    },
+    "2020": {
+     "0-5": {
+      "n": 8521,
+      "median_kwh_per_inhabitant": 467.0821691114474,
+      "p25": 275.7110772886299,
+      "p75": 874.3297981938202
+     },
+     "6-9": {
+      "n": 4736,
+      "median_kwh_per_inhabitant": 450.459307484987,
+      "p25": 271.0733967601608,
+      "p75": 845.1998457298251
+     },
+     "10-19": {
+      "n": 5490,
+      "median_kwh_per_inhabitant": 566.2104261031193,
+      "p25": 328.6664590764583,
+      "p75": 1077.5829571524864
+     },
+     "20-49": {
+      "n": 4793,
+      "median_kwh_per_inhabitant": 835.2578454879309,
+      "p25": 483.68878221776515,
+      "p75": 1593.2164758462688
+     },
+     "50+": {
+      "n": 4216,
+      "median_kwh_per_inhabitant": 1558.5002862369165,
+      "p25": 961.1902699515027,
+      "p75": 2449.0036127784942
+     },
+     "missing": {
+      "n": 1,
+      "median_kwh_per_inhabitant": 3627.0355309683555,
+      "p25": 3627.0355309683555,
+      "p75": 3627.0355309683555
+     },
+     "all": {
+      "n": 27757,
+      "median_kwh_per_inhabitant": 642.64068796971,
+      "p25": 345.4780794081357,
+      "p75": 1331.1788526259502
+     }
+    },
+    "2021": {
+     "0-5": {
+      "n": 8817,
+      "median_kwh_per_inhabitant": 495.36894392575437,
+      "p25": 291.1731338554293,
+      "p75": 915.8650967836284
+     },
+     "6-9": {
+      "n": 4816,
+      "median_kwh_per_inhabitant": 469.3888323648058,
+      "p25": 288.3229646707475,
+      "p75": 885.5712666385542
+     },
+     "10-19": {
+      "n": 5546,
+      "median_kwh_per_inhabitant": 596.6929333174755,
+      "p25": 348.6032136597114,
+      "p75": 1147.206353789592
+     },
+     "20-49": {
+      "n": 4830,
+      "median_kwh_per_inhabitant": 883.0730346521387,
+      "p25": 509.763081157659,
+      "p75": 1668.150088806724
+     },
+     "50+": {
+      "n": 4223,
+      "median_kwh_per_inhabitant": 1637.1765432188763,
+      "p25": 993.9613954989395,
+      "p75": 2572.4390813325836
+     },
+     "missing": {
+      "n": 1,
+      "median_kwh_per_inhabitant": 3761.476699646652,
+      "p25": 3761.476699646652,
+      "p75": 3761.476699646652
+     },
+     "all": {
+      "n": 28233,
+      "median_kwh_per_inhabitant": 670.0995737673916,
+      "p25": 364.6386786370667,
+      "p75": 1389.6202876714235
+     }
+    }
+   }
+  },
+  "task2": {
+   "2019": {
+    "communes_with_spending_row": 29048,
+    "communes_spending_positive": 29048,
+    "communes_metered_usable": 25994,
+    "N_price_both_positive": 22968,
+    "median": 40.55905096092181,
+    "q1": 20.114963239572003,
+    "q3": 77.38638654695143,
+    "iqr_over_median": 1.4120503796442327,
+    "share_in_50_600": 0.41618773946360155,
+    "N_in_50_600": 9559,
+    "in_range_median": 85.9930483169161,
+    "in_range_q1": 65.19706767675765,
+    "in_range_q3": 119.8119752235169,
+    "N_in_50_600_classifiable": 6816,
+    "annex_60612_positive_all_communes": 1310,
+    "annex_60612_row_exists_all_communes": 1321,
+    "annex_60612_positive_among_price_communes": 1273,
+    "by_band": {
+     "0-5": {
+      "N": 5172,
+      "median": 56.83602085764578
+     },
+     "6-9": {
+      "N": 3661,
+      "median": 59.82387620597632
+     },
+     "10-19": {
+      "N": 5135,
+      "median": 48.82262056649608
+     },
+     "20-49": {
+      "N": 4774,
+      "median": 34.74902652230034
+     },
+     "50+": {
+      "N": 4225,
+      "median": 21.39359230344449
+     }
+    },
+    "spending_row_coverage_by_band": {
+     "0-5": 0.6834685463492486,
+     "6-9": 0.8221144519883609,
+     "10-19": 0.9618441971383148,
+     "20-49": 0.9965006175380815,
+     "50+": 0.9983537158984007
+    },
+    "price_N_per_band_share_of_band": {
+     "0-5": 0.343928713924724,
+     "6-9": 0.710184287099903,
+     "10-19": 0.9070835541423776,
+     "20-49": 0.9827089337175793,
+     "50+": 0.9936500470366886
+    }
+   },
+   "2020": {
+    "communes_with_spending_row": 29071,
+    "communes_spending_positive": 29070,
+    "communes_metered_usable": 27759,
+    "N_price_both_positive": 24291,
+    "median": 38.549641638451426,
+    "q1": 19.757547700629324,
+    "q3": 71.41006904724823,
+    "iqr_over_median": 1.3398962779228012,
+    "share_in_50_600": 0.395907949446297,
+    "N_in_50_600": 9617,
+    "in_range_median": 82.3827214256647,
+    "in_range_q1": 63.66520920740984,
+    "in_range_q3": 113.31423506168821,
+    "N_in_50_600_classifiable": 6623,
+    "annex_60612_positive_all_communes": 1324,
+    "annex_60612_row_exists_all_communes": 1329,
+    "annex_60612_positive_among_price_communes": 1296,
+    "by_band": {
+     "0-5": {
+      "N": 6063,
+      "median": 54.69171426169124
+     },
+     "6-9": {
+      "N": 3941,
+      "median": 56.232487755469364
+     },
+     "10-19": {
+      "N": 5296,
+      "median": 44.36054678187642
+     },
+     "20-49": {
+      "N": 4779,
+      "median": 32.18225706774394
+     },
+     "50+": {
+      "N": 4211,
+      "median": 20.696151179348895
+     }
+    },
+    "spending_row_coverage_by_band": {
+     "0-5": 0.683668040962894,
+     "6-9": 0.8236663433559651,
+     "10-19": 0.9630807277866101,
+     "20-49": 0.9971181556195965,
+     "50+": 0.998824082784572
+    },
+    "price_N_per_band_share_of_band": {
+     "0-5": 0.4031786141774172,
+     "6-9": 0.7645004849660524,
+     "10-19": 0.9355237590531709,
+     "20-49": 0.9837381638534376,
+     "50+": 0.9903574788334901
+    }
+   },
+   "2021": {
+    "communes_with_spending_row": 29007,
+    "communes_spending_positive": 29007,
+    "communes_metered_usable": 28233,
+    "N_price_both_positive": 24618,
+    "median": 38.14800000900664,
+    "q1": 19.47461630445627,
+    "q3": 69.9695160580439,
+    "iqr_over_median": 1.3236578520935807,
+    "share_in_50_600": 0.3887805670647494,
+    "N_in_50_600": 9571,
+    "in_range_median": 81.46726396252191,
+    "in_range_q1": 62.89640860617655,
+    "in_range_q3": 111.89743307037263,
+    "N_in_50_600_classifiable": 6513,
+    "annex_60612_positive_all_communes": 1329,
+    "annex_60612_row_exists_all_communes": 1331,
+    "annex_60612_positive_among_price_communes": 1303,
+    "by_band": {
+     "0-5": {
+      "N": 6236,
+      "median": 53.63303699340503
+     },
+     "6-9": {
+      "N": 3993,
+      "median": 54.53210599338791
+     },
+     "10-19": {
+      "N": 5352,
+      "median": 44.28193322260498
+     },
+     "20-49": {
+      "N": 4818,
+      "median": 31.254239187123304
+     },
+     "50+": {
+      "N": 4218,
+      "median": 20.204792680427296
+     }
+    },
+    "spending_row_coverage_by_band": {
+     "0-5": 0.6802101343263732,
+     "6-9": 0.8207565470417071,
+     "10-19": 0.9634340222575517,
+     "20-49": 0.9973240016467683,
+     "50+": 0.998824082784572
+    },
+    "price_N_per_band_share_of_band": {
+     "0-5": 0.41468280356430376,
+     "6-9": 0.7745877788554801,
+     "10-19": 0.9454160042395336,
+     "20-49": 0.991766158913133,
+     "50+": 0.9920037629350894
+    }
+   },
+   "2022": {
+    "communes_with_spending_row": 25896,
+    "communes_spending_positive": 25896,
+    "communes_metered_usable": 28366,
+    "N_price_both_positive": 22082,
+    "median": 41.690851403261405,
+    "q1": 21.390757269207068,
+    "q3": 77.2308783012002,
+    "iqr_over_median": 1.3393854803268628,
+    "share_in_50_600": 0.42668236572774204,
+    "N_in_50_600": 9422,
+    "in_range_median": 84.95732936298421,
+    "in_range_q1": 65.17118314048832,
+    "in_range_q3": 119.48136836418335,
+    "N_in_50_600_classifiable": 6505,
+    "annex_60612_positive_all_communes": 1220,
+    "annex_60612_row_exists_all_communes": 1226,
+    "annex_60612_positive_among_price_communes": 1196,
+    "by_band": {
+     "0-5": {
+      "N": 5515,
+      "median": 57.612541801240454
+     },
+     "6-9": {
+      "N": 3522,
+      "median": 60.488937026952556
+     },
+     "10-19": {
+      "N": 4708,
+      "median": 49.514431146312695
+     },
+     "20-49": {
+      "N": 4227,
+      "median": 35.46403708574249
+     },
+     "50+": {
+      "N": 4109,
+      "median": 23.545330623800755
+     }
+    },
+    "spending_row_coverage_by_band": {
+     "0-5": 0.5994813140045219,
+     "6-9": 0.7194956353055286,
+     "10-19": 0.8450803744921392,
+     "20-49": 0.8750514615067929,
+     "50+": 0.9727187206020697
+    },
+    "price_N_per_band_share_of_band": {
+     "0-5": 0.36673759808485173,
+     "6-9": 0.6832201745877788,
+     "10-19": 0.8316551845963611,
+     "20-49": 0.8701111568546727,
+     "50+": 0.9663687676387582
+    }
+   },
+   "2023": {
+    "communes_with_spending_row": 33112,
+    "communes_spending_positive": 33104,
+    "communes_metered_usable": 28284,
+    "N_price_both_positive": 27111,
+    "median": 52.07485315409697,
+    "q1": 26.37734033736927,
+    "q3": 94.93151779579492,
+    "iqr_over_median": 1.3164545515964103,
+    "share_in_50_600": 0.5157316218509093,
+    "N_in_50_600": 13982,
+    "in_range_median": 92.8850802573493,
+    "in_range_q1": 67.82977390632988,
+    "in_range_q3": 135.24446641569233,
+    "N_in_50_600_classifiable": 9562,
+    "annex_60612_positive_all_communes": 1342,
+    "annex_60612_row_exists_all_communes": 1351,
+    "annex_60612_positive_among_price_communes": 1315,
+    "by_band": {
+     "0-5": {
+      "N": 7995,
+      "median": 64.64045825486504
+     },
+     "6-9": {
+      "N": 4588,
+      "median": 68.55415927037095
+     },
+     "10-19": {
+      "N": 5503,
+      "median": 56.12527027027027
+     },
+     "20-49": {
+      "N": 4814,
+      "median": 44.1708719081028
+     },
+     "50+": {
+      "N": 4210,
+      "median": 31.842416804949725
+     }
+    },
+    "spending_row_coverage_by_band": {
+     "0-5": 0.902314137518287,
+     "6-9": 0.9441319107662464,
+     "10-19": 0.9862215156332803,
+     "20-49": 0.9969123095924248,
+     "50+": 0.9992944496707432
+    },
+    "price_N_per_band_share_of_band": {
+     "0-5": 0.5316531453650751,
+     "6-9": 0.8900096993210476,
+     "10-19": 0.9720897367956192,
+     "20-49": 0.9909427748044463,
+     "50+": 0.9901222953904045
+    }
+   }
+  },
+  "task3_task4": {
+   "label": "ALTERNATIVE: all metered grand secteur TERTIAIRE (PRO + ENT, every NAF2), all distributors",
+   "exposures": {
+    "2021_to_2022": {
+     "y2": 2022,
+     "N": 7538,
+     "N_classifiable": 5172,
+     "dlogP": {
+      "n": 7538,
+      "mean": 0.09526947584043152,
+      "sd": 0.2695558812031918,
+      "p1": -0.6087317024766525,
+      "p5": -0.3301392778329915,
+      "p10": -0.20966000915149918,
+      "p25": -0.052659195383586786,
+      "p50": 0.09237595474094815,
+      "p75": 0.24246899586781062,
+      "p90": 0.41565865940550056,
+      "p95": 0.5251422197478339,
+      "p99": 0.8210387906237976
+     },
+     "n_departements_with_any": 100,
+     "n_departements_ge30": 79,
+     "n_departements_ge30_classifiable": 53,
+     "between_departement": {
+      "groups": 100,
+      "n": 7538,
+      "ss_total": 547.6412319885948,
+      "ss_between": 37.002100399255724,
+      "eta2": 0.06756631575181749,
+      "eta2_adjusted": 0.05515559583509655
+     },
+     "between_departement_classifiable": {
+      "groups": 100,
+      "n": 5172,
+      "ss_total": 377.262894706593,
+      "ss_between": 30.45178294326664,
+      "eta2": 0.08071767292924413,
+      "eta2_adjusted": 0.06277426788586804
+     },
+     "sd_dlogP_classifiable": 0.2701063395691024,
+     "mean_dlogP_by_band": {
+      "0-5": {
+       "n": 2515,
+       "mean": 0.0842644869275003,
+       "sd": 0.2750084327780585,
+       "p1": -0.6399111338712986,
+       "p5": -0.3544195154069416,
+       "p10": -0.22574631518482596,
+       "p25": -0.06391339273264479,
+       "p50": 0.08651246738864544,
+       "p75": 0.2242435189820597,
+       "p90": 0.41209736147112075,
+       "p95": 0.5250838444828553,
+       "p99": 0.8534241123058621
+      },
+      "6-9": {
+       "n": 1750,
+       "mean": 0.08918367495310463,
+       "sd": 0.267579232460148,
+       "p1": -0.624008519445127,
+       "p5": -0.3503347829474924,
+       "p10": -0.2073019335488743,
+       "p25": -0.05310503037490742,
+       "p50": 0.08907292071070635,
+       "p75": 0.2374310238507366,
+       "p90": 0.4043141293332012,
+       "p95": 0.5040094225944092,
+       "p99": 0.8089110657478382
+      },
+      "10-19": {
+       "n": 1885,
+       "mean": 0.08847791731331313,
+       "sd": 0.2584800600575831,
+       "p1": -0.5840416342572874,
+       "p5": -0.31449192099717765,
+       "p10": -0.20570375321922665,
+       "p25": -0.05482874367906314,
+       "p50": 0.08021502514424714,
+       "p75": 0.2339912063919957,
+       "p90": 0.40331874799123885,
+       "p95": 0.5114135943429002,
+       "p99": 0.7898326259088465
+      },
+      "20-49": {
+       "n": 1058,
+       "mean": 0.12239924196112337,
+       "sd": 0.267116852897041,
+       "p1": -0.5166698641904848,
+       "p5": -0.2733492606082952,
+       "p10": -0.190270168425329,
+       "p25": -0.026906777975305034,
+       "p50": 0.11581988922972944,
+       "p75": 0.27351519609401365,
+       "p90": 0.42354719964053295,
+       "p95": 0.514537030103039,
+       "p99": 0.7918042020894697
+      },
+      "50+": {
+       "n": 330,
+       "mean": 0.16322854837609913,
+       "sd": 0.29293089721810694,
+       "p1": -0.5444653014110575,
+       "p5": -0.26612214475604706,
+       "p10": -0.17291154463116062,
+       "p25": -0.015217105880021585,
+       "p50": 0.16815044406868573,
+       "p75": 0.31044264823226586,
+       "p90": 0.5213499978961579,
+       "p95": 0.6946543876082951,
+       "p99": 0.9559731416219703
+      },
+      "missing": {
+       "n": 0
+      }
+     },
+     "within_band_departement_cell_corr": {
+      "log_pop2021": {
+       "r": 0.01639920187533155,
+       "n_communes": 7506,
+       "n_cells": 403
+      },
+      "log_receipts2021": {
+       "r": -0.006544784038850896,
+       "n_communes": 7506,
+       "n_cells": 403
+      },
+      "log_personnel2021": {
+       "r": 0.008606934134407941,
+       "n_communes": 7487,
+       "n_cells": 403
+      }
+     },
+     "division_bias": {
+      "corr_dlogP_dlogQ": -0.5374916956368667,
+      "corr_dlogP_dlogS": 0.7223816204610616,
+      "sd_dlogQ": 0.19003859159819636,
+      "sd_dlogS": 0.23174968967480702,
+      "N": 7538,
+      "fixed_quantity": {
+       "N_with_2019_2021_quantities": 6553,
+       "corr_alt_log_with_main_dlogP": 0.7521339370317915,
+       "corr_alt_level_with_main_level": 0.7359203187048124,
+       "corr_alt_level_with_main_dlogP": 0.6901076957509651,
+       "alt_log_desc": {
+        "n": 6553,
+        "mean": 0.07342504138944791,
+        "sd": 0.22756961793625552,
+        "p1": -0.5202076316345925,
+        "p5": -0.2844006977162235,
+        "p10": -0.191533761616019,
+        "p25": -0.056021054618039155,
+        "p50": 0.06976200789178665,
+        "p75": 0.20047441729673537,
+        "p90": 0.3449851610770547,
+        "p95": 0.4380875712209328,
+        "p99": 0.6839953967032785
+       },
+       "main_dlogP_on_same_sample_desc": {
+        "n": 6553,
+        "mean": 0.09821587158070127,
+        "sd": 0.25809305010869826,
+        "p1": -0.5924602412379716,
+        "p5": -0.31530834101155136,
+        "p10": -0.19309574783199246,
+        "p25": -0.04340780341935876,
+        "p50": 0.09449458381196432,
+        "p75": 0.24126009146397592,
+        "p90": 0.4112577214645991,
+        "p95": 0.5169330317384686,
+        "p99": 0.7935090775516631
+       },
+       "N_classifiable": 4646,
+       "corr_alt_log_with_main_dlogP_classifiable": 0.7786189221469619
+      }
+     }
+    },
+    "2021_to_2023": {
+     "y2": 2023,
+     "N": 8525,
+     "N_classifiable": 5849,
+     "dlogP": {
+      "n": 8525,
+      "mean": 0.2549723059919935,
+      "sd": 0.3469562799623809,
+      "p1": -0.6265767673219435,
+      "p5": -0.2950904079497925,
+      "p10": -0.1586061117760046,
+      "p25": 0.044113788971602605,
+      "p50": 0.245365466832066,
+      "p75": 0.4669441803619979,
+      "p90": 0.6878699932460656,
+      "p95": 0.8315428963601943,
+      "p99": 1.1077282093494702
+     },
+     "n_departements_with_any": 100,
+     "n_departements_ge30": 82,
+     "n_departements_ge30_classifiable": 63,
+     "between_departement": {
+      "groups": 100,
+      "n": 8525,
+      "ss_total": 1026.1076995902672,
+      "ss_between": 97.99319997354263,
+      "eta2": 0.09549991683394646,
+      "eta2_adjusted": 0.08487136986261845
+     },
+     "between_departement_classifiable": {
+      "groups": 100,
+      "n": 5849,
+      "ss_total": 707.9815782553403,
+      "ss_between": 75.44211584574961,
+      "eta2": 0.10655943341302687,
+      "eta2_adjusted": 0.09117404185064915
+     },
+     "sd_dlogP_classifiable": 0.34794235351651603,
+     "mean_dlogP_by_band": {
+      "0-5": {
+       "n": 2786,
+       "mean": 0.20936136113009923,
+       "sd": 0.348277564072699,
+       "p1": -0.6814169532301404,
+       "p5": -0.34685978240407966,
+       "p10": -0.20211244104759574,
+       "p25": 0.00854899064009388,
+       "p50": 0.2013022017349101,
+       "p75": 0.398891770717429,
+       "p90": 0.6504220873833781,
+       "p95": 0.814876914821866,
+       "p99": 1.101513890135745
+      },
+      "6-9": {
+       "n": 1978,
+       "mean": 0.24475898814604888,
+       "sd": 0.3405654090175507,
+       "p1": -0.6033981433184625,
+       "p5": -0.2910338145196839,
+       "p10": -0.15752948358893373,
+       "p25": 0.03814845858988782,
+       "p50": 0.23047713295146194,
+       "p75": 0.44020571726526236,
+       "p90": 0.6634019133125327,
+       "p95": 0.8175513127643685,
+       "p99": 1.133903613469632
+      },
+      "10-19": {
+       "n": 2147,
+       "mean": 0.25270989965476287,
+       "sd": 0.33649353662909826,
+       "p1": -0.5551822572561439,
+       "p5": -0.2762479998229031,
+       "p10": -0.1395945370864172,
+       "p25": 0.04430685423101906,
+       "p50": 0.2374897384616155,
+       "p75": 0.4566019575031316,
+       "p90": 0.6899733170783604,
+       "p95": 0.8132847649208184,
+       "p99": 1.0762581234887405
+      },
+      "20-49": {
+       "n": 1261,
+       "mean": 0.3459664586137149,
+       "sd": 0.3444284562318845,
+       "p1": -0.5832863565343867,
+       "p5": -0.21702547882004444,
+       "p10": -0.08789774154387645,
+       "p25": 0.14099899138806202,
+       "p50": 0.36035421995210426,
+       "p75": 0.5660158304810062,
+       "p90": 0.752600488867203,
+       "p95": 0.8702130758455915,
+       "p99": 1.1263641271736038
+      },
+      "50+": {
+       "n": 353,
+       "mean": 0.3608867395176577,
+       "sd": 0.3619576379745383,
+       "p1": -0.8341068670058805,
+       "p5": -0.25580472896873674,
+       "p10": -0.046244406943298094,
+       "p25": 0.17867105477671144,
+       "p50": 0.3656627341750847,
+       "p75": 0.5988990065960952,
+       "p90": 0.7851531086027067,
+       "p95": 0.8860773132124712,
+       "p99": 1.1370980666073895
+      },
+      "missing": {
+       "n": 0
+      }
+     },
+     "within_band_departement_cell_corr": {
+      "log_pop2021": {
+       "r": 0.03377154399693247,
+       "n_communes": 8493,
+       "n_cells": 409
+      },
+      "log_receipts2021": {
+       "r": 0.01280863101318315,
+       "n_communes": 8493,
+       "n_cells": 409
+      },
+      "log_personnel2021": {
+       "r": 0.02101150314283656,
+       "n_communes": 8473,
+       "n_cells": 409
+      }
+     },
+     "division_bias": {
+      "corr_dlogP_dlogQ": -0.5236864509582904,
+      "corr_dlogP_dlogS": 0.7225634715718819,
+      "sd_dlogQ": 0.245351611977215,
+      "sd_dlogS": 0.3023526287232248,
+      "N": 8525,
+      "fixed_quantity": {
+       "N_with_2019_2021_quantities": 7439,
+       "corr_alt_log_with_main_dlogP": 0.7508165019587976,
+       "corr_alt_level_with_main_level": 0.7119095370326226,
+       "corr_alt_level_with_main_dlogP": 0.6534326527305204,
+       "alt_log_desc": {
+        "n": 7439,
+        "mean": 0.1797743579248816,
+        "sd": 0.29831039559828515,
+        "p1": -0.5286805574324398,
+        "p5": -0.2939189105085924,
+        "p10": -0.1790162758139028,
+        "p25": -0.010251181672222491,
+        "p50": 0.1682102325115318,
+        "p75": 0.36833290202519253,
+        "p90": 0.5608937079033641,
+        "p95": 0.686437423341971,
+        "p99": 0.9249881423243816
+       },
+       "main_dlogP_on_same_sample_desc": {
+        "n": 7439,
+        "mean": 0.26390501321844684,
+        "sd": 0.33523003077650865,
+        "p1": -0.5717840428719383,
+        "p5": -0.27328087700082115,
+        "p10": -0.13686627884480704,
+        "p25": 0.056565099620959076,
+        "p50": 0.2526886079461935,
+        "p75": 0.4709678306779771,
+        "p90": 0.6865808153716799,
+        "p95": 0.8262556658887071,
+        "p99": 1.0864545044412586
+       },
+       "N_classifiable": 5266,
+       "corr_alt_log_with_main_dlogP_classifiable": 0.7743305233671685
+      }
+     }
+    }
+   }
+  },
+  "stop_rules": {
+   "rule1": {
+    "text": ">= 5,000 classifiable communes with price in EUR 50-600/MWh in each of 2019-2021 and 2023",
+    "n_classifiable_per_year": {
+     "2019": 6816,
+     "2020": 6623,
+     "2021": 6513,
+     "2023": 9562
+    },
+    "n_classifiable_in_all_four_years": 4604,
+    "n_all_communes_in_all_four_years": 6518,
+    "pass_reading_per_year": true,
+    "pass_reading_all_four_years_same_communes": false,
+    "verdict": "FAIL"
+   },
+   "rule2": {
+    "text": "2021 median between EUR 100 and 250/MWh and IQR <= half the median (all communes with both positive, untrimmed)",
+    "N": 24618,
+    "median": 38.14800000900664,
+    "iqr": 50.494899753587625,
+    "iqr_over_median": 1.3236578520935807,
+    "in_range_median": 81.46726396252191,
+    "in_range_iqr_over_median": 0.6014811604172499,
+    "classifiable_median": 33.846343966055684,
+    "classifiable_iqr_over_median": 1.3651097603563234,
+    "median_condition": false,
+    "iqr_condition": false,
+    "verdict": "FAIL"
+   },
+   "rule3": {
+    "text": "SD of dlogP 2021->2023 >= 0.25 and >= 60 departements with >= 30 usable communes",
+    "N": 8525,
+    "sd": 0.3469562799623809,
+    "n_departements_ge30": 82,
+    "sd_classifiable": 0.34794235351651603,
+    "n_departements_ge30_classifiable": 63,
+    "sd_condition": true,
+    "dep_condition": true,
+    "verdict": "PASS"
+   },
+   "rule4": {
+    "text": "within band x departement |corr(dlogP 2021->2023, log pop / receipts / personnel 2021)| <= 0.2 each, and corr(fixed-quantity exposure, main exposure) >= 0.6",
+    "within_cell_r": {
+     "log_pop2021": 0.03377154399693247,
+     "log_receipts2021": 0.01280863101318315,
+     "log_personnel2021": 0.02101150314283656
+    },
+    "fixed_quantity_corr_log": 0.7508165019587976,
+    "same_for_2021_to_2022": {
+     "log_pop2021": 0.01639920187533155,
+     "log_receipts2021": -0.006544784038850896,
+     "log_personnel2021": 0.008606934134407941
+    },
+    "fixed_quantity_corr_log_2021_to_2022": 0.7521339370317915,
+    "size_condition": true,
+    "fixed_quantity_condition": true,
+    "verdict": "PASS"
+   }
+  }
+ }
+}
