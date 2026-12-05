@@ -730,12 +730,23 @@ def stage_analyse(do_info=True, only=None):
             r["placebo"]["strict_cutoff_all_dated_plants"] = {"load": ls2, "stack_build": bs, "bar3": bar3(sy2, down_sites),
                                                               "a_upstream_controls": run_design(A, "a", "strict/a"),
                                                               "b_later_downstream_controls": run_design(B, "b", "strict/b")}
+            sy.to_parquet(f"{DER}/ammonium_station_year_primary_preevent.parquet")
             ff = ev[~ev.flag_hard & ~ev.flag_soft]
             prf = pr[pr.code.isin(ff.index)]
             A, B, bs = build_stacks(ff, prf, sy, {})
             r["placebo"]["flag_free_events"] = {"stack_build": bs, "a_upstream_controls": run_design(A, "a", "flagfree/a"),
                                                 "b_later_downstream_controls": run_design(B, "b", "flagfree/b")}
+            # information only: plants under 2,000 PE (2005-2021); cutoff = min over primary AND under-2000 events the station is paired with
+            if glob.glob(f"{VALS}/{name}/u2000_cut*_*.parquet"):
+                evu, pru = get_events_pairs("under2000")
+                syu, lsu = load_values(code, samples=("primary", "under2000"), tags=("primary", "u2000"))
+                A, B, bs = build_stacks(evu, pru, syu, {})
+                r["placebo"]["info_plants_under_2000_PE"] = {"load": lsu, "stack_build": bs,
+                                                             "bar3_downstream_of_under2000_events": bar3(syu, set(pru[pru.dir == "down"].site)),
+                                                             "a_upstream_controls": run_design(A, "a", "u2000/a"),
+                                                             "b_later_downstream_controls": run_design(B, "b", "u2000/b")}
         allr[name] = r
+    res["network"] = json.load(open(f"{DER}/network_summary.json"))
     res["water_quality"] = allr
     json.dump(res, open(OUT, "w"), indent=1, default=str)
     return res
