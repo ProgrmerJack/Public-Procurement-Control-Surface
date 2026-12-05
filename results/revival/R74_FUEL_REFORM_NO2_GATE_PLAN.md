@@ -108,3 +108,25 @@ at or below twice the smallest effect that matters; otherwise the leg is recorde
 
 **Bar 5 (replaces).** The level shift at each known processing change, estimated across all cities, by World Bank
 region. If regions differ by more than 1 point, the gate fails unless a consistently reprocessed product is used.
+
+## Stage A result (price data only; `results/revival/r74a_fuel_price_events.json`, `r74a_events.csv`, checksum 223eabd3…; 2026-12-05). No satellite data were opened.
+* Price file obtained normally: 113 months, about 144 countries, local-currency and dollar sheets. Imputed or
+  carried-forward values are not marked in the file or its documentation beyond 31 annotated cells, so unmarked
+  carry-forward cannot be detected; 27% of consecutive monthly prices are identical, as expected of administered
+  prices.
+* **Bar 1 fails.** Usable gasoline events: **21** against a bar of 25, in 20 countries (met), with 155 cities of
+  500,000 or more (met; largest country 19%). Three of the 21 are artefacts by inspection of the list (a one-month
+  spike in the Dominican Republic, rebounds after a dip in Ecuador and Nicaragua), which would leave 18. Median log
+  rise 0.25. Nine of the 21 are staged. Diesel, listed separately as planned: 30 usable events.
+* The amended rule did its job: 20 rises were removed because the dollar price did not rise with the local one.
+* Well-known reforms the rule misses: Nigeria in June 2023 (the survey series is not stable enough beforehand and
+  the official series stops), Indonesia in September 2022 (merged into an earlier event), Pakistan, Ghana and
+  Lebanon (prices already moving every month).
+* **Border leg fails its count:** 8 events against a bar of 10. Dropped, as the plan says.
+* **Decision: the multi-country event study on discrete one-month jumps is closed at Stage A. Stage B is not run.**
+  The bar is not relaxed, and I do not add diesel events to reach it after seeing the count.
+* **Diagnosis.** The failure is of the design, not of the question. Clean one-month jumps of 20% in an otherwise
+  stable price are rare; most price adjustment in these countries is staged or continuous, and the largest
+  variation in pump prices in this period is not reform events at all but how far each country let the 2021–22
+  rise in world oil prices through to the pump. A design that uses that variation is a different design and gets a
+  new number (R76), a prior-work search of its own and a review before any satellite file is opened.

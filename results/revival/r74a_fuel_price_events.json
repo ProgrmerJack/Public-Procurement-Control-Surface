@@ -1,0 +1,5146 @@
+{
+ "stage": "A (price data only; no satellite or air-quality data read)",
+ "sha256_events_csv": "223eabd39978c9aee4e92a84ba907506f665b2a27d975dc6bd44f063e4087ae2",
+ "price_file": {
+  "n_series": {
+   "regular": 119,
+   "premium": 165,
+   "diesel": 198
+  },
+  "n_series_without_usd_counterpart": 3,
+  "countries": {
+   "regular": 84,
+   "premium": 110,
+   "diesel": 141
+  },
+  "countries_all": 144,
+  "months": 113,
+  "first_month": "2015-12",
+  "last_month": "2025-04",
+  "series_with_text_stored_numbers": 8,
+  "cells_text_stored_numbers": 131,
+  "cells_nonnumeric_text": 35,
+  "cells_marked_by_comment_keyword": 17,
+  "cells_highlighted_yellow": 14,
+  "nonretail_series": [
+   "Benin (Gasoline Kpayo - contraband gasoline) -Cotonou Essence Kpayo [regular]",
+   "Bolivia (Special Gasoline) - for Foreigners in Bolivia [regular]",
+   "Costa Rica (Gasoline Plus 91) - for fishermen [regular]",
+   "New Zealand (Regular Gasoline price excluding taxes) [regular]",
+   "Thailand (Gasohol 91 mix of gasoline and ethanol with 91 referring to the octane rating) - Ex-refinery Price [regular]",
+   "Israel (Gasoline 95) - refinery gate price without taxes/duties, theoretic price published by ministry [premium]",
+   "New Zealand (Premium Gasoline price excluding taxes) [premium]",
+   "Thailand (Gasohol 95-E10) - Ex-refinery Price [premium]",
+   "Thailand (Gasohol 95-E20) - Ex-refinery Price [premium]",
+   "Thailand (Gasohol 95-E85) - Ex-refinery Price [premium]",
+   "Thailand (ULG 95) - Ex-refinery Price [premium]",
+   "Bolivia (Diesel) - for Foreigners in Bolivia [diesel]",
+   "Costa Rica  - diesel for fishermen [diesel]",
+   "Israel (Diesel sulfur less than 10mg per kg) - prices at refinery gate excluding taxes and duties [diesel]",
+   "New Zealand (Diesel price excluding taxes) [diesel]",
+   "Thailand (Diesel HSD B20) - Ex-refinery Price [diesel]",
+   "Thailand (Diesel HSD B7) - Ex-refinery Price [diesel]",
+   "Thailand (Diesel HSD) - Ex-refinery Price [diesel]"
+  ],
+  "alignment_notes": [
+   "premium: positional pairing of differently-worded rows: LCU row 2 'Algeria (Premium Unleaded Gasoline)' <-> USD row 2 'Algeria (Premium Gasoline)'",
+   "premium: positional pairing of differently-worded rows: LCU row 3 'Algeria (Super Gasoline)' <-> USD row 3 'Algeria (Unleaded Gasoline)'",
+   "premium: positional pairing of differently-worded rows: LCU row 89 'Mexico (Gasolina Super min. 91 octane but most 93 RON95) - Mexico Region' <-> USD row 86 'Mexico (Gasolina Super min. 91 octane but most 93 RON95) - Mexico Average'",
+   "premium: positional pairing of differently-worded rows: LCU row 109 'Peru (95 Plus) - Lima - 2024 onwards \"Gasolina Premium\" ' <-> USD row 106 'Peru (95 Plus) - Lima'",
+   "premium: LCU row 51 'Ghana (RON 95)' has NO USD counterpart (cannot enter events)",
+   "premium: LCU row 61 'Indonesia (Pertamax green fuel RON 95) ' has NO USD counterpart (cannot enter events)",
+   "premium: LCU row 64 'Iraq (98 Octane)' has NO USD counterpart (cannot enter events)",
+   "premium: ISO3 code in database was 'ANT' for 'Curacao'; set to CUW by script",
+   "premium: ISO3 code in database was 'France' for 'French Guiana'; set to GUF by script",
+   "premium: ISO3 code in database was '#N/A' for 'Martinique (super gasoline)'; set to MTQ by script",
+   "premium: ISO3 code in database was None for 'Moldova'; set to MDA by script",
+   "diesel: positional pairing of differently-worded rows: LCU row 7 'Australia (Diesel TGPS) - Adelaide' <-> USD row 7 'Australia (ULP Gasoline) - Adelaide'",
+   "diesel: positional pairing of differently-worded rows: LCU row 8 'Australia (Diesel TGPS)  - Brisbane' <-> USD row 8 'Australia (ULP Gasoline) - Brisbane'",
+   "diesel: positional pairing of differently-worded rows: LCU row 9 'Australia (Diesel TGPS) - Country Average' <-> USD row 9 'Australia (ULP Gasoline) - Country Average'",
+   "diesel: positional pairing of differently-worded rows: LCU row 10 'Australia (Diesel TGPS) - Melbourne' <-> USD row 10 'Australia (ULP Gasoline) - Melbourne'",
+   "diesel: positional pairing of differently-worded rows: LCU row 11 'Australia (Diesel TGPS) - Sydney' <-> USD row 11 'Australia (ULP Gasoline) - Sydney'",
+   "diesel: positional pairing of differently-worded rows: LCU row 114 'Mexico  - Mexico Region' <-> USD row 115 'Mexico  - Mexico Average'",
+   "diesel: fuzzy pairing ratio 0.91: LCU row 46 'Costa Rica  - diesel' <-> USD row 47 'Costa Rica (diesel)'",
+   "diesel: USD row 72 'Ghana (central bank data - doesn't seem reliable)' has NO LCU counterpart (unused)",
+   "diesel: USD row 190 'USA (U.S. No 2 Diesel Retail Prices) - Country Average' has NO LCU counterpart (unused)",
+   "diesel: ISO3 code in database was 'ANT' for 'Curacao'; set to CUW by script",
+   "diesel: ISO3 code in database was '#N/A' for 'Martinique (diesel)'; set to MTQ by script",
+   "diesel: ISO3 code in database was None for 'Moldova'; set to MDA by script",
+   "diesel: ISO3 code in database was None for 'Saint Lucia'; set to LCA by script"
+  ],
+  "low_level_correlation_lcu_vs_usd": [
+   [
+    "regular",
+    "Argentina (Nafta (common) up to 92 Ron)",
+    0.216
+   ],
+   [
+    "regular",
+    "Argentina (Nafta (super) between 92 and 95 Ron)",
+    -0.192
+   ],
+   [
+    "regular",
+    "Bolivia (Special Gasoline) - for Bolivian Nationals",
+    -0.0
+   ],
+   [
+    "regular",
+    "Brazil (Gasolina Commum - regular 92 RON) - Country Average",
+    0.287
+   ],
+   [
+    "regular",
+    "Brazil (Gasolina Commum - regular 92 RON) - Rio de Janeiro",
+    0.183
+   ],
+   [
+    "regular",
+    "Congo",
+    -0.316
+   ],
+   [
+    "regular",
+    "DRC (Western Region where Kinshasha is located)",
+    -0.027
+   ],
+   [
+    "regular",
+    "Equatorial Guinea",
+    -0.515
+   ],
+   [
+    "regular",
+    "Iraq (92 Octane)",
+    -0.0
+   ],
+   [
+    "regular",
+    "Japan (Regular Gasoline)",
+    0.293
+   ],
+   [
+    "regular",
+    "Russia (AI-92) - Moscow Average",
+    0.118
+   ],
+   [
+    "regular",
+    "Senegal (regular gasoline)",
+    0.236
+   ],
+   [
+    "regular",
+    "Uzbekistan (AI-80) - prices for UNG Uzbekneftegaz Uzgazoil",
+    -0.688
+   ],
+   [
+    "regular",
+    "Uzbekistan (AI-80)",
+    -0.308
+   ],
+   [
+    "regular",
+    "Uzbekistan (AI-91)",
+    -0.609
+   ],
+   [
+    "regular",
+    "Uzbekistan (AI-91)",
+    -0.702
+   ],
+   [
+    "regular",
+    "Uzbekistan (AI-92) - prices for UNG Uzbekneftegaz Uzgazoil",
+    0.213
+   ],
+   [
+    "regular",
+    "Venezuela (Regular Gasoline 91 subsidized)",
+    0.014
+   ],
+   [
+    "premium",
+    "Angola (Gasoline)",
+    -0.273
+   ],
+   [
+    "premium",
+    "Argentina (Nafta (premium) over 95 Ron)",
+    -0.017
+   ],
+   [
+    "premium",
+    "Brazil (Ethanol Gasoline) - Rio de Janeiro",
+    0.231
+   ],
+   [
+    "premium",
+    "Egypt (Gasoline 95)",
+    -0.402
+   ],
+   [
+    "premium",
+    "Japan (High Octane Gasoline)",
+    0.195
+   ],
+   [
+    "premium",
+    "Nigeria (regulated official gasoline price)",
+    -0.084
+   ],
+   [
+    "premium",
+    "Russia (AI-95) - Moscow Average",
+    0.195
+   ],
+   [
+    "premium",
+    "Russia (AI-98) - Moscow Average",
+    0.197
+   ],
+   [
+    "premium",
+    "Sierra Leone",
+    -0.771
+   ],
+   [
+    "premium",
+    "Turkey (95 Unleaded Gasoline) - Ankara",
+    -0.01
+   ],
+   [
+    "premium",
+    "Turkey (95 Unleaded Gasoline) - Antalya",
+    0.014
+   ],
+   [
+    "premium",
+    "Turkey (95 Unleaded Gasoline) - Istanbul Asian side",
+    -0.026
+   ],
+   [
+    "premium",
+    "Turkey (95 Unleaded Gasoline) - Istanbul European side",
+    -0.011
+   ],
+   [
+    "premium",
+    "Turkey (95 Unleaded Gasoline) - Izmir",
+    0.007
+   ],
+   [
+    "premium",
+    "Venezuela (Regular Gasoline 95)",
+    0.11
+   ],
+   [
+    "diesel",
+    "Angola (Diesel)",
+    -0.256
+   ],
+   [
+    "diesel",
+    "Argentina (Diesel - Gas Oil Grade 2)",
+    0.033
+   ],
+   [
+    "diesel",
+    "Argentina (Diesel - Gas Oil Grade 3)",
+    0.142
+   ],
+   [
+    "diesel",
+    "Bolivia (Diesel) - for Bolivian Nationals",
+    0.0
+   ],
+   [
+    "diesel",
+    "Colombia (diesel ACPM) - Bogota",
+    -0.119
+   ],
+   [
+    "diesel",
+    "Colombia (diesel ACPM) - Medellin",
+    -0.139
+   ],
+   [
+    "diesel",
+    "Congo",
+    -0.307
+   ],
+   [
+    "diesel",
+    "Costa Rica  - diesel for fishermen",
+    0.153
+   ],
+   [
+    "diesel",
+    "DRC (Western Region where Kinshasha is located)",
+    -0.023
+   ],
+   [
+    "diesel",
+    "Pakistan (Light diesel oil LDO)",
+    0.23
+   ],
+   [
+    "diesel",
+    "Syria (diesel subsidized)",
+    0.088
+   ],
+   [
+    "diesel",
+    "Syria (diesel unsubsidized)",
+    0.282
+   ],
+   [
+    "diesel",
+    "Uzbekistan (Diesel)",
+    -0.139
+   ],
+   [
+    "diesel",
+    "Uzbekistan (Eco-Diesel)",
+    -0.103
+   ],
+   [
+    "diesel",
+    "Zambia",
+    0.135
+   ]
+  ],
+  "numeric_cells_lcu": {
+   "regular": 11316,
+   "premium": 16768,
+   "diesel": 19813
+  },
+  "share_consecutive_pairs_exactly_identical_lcu": 0.26640386571719227,
+  "consecutive_numeric_pairs_lcu": 47184,
+  "blank_or_text_cells_inside_series_span": 1301
+ },
+ "parameters": {
+  "rise": 0.2,
+  "stable_tol": 0.02,
+  "stable_min": 6,
+  "usable_window": [
+   "2019-05",
+   "2024-04"
+  ],
+  "excluded_2020": [
+   "2020-02",
+   "2020-12"
+  ]
+ },
+ "n_events_all": {
+  "gasoline": 36,
+  "diesel": 43
+ },
+ "n_events_usable": {
+  "gasoline": 21,
+  "diesel": 30
+ },
+ "n_events_2020_feb_dec": {
+  "gasoline": 5,
+  "diesel": 3
+ },
+ "n_events_outside_window": {
+  "gasoline": 10,
+  "diesel": 10
+ },
+ "n_events_nonretail_series": {
+  "gasoline": 0,
+  "diesel": 0
+ },
+ "bar1": {
+  "n_usable_gasoline_events": 21,
+  "n_countries": 20,
+  "countries": [
+   "AGO",
+   "BGD",
+   "CAF",
+   "DOM",
+   "ECU",
+   "EGY",
+   "ETH",
+   "GRD",
+   "IDN",
+   "IRN",
+   "KAZ",
+   "LBR",
+   "LKA",
+   "MDG",
+   "MNG",
+   "MWI",
+   "NGA",
+   "NIC",
+   "SLE",
+   "TUR"
+  ],
+  "events_per_country": {
+   "BGD": 1,
+   "CAF": 1,
+   "ECU": 1,
+   "EGY": 1,
+   "ETH": 1,
+   "IDN": 1,
+   "KAZ": 1,
+   "LBR": 1,
+   "MDG": 1,
+   "MNG": 1,
+   "NIC": 1,
+   "LKA": 1,
+   "AGO": 1,
+   "DOM": 1,
+   "GRD": 1,
+   "IRN": 1,
+   "MWI": 1,
+   "NGA": 1,
+   "SLE": 2,
+   "TUR": 1
+  },
+  "cities_ge500k_by_country": {
+   "AGO": 14,
+   "BGD": 10,
+   "CAF": 1,
+   "DOM": 4,
+   "ECU": 3,
+   "EGY": 12,
+   "ETH": 1,
+   "GRD": 0,
+   "IDN": 29,
+   "IRN": 15,
+   "KAZ": 4,
+   "LBR": 1,
+   "LKA": 1,
+   "MDG": 1,
+   "MNG": 1,
+   "MWI": 2,
+   "NGA": 30,
+   "NIC": 1,
+   "SLE": 1,
+   "TUR": 24
+  },
+  "cities_ge500k_total": 155,
+  "largest_country": "NGA",
+  "largest_country_cities": 30,
+  "largest_country_share": 0.1935483870967742,
+  "log_rise_lcu_vs_3mo_before_q25_median_q75": [
+   0.20479441264601322,
+   0.24601174221786892,
+   0.4054651081081644
+  ],
+  "log_rise_lcu_vs_prev_month_q25_median_q75": [
+   0.2075934416077007,
+   0.28768207245178085,
+   0.3639653772014116
+  ],
+  "log_rise_usd_vs_3mo_before_q25_median_q75": [
+   0.18977442749646958,
+   0.2276283710744197,
+   0.326213280495128
+  ],
+  "clause_events_ge25": false,
+  "clause_countries_ge15": true,
+  "clause_cities_ge60": true,
+  "clause_max_share_le30pct": true,
+  "bar1_met": false,
+  "note_gasoline_scope": "gasoline = Regular and Premium gasoline sheets together; one event per country-window; non-retail series excluded from usable",
+  "sensitivity_regular_grade_only_events": 10,
+  "sensitivity_regular_grade_only_countries": 10,
+  "sensitivity_excluding_diag_flagged": {
+   "n_events": 18,
+   "n_countries": 17,
+   "n_flagged_reverts": 1,
+   "n_flagged_rise_vs_3mo_before_under_20pct": 2,
+   "note": "diagnostic only: drops usable events whose price returns to its previous-month level within 3 months, or whose rise against the 3-month-before mean is under 20%"
+  },
+  "n_staged_among_usable": 9,
+  "n_usable_excluding_staged": 12
+ },
+ "bar4_count": {
+  "n_events_assessed": 21,
+  "n_events_with_ge1_neighbour_30pct_higher": 12,
+  "n_events_border_leg_met": 8,
+  "n_events_border_leg_met_single_neighbour_variant": 8,
+  "threshold": 10,
+  "count_met": false,
+  "per_event": [
+   {
+    "country": "Bangladesh",
+    "iso3": "BGD",
+    "month": "2022-07",
+    "n_qualifying_neighbours": 1,
+    "n_border_cities": 52,
+    "border_leg": true,
+    "neighbours": [
+     {
+      "neighbour": "IND",
+      "usd_ref_event": 0.9713,
+      "usd_ref_neighbour": 1.4119,
+      "ratio": 1.454,
+      "qualifies": true,
+      "shared_border_km": 2386.4,
+      "cities100k_within100km": [
+       {
+        "name": "Uluberiya",
+        "pop": 235345,
+        "km": 85.6
+       },
+       {
+        "name": "Tit\u0101garh",
+        "pop": 127751,
+        "km": 54.1
+       },
+       {
+        "name": "Rajpur Sonarpur",
+        "pop": 424368,
+        "km": 52.4
+       },
+       {
+        "name": "Silchar",
+        "pop": 178865,
+        "km": 31.5
+       },
+       {
+        "name": "Shyamnagar",
+        "pop": 441956,
+        "km": 50.9
+       },
+       {
+        "name": "Shr\u012br\u0101mpur",
+        "pop": 226317,
+        "km": 56.5
+       },
+       {
+        "name": "Shillong",
+        "pop": 143229,
+        "km": 43.5
+       },
+       {
+        "name": "Siliguri",
+        "pop": 515574,
+        "km": 10.5
+       },
+       {
+        "name": "Sh\u0101ntipur",
+        "pop": 149983,
+        "km": 26.0
+       },
+       {
+        "name": "Rishra",
+        "pop": 117014,
+        "km": 57.6
+       },
+       {
+        "name": "R\u0101iganj",
+        "pop": 170252,
+        "km": 18.0
+       },
+       {
+        "name": "Purnia",
+        "pop": 282248,
+        "km": 61.6
+       },
+       {
+        "name": "P\u0101nih\u0101ti",
+        "pop": 378705,
+        "km": 55.1
+       },
+       {
+        "name": "Navadw\u012bp",
+        "pop": 111123,
+        "km": 29.2
+       },
+       {
+        "name": "Naih\u0101ti",
+        "pop": 253221,
+        "km": 44.3
+       },
+       {
+        "name": "Madhyamgram",
+        "pop": 161126,
+        "km": 47.8
+       },
+       {
+        "name": "Krishnanagar",
+        "pop": 145926,
+        "km": 21.5
+       },
+       {
+        "name": "Kishanganj",
+        "pop": 105782,
+        "km": 18.5
+       },
+       {
+        "name": "Khardah",
+        "pop": 128346,
+        "km": 54.4
+       },
+       {
+        "name": "Katihar",
+        "pop": 240838,
+        "km": 61.2
+       },
+       {
+        "name": "K\u0101m\u0101rh\u0101ti",
+        "pop": 332965,
+        "km": 55.3
+       },
+       {
+        "name": "K\u0101nchr\u0101p\u0101ra",
+        "pop": 136954,
+        "km": 42.0
+       },
+       {
+        "name": "Jalp\u0101iguri",
+        "pop": 107832,
+        "km": 13.6
+       },
+       {
+        "name": "Malda",
+        "pop": 170039,
+        "km": 7.3
+       },
+       {
+        "name": "Hugli",
+        "pop": 177005,
+        "km": 45.9
+       },
+       {
+        "name": "Howrah",
+        "pop": 1027672,
+        "km": 62.7
+       },
+       {
+        "name": "H\u0101l\u012bsahar",
+        "pop": 128172,
+        "km": 43.3
+       },
+       {
+        "name": "H\u0101bra",
+        "pop": 139297,
+        "km": 23.5
+       },
+       {
+        "name": "Gangtok",
+        "pop": 100286,
+        "km": 81.2
+       },
+       {
+        "name": "Dam Dam",
+        "pop": 122719,
+        "km": 51.0
+       },
+       {
+        "name": "D\u0101rjiling",
+        "pop": 123797,
+        "km": 47.1
+       },
+       {
+        "name": "Chandannagar",
+        "pop": 180623,
+        "km": 49.9
+       },
+       {
+        "name": "Kolkata",
+        "pop": 4631392,
+        "km": 58.0
+       },
+       {
+        "name": "Bh\u0101tp\u0101ra",
+        "pop": 483129,
+        "km": 46.5
+       },
+       {
+        "name": "Bhadreswar",
+        "pop": 121662,
+        "km": 54.0
+       },
+       {
+        "name": "Basirhat City",
+        "pop": 143007,
+        "km": 7.6
+       },
+       {
+        "name": "Barddham\u0101n",
+        "pop": 301725,
+        "km": 81.7
+       },
+       {
+        "name": "B\u0101r\u0101sat",
+        "pop": 298127,
+        "km": 43.8
+       },
+       {
+        "name": "Baranagar",
+        "pop": 260072,
+        "km": 55.5
+       },
+       {
+        "name": "B\u0101r\u0101kpur",
+        "pop": 148174,
+        "km": 53.9
+       },
+       {
+        "name": "B\u0101nsb\u0101ria",
+        "pop": 108474,
+        "km": 44.9
+       },
+       {
+        "name": "Bangaon",
+        "pop": 111693,
+        "km": 1.9
+       },
+       {
+        "name": "B\u0101lurgh\u0101t",
+        "pop": 153279,
+        "km": 4.3
+       },
+       {
+        "name": "B\u0101li",
+        "pop": 296973,
+        "km": 59.0
+       },
+       {
+        "name": "Baidyab\u0101ti",
+        "pop": 115504,
+        "km": 56.6
+       },
+       {
+        "name": "Baharampur",
+        "pop": 180547,
+        "km": 32.5
+       },
+       {
+        "name": "Aizawl",
+        "pop": 293416,
+        "km": 46.7
+       },
+       {
+        "name": "Agartala",
+        "pop": 400004,
+        "km": 5.3
+       },
+       {
+        "name": "Haldia",
+        "pop": 170695,
+        "km": 96.0
+       },
+       {
+        "name": "Maheshtala",
+        "pop": 448317,
+        "km": 69.5
+       },
+       {
+        "name": "Jaigaon",
+        "pop": 158664,
+        "km": 61.4
+       },
+       {
+        "name": "Ashoknagar Kalyangarh",
+        "pop": 111475,
+        "km": 23.9
+       }
+      ]
+     },
+     {
+      "neighbour": "MMR",
+      "status": "no_price"
+     }
+    ]
+   },
+   {
+    "country": "Central African Republic",
+    "iso3": "CAF",
+    "month": "2023-01",
+    "n_qualifying_neighbours": 0,
+    "n_border_cities": 0,
+    "border_leg": false,
+    "neighbours": [
+     {
+      "neighbour": "CMR",
+      "usd_ref_event": 1.3461,
+      "usd_ref_neighbour": 0.9801,
+      "ratio": 0.728,
+      "qualifies": false,
+      "shared_border_km": 790.8
+     },
+     {
+      "neighbour": "COD",
+      "usd_ref_event": 1.3461,
+      "usd_ref_neighbour": 1.3907,
+      "ratio": 1.033,
+      "qualifies": false,
+      "shared_border_km": 1455.4
+     },
+     {
+      "neighbour": "COG",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "SDN",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "SSD",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "TCD",
+      "status": "no_price"
+     }
+    ]
+   },
+   {
+    "country": "Ecuador",
+    "iso3": "ECU",
+    "month": "2019-11",
+    "n_qualifying_neighbours": 2,
+    "n_border_cities": 4,
+    "border_leg": true,
+    "neighbours": [
+     {
+      "neighbour": "COL",
+      "usd_ref_event": 0.4887,
+      "usd_ref_neighbour": 0.7493,
+      "ratio": 1.533,
+      "qualifies": true,
+      "shared_border_km": 521.6,
+      "cities100k_within100km": [
+       {
+        "name": "Pasto",
+        "pop": 392930,
+        "km": 62.1
+       }
+      ]
+     },
+     {
+      "neighbour": "PER",
+      "usd_ref_event": 0.4887,
+      "usd_ref_neighbour": 0.7714,
+      "ratio": 1.578,
+      "qualifies": true,
+      "shared_border_km": 1294.1,
+      "cities100k_within100km": [
+       {
+        "name": "Sullana",
+        "pop": 160789,
+        "km": 56.0
+       },
+       {
+        "name": "Piura",
+        "pop": 630000,
+        "km": 83.0
+       },
+       {
+        "name": "San Martin",
+        "pop": 130000,
+        "km": 83.9
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "country": "Egypt, Arab Rep.",
+    "iso3": "EGY",
+    "month": "2019-05",
+    "n_qualifying_neighbours": 2,
+    "n_border_cities": 11,
+    "border_leg": true,
+    "neighbours": [
+     {
+      "neighbour": "BRT",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "ISR",
+      "usd_ref_event": 0.3519,
+      "usd_ref_neighbour": 1.6935,
+      "ratio": 4.812,
+      "qualifies": true,
+      "shared_border_km": 204.1,
+      "cities100k_within100km": [
+       {
+        "name": "Rishon LeTsiyyon",
+        "pop": 259275,
+        "km": 98.7
+       },
+       {
+        "name": "Re\u1e96ovot",
+        "pop": 166864,
+        "km": 92.6
+       },
+       {
+        "name": "Bet Shemesh",
+        "pop": 176786,
+        "km": 91.1
+       },
+       {
+        "name": "Beersheba",
+        "pop": 186600,
+        "km": 50.5
+       },
+       {
+        "name": "Ashkelon",
+        "pop": 166864,
+        "km": 59.4
+       },
+       {
+        "name": "Ashdod",
+        "pop": 228562,
+        "km": 74.9
+       }
+      ]
+     },
+     {
+      "neighbour": "LBY",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "PSE",
+      "usd_ref_event": 0.3519,
+      "usd_ref_neighbour": 1.7604,
+      "ratio": 5.002,
+      "qualifies": true,
+      "shared_border_km": 12.4,
+      "cities100k_within100km": [
+       {
+        "name": "Rafa\u1e29",
+        "pop": 126305,
+        "km": 2.7
+       },
+       {
+        "name": "Kh\u0101n Y\u016bnis",
+        "pop": 173183,
+        "km": 10.2
+       },
+       {
+        "name": "Jab\u0101ly\u0101",
+        "pop": 168568,
+        "km": 35.8
+       },
+       {
+        "name": "Gaza",
+        "pop": 410000,
+        "km": 32.7
+       },
+       {
+        "name": "Hebron",
+        "pop": 160470,
+        "km": 87.1
+       }
+      ]
+     },
+     {
+      "neighbour": "SDN",
+      "status": "no_price"
+     }
+    ]
+   },
+   {
+    "country": "Ethiopia",
+    "iso3": "ETH",
+    "month": "2021-12",
+    "n_qualifying_neighbours": 1,
+    "n_border_cities": 1,
+    "border_leg": false,
+    "neighbours": [
+     {
+      "neighbour": "DJI",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "ERI",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "KEN",
+      "usd_ref_event": 0.5521,
+      "usd_ref_neighbour": 1.1839,
+      "ratio": 2.144,
+      "qualifies": true,
+      "shared_border_km": 788.8,
+      "cities100k_within100km": [
+       {
+        "name": "Mandera",
+        "pop": 114718,
+        "km": 2.3
+       }
+      ]
+     },
+     {
+      "neighbour": "SDN",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "SOL",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "SOM",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "SSD",
+      "status": "no_price"
+     }
+    ]
+   },
+   {
+    "country": "Indonesia",
+    "iso3": "IDN",
+    "month": "2021-09",
+    "n_qualifying_neighbours": 0,
+    "n_border_cities": 0,
+    "border_leg": false,
+    "neighbours": [
+     {
+      "neighbour": "MYS",
+      "usd_ref_event": 0.5778,
+      "usd_ref_neighbour": 0.5678,
+      "ratio": 0.983,
+      "qualifies": false,
+      "shared_border_km": 1497.3
+     },
+     {
+      "neighbour": "PNG",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "TLS",
+      "status": "no_price"
+     }
+    ]
+   },
+   {
+    "country": "Kazakhstan",
+    "iso3": "KAZ",
+    "month": "2023-04",
+    "n_qualifying_neighbours": 4,
+    "n_border_cities": 19,
+    "border_leg": true,
+    "neighbours": [
+     {
+      "neighbour": "CHN",
+      "usd_ref_event": 0.3736,
+      "usd_ref_neighbour": 1.0947,
+      "ratio": 2.93,
+      "qualifies": true,
+      "shared_border_km": 1501.6,
+      "cities100k_within100km": [
+       {
+        "name": "Tacheng",
+        "pop": 161037,
+        "km": 7.6
+       },
+       {
+        "name": "Ghulja",
+        "pop": 269158,
+        "km": 63.5
+       },
+       {
+        "name": "Bole",
+        "pop": 235585,
+        "km": 29.4
+       },
+       {
+        "name": "Huocheng",
+        "pop": 360000,
+        "km": 35.4
+       }
+      ]
+     },
+     {
+      "neighbour": "KGZ",
+      "usd_ref_event": 0.3736,
+      "usd_ref_neighbour": 0.6186,
+      "ratio": 1.656,
+      "qualifies": true,
+      "shared_border_km": 1015.5,
+      "cities100k_within100km": [
+       {
+        "name": "Bishkek",
+        "pop": 900000,
+        "km": 17.6
+       }
+      ]
+     },
+     {
+      "neighbour": "RUS",
+      "usd_ref_event": 0.3736,
+      "usd_ref_neighbour": 0.6562,
+      "ratio": 1.756,
+      "qualifies": true,
+      "shared_border_km": 6644.5,
+      "cities100k_within100km": [
+       {
+        "name": "Orsk",
+        "pop": 246836,
+        "km": 15.2
+       },
+       {
+        "name": "Orenburg",
+        "pop": 564773,
+        "km": 87.4
+       },
+       {
+        "name": "Novotroitsk",
+        "pop": 106186,
+        "km": 5.7
+       },
+       {
+        "name": "Astrakhan",
+        "pop": 533925,
+        "km": 45.3
+       },
+       {
+        "name": "Rubtsovsk",
+        "pop": 161065,
+        "km": 33.1
+       },
+       {
+        "name": "Kurgan",
+        "pop": 309285,
+        "km": 90.9
+       }
+      ]
+     },
+     {
+      "neighbour": "TKM",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "UZB",
+      "usd_ref_event": 0.3736,
+      "usd_ref_neighbour": 0.65,
+      "ratio": 1.74,
+      "qualifies": true,
+      "shared_border_km": 2181.4,
+      "cities100k_within100km": [
+       {
+        "name": "Yunusobod",
+        "pop": 352000,
+        "km": 9.4
+       },
+       {
+        "name": "Tashkent",
+        "pop": 1978028,
+        "km": 14.1
+       },
+       {
+        "name": "Olmaliq",
+        "pop": 133400,
+        "km": 62.6
+       },
+       {
+        "name": "Jizzax",
+        "pop": 179200,
+        "km": 69.4
+       },
+       {
+        "name": "Chirchiq",
+        "pop": 162800,
+        "km": 14.5
+       },
+       {
+        "name": "Chilanzar",
+        "pop": 260700,
+        "km": 10.9
+       },
+       {
+        "name": "Sergeli",
+        "pop": 105700,
+        "km": 15.5
+       },
+       {
+        "name": "Angren",
+        "pop": 191300,
+        "km": 79.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "country": "Liberia",
+    "iso3": "LBR",
+    "month": "2021-09",
+    "n_qualifying_neighbours": 1,
+    "n_border_cities": 3,
+    "border_leg": true,
+    "neighbours": [
+     {
+      "neighbour": "CIV",
+      "usd_ref_event": 0.7924,
+      "usd_ref_neighbour": 1.1149,
+      "ratio": 1.407,
+      "qualifies": true,
+      "shared_border_km": 567.3,
+      "cities100k_within100km": [
+       {
+        "name": "Man",
+        "pop": 241969,
+        "km": 88.0
+       },
+       {
+        "name": "Duekou\u00e9",
+        "pop": 117023,
+        "km": 81.4
+       },
+       {
+        "name": "Soubr\u00e9",
+        "pop": 131181,
+        "km": 90.6
+       }
+      ]
+     },
+     {
+      "neighbour": "GIN",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "SLE",
+      "usd_ref_event": 0.7924,
+      "usd_ref_neighbour": 0.8924,
+      "ratio": 1.126,
+      "qualifies": false,
+      "shared_border_km": 247.8
+     }
+    ]
+   },
+   {
+    "country": "Madagascar",
+    "iso3": "MDG",
+    "month": "2022-08",
+    "n_qualifying_neighbours": 0,
+    "n_border_cities": 0,
+    "border_leg": false,
+    "neighbours": []
+   },
+   {
+    "country": "Mongolia",
+    "iso3": "MNG",
+    "month": "2021-09",
+    "n_qualifying_neighbours": 1,
+    "n_border_cities": 2,
+    "border_leg": false,
+    "neighbours": [
+     {
+      "neighbour": "CHN",
+      "usd_ref_event": 0.509,
+      "usd_ref_neighbour": 1.0459,
+      "ratio": 2.055,
+      "qualifies": true,
+      "shared_border_km": 4370.8,
+      "cities100k_within100km": [
+       {
+        "name": "Jinshanlu",
+        "pop": 190064,
+        "km": 51.8
+       },
+       {
+        "name": "Jalai Nur",
+        "pop": 107828,
+        "km": 84.0
+       }
+      ]
+     },
+     {
+      "neighbour": "RUS",
+      "usd_ref_event": 0.509,
+      "usd_ref_neighbour": 0.6237,
+      "ratio": 1.225,
+      "qualifies": false,
+      "shared_border_km": 2906.8
+     }
+    ]
+   },
+   {
+    "country": "Nicaragua",
+    "iso3": "NIC",
+    "month": "2023-03",
+    "n_qualifying_neighbours": 0,
+    "n_border_cities": 0,
+    "border_leg": false,
+    "neighbours": [
+     {
+      "neighbour": "CRI",
+      "usd_ref_event": 1.1998,
+      "usd_ref_neighbour": 1.3309,
+      "ratio": 1.109,
+      "qualifies": false,
+      "shared_border_km": 293.6
+     },
+     {
+      "neighbour": "HND",
+      "usd_ref_event": 1.1998,
+      "usd_ref_neighbour": 1.034,
+      "ratio": 0.862,
+      "qualifies": false,
+      "shared_border_km": 767.0
+     }
+    ]
+   },
+   {
+    "country": "Sri Lanka",
+    "iso3": "LKA",
+    "month": "2022-05",
+    "n_qualifying_neighbours": 0,
+    "n_border_cities": 0,
+    "border_leg": false,
+    "neighbours": []
+   },
+   {
+    "country": "Angola",
+    "iso3": "AGO",
+    "month": "2023-06",
+    "n_qualifying_neighbours": 3,
+    "n_border_cities": 8,
+    "border_leg": true,
+    "neighbours": [
+     {
+      "neighbour": "COD",
+      "usd_ref_event": 0.3085,
+      "usd_ref_neighbour": 1.3715,
+      "ratio": 4.445,
+      "qualifies": true,
+      "shared_border_km": 2306.9,
+      "cities100k_within100km": [
+       {
+        "name": "Tshikapa",
+        "pop": 634529,
+        "km": 59.3
+       },
+       {
+        "name": "Tshilenge",
+        "pop": 116073,
+        "km": 10.9
+       },
+       {
+        "name": "Moanda",
+        "pop": 128804,
+        "km": 22.5
+       },
+       {
+        "name": "Mbanza-Ngungu",
+        "pop": 142773,
+        "km": 69.0
+       },
+       {
+        "name": "Matadi",
+        "pop": 425662,
+        "km": 2.1
+       },
+       {
+        "name": "Inkisi",
+        "pop": 115317,
+        "km": 82.8
+       },
+       {
+        "name": "Boma",
+        "pop": 297009,
+        "km": 14.4
+       },
+       {
+        "name": "Mwene",
+        "pop": 295683,
+        "km": 78.0
+       }
+      ]
+     },
+     {
+      "neighbour": "COG",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "NAM",
+      "usd_ref_event": 0.3085,
+      "usd_ref_neighbour": 1.0703,
+      "ratio": 3.469,
+      "qualifies": true,
+      "shared_border_km": 1330.6,
+      "cities100k_within100km": []
+     },
+     {
+      "neighbour": "ZMB",
+      "usd_ref_event": 0.3085,
+      "usd_ref_neighbour": 1.4474,
+      "ratio": 4.691,
+      "qualifies": true,
+      "shared_border_km": 1082.5,
+      "cities100k_within100km": []
+     }
+    ]
+   },
+   {
+    "country": "Dominican Republic",
+    "iso3": "DOM",
+    "month": "2020-01",
+    "n_qualifying_neighbours": 0,
+    "n_border_cities": 0,
+    "border_leg": false,
+    "neighbours": [
+     {
+      "neighbour": "HTI",
+      "status": "no_price"
+     }
+    ]
+   },
+   {
+    "country": "Grenada",
+    "iso3": "GRD",
+    "month": "2023-01",
+    "n_qualifying_neighbours": 0,
+    "n_border_cities": 0,
+    "border_leg": false,
+    "neighbours": []
+   },
+   {
+    "country": "Iran, Islamic Rep.",
+    "iso3": "IRN",
+    "month": "2019-11",
+    "n_qualifying_neighbours": 3,
+    "n_border_cities": 3,
+    "border_leg": true,
+    "neighbours": [
+     {
+      "neighbour": "AFG",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "ARM",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "AZE",
+      "usd_ref_event": 0.3032,
+      "usd_ref_neighbour": 0.5884,
+      "ratio": 1.941,
+      "qualifies": true,
+      "shared_border_km": 585.1,
+      "cities100k_within100km": []
+     },
+     {
+      "neighbour": "IRQ",
+      "usd_ref_event": 0.3032,
+      "usd_ref_neighbour": 0.3807,
+      "ratio": 1.256,
+      "qualifies": false,
+      "shared_border_km": 1310.7
+     },
+     {
+      "neighbour": "PAK",
+      "usd_ref_event": 0.3032,
+      "usd_ref_neighbour": 0.7128,
+      "ratio": 2.351,
+      "qualifies": true,
+      "shared_border_km": 817.5,
+      "cities100k_within100km": []
+     },
+     {
+      "neighbour": "TKM",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "TUR",
+      "usd_ref_event": 0.3032,
+      "usd_ref_neighbour": 1.1992,
+      "ratio": 3.955,
+      "qualifies": true,
+      "shared_border_km": 440.6,
+      "cities100k_within100km": [
+       {
+        "name": "Van",
+        "pop": 525016,
+        "km": 77.1
+       },
+       {
+        "name": "A\u011fr\u0131",
+        "pop": 124483,
+        "km": 91.6
+       },
+       {
+        "name": "I\u011fd\u0131r",
+        "pop": 101700,
+        "km": 43.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "country": "Malawi",
+    "iso3": "MWI",
+    "month": "2021-10",
+    "n_qualifying_neighbours": 0,
+    "n_border_cities": 0,
+    "border_leg": false,
+    "neighbours": [
+     {
+      "neighbour": "MOZ",
+      "usd_ref_event": 1.1109,
+      "usd_ref_neighbour": 0.9811,
+      "ratio": 0.883,
+      "qualifies": false,
+      "shared_border_km": 1464.9
+     },
+     {
+      "neighbour": "TZA",
+      "usd_ref_event": 1.1109,
+      "usd_ref_neighbour": 1.044,
+      "ratio": 0.94,
+      "qualifies": false,
+      "shared_border_km": 453.5
+     },
+     {
+      "neighbour": "ZMB",
+      "usd_ref_event": 1.1109,
+      "usd_ref_neighbour": 1.2699,
+      "ratio": 1.143,
+      "qualifies": false,
+      "shared_border_km": 804.9
+     }
+    ]
+   },
+   {
+    "country": "Nigeria",
+    "iso3": "NGA",
+    "month": "2023-01",
+    "n_qualifying_neighbours": 3,
+    "n_border_cities": 14,
+    "border_leg": true,
+    "neighbours": [
+     {
+      "neighbour": "BEN",
+      "usd_ref_event": 0.4192,
+      "usd_ref_neighbour": 1.0113,
+      "ratio": 2.412,
+      "qualifies": true,
+      "shared_border_km": 738.4,
+      "cities100k_within100km": [
+       {
+        "name": "Porto-Novo",
+        "pop": 264320,
+        "km": 12.2
+       },
+       {
+        "name": "Parakou",
+        "pop": 255478,
+        "km": 34.7
+       },
+       {
+        "name": "Godom\u00e8",
+        "pop": 253262,
+        "km": 39.6
+       },
+       {
+        "name": "Cotonou",
+        "pop": 679012,
+        "km": 31.6
+       },
+       {
+        "name": "Abomey-Calavi",
+        "pop": 385755,
+        "km": 38.6
+       },
+       {
+        "name": "Abomey",
+        "pop": 117824,
+        "km": 82.7
+       }
+      ]
+     },
+     {
+      "neighbour": "CMR",
+      "usd_ref_event": 0.4192,
+      "usd_ref_neighbour": 0.9801,
+      "ratio": 2.338,
+      "qualifies": true,
+      "shared_border_km": 1588.9,
+      "cities100k_within100km": [
+       {
+        "name": "Maroua",
+        "pop": 314122,
+        "km": 73.0
+       },
+       {
+        "name": "Kumbo",
+        "pop": 125124,
+        "km": 55.1
+       },
+       {
+        "name": "Kumba",
+        "pop": 225046,
+        "km": 92.2
+       },
+       {
+        "name": "Kouss\u00e9ri",
+        "pop": 139024,
+        "km": 40.5
+       },
+       {
+        "name": "Foumban",
+        "pop": 130287,
+        "km": 82.2
+       },
+       {
+        "name": "Bamenda",
+        "pop": 420445,
+        "km": 80.9
+       }
+      ]
+     },
+     {
+      "neighbour": "NER",
+      "usd_ref_event": 0.4192,
+      "usd_ref_neighbour": 0.8401,
+      "ratio": 2.004,
+      "qualifies": true,
+      "shared_border_km": 1448.5,
+      "cities100k_within100km": [
+       {
+        "name": "Zinder",
+        "pop": 318874,
+        "km": 96.1
+       },
+       {
+        "name": "Maradi",
+        "pop": 361702,
+        "km": 43.8
+       }
+      ]
+     },
+     {
+      "neighbour": "TCD",
+      "status": "no_price"
+     }
+    ]
+   },
+   {
+    "country": "Sierra Leone",
+    "iso3": "SLE",
+    "month": "2021-02",
+    "n_qualifying_neighbours": 0,
+    "n_border_cities": 0,
+    "border_leg": false,
+    "neighbours": [
+     {
+      "neighbour": "GIN",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "LBR",
+      "usd_ref_event": 0.694,
+      "usd_ref_neighbour": 0.7925,
+      "ratio": 1.142,
+      "qualifies": false,
+      "shared_border_km": 247.8
+     }
+    ]
+   },
+   {
+    "country": "Sierra Leone",
+    "iso3": "SLE",
+    "month": "2022-04",
+    "n_qualifying_neighbours": 1,
+    "n_border_cities": 0,
+    "border_leg": false,
+    "neighbours": [
+     {
+      "neighbour": "GIN",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "LBR",
+      "usd_ref_event": 0.9315,
+      "usd_ref_neighbour": 1.2936,
+      "ratio": 1.389,
+      "qualifies": true,
+      "shared_border_km": 247.8,
+      "cities100k_within100km": []
+     }
+    ]
+   },
+   {
+    "country": "Turkey",
+    "iso3": "TUR",
+    "month": "2022-01",
+    "n_qualifying_neighbours": 2,
+    "n_border_cities": 2,
+    "border_leg": false,
+    "neighbours": [
+     {
+      "neighbour": "ARM",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "AZE",
+      "usd_ref_event": 0.8382,
+      "usd_ref_neighbour": 0.588,
+      "ratio": 0.701,
+      "qualifies": false,
+      "shared_border_km": 7.6
+     },
+     {
+      "neighbour": "BGR",
+      "usd_ref_event": 0.8382,
+      "usd_ref_neighbour": 1.3626,
+      "ratio": 1.626,
+      "qualifies": true,
+      "shared_border_km": 197.2,
+      "cities100k_within100km": [
+       {
+        "name": "Stara Zagora",
+        "pop": 121582,
+        "km": 91.1
+       },
+       {
+        "name": "Burgas",
+        "pop": 210646,
+        "km": 48.8
+       }
+      ]
+     },
+     {
+      "neighbour": "GEO",
+      "status": "no_price"
+     },
+     {
+      "neighbour": "GRC",
+      "usd_ref_event": 0.8382,
+      "usd_ref_neighbour": 2.0019,
+      "ratio": 2.388,
+      "qualifies": true,
+      "shared_border_km": 179.9,
+      "cities100k_within100km": []
+     },
+     {
+      "neighbour": "IRN",
+      "usd_ref_event": 0.8382,
+      "usd_ref_neighbour": 0.3571,
+      "ratio": 0.426,
+      "qualifies": false,
+      "shared_border_km": 440.6
+     },
+     {
+      "neighbour": "IRQ",
+      "usd_ref_event": 0.8382,
+      "usd_ref_neighbour": 0.3103,
+      "ratio": 0.37,
+      "qualifies": false,
+      "shared_border_km": 290.8
+     },
+     {
+      "neighbour": "SYR",
+      "status": "no_price"
+     }
+    ]
+   }
+  ],
+  "distance_method": "great-circle-free local planar approximation: for each city, shared-border segments (consecutive Natural Earth 10m vertices common to both country polygons, rounded to 1e-6 deg) are projected equirectangular around the city (R=6371.0088 km) and the minimum point-to-segment distance is taken; city 'on the neighbour's side' = GeoNames country code of the city equals the neighbour; population = GeoNames population field (city proper); cities of 100000+ from cities15000.",
+  "adjacency_sanity_check": {
+   "NGA-BEN": true,
+   "NGA-NER": true,
+   "NGA-CMR": true,
+   "NGA-TCD": true,
+   "KAZ-RUS": true,
+   "USA-CAN": true,
+   "USA-MEX": true,
+   "IRN-IRQ": true,
+   "ZAF-ZWE": true,
+   "DEU-FRA": true,
+   "ARG-BRA": true,
+   "KEN-TZA": true,
+   "PAK-IND": true,
+   "CHN-VNM": true,
+   "ECU-PER": true
+  },
+  "price_db_codes_not_in_natural_earth": [
+   "GUF",
+   "MTQ"
+  ],
+  "geonames_iso3_not_in_natural_earth": [
+   "BES",
+   "CCK",
+   "CXR",
+   "GLP",
+   "GUF",
+   "MTQ",
+   "MYT",
+   "REU",
+   "SJM"
+  ]
+ },
+ "usable_gasoline_event_table": [
+  {
+   "country": "Egypt, Arab Rep.",
+   "iso3": "EGY",
+   "month": "2019-05",
+   "log_rise_lcu": 0.205,
+   "log_rise_usd": 0.228,
+   "staged": false,
+   "grade": "regular",
+   "border_leg": true
+  },
+  {
+   "country": "Ecuador",
+   "iso3": "ECU",
+   "month": "2019-11",
+   "log_rise_lcu": 0.045,
+   "log_rise_usd": 0.045,
+   "staged": true,
+   "grade": "premium",
+   "border_leg": true
+  },
+  {
+   "country": "Iran, Islamic Rep.",
+   "iso3": "IRN",
+   "month": "2019-11",
+   "log_rise_lcu": 0.405,
+   "log_rise_usd": 0.398,
+   "staged": true,
+   "grade": "premium",
+   "border_leg": true
+  },
+  {
+   "country": "Dominican Republic",
+   "iso3": "DOM",
+   "month": "2020-01",
+   "log_rise_lcu": 1.202,
+   "log_rise_usd": 1.195,
+   "staged": false,
+   "grade": "premium",
+   "border_leg": false
+  },
+  {
+   "country": "Sierra Leone",
+   "iso3": "SLE",
+   "month": "2021-02",
+   "log_rise_lcu": 0.194,
+   "log_rise_usd": 0.181,
+   "staged": false,
+   "grade": "premium",
+   "border_leg": false
+  },
+  {
+   "country": "Indonesia",
+   "iso3": "IDN",
+   "month": "2021-09",
+   "log_rise_lcu": 0.222,
+   "log_rise_usd": 0.233,
+   "staged": true,
+   "grade": "premium",
+   "border_leg": false
+  },
+  {
+   "country": "Liberia",
+   "iso3": "LBR",
+   "month": "2021-09",
+   "log_rise_lcu": 0.209,
+   "log_rise_usd": 0.21,
+   "staged": true,
+   "grade": "regular",
+   "border_leg": true
+  },
+  {
+   "country": "Mongolia",
+   "iso3": "MNG",
+   "month": "2021-09",
+   "log_rise_lcu": 0.325,
+   "log_rise_usd": 0.326,
+   "staged": false,
+   "grade": "regular",
+   "border_leg": false
+  },
+  {
+   "country": "Malawi",
+   "iso3": "MWI",
+   "month": "2021-10",
+   "log_rise_lcu": 0.246,
+   "log_rise_usd": 0.239,
+   "staged": true,
+   "grade": "premium",
+   "border_leg": false
+  },
+  {
+   "country": "Ethiopia",
+   "iso3": "ETH",
+   "month": "2021-12",
+   "log_rise_lcu": 0.206,
+   "log_rise_usd": 0.167,
+   "staged": true,
+   "grade": "regular",
+   "border_leg": false
+  },
+  {
+   "country": "Turkey",
+   "iso3": "TUR",
+   "month": "2022-01",
+   "log_rise_lcu": 0.382,
+   "log_rise_usd": 0.18,
+   "staged": true,
+   "grade": "premium",
+   "border_leg": false
+  },
+  {
+   "country": "Sierra Leone",
+   "iso3": "SLE",
+   "month": "2022-04",
+   "log_rise_lcu": 0.341,
+   "log_rise_usd": 0.281,
+   "staged": false,
+   "grade": "premium",
+   "border_leg": false
+  },
+  {
+   "country": "Sri Lanka",
+   "iso3": "LKA",
+   "month": "2022-05",
+   "log_rise_lcu": 0.531,
+   "log_rise_usd": 0.214,
+   "staged": true,
+   "grade": "regular",
+   "border_leg": false
+  },
+  {
+   "country": "Bangladesh",
+   "iso3": "BGD",
+   "month": "2022-07",
+   "log_rise_lcu": 0.413,
+   "log_rise_usd": 0.354,
+   "staged": false,
+   "grade": "regular",
+   "border_leg": true
+  },
+  {
+   "country": "Madagascar",
+   "iso3": "MDG",
+   "month": "2022-08",
+   "log_rise_lcu": 0.364,
+   "log_rise_usd": 0.335,
+   "staged": false,
+   "grade": "regular",
+   "border_leg": false
+  },
+  {
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "month": "2023-01",
+   "log_rise_lcu": 0.407,
+   "log_rise_usd": 0.462,
+   "staged": false,
+   "grade": "regular",
+   "border_leg": false
+  },
+  {
+   "country": "Grenada",
+   "iso3": "GRD",
+   "month": "2023-01",
+   "log_rise_lcu": 0.197,
+   "log_rise_usd": 0.197,
+   "staged": false,
+   "grade": "premium",
+   "border_leg": false
+  },
+  {
+   "country": "Nigeria",
+   "iso3": "NGA",
+   "month": "2023-01",
+   "log_rise_lcu": 0.228,
+   "log_rise_usd": 0.19,
+   "staged": true,
+   "grade": "premium",
+   "border_leg": true
+  },
+  {
+   "country": "Nicaragua",
+   "iso3": "NIC",
+   "month": "2023-03",
+   "log_rise_lcu": 0.087,
+   "log_rise_usd": 0.085,
+   "staged": false,
+   "grade": "regular",
+   "border_leg": false
+  },
+  {
+   "country": "Kazakhstan",
+   "iso3": "KAZ",
+   "month": "2023-04",
+   "log_rise_lcu": 0.187,
+   "log_rise_usd": 0.195,
+   "staged": false,
+   "grade": "regular",
+   "border_leg": true
+  },
+  {
+   "country": "Angola",
+   "iso3": "AGO",
+   "month": "2023-06",
+   "log_rise_lcu": 0.629,
+   "log_rise_usd": 0.309,
+   "staged": false,
+   "grade": "premium",
+   "border_leg": true
+  }
+ ],
+ "all_gasoline_events": [
+  {
+   "country": "Argentina",
+   "month": "2017-05",
+   "usable": false,
+   "y2020": false,
+   "outside": true,
+   "nonretail": false
+  },
+  {
+   "country": "Egypt, Arab Rep.",
+   "month": "2017-07",
+   "usable": false,
+   "y2020": false,
+   "outside": true,
+   "nonretail": false
+  },
+  {
+   "country": "Uzbekistan",
+   "month": "2017-11",
+   "usable": false,
+   "y2020": false,
+   "outside": true,
+   "nonretail": false
+  },
+  {
+   "country": "North Macedonia",
+   "month": "2017-11",
+   "usable": false,
+   "y2020": false,
+   "outside": true,
+   "nonretail": false
+  },
+  {
+   "country": "Saudi Arabia",
+   "month": "2018-01",
+   "usable": false,
+   "y2020": false,
+   "outside": true,
+   "nonretail": false
+  },
+  {
+   "country": "Bahrain",
+   "month": "2018-01",
+   "usable": false,
+   "y2020": false,
+   "outside": true,
+   "nonretail": false
+  },
+  {
+   "country": "Sierra Leone",
+   "month": "2018-07",
+   "usable": false,
+   "y2020": false,
+   "outside": true,
+   "nonretail": false
+  },
+  {
+   "country": "Ecuador",
+   "month": "2018-09",
+   "usable": false,
+   "y2020": false,
+   "outside": true,
+   "nonretail": false
+  },
+  {
+   "country": "Myanmar",
+   "month": "2018-10",
+   "usable": false,
+   "y2020": false,
+   "outside": true,
+   "nonretail": false
+  },
+  {
+   "country": "Egypt, Arab Rep.",
+   "month": "2019-05",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Ecuador",
+   "month": "2019-11",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Iran, Islamic Rep.",
+   "month": "2019-11",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Dominican Republic",
+   "month": "2020-01",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Canada",
+   "month": "2020-05",
+   "usable": false,
+   "y2020": true,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Lesotho",
+   "month": "2020-06",
+   "usable": false,
+   "y2020": true,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Saudi Arabia",
+   "month": "2020-06",
+   "usable": false,
+   "y2020": true,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Malaysia",
+   "month": "2020-06",
+   "usable": false,
+   "y2020": true,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "United States",
+   "month": "2020-12",
+   "usable": false,
+   "y2020": true,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Sierra Leone",
+   "month": "2021-02",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Indonesia",
+   "month": "2021-09",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Liberia",
+   "month": "2021-09",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Mongolia",
+   "month": "2021-09",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Malawi",
+   "month": "2021-10",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Ethiopia",
+   "month": "2021-12",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Turkey",
+   "month": "2022-01",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Sierra Leone",
+   "month": "2022-04",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Sri Lanka",
+   "month": "2022-05",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Bangladesh",
+   "month": "2022-07",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Madagascar",
+   "month": "2022-08",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Central African Republic",
+   "month": "2023-01",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Grenada",
+   "month": "2023-01",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Nigeria",
+   "month": "2023-01",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Nicaragua",
+   "month": "2023-03",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Kazakhstan",
+   "month": "2023-04",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Angola",
+   "month": "2023-06",
+   "usable": true,
+   "y2020": false,
+   "outside": false,
+   "nonretail": false
+  },
+  {
+   "country": "Russian Federation",
+   "month": "2024-11",
+   "usable": false,
+   "y2020": false,
+   "outside": true,
+   "nonretail": false
+  }
+ ],
+ "diesel_events": [
+  {
+   "country": "Azerbaijan",
+   "month": "2017-01",
+   "usable": false,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Argentina",
+   "month": "2017-07",
+   "usable": false,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Egypt, Arab Rep.",
+   "month": "2017-07",
+   "usable": false,
+   "diesel_only": false,
+   "staged": true
+  },
+  {
+   "country": "North Macedonia",
+   "month": "2017-11",
+   "usable": false,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Mongolia",
+   "month": "2018-02",
+   "usable": false,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Sierra Leone",
+   "month": "2018-07",
+   "usable": false,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Myanmar",
+   "month": "2018-10",
+   "usable": false,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Egypt, Arab Rep.",
+   "month": "2019-05",
+   "usable": true,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Serbia",
+   "month": "2019-09",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Algeria",
+   "month": "2020-06",
+   "usable": false,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "month": "2020-10",
+   "usable": false,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Bangladesh",
+   "month": "2020-12",
+   "usable": false,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Ethiopia",
+   "month": "2021-02",
+   "usable": true,
+   "diesel_only": true,
+   "staged": true
+  },
+  {
+   "country": "Sierra Leone",
+   "month": "2021-02",
+   "usable": true,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Mongolia",
+   "month": "2021-09",
+   "usable": true,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Malawi",
+   "month": "2021-10",
+   "usable": true,
+   "diesel_only": false,
+   "staged": true
+  },
+  {
+   "country": "Russian Federation",
+   "month": "2021-10",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Saudi Arabia",
+   "month": "2022-01",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Turkey",
+   "month": "2022-01",
+   "usable": true,
+   "diesel_only": false,
+   "staged": true
+  },
+  {
+   "country": "Benin",
+   "month": "2022-02",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Indonesia",
+   "month": "2022-02",
+   "usable": true,
+   "diesel_only": true,
+   "staged": true
+  },
+  {
+   "country": "Austria",
+   "month": "2022-03",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Canada",
+   "month": "2022-03",
+   "usable": true,
+   "diesel_only": true,
+   "staged": true
+  },
+  {
+   "country": "Equatorial Guinea",
+   "month": "2022-03",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Liberia",
+   "month": "2022-03",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Norway",
+   "month": "2022-03",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Poland",
+   "month": "2022-03",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Sri Lanka",
+   "month": "2022-03",
+   "usable": true,
+   "diesel_only": false,
+   "staged": true
+  },
+  {
+   "country": "Ethiopia",
+   "month": "2022-05",
+   "usable": true,
+   "diesel_only": true,
+   "staged": true
+  },
+  {
+   "country": "Tanzania, United Rep.",
+   "month": "2022-05",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Bangladesh",
+   "month": "2022-07",
+   "usable": true,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Togo",
+   "month": "2022-07",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Madagascar",
+   "month": "2022-08",
+   "usable": true,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Niger",
+   "month": "2022-08",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Central African Republic",
+   "month": "2023-01",
+   "usable": true,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Grenada",
+   "month": "2023-01",
+   "usable": true,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Cameroon",
+   "month": "2023-02",
+   "usable": true,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Nicaragua",
+   "month": "2023-03",
+   "usable": true,
+   "diesel_only": false,
+   "staged": false
+  },
+  {
+   "country": "Saudi Arabia",
+   "month": "2024-01",
+   "usable": true,
+   "diesel_only": true,
+   "staged": true
+  },
+  {
+   "country": "Angola",
+   "month": "2024-04",
+   "usable": true,
+   "diesel_only": true,
+   "staged": true
+  },
+  {
+   "country": "Malaysia",
+   "month": "2024-06",
+   "usable": false,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Azerbaijan",
+   "month": "2024-07",
+   "usable": false,
+   "diesel_only": true,
+   "staged": false
+  },
+  {
+   "country": "Russian Federation",
+   "month": "2024-11",
+   "usable": false,
+   "diesel_only": false,
+   "staged": false
+  }
+ ],
+ "rejected_candidates_both_currency_rise_ge20_failing_clean_tests_by_reason": {
+  "diesel:gap_in_prev12": 17,
+  "diesel:highlighted_cell_in_prev12": 1,
+  "diesel:stable_months_lt_6": 57,
+  "diesel:usd_missing": 6,
+  "gasoline:gap_in_prev12": 24,
+  "gasoline:price_before_incomplete": 1,
+  "gasoline:stable_months_lt_6": 77,
+  "gasoline:usd_missing": 9
+ },
+ "rejected_candidates_list": [
+  {
+   "country": "Argentina",
+   "iso3": "ARG",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Argentina (Nafta (common) up to 92 Ron)",
+   "month": "2017-01",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2092,
+   "mom_usd": 0.2059
+  },
+  {
+   "country": "Benin",
+   "iso3": "BEN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Benin (Gasoline Kpayo - contraband gasoline) -Cotonou Essence Kpayo",
+   "month": "2017-01",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.3333,
+   "mom_usd": 0.3424
+  },
+  {
+   "country": "Uzbekistan",
+   "iso3": "UZB",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Uzbekistan (AI-80) - prices for UNG Uzbekneftegaz Uzgazoil",
+   "month": "2017-11",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.3571,
+   "mom_usd": 0.3543
+  },
+  {
+   "country": "Uzbekistan",
+   "iso3": "UZB",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Uzbekistan (AI-91)",
+   "month": "2017-11",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.4333,
+   "mom_usd": 0.4303
+  },
+  {
+   "country": "Benin",
+   "iso3": "BEN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Benin (Gasoline Kpayo - contraband gasoline) -Cotonou Essence Kpayo",
+   "month": "2018-01",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2443,
+   "mom_usd": 0.2825
+  },
+  {
+   "country": "Benin",
+   "iso3": "BEN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Benin (Gasoline Kpayo - contraband gasoline) -Cotonou Essence Kpayo",
+   "month": "2018-02",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.302,
+   "mom_usd": 0.3178
+  },
+  {
+   "country": "Jordan",
+   "iso3": "JOR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Jordan (Gasoline 98)",
+   "month": "2018-02",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.8699,
+   "mom_usd": 0.8668
+  },
+  {
+   "country": "Argentina",
+   "iso3": "ARG",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Argentina (Nafta (common) up to 92 Ron)",
+   "month": "2018-10",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.3189,
+   "mom_usd": 0.3753
+  },
+  {
+   "country": "Oman",
+   "iso3": "OMN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Oman (Gasoline 91)",
+   "month": "2018-11",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.2131,
+   "mom_usd": 0.2131
+  },
+  {
+   "country": "Oman",
+   "iso3": "OMN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Oman (Gasoline 95)",
+   "month": "2018-11",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.201,
+   "mom_usd": 0.201
+  },
+  {
+   "country": "Pakistan",
+   "iso3": "PAK",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Pakistan (E10 Gasoline)",
+   "month": "2018-12",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 464.3916,
+   "mom_usd": 446.5247
+  },
+  {
+   "country": "Zimbabwe",
+   "iso3": "ZWE",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Zimbabwe (petrol blend E15)",
+   "month": "2019-01",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.9659,
+   "mom_usd": 1.7226
+  },
+  {
+   "country": "Zimbabwe",
+   "iso3": "ZWE",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Zimbabwe (petrol blend E15)",
+   "month": "2019-02",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.2591,
+   "mom_usd": 1.0185
+  },
+  {
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Trinidad & Tobago",
+   "month": "2019-03",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2361,
+   "mom_usd": 0.2361
+  },
+  {
+   "country": "Costa Rica",
+   "iso3": "CRI",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Costa Rica (Gasoline Plus 91) - for fishermen",
+   "month": "2019-05",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2082,
+   "mom_usd": 0.2258
+  },
+  {
+   "country": "Benin",
+   "iso3": "BEN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Benin (Gasoline Kpayo - contraband gasoline) -Cotonou Essence Kpayo",
+   "month": "2019-08",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2571,
+   "mom_usd": 0.2468
+  },
+  {
+   "country": "Oman",
+   "iso3": "OMN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Oman (Gasoline 98)",
+   "month": "2019-09",
+   "in_usable_window": true,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.2204,
+   "mom_usd": 0.2204
+  },
+  {
+   "country": "Zimbabwe",
+   "iso3": "ZWE",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Zimbabwe (petrol blend E15)",
+   "month": "2019-10",
+   "in_usable_window": true,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.4398,
+   "mom_usd": 0.2214
+  },
+  {
+   "country": "Benin",
+   "iso3": "BEN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Benin (Gasoline Kpayo - contraband gasoline) -Cotonou Essence Kpayo",
+   "month": "2019-11",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.4178,
+   "mom_usd": 0.4176
+  },
+  {
+   "country": "Costa Rica",
+   "iso3": "CRI",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Costa Rica (Gasoline Plus 91) - for fishermen",
+   "month": "2019-12",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2756,
+   "mom_usd": 0.2975
+  },
+  {
+   "country": "Iran, Islamic Rep.",
+   "iso3": "IRN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Iran",
+   "month": "2020-01",
+   "in_usable_window": true,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.2285,
+   "mom_usd": 0.2241
+  },
+  {
+   "country": "Canada",
+   "iso3": "CAN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Canada (Regular Gasoline 87 octane which is 91 RON) - Calgary",
+   "month": "2020-05",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3177,
+   "mom_usd": 0.323
+  },
+  {
+   "country": "Panama",
+   "iso3": "PAN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Panama (Gasolina 91 Octane)",
+   "month": "2020-05",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2093,
+   "mom_usd": 0.2093
+  },
+  {
+   "country": "Thailand",
+   "iso3": "THA",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Thailand (Gasohol 91 mix of gasoline and ethanol with 91 referring to the octane rating) - Ex-refinery Price",
+   "month": "2020-05",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3066,
+   "mom_usd": 0.3291
+  },
+  {
+   "country": "Thailand",
+   "iso3": "THA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Thailand (Gasohol 95-E10) - Ex-refinery Price",
+   "month": "2020-05",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2871,
+   "mom_usd": 0.3093
+  },
+  {
+   "country": "Thailand",
+   "iso3": "THA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Thailand (Gasohol 95-E20) - Ex-refinery Price",
+   "month": "2020-05",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2017,
+   "mom_usd": 0.2223
+  },
+  {
+   "country": "Thailand",
+   "iso3": "THA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Thailand (ULG 95) - Ex-refinery Price",
+   "month": "2020-05",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.4155,
+   "mom_usd": 0.4398
+  },
+  {
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Trinidad & Tobago",
+   "month": "2020-05",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.5201,
+   "mom_usd": 0.5201
+  },
+  {
+   "country": "Costa Rica",
+   "iso3": "CRI",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Costa Rica (Gasoline Plus 91) - for fishermen",
+   "month": "2020-06",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3351,
+   "mom_usd": 0.3161
+  },
+  {
+   "country": "Israel",
+   "iso3": "ISR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Israel (Gasoline 95) - refinery gate price without taxes/duties, theoretic price published by ministry",
+   "month": "2020-06",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.7822,
+   "mom_usd": 0.8126
+  },
+  {
+   "country": "Thailand",
+   "iso3": "THA",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Thailand (Gasohol 91 mix of gasoline and ethanol with 91 referring to the octane rating) - Ex-refinery Price",
+   "month": "2020-06",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2257,
+   "mom_usd": 0.2619
+  },
+  {
+   "country": "Thailand",
+   "iso3": "THA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Thailand (Gasohol 95-E10) - Ex-refinery Price",
+   "month": "2020-06",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2129,
+   "mom_usd": 0.2487
+  },
+  {
+   "country": "Thailand",
+   "iso3": "THA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Thailand (ULG 95) - Ex-refinery Price",
+   "month": "2020-06",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3013,
+   "mom_usd": 0.3398
+  },
+  {
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Trinidad & Tobago",
+   "month": "2020-06",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3193,
+   "mom_usd": 0.3193
+  },
+  {
+   "country": "Venezuela, RB",
+   "iso3": "VEN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Venezuela (Regular Gasoline 91 subsidized)",
+   "month": "2020-06",
+   "in_usable_window": false,
+   "reason": "usd_missing",
+   "mom_lcu": 4999.0,
+   "mom_usd": null
+  },
+  {
+   "country": "Benin",
+   "iso3": "BEN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Benin (Gasoline Kpayo - contraband gasoline) -Cotonou Essence Kpayo",
+   "month": "2020-07",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2107,
+   "mom_usd": 0.2331
+  },
+  {
+   "country": "Costa Rica",
+   "iso3": "CRI",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Costa Rica (Gasoline Plus 91) - for fishermen",
+   "month": "2020-07",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.4429,
+   "mom_usd": 0.431
+  },
+  {
+   "country": "Israel",
+   "iso3": "ISR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Israel (Gasoline 95) - refinery gate price without taxes/duties, theoretic price published by ministry",
+   "month": "2020-07",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2353,
+   "mom_usd": 0.2452
+  },
+  {
+   "country": "Saudi Arabia",
+   "iso3": "SAU",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Saudi Arabia (Gasoline 91)",
+   "month": "2020-07",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.4333,
+   "mom_usd": 0.4341
+  },
+  {
+   "country": "Saudi Arabia",
+   "iso3": "SAU",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Saudi Arabia (Gasoline 95)",
+   "month": "2020-07",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3333,
+   "mom_usd": 0.334
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "iso3": "SYR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Syria (Gasoline 95)",
+   "month": "2020-09",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.4783,
+   "mom_usd": 0.4783
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "iso3": "SYR",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Syria (Gasoline 90 subsidized)",
+   "month": "2020-10",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.4444,
+   "mom_usd": 0.4444
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "iso3": "SYR",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Syria (Gasoline 90 unsubsidized)",
+   "month": "2020-10",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.8,
+   "mom_usd": 0.8
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "iso3": "SYR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Syria (Gasoline 95)",
+   "month": "2020-10",
+   "in_usable_window": false,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.2353,
+   "mom_usd": 0.2353
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "iso3": "SYR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Syria (Gasoline 95)",
+   "month": "2021-01",
+   "in_usable_window": true,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.2381,
+   "mom_usd": 0.2381
+  },
+  {
+   "country": "United States",
+   "iso3": "USA",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "USA (Mid-range Gasoline Octane 89-90 RON93) - Country Average",
+   "month": "2021-02",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 1.0,
+   "mom_usd": 1.0
+  },
+  {
+   "country": "United States",
+   "iso3": "USA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "USA (Premium Gasoline Octane 91-94 RON95) - Country Average",
+   "month": "2021-02",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 1.0,
+   "mom_usd": 1.0
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 95)",
+   "month": "2021-03",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.22,
+   "mom_usd": 0.218
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 98)",
+   "month": "2021-03",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2165,
+   "mom_usd": 0.2145
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "iso3": "SYR",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Syria (Gasoline 90 unsubsidized)",
+   "month": "2021-03",
+   "in_usable_window": true,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.5789,
+   "mom_usd": 0.5789
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "iso3": "SYR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Syria (Gasoline 95)",
+   "month": "2021-03",
+   "in_usable_window": true,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.5385,
+   "mom_usd": 0.5385
+  },
+  {
+   "country": "United States",
+   "iso3": "USA",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "USA (Mid-range Gasoline Octane 89-90 RON93) - Country Average",
+   "month": "2021-03",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.5,
+   "mom_usd": 0.5
+  },
+  {
+   "country": "United States",
+   "iso3": "USA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "USA (Premium Gasoline Octane 91-94 RON95) - Country Average",
+   "month": "2021-03",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.5,
+   "mom_usd": 0.5
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "iso3": "SYR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Syria (Gasoline 95)",
+   "month": "2021-04",
+   "in_usable_window": true,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.25,
+   "mom_usd": 0.25
+  },
+  {
+   "country": "United States",
+   "iso3": "USA",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "USA (Mid-range Gasoline Octane 89-90 RON93) - Country Average",
+   "month": "2021-04",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3333,
+   "mom_usd": 0.3333
+  },
+  {
+   "country": "United States",
+   "iso3": "USA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "USA (Premium Gasoline Octane 91-94 RON95) - Country Average",
+   "month": "2021-04",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3333,
+   "mom_usd": 0.3333
+  },
+  {
+   "country": "United States",
+   "iso3": "USA",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "USA (Mid-range Gasoline Octane 89-90 RON93) - Country Average",
+   "month": "2021-05",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.25,
+   "mom_usd": 0.25
+  },
+  {
+   "country": "United States",
+   "iso3": "USA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "USA (Premium Gasoline Octane 91-94 RON95) - Country Average",
+   "month": "2021-05",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.25,
+   "mom_usd": 0.25
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 95)",
+   "month": "2021-06",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2005,
+   "mom_usd": 0.2001
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 98)",
+   "month": "2021-06",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2011,
+   "mom_usd": 0.2007
+  },
+  {
+   "country": "Ecuador",
+   "iso3": "ECU",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Ecuador (Super Gasoline)",
+   "month": "2021-07",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.298,
+   "mom_usd": 0.298
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 95)",
+   "month": "2021-07",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.5303,
+   "mom_usd": 0.5281
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 98)",
+   "month": "2021-07",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.5299,
+   "mom_usd": 0.5277
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 95)",
+   "month": "2021-08",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3912,
+   "mom_usd": 0.3923
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 98)",
+   "month": "2021-08",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3935,
+   "mom_usd": 0.3945
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 95)",
+   "month": "2021-09",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.7394,
+   "mom_usd": 0.7418
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 98)",
+   "month": "2021-09",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.7435,
+   "mom_usd": 0.7459
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 95)",
+   "month": "2021-10",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.4763,
+   "mom_usd": 0.476
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 98)",
+   "month": "2021-10",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.4748,
+   "mom_usd": 0.4745
+  },
+  {
+   "country": "Benin",
+   "iso3": "BEN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Benin (Gasoline Kpayo - contraband gasoline) -Cotonou Essence Kpayo",
+   "month": "2022-02",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2814,
+   "mom_usd": 0.2845
+  },
+  {
+   "country": "Costa Rica",
+   "iso3": "CRI",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Costa Rica (Gasoline Plus 91) - for fishermen",
+   "month": "2022-02",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2134,
+   "mom_usd": 0.2068
+  },
+  {
+   "country": "Tunisia",
+   "iso3": "TUN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Tunisia (Unleaded Gasoline)",
+   "month": "2022-02",
+   "in_usable_window": true,
+   "reason": "usd_missing",
+   "mom_lcu": 0.2299,
+   "mom_usd": null
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 95)",
+   "month": "2022-03",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2196,
+   "mom_usd": 0.2203
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 98)",
+   "month": "2022-03",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2131,
+   "mom_usd": 0.2138
+  },
+  {
+   "country": "Pakistan",
+   "iso3": "PAK",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Pakistan (E10 Gasoline)",
+   "month": "2022-03",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2762,
+   "mom_usd": 0.244
+  },
+  {
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Trinidad & Tobago",
+   "month": "2022-03",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2073,
+   "mom_usd": 0.2073
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 95)",
+   "month": "2022-05",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2019,
+   "mom_usd": 0.202
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "iso3": "SYR",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Syria (Gasoline 90 subsidized)",
+   "month": "2022-05",
+   "in_usable_window": true,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.4,
+   "mom_usd": 0.4
+  },
+  {
+   "country": "Ukraine",
+   "iso3": "UKR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Ukraine (A-95)",
+   "month": "2022-05",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2544,
+   "mom_usd": 0.2534
+  },
+  {
+   "country": "Ukraine",
+   "iso3": "UKR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Ukraine (A-95+ Premium)",
+   "month": "2022-05",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2832,
+   "mom_usd": 0.2823
+  },
+  {
+   "country": "Uzbekistan",
+   "iso3": "UZB",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Uzbekistan (AI-98)",
+   "month": "2022-05",
+   "in_usable_window": true,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 0.3761,
+   "mom_usd": 0.3999
+  },
+  {
+   "country": "Zambia",
+   "iso3": "ZMB",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Zambia",
+   "month": "2022-05",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2067,
+   "mom_usd": 0.2259
+  },
+  {
+   "country": "North Macedonia",
+   "iso3": "MKD",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "North Macedonia (Gasoline A95)",
+   "month": "2022-06",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2168,
+   "mom_usd": 0.2142
+  },
+  {
+   "country": "Pakistan",
+   "iso3": "PAK",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Pakistan (Premier Euro 5 Gasoline)",
+   "month": "2022-06",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3589,
+   "mom_usd": 0.2892
+  },
+  {
+   "country": "Mauritania",
+   "iso3": "MRT",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Mauritania",
+   "month": "2022-08",
+   "in_usable_window": true,
+   "reason": "usd_missing",
+   "mom_lcu": 0.2374,
+   "mom_usd": null
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "iso3": "SYR",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Syria (Gasoline 90 unsubsidized)",
+   "month": "2022-08",
+   "in_usable_window": true,
+   "reason": "gap_in_prev12",
+   "mom_lcu": 1.2727,
+   "mom_usd": 1.2727
+  },
+  {
+   "country": "Myanmar",
+   "iso3": "MMR",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Myanmar (Gasoline Octane 92)",
+   "month": "2022-09",
+   "in_usable_window": true,
+   "reason": "usd_missing",
+   "mom_lcu": 5.4819,
+   "mom_usd": null
+  },
+  {
+   "country": "Myanmar",
+   "iso3": "MMR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Myanmar (Gasoline Octane 95)",
+   "month": "2022-09",
+   "in_usable_window": true,
+   "reason": "usd_missing",
+   "mom_lcu": 3.6934,
+   "mom_usd": null
+  },
+  {
+   "country": "Jordan",
+   "iso3": "JOR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Jordan (Gasoline 98)",
+   "month": "2023-01",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 8.7727,
+   "mom_usd": 8.7702
+  },
+  {
+   "country": "Nigeria",
+   "iso3": "NGA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Nigeria (Premium motor spirit) based on price survey - Kano",
+   "month": "2023-01",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.7507,
+   "mom_usd": 0.7076
+  },
+  {
+   "country": "Nigeria",
+   "iso3": "NGA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Nigeria (Premium motor spirit) based on price survey - Lagos",
+   "month": "2023-01",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.4991,
+   "mom_usd": 0.4622
+  },
+  {
+   "country": "Pakistan",
+   "iso3": "PAK",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Pakistan (Premier Euro 5 Gasoline)",
+   "month": "2023-01",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2595,
+   "mom_usd": 0.2157
+  },
+  {
+   "country": "Nigeria",
+   "iso3": "NGA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Nigeria (Premium motor spirit) based on price survey - Lagos",
+   "month": "2023-02",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2453,
+   "mom_usd": 0.2451
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 95)",
+   "month": "2023-03",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3455,
+   "mom_usd": 0.3456
+  },
+  {
+   "country": "Lebanon",
+   "iso3": "LBN",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Lebanon (Gasoline 98)",
+   "month": "2023-03",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3463,
+   "mom_usd": 0.3463
+  },
+  {
+   "country": "Venezuela, RB",
+   "iso3": "VEN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Venezuela (Regular Gasoline 91 subsidized)",
+   "month": "2023-05",
+   "in_usable_window": true,
+   "reason": "usd_missing",
+   "mom_lcu": 5.0,
+   "mom_usd": null
+  },
+  {
+   "country": "Benin",
+   "iso3": "BEN",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Benin (Gasoline Kpayo - contraband gasoline) -Cotonou Essence Kpayo",
+   "month": "2023-06",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.7073,
+   "mom_usd": 0.7029
+  },
+  {
+   "country": "Jordan",
+   "iso3": "JOR",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Jordan (Gasoline 98)",
+   "month": "2023-06",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 8.5556,
+   "mom_usd": 8.5532
+  },
+  {
+   "country": "Nigeria",
+   "iso3": "NGA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Nigeria (Premium motor spirit) based on price survey - Abuja",
+   "month": "2023-06",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 1.7648,
+   "mom_usd": 1.1292
+  },
+  {
+   "country": "Nigeria",
+   "iso3": "NGA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Nigeria (Premium motor spirit) based on price survey - Kano",
+   "month": "2023-06",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 1.45,
+   "mom_usd": 0.8867
+  },
+  {
+   "country": "Nigeria",
+   "iso3": "NGA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Nigeria (Premium motor spirit) based on price survey - Lagos",
+   "month": "2023-06",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 1.5159,
+   "mom_usd": 0.9375
+  },
+  {
+   "country": "Congo, Rep.",
+   "iso3": "COG",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Congo",
+   "month": "2023-07",
+   "in_usable_window": true,
+   "reason": "usd_missing",
+   "mom_lcu": 0.24,
+   "mom_usd": null
+  },
+  {
+   "country": "Zimbabwe",
+   "iso3": "ZWE",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Zimbabwe (petrol blend E15)",
+   "month": "2023-07",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 1.1594,
+   "mom_usd": 1.2304
+  },
+  {
+   "country": "Ghana",
+   "iso3": "GHA",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Ghana (RON91 based on bi weekly price survey)",
+   "month": "2023-08",
+   "in_usable_window": true,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3201,
+   "mom_usd": 0.3317
+  },
+  {
+   "country": "Syrian Arab Republic",
+   "iso3": "SYR",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Syria (Gasoline 90 unsubsidized)",
+   "month": "2023-08",
+   "in_usable_window": true,
+   "reason": "usd_missing",
+   "mom_lcu": 1.6667,
+   "mom_usd": null
+  },
+  {
+   "country": "Costa Rica",
+   "iso3": "CRI",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Costa Rica (Gasoline Plus 91) - for fishermen",
+   "month": "2024-05",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2435,
+   "mom_usd": 0.2181
+  },
+  {
+   "country": "Iraq",
+   "iso3": "IRQ",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Iraq (95 Octane)",
+   "month": "2024-05",
+   "in_usable_window": false,
+   "reason": "price_before_incomplete",
+   "mom_lcu": 0.3077,
+   "mom_usd": 0.3077
+  },
+  {
+   "country": "Thailand",
+   "iso3": "THA",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Thailand (Gasohol 91 mix of gasoline and ethanol with 91 referring to the octane rating) - Ex-refinery Price",
+   "month": "2024-06",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.2376,
+   "mom_usd": 0.2347
+  },
+  {
+   "country": "Nigeria",
+   "iso3": "NGA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Nigeria (Premium motor spirit) based on price survey - Abuja",
+   "month": "2024-09",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.4534,
+   "mom_usd": 0.967
+  },
+  {
+   "country": "Nigeria",
+   "iso3": "NGA",
+   "fuel": "gasoline",
+   "grade": "premium",
+   "series": "Nigeria (Premium motor spirit) based on price survey - Lagos",
+   "month": "2024-09",
+   "in_usable_window": false,
+   "reason": "stable_months_lt_6",
+   "mom_lcu": 0.3073,
+   "mom_usd": 0.635
+  },
+  {
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "fuel": "gasoline",
+   "grade": "regular",
+   "series": "Equatorial Guinea",
+   "month": "2025-03",
+   "in_usable_window": false,
+   "reason": "usd_missing",
+   "mom_lcu": 0.303,
+   "mom_usd": null
+  }
+ ],
+ "price_cuts_ge20pct": {
+  "definition": "local-currency month-on-month fall of 20% or more in a series with >=6 of previous 12 months under 2% change and no gap in previous 12 months (no imputed-marker test); merged within 12 months per country+fuel",
+  "count_all": 37,
+  "count_gasoline_usable_window": 8,
+  "by_country": {
+   "diesel": {
+    "Argentina": 1,
+    "Dominican Republic": 1,
+    "Guatemala": 1,
+    "Myanmar": 2,
+    "Nicaragua": 1,
+    "Nigeria": 1,
+    "Pakistan": 1,
+    "Qatar": 1,
+    "Russian Federation": 1,
+    "Serbia": 1,
+    "Sierra Leone": 1,
+    "Sri Lanka": 1,
+    "Venezuela, RB": 1
+   },
+   "gasoline": {
+    "Argentina": 1,
+    "Australia": 1,
+    "Belize": 1,
+    "Benin": 1,
+    "Brazil": 1,
+    "Canada": 1,
+    "Dominican Republic": 1,
+    "Ecuador": 1,
+    "El Salvador": 1,
+    "Guatemala": 1,
+    "Honduras": 1,
+    "Jordan": 1,
+    "Lesotho": 1,
+    "Malaysia": 1,
+    "Maldives": 1,
+    "Myanmar": 1,
+    "Nicaragua": 1,
+    "Oman": 1,
+    "Saudi Arabia": 1,
+    "Sierra Leone": 1,
+    "Sri Lanka": 1,
+    "United States": 1,
+    "Venezuela, RB": 1
+   }
+  },
+  "list": [
+   {
+    "country": "Argentina",
+    "iso3": "ARG",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Argentina (Diesel - Gas Oil Grade 3)",
+    "month": "2017-08",
+    "in_usable_window": false,
+    "mom_lcu": -0.3943,
+    "mom_usd": -0.4023
+   },
+   {
+    "country": "Argentina",
+    "iso3": "ARG",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Argentina (Nafta (premium) over 95 Ron)",
+    "month": "2017-06",
+    "in_usable_window": false,
+    "mom_lcu": -0.817,
+    "mom_usd": -0.8216
+   },
+   {
+    "country": "Australia",
+    "iso3": "AUS",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Australia (ULP Gasoline) - Adelaide",
+    "month": "2020-04",
+    "in_usable_window": false,
+    "mom_lcu": -0.2242,
+    "mom_usd": -0.2155
+   },
+   {
+    "country": "Benin",
+    "iso3": "BEN",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Benin (Gasoline Kpayo - contraband gasoline) -Cotonou Essence Kpayo",
+    "month": "2018-04",
+    "in_usable_window": false,
+    "mom_lcu": -0.4343,
+    "mom_usd": -0.4371
+   },
+   {
+    "country": "Belize",
+    "iso3": "BLZ",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Belize (Regular Gasoline)",
+    "month": "2020-04",
+    "in_usable_window": false,
+    "mom_lcu": -0.2903,
+    "mom_usd": -0.2903
+   },
+   {
+    "country": "Brazil",
+    "iso3": "BRA",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Brazil (Gasolina Commum - regular 92 RON) - Rio de Janeiro",
+    "month": "2022-07",
+    "in_usable_window": true,
+    "mom_lcu": -0.2093,
+    "mom_usd": -0.2567
+   },
+   {
+    "country": "Canada",
+    "iso3": "CAN",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Canada (Regular Gasoline 87 octane which is 91 RON) - Toronto",
+    "month": "2020-03",
+    "in_usable_window": false,
+    "mom_lcu": -0.214,
+    "mom_usd": -0.2505
+   },
+   {
+    "country": "Dominican Republic",
+    "iso3": "DOM",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Dominican Republic (optimal diesel)",
+    "month": "2019-01",
+    "in_usable_window": false,
+    "mom_lcu": -0.2529,
+    "mom_usd": -0.2555
+   },
+   {
+    "country": "Dominican Republic",
+    "iso3": "DOM",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Dominican Republic (premium)",
+    "month": "2020-02",
+    "in_usable_window": false,
+    "mom_lcu": -0.7038,
+    "mom_usd": -0.7053
+   },
+   {
+    "country": "Ecuador",
+    "iso3": "ECU",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Ecuador (Super Gasoline)",
+    "month": "2020-08",
+    "in_usable_window": false,
+    "mom_lcu": -0.2862,
+    "mom_usd": -0.2862
+   },
+   {
+    "country": "Guatemala",
+    "iso3": "GTM",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Guatemala (Diesel) - capital city",
+    "month": "2020-03",
+    "in_usable_window": false,
+    "mom_lcu": -0.2305,
+    "mom_usd": -0.2352
+   },
+   {
+    "country": "Guatemala",
+    "iso3": "GTM",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Guatemala (Regular Gasoline) - capital city",
+    "month": "2020-04",
+    "in_usable_window": false,
+    "mom_lcu": -0.2046,
+    "mom_usd": -0.2059
+   },
+   {
+    "country": "Honduras",
+    "iso3": "HND",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Honduras (Super Gasoline)",
+    "month": "2020-04",
+    "in_usable_window": false,
+    "mom_lcu": -0.2056,
+    "mom_usd": -0.2085
+   },
+   {
+    "country": "Jordan",
+    "iso3": "JOR",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Jordan (Gasoline 98)",
+    "month": "2022-12",
+    "in_usable_window": true,
+    "mom_lcu": -0.8989,
+    "mom_usd": -0.8988
+   },
+   {
+    "country": "Sri Lanka",
+    "iso3": "LKA",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Sri Lanka (Diesel 4 star Euro 4)",
+    "month": "2023-05",
+    "in_usable_window": true,
+    "mom_lcu": -0.2903,
+    "mom_usd": -0.2656
+   },
+   {
+    "country": "Sri Lanka",
+    "iso3": "LKA",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Sri Lanka (Gasoline 95 Euro 4)",
+    "month": "2023-04",
+    "in_usable_window": true,
+    "mom_lcu": -0.2647,
+    "mom_usd": -0.2442
+   },
+   {
+    "country": "Lesotho",
+    "iso3": "LSO",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Lesotho (93)",
+    "month": "2020-04",
+    "in_usable_window": false,
+    "mom_lcu": -0.2439,
+    "mom_usd": -0.3182
+   },
+   {
+    "country": "Maldives",
+    "iso3": "MDV",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Maldives",
+    "month": "2020-03",
+    "in_usable_window": false,
+    "mom_lcu": -0.2034,
+    "mom_usd": -0.2039
+   },
+   {
+    "country": "Myanmar",
+    "iso3": "MMR",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Myanmar (Diesel Premium)",
+    "month": "2019-01",
+    "in_usable_window": false,
+    "mom_lcu": -0.2232,
+    "mom_usd": -0.2062
+   },
+   {
+    "country": "Myanmar",
+    "iso3": "MMR",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Myanmar (Diesel Normal)",
+    "month": "2022-10",
+    "in_usable_window": true,
+    "mom_lcu": -0.4772,
+    "mom_usd": null
+   },
+   {
+    "country": "Myanmar",
+    "iso3": "MMR",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Myanmar (Gasoline Octane 92)",
+    "month": "2022-10",
+    "in_usable_window": true,
+    "mom_lcu": -0.5159,
+    "mom_usd": null
+   },
+   {
+    "country": "Malaysia",
+    "iso3": "MYS",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Malaysia (Gasoline RON95)",
+    "month": "2020-03",
+    "in_usable_window": false,
+    "mom_lcu": -0.2106,
+    "mom_usd": -0.235
+   },
+   {
+    "country": "Nigeria",
+    "iso3": "NGA",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Nigeria (Diesel) based on price survey - Kano",
+    "month": "2024-01",
+    "in_usable_window": true,
+    "mom_lcu": -0.2159,
+    "mom_usd": -0.2921
+   },
+   {
+    "country": "Nicaragua",
+    "iso3": "NIC",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Nicaragua",
+    "month": "2023-02",
+    "in_usable_window": true,
+    "mom_lcu": -0.2502,
+    "mom_usd": -0.2507
+   },
+   {
+    "country": "Nicaragua",
+    "iso3": "NIC",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Nicaragua (Gasolina Regular)",
+    "month": "2023-02",
+    "in_usable_window": true,
+    "mom_lcu": -0.2502,
+    "mom_usd": -0.2507
+   },
+   {
+    "country": "Oman",
+    "iso3": "OMN",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Oman (Gasoline 98)",
+    "month": "2025-02",
+    "in_usable_window": false,
+    "mom_lcu": -0.328,
+    "mom_usd": -0.328
+   },
+   {
+    "country": "Pakistan",
+    "iso3": "PAK",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Pakistan (High Cetane diesel Euro5)",
+    "month": "2020-05",
+    "in_usable_window": false,
+    "mom_lcu": -0.2531,
+    "mom_usd": -0.2346
+   },
+   {
+    "country": "Qatar",
+    "iso3": "QAT",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Qatar (Diesel)",
+    "month": "2020-03",
+    "in_usable_window": false,
+    "mom_lcu": -0.2353,
+    "mom_usd": -0.2366
+   },
+   {
+    "country": "Russian Federation",
+    "iso3": "RUS",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Russia (Diesel) - Moscow Average",
+    "month": "2021-11",
+    "in_usable_window": true,
+    "mom_lcu": -0.9797,
+    "mom_usd": -0.9801
+   },
+   {
+    "country": "Saudi Arabia",
+    "iso3": "SAU",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Saudi Arabia (Gasoline 95)",
+    "month": "2020-04",
+    "in_usable_window": false,
+    "mom_lcu": -0.2829,
+    "mom_usd": -0.284
+   },
+   {
+    "country": "Sierra Leone",
+    "iso3": "SLE",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Sierra Leone",
+    "month": "2022-01",
+    "in_usable_window": true,
+    "mom_lcu": -0.999,
+    "mom_usd": -0.999
+   },
+   {
+    "country": "Sierra Leone",
+    "iso3": "SLE",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Sierra Leone",
+    "month": "2022-01",
+    "in_usable_window": true,
+    "mom_lcu": -0.999,
+    "mom_usd": -0.007
+   },
+   {
+    "country": "El Salvador",
+    "iso3": "SLV",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "El Salvador (Super Gasoline) - Central Region (where capital is located)",
+    "month": "2020-04",
+    "in_usable_window": false,
+    "mom_lcu": -0.2366,
+    "mom_usd": -0.2366
+   },
+   {
+    "country": "Serbia",
+    "iso3": "SRB",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Serbia (Diesel) - P survey",
+    "month": "2019-08",
+    "in_usable_window": true,
+    "mom_lcu": -0.2225,
+    "mom_usd": -0.2294
+   },
+   {
+    "country": "United States",
+    "iso3": "USA",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "USA (Premium Gasoline Octane 91-94 RON95) - Country Average",
+    "month": "2021-01",
+    "in_usable_window": true,
+    "mom_lcu": -0.9167,
+    "mom_usd": -0.9167
+   },
+   {
+    "country": "Venezuela, RB",
+    "iso3": "VEN",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Venezuela (Diesel)",
+    "month": "2019-01",
+    "in_usable_window": false,
+    "mom_lcu": -0.9996,
+    "mom_usd": -0.9996
+   },
+   {
+    "country": "Venezuela, RB",
+    "iso3": "VEN",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Venezuela (Regular Gasoline 91 subsidized)",
+    "month": "2021-10",
+    "in_usable_window": true,
+    "mom_lcu": -1.0,
+    "mom_usd": null
+   }
+  ]
+ },
+ "currency_driven_rises_removed": {
+  "definition": "local-currency rise >=20% month-on-month in a series with >=6 of previous 12 months under 2% change and no gap in previous 12 months, but US-dollar rise <20% (series with USD price missing are listed separately); merged within 12 months per country+fuel; no imputed-marker test",
+  "count_all": 20,
+  "count_gasoline_usable_window": 9,
+  "by_country": {
+   "gasoline": {
+    "Austria": 1,
+    "Ghana": 1,
+    "Malawi": 2,
+    "Nigeria": 1,
+    "Russian Federation": 1,
+    "Sierra Leone": 1,
+    "Sri Lanka": 1,
+    "Turkey": 1,
+    "Zambia": 1
+   },
+   "diesel": {
+    "Egypt, Arab Rep.": 1,
+    "Ghana": 1,
+    "Indonesia": 1,
+    "Latvia": 1,
+    "Malawi": 2,
+    "Sierra Leone": 1,
+    "Sri Lanka": 1,
+    "Zambia": 1,
+    "Zimbabwe": 1
+   }
+  },
+  "list": [
+   {
+    "country": "Austria",
+    "iso3": "AUT",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Austria",
+    "month": "2022-03",
+    "in_usable_window": true,
+    "mom_lcu": 0.2096,
+    "mom_usd": 0.1736,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 7
+   },
+   {
+    "country": "Egypt, Arab Rep.",
+    "iso3": "EGY",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Egypt (Diesel)",
+    "month": "2024-03",
+    "in_usable_window": true,
+    "mom_lcu": 0.2121,
+    "mom_usd": -0.1603,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 11
+   },
+   {
+    "country": "Ghana",
+    "iso3": "GHA",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Ghana (based on biweekly price survey)",
+    "month": "2022-03",
+    "in_usable_window": true,
+    "mom_lcu": 0.302,
+    "mom_usd": 0.167,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 6
+   },
+   {
+    "country": "Ghana",
+    "iso3": "GHA",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Ghana (RON91 based on bi weekly price survey)",
+    "month": "2022-03",
+    "in_usable_window": true,
+    "mom_lcu": 0.2646,
+    "mom_usd": 0.1335,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 6
+   },
+   {
+    "country": "Indonesia",
+    "iso3": "IDN",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Indonesia (Pertamina Dex diesel fuel with the highest Cetane number 53 with 50 PPM sulfur Euro4 standard)",
+    "month": "2022-07",
+    "in_usable_window": true,
+    "mom_lcu": 0.2044,
+    "mom_usd": 0.1811,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 10
+   },
+   {
+    "country": "Sri Lanka",
+    "iso3": "LKA",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Sri Lanka (Diesel)",
+    "month": "2022-03",
+    "in_usable_window": true,
+    "mom_lcu": 0.4545,
+    "mom_usd": 0.1531,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 10
+   },
+   {
+    "country": "Sri Lanka",
+    "iso3": "LKA",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Sri Lanka (Gasoline 92)",
+    "month": "2022-03",
+    "in_usable_window": true,
+    "mom_lcu": 0.435,
+    "mom_usd": 0.1377,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 10
+   },
+   {
+    "country": "Latvia",
+    "iso3": "LVA",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Latvia",
+    "month": "2022-03",
+    "in_usable_window": true,
+    "mom_lcu": 0.2158,
+    "mom_usd": 0.1796,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 7
+   },
+   {
+    "country": "Malawi",
+    "iso3": "MWI",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Malawi",
+    "month": "2022-06",
+    "in_usable_window": true,
+    "mom_lcu": 0.3061,
+    "mom_usd": 0.0791,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 10
+   },
+   {
+    "country": "Malawi",
+    "iso3": "MWI",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Malawi",
+    "month": "2023-11",
+    "in_usable_window": true,
+    "mom_lcu": 0.424,
+    "mom_usd": 0.0847,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 12
+   },
+   {
+    "country": "Malawi",
+    "iso3": "MWI",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Malawi",
+    "month": "2022-06",
+    "in_usable_window": true,
+    "mom_lcu": 0.4486,
+    "mom_usd": 0.1967,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 10
+   },
+   {
+    "country": "Malawi",
+    "iso3": "MWI",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Malawi",
+    "month": "2023-11",
+    "in_usable_window": true,
+    "mom_lcu": 0.449,
+    "mom_usd": 0.1038,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 12
+   },
+   {
+    "country": "Nigeria",
+    "iso3": "NGA",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Nigeria (Premium motor spirit) based on price survey - Lagos",
+    "month": "2021-03",
+    "in_usable_window": true,
+    "mom_lcu": 0.2248,
+    "mom_usd": 0.1623,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 6
+   },
+   {
+    "country": "Russian Federation",
+    "iso3": "RUS",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Russia (AI-92) - Moscow Average",
+    "month": "2024-11",
+    "in_usable_window": false,
+    "mom_lcu": 0.2588,
+    "mom_usd": 0.1976,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 10
+   },
+   {
+    "country": "Sierra Leone",
+    "iso3": "SLE",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Sierra Leone",
+    "month": "2022-07",
+    "in_usable_window": true,
+    "mom_lcu": 0.2222,
+    "mom_usd": 0.1985,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 6
+   },
+   {
+    "country": "Sierra Leone",
+    "iso3": "SLE",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Sierra Leone",
+    "month": "2019-07",
+    "in_usable_window": true,
+    "mom_lcu": 0.2143,
+    "mom_usd": 0.19,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 10
+   },
+   {
+    "country": "Turkey",
+    "iso3": "TUR",
+    "fuel": "gasoline",
+    "grade": "premium",
+    "series": "Turkey (95 Unleaded Gasoline) - Ankara",
+    "month": "2021-12",
+    "in_usable_window": true,
+    "mom_lcu": 0.2097,
+    "mom_usd": -0.0404,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 7
+   },
+   {
+    "country": "Zambia",
+    "iso3": "ZMB",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Zambia",
+    "month": "2021-03",
+    "in_usable_window": true,
+    "mom_lcu": 0.2173,
+    "mom_usd": 0.1946,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 9
+   },
+   {
+    "country": "Zambia",
+    "iso3": "ZMB",
+    "fuel": "gasoline",
+    "grade": "regular",
+    "series": "Zambia",
+    "month": "2021-01",
+    "in_usable_window": true,
+    "mom_lcu": 0.2009,
+    "mom_usd": 0.19,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 11
+   },
+   {
+    "country": "Zimbabwe",
+    "iso3": "ZWE",
+    "fuel": "diesel",
+    "grade": "diesel",
+    "series": "Zimbabwe",
+    "month": "2022-03",
+    "in_usable_window": true,
+    "mom_lcu": 0.2446,
+    "mom_usd": 0.1335,
+    "why": "usd_rise_below_20pct",
+    "n_prev12_changes_under_2pct": 6
+   }
+  ],
+  "lcu_rise_but_usd_missing_not_counted_as_currency_driven": {
+   "count_all": 12,
+   "by_country": {
+    "diesel": {
+     "Congo, Rep.": 1,
+     "Mauritania": 1,
+     "Myanmar": 1,
+     "Syrian Arab Republic": 1
+    },
+    "gasoline": {
+     "Congo, Rep.": 1,
+     "Equatorial Guinea": 1,
+     "Mauritania": 1,
+     "Myanmar": 1,
+     "Syrian Arab Republic": 1,
+     "Tunisia": 1,
+     "Venezuela, RB": 2
+    }
+   },
+   "list": [
+    {
+     "country": "Congo, Rep.",
+     "iso3": "COG",
+     "fuel": "diesel",
+     "grade": "diesel",
+     "series": "Congo",
+     "month": "2023-10",
+     "in_usable_window": true,
+     "mom_lcu": 0.25,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 11
+    },
+    {
+     "country": "Congo, Rep.",
+     "iso3": "COG",
+     "fuel": "gasoline",
+     "grade": "regular",
+     "series": "Congo",
+     "month": "2023-07",
+     "in_usable_window": true,
+     "mom_lcu": 0.24,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 11
+    },
+    {
+     "country": "Equatorial Guinea",
+     "iso3": "GNQ",
+     "fuel": "gasoline",
+     "grade": "regular",
+     "series": "Equatorial Guinea",
+     "month": "2025-03",
+     "in_usable_window": false,
+     "mom_lcu": 0.303,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 12
+    },
+    {
+     "country": "Myanmar",
+     "iso3": "MMR",
+     "fuel": "diesel",
+     "grade": "diesel",
+     "series": "Myanmar (Diesel Normal)",
+     "month": "2022-09",
+     "in_usable_window": true,
+     "mom_lcu": 8.3764,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 12
+    },
+    {
+     "country": "Myanmar",
+     "iso3": "MMR",
+     "fuel": "gasoline",
+     "grade": "regular",
+     "series": "Myanmar (Gasoline Octane 92)",
+     "month": "2022-09",
+     "in_usable_window": true,
+     "mom_lcu": 5.4819,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 12
+    },
+    {
+     "country": "Mauritania",
+     "iso3": "MRT",
+     "fuel": "diesel",
+     "grade": "diesel",
+     "series": "Mauritania",
+     "month": "2022-08",
+     "in_usable_window": true,
+     "mom_lcu": 0.3261,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 12
+    },
+    {
+     "country": "Mauritania",
+     "iso3": "MRT",
+     "fuel": "gasoline",
+     "grade": "regular",
+     "series": "Mauritania",
+     "month": "2022-08",
+     "in_usable_window": true,
+     "mom_lcu": 0.2374,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 12
+    },
+    {
+     "country": "Syrian Arab Republic",
+     "iso3": "SYR",
+     "fuel": "diesel",
+     "grade": "diesel",
+     "series": "Syria (diesel subsidized)",
+     "month": "2023-08",
+     "in_usable_window": true,
+     "mom_lcu": 1.8571,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 11
+    },
+    {
+     "country": "Syrian Arab Republic",
+     "iso3": "SYR",
+     "fuel": "gasoline",
+     "grade": "regular",
+     "series": "Syria (Gasoline 90 unsubsidized)",
+     "month": "2023-08",
+     "in_usable_window": true,
+     "mom_lcu": 1.6667,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 10
+    },
+    {
+     "country": "Tunisia",
+     "iso3": "TUN",
+     "fuel": "gasoline",
+     "grade": "premium",
+     "series": "Tunisia (Unleaded Gasoline)",
+     "month": "2022-02",
+     "in_usable_window": true,
+     "mom_lcu": 0.2299,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 9
+    },
+    {
+     "country": "Venezuela, RB",
+     "iso3": "VEN",
+     "fuel": "gasoline",
+     "grade": "regular",
+     "series": "Venezuela (Regular Gasoline 91 subsidized)",
+     "month": "2020-06",
+     "in_usable_window": false,
+     "mom_lcu": 4999.0,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 12
+    },
+    {
+     "country": "Venezuela, RB",
+     "iso3": "VEN",
+     "fuel": "gasoline",
+     "grade": "regular",
+     "series": "Venezuela (Regular Gasoline 91 subsidized)",
+     "month": "2023-05",
+     "in_usable_window": true,
+     "mom_lcu": 5.0,
+     "mom_usd": null,
+     "why": "usd_missing",
+     "n_prev12_changes_under_2pct": 12
+    }
+   ]
+  }
+ },
+ "well_known_reform_checks": {
+  "NGA_premium_2023": [
+   {
+    "series": "Nigeria (Premium motor spirit) based on price survey - Abuja",
+    "lcu": {
+     "2023-03": 222.909,
+     "2023-04": 220.45,
+     "2023-05": 195.0,
+     "2023-06": 539.143,
+     "2023-07": 616.833,
+     "2023-08": 617.6,
+     "2023-09": 617.78
+    },
+    "usd": {
+     "2023-03": 0.484,
+     "2023-04": 0.478,
+     "2023-05": 0.421,
+     "2023-06": 0.896,
+     "2023-07": 0.795,
+     "2023-08": 0.805,
+     "2023-09": 0.803
+    }
+   },
+   {
+    "series": "Nigeria (Premium motor spirit) based on price survey - Kano",
+    "lcu": {
+     "2023-03": 290.417,
+     "2023-04": 273.333,
+     "2023-05": 229.316,
+     "2023-06": 561.818,
+     "2023-07": 621.545,
+     "2023-08": 627.0,
+     "2023-09": 625.0
+    },
+    "usd": {
+     "2023-03": 0.63,
+     "2023-04": 0.592,
+     "2023-05": 0.495,
+     "2023-06": 0.934,
+     "2023-07": 0.801,
+     "2023-08": 0.818,
+     "2023-09": 0.813
+    }
+   },
+   {
+    "series": "Nigeria (Premium motor spirit) based on price survey - Lagos",
+    "lcu": {
+     "2023-03": 212.75,
+     "2023-04": 207.714,
+     "2023-05": 213.889,
+     "2023-06": 538.133,
+     "2023-07": 615.1,
+     "2023-08": 620.688,
+     "2023-09": 624.889
+    },
+    "usd": {
+     "2023-03": 0.462,
+     "2023-04": 0.45,
+     "2023-05": 0.462,
+     "2023-06": 0.894,
+     "2023-07": 0.793,
+     "2023-08": 0.809,
+     "2023-09": 0.812
+    }
+   },
+   {
+    "series": "Nigeria (regulated official gasoline price)",
+    "lcu": {
+     "2023-03": 189.0,
+     "2023-04": 189.0,
+     "2023-05": 189.0,
+     "2023-06": null,
+     "2023-07": null,
+     "2023-08": null,
+     "2023-09": null
+    },
+    "usd": {
+     "2023-03": 0.41,
+     "2023-04": 0.41,
+     "2023-05": 0.408,
+     "2023-06": null,
+     "2023-07": null,
+     "2023-08": null,
+     "2023-09": null
+    }
+   }
+  ],
+  "NGA_premium_2024": [
+   {
+    "series": "Nigeria (Premium motor spirit) based on price survey - Abuja",
+    "lcu": {
+     "2024-03": 695.6,
+     "2024-04": 670.0,
+     "2024-05": 662.73,
+     "2024-06": 696.0,
+     "2024-07": 677.0,
+     "2024-08": 705.25,
+     "2024-09": 1025.0,
+     "2024-10": 1124.612
+    },
+    "usd": {
+     "2024-03": 0.458,
+     "2024-04": 0.54,
+     "2024-05": 0.456,
+     "2024-06": 0.464,
+     "2024-07": 0.428,
+     "2024-08": 0.442,
+     "2024-09": 0.87,
+     "2024-10": 0.867
+    }
+   },
+   {
+    "series": "Nigeria (Premium motor spirit) based on price survey - Kano",
+    "lcu": {
+     "2024-03": 685.714,
+     "2024-04": 700.0,
+     "2024-05": 792.86,
+     "2024-06": 715.455,
+     "2024-07": 755.357,
+     "2024-08": 881.429,
+     "2024-09": 1051.2,
+     "2024-10": 1170.833
+    },
+    "usd": {
+     "2024-03": 0.452,
+     "2024-04": 0.565,
+     "2024-05": 0.546,
+     "2024-06": 0.477,
+     "2024-07": 0.478,
+     "2024-08": 0.553,
+     "2024-09": 0.86,
+     "2024-10": 0.857
+    }
+   },
+   {
+    "series": "Nigeria (Premium motor spirit) based on price survey - Lagos",
+    "lcu": {
+     "2024-03": 630.75,
+     "2024-04": 602.55,
+     "2024-05": 636.8,
+     "2024-06": 626.941,
+     "2024-07": 693.824,
+     "2024-08": 765.294,
+     "2024-09": 1000.476,
+     "2024-10": 1080.952
+    },
+    "usd": {
+     "2024-03": 0.416,
+     "2024-04": 0.486,
+     "2024-05": 0.438,
+     "2024-06": 0.418,
+     "2024-07": 0.439,
+     "2024-08": 0.48,
+     "2024-09": 0.785,
+     "2024-10": 0.782
+    }
+   },
+   {
+    "series": "Nigeria (regulated official gasoline price)",
+    "lcu": {
+     "2024-03": null,
+     "2024-04": null,
+     "2024-05": null,
+     "2024-06": null,
+     "2024-07": null,
+     "2024-08": null,
+     "2024-09": null,
+     "2024-10": null
+    },
+    "usd": {
+     "2024-03": null,
+     "2024-04": null,
+     "2024-05": null,
+     "2024-06": null,
+     "2024-07": null,
+     "2024-08": null,
+     "2024-09": null,
+     "2024-10": null
+    }
+   }
+  ],
+  "IDN_regular_2022": [
+   {
+    "series": "Indonesia (Pertalite subsidized fuel RON 90)",
+    "lcu": {
+     "2022-07": 7650.0,
+     "2022-08": 7650.0,
+     "2022-09": 10000.0,
+     "2022-10": 10000.0
+    },
+    "usd": {
+     "2022-07": 0.511,
+     "2022-08": 0.515,
+     "2022-09": 0.667,
+     "2022-10": 0.648
+    }
+   },
+   {
+    "series": "Indonesia (Pertamax fuel RON at least 92)",
+    "lcu": {
+     "2022-07": 12500.0,
+     "2022-08": 12500.0,
+     "2022-09": 14500.0,
+     "2022-10": 13900.0
+    },
+    "usd": {
+     "2022-07": 0.834,
+     "2022-08": 0.842,
+     "2022-09": 0.968,
+     "2022-10": 0.9
+    }
+   }
+  ],
+  "EGY_regular_2019": [
+   {
+    "series": "Egypt (Gasoline 80)",
+    "lcu": {
+     "2019-04": 5.5,
+     "2019-05": 6.75,
+     "2019-06": 6.75,
+     "2019-07": 6.75
+    },
+    "usd": {
+     "2019-04": 0.319,
+     "2019-05": 0.397,
+     "2019-06": 0.403,
+     "2019-07": 0.406
+    }
+   },
+   {
+    "series": "Egypt (Gasoline 92)",
+    "lcu": {
+     "2019-04": 6.75,
+     "2019-05": 8.0,
+     "2019-06": 8.0,
+     "2019-07": 8.0
+    },
+    "usd": {
+     "2019-04": 0.391,
+     "2019-05": 0.47,
+     "2019-06": 0.478,
+     "2019-07": 0.482
+    }
+   }
+  ],
+  "ANGOLA_diesel_2023_2024": [
+   {
+    "series": "Angola (Diesel)",
+    "lcu": {
+     "2023-05": 135.0,
+     "2023-06": 135.0,
+     "2023-07": 135.0,
+     "2023-08": 135.0,
+     "2023-09": 135.0,
+     "2023-10": 135.0,
+     "2023-11": 135.0,
+     "2023-12": 135.0,
+     "2024-01": 135.0,
+     "2024-02": 135.0,
+     "2024-03": 135.0,
+     "2024-04": 200.0
+    }
+   }
+  ],
+  "ANGOLA_premium_or_regular": [
+   {
+    "series": "Angola (Gasoline)",
+    "grade": "premium"
+   }
+  ],
+  "SDN_series": [],
+  "KAZ_series": [
+   {
+    "series": "Kazakhstan (AI-92)",
+    "grade": "regular"
+   },
+   {
+    "series": "Kazakhstan",
+    "grade": "diesel"
+   }
+  ],
+  "ECU_series": [
+   {
+    "series": "Ecuador (Extra Gasoline) 85 octane",
+    "grade": "regular"
+   },
+   {
+    "series": "Ecuador (Super Gasoline)",
+    "grade": "premium"
+   },
+   {
+    "series": "Ecuador (Diesel)",
+    "grade": "diesel"
+   }
+  ]
+ }
+}
