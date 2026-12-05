@@ -289,3 +289,13 @@ Rule: every number or adjective in a summary is copied from the result file with
 Tried: New York state voucher list against the adoption dataset by lottery arm (R64d), then Florida, Massachusetts and California records (R66).
 Failed: three districts with completed state-funded buses absent; four with completed later-round buses still "ordered"; only New York supports the check (Florida's inventory is eighteen months older, the rest are totals); vintage coverage 44% against a bar of 50%, bracket kept.
 Rule: report an announcement-based outcome on two readings (recorded as delivered; any stage) from the start, and do not call either a bound; a coverage bar that fails on the named field is not rescued by a broader field found afterwards.
+
+## 2026-12-05 — 2023 school-bus lottery as a second round: closed at the gate
+Tried: R68 Part B on the agency's award table (author-supplied) and the May 2024 waitlist; counts only, no outcome by arm.
+Failed: the table lists current awards; of about 555 districts selected, 416 remain (378 original selections), so 24–31% of the selected arm is missing and unidentifiable; listed-priority selectees 147–167 against a bar of 200; a "bound" I specified was shown by the checker to be mechanical and was dropped.
+Rule: an award table is not a selection list; before planning a replication on a programme's later round, check that the as-drawn selection is public, and never call an imputed-attrition contrast a bound.
+
+## 2026-12-05 — Hand-edited summary: same class of error three times in one day
+Tried: updating the lottery summary by hand after each new result (R66, R68).
+Failed: levels from one sample beside differences from another; a cost using the old divisor; sensitivities quoted from plan text with no result file; "no bus to rural priority districts" when 15% of buses went to rural-flagged districts; a plan heading timed after its commit.
+Rule: one generated table on one sample (R69) is the only source for summary numbers, and a line-by-line check against the files precedes any review; the check found 17 items even after the table existed.

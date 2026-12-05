@@ -28,3 +28,8 @@ would mean the six-class version was misleading and R70's figures would be withd
 ## Limits known in advance
 County values still leave out exposure on the bus and still assume one vintage everywhere; the vintage of the
 buses scrapped remains unknown. This improves the input's resolution, not its scope.
+
+## Status, 2026-12-05: not run
+Launching this stage was refused by the session's permission check (it involves installing an interpreter and
+running third-party code). I have not worked around that. Nothing was downloaded or installed. The stage waits on
+the author's explicit go-ahead; the plan above is unchanged.

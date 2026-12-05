@@ -1295,3 +1295,26 @@ Full record: `results/revival/R64_LOTTERY_PAPER_PLAN.md`; working summary: `LOTT
   labelled second-order result.
 * **Open, needs the author:** the Excel export of the agency's award table (2023 round, dollars paid, withdrawals,
   close-out). **Closed for now:** a measured downstream outcome (R55); vintage of scrapped buses (coverage 44%).
+
+### R68–R70: award records, one table, allocation rule; three desk reviews (2026-12-05)
+Record: `results/revival/R68_AWARD_RECORDS_PLAN.md`, `r69_main_table.md`, `R70_ALLOCATION_RULE_PLAN.md`; summary
+`LOTTERY_PAPER_SUMMARY.md` (regenerated from R69 and checked line by line, about 150 items).
+* **Author-supplied files:** the agency's award table (782 rows, both rounds) and federal spending records.
+* **R68.** All 341 name-matched district IDs agree with the official IDs. 44 of 391 selectees are no longer in the
+  table. On the agency's completion records the effect is 74.3 points (SE 3.1) against 75.9 (3.3) in the adoption
+  data; 71.6–72.6 if rebates not yet closed out are counted; 63.0 at any stage under any programme. The adoption
+  data lag for later rounds (37 closed out, 6 recorded). The 2023 lottery cannot be analysed as drawn.
+* **R69, main sample 369 / 889.** Award per additional bus USD 425,000 (351,000–538,000). 37% of 2022 projects sit
+  exactly at USD 395,000 per bus and 60% of 2023 priority projects at USD 345,000, the programme maxima.
+* **R70 (modelled; proposed by a reviewer; re-created independently).** The as-run allocation is consistent with a
+  random draw among priority applicants. Filling priority applicants' requests from the largest cities downward
+  would carry 1.60 times the published health benefit of the same buses (1.60–1.79 across variants; 1.29 with
+  climate added), serving about 259 priority districts instead of 358, none in the most rural counties. Dropping
+  the priority rule gains 12%. In levels, even the ranked rule gives about USD 101,500 per bus against an extra
+  cost of 156,000.
+* **Desk reviews (three fresh reviewers):** Article 10% / 5% / 5%; Analysis 30% / 15% / 20%; Brief Communication
+  20% / 25% / 20%. All three: a randomised result on a delivery count with no measured consequence is not an
+  Article at this journal. The third names Environmental Research Letters, Transportation Research Part D and
+  Energy Policy as better-than-even homes for the package as it stands.
+* **Not run:** R71 (county-level values from the valuation's public code) was refused by the session's permission
+  check and waits on the author.
