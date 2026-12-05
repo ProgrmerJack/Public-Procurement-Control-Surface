@@ -237,3 +237,12 @@ headline numbers in this plan, which is a limit on independence).
   less likely to hold a later-round award (SE 1.9; randomisation p = 0.03).
 * **Wording that follows.** The comparison is winning the 2022 draw against losing it while later rounds stayed
   open. It is not a comparison with no federal programme. Both readings of the outcome go in the main table.
+
+## R64e, specified 2026-12-05 before running: the effect by quarter (descriptive display of the same estimand)
+For each quarter from 2022 Q4 to the last quarter the adoption dataset records, among prioritised applicants
+(368 selected, 917 non-selected): the share of each arm with at least one electric bus (a) delivered or operating
+by that quarter and (b) at any stage by that quarter, and the state-adjusted difference with its state-clustered
+standard error, as in R54b. A bus is dated by the dataset's own stage dates; a bus with no date for a stage it has
+reached is counted from the last recorded quarter only, and the number of such buses is reported by arm. No test
+beyond the R54b difference each quarter; no new sample. If stage dates are missing for more than a quarter of the
+buses in either arm, the series is reported as unusable and no figure is drawn.
