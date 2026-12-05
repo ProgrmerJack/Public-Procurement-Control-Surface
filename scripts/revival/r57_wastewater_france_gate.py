@@ -368,8 +368,10 @@ def hb_window(code, stations, d0, d1, cutoff):
     return rows
 
 
-def stage_fetch(param_codes=None, chunk=40, samples=("primary",), tag="primary"):
+def stage_fetch(param_codes=None, chunk=40, samples=("primary",), tag="primary", exclude_primary_stations=False):
     cut = station_cutoffs(samples)
+    if exclude_primary_stations:                      # stations already fetched under the primary tag keep their (pre-cutoff) files
+        cut = cut[~cut.index.isin(station_cutoffs(("primary",)).index)]
     for code, name in PARAMS.items():
         if param_codes and code not in param_codes:
             continue
@@ -462,16 +464,18 @@ def stage_presence():
 OK_UNITS = {"1335": {"169", "162"}, "1313": {"175"}, "1433": {"176", "162"}, "1350": {"177"}}
 
 
-def load_values(code, samples=("primary",), strict=False, tag="primary"):
+def load_values(code, samples=("primary",), strict=False, tags=("primary",)):
     """annual station table. EVERY station-year at or after the station's cutoff year is dropped here, before any statistic, and asserted gone.
     cutoff = min true commissioning year over the events (of `samples`) the station is paired with; strict=True uses all dated plants."""
     name = PARAMS[code]
-    fs = sorted(glob.glob(f"{VALS}/{name}/{tag}_cut*_*.parquet"))
+    fs = sorted(f for tg in tags for f in glob.glob(f"{VALS}/{name}/{tg}_cut*_*.parquet"))
     d = pd.concat([pd.read_parquet(f) for f in fs], ignore_index=True)
     d = d[d.code_station.notna()].copy()
     cut = station_cutoffs(("all_dated",) if strict else samples)
     if strict:
         cut = pd.concat([cut, station_cutoffs(samples)], axis=1).min(axis=1)
+    for c_ in ["resultat", "limite_quantification", "limite_detection"]:
+        d[c_] = pd.to_numeric(d[c_], errors="coerce")
     d["year"] = pd.to_datetime(d.date_prelevement).dt.year
     d["cutoff"] = d.code_station.map(cut)
     n0 = len(d)
@@ -546,43 +550,55 @@ def build_stacks(ev, pr, sy, spec):
         return [(y, ser.loc[y]) for y in yrs]
 
     n_ev_a = n_ev_b = 0
+    down_by = {c: g.site.unique() for c, g in down.groupby("code")}
+    up_by = {c: g.site.unique() for c, g in up.groupby("code")}
+    ctrl_cache = {}
+
+    def controls_for(Y, F):
+        """all eligible stations whose earliest downstream event year is >= Y+5 (cached per Y)"""
+        if Y not in ctrl_cache:
+            d = {}
+            for s_ in sites_by_dmin[sites_by_dmin >= Y + 5].index:
+                if s_ in basin.index:
+                    r_ = window_rows(s_, Y, F)
+                    if r_ is not None:
+                        d[s_] = r_
+            ctrl_cache[Y] = d
+        return ctrl_cache[Y]
+
     for code, e in ev.iterrows():
         Y = int(e.year); F = Y - 4
-        D = down[down.code == code].site.unique()
-        U = up[up.code == code].site.unique()
+        D = down_by.get(code, [])
+        if len(D) == 0:
+            continue
+        U = up_by.get(code, [])
         Dr = {s: window_rows(s, Y, F) for s in D}
         Dr = {s: r for s, r in Dr.items() if r is not None and s in basin.index}
         if not Dr:
             continue
         Ur = {s: window_rows(s, Y, F) for s in U if s not in Dr}
         Ur = {s: r for s, r in Ur.items() if r is not None and s in basin.index}
+        post_ = lambda y_: int(y_ - F > 0 or (y_ == F))
         if Ur:
             n_ev_a += 1
             for s, r in Dr.items():
                 for y, v in r:
-                    rows_a.append((code, s, y - F, y, v, 1, basin[s]))
+                    rows_a.append((code, s, y - F, y, v, 1, basin[s], post_(y)))
             for s, r in Ur.items():
                 for y, v in r:
-                    rows_a.append((code, s, y - F, y, v, 0, basin[s]))
+                    rows_a.append((code, s, y - F, y, v, 0, basin[s], post_(y)))
         # design b: stations whose earliest downstream event is >= Y + 5 years later, not paired with this event
         paired_here = set(D) | set(U)
-        later = sites_by_dmin[sites_by_dmin >= Y + 5].index
-        Cr = {}
-        for s in later:
-            if s in paired_here or s not in basin.index:
-                continue
-            r = window_rows(s, Y, F)
-            if r is not None:
-                Cr[s] = r
+        Cr = {s: r for s, r in controls_for(Y, F).items() if s not in paired_here}
         if Cr:
             n_ev_b += 1
             for s, r in Dr.items():
                 for y, v in r:
-                    rows_b.append((code, s, y - F, y, v, 1, basin[s]))
+                    rows_b.append((code, s, y - F, y, v, 1, basin[s], post_(y)))
             for s, r in Cr.items():
                 for y, v in r:
-                    rows_b.append((code, s, y - F, y, v, 0, basin[s]))
-    cols = ["stack", "site", "t", "year", "y", "treat", "basin"]
+                    rows_b.append((code, s, y - F, y, v, 0, basin[s], post_(y)))
+    cols = ["stack", "site", "t", "year", "y", "treat", "basin", "post"]
     A = pd.DataFrame(rows_a, columns=cols)
     B = pd.DataFrame(rows_b, columns=cols)
     stats["events_in_design_a"] = n_ev_a
@@ -593,9 +609,9 @@ def build_stacks(ev, pr, sy, spec):
 class FE:
     """alternating-projection absorber for station x stack and basin x year x stack effects"""
     def __init__(self, df):
-        self.stack = pd.factorize(df.stack)[0]
-        g1 = pd.factorize(df.stack.astype(str) + "|" + df.site.astype(str))[0]
-        g2 = pd.factorize(df.stack.astype(str) + "|" + df.basin.astype(str) + "|" + df.year.astype(str))[0]
+        self.stack = pd.factorize(df["stack"])[0]
+        g1 = pd.factorize(df["stack"].astype(str) + "|" + df.site.astype(str))[0]
+        g2 = pd.factorize(df["stack"].astype(str) + "|" + df.basin.astype(str) + "|" + df.year.astype(str))[0]
         self.groups = [(g1, np.bincount(g1)), (g2, np.bincount(g2))]
         self.G = int(self.stack.max() + 1) if len(df) else 0
         self.iters = []
@@ -648,18 +664,19 @@ def run_design(df, mode, label, ndraw=NDRAW, seed=SEED):
         return {"label": label, "n_rows": 0}
     fe = FE(df)
     ytil = fe.demean(df.y.values)
-    b, se, G = estimate(fe, ytil, df.treat.values.astype(float))
+    post = df.post.values.astype(float)
+    b, se, G = estimate(fe, ytil, df.treat.values.astype(float) * post)
     rng = np.random.default_rng(seed)
     draws = []
     for i in range(ndraw):
         xp = permute_labels(df, mode, rng)
-        bb, _, _ = estimate(fe, ytil, xp, want_se=False)
+        bb, _, _ = estimate(fe, ytil, xp * post, want_se=False)
         draws.append(bb)
     draws = np.array(draws)
     ok = draws[~np.isnan(draws)]
     lo, hi = np.percentile(ok, [2.5, 97.5])
     nst = df.drop_duplicates(["stack", "site"])
-    return {"label": label, "n_rows": int(len(df)), "n_stacks_events": int(df.stack.nunique()),
+    return {"label": label, "n_rows": int(len(df)), "n_stacks_events": int(df["stack"].nunique()),
             "n_station_stack_pairs": int(len(nst)), "n_distinct_stations": int(df.site.nunique()),
             "n_treated_station_stack_pairs": int(nst.treat.sum()), "n_control_station_stack_pairs": int((nst.treat == 0).sum()),
             "clusters_with_variation": G, "estimate": b, "se_cluster_plant": se, "ci95_normal": [b - 1.96 * se, b + 1.96 * se] if se == se else None,
@@ -767,3 +784,6 @@ if __name__ == "__main__":
         stage_analyse()
     elif st == "fetch":
         stage_fetch(param_codes=sys.argv[2].split(",") if len(sys.argv) > 2 else None)
+    elif st == "fetch_u2000":
+        stage_fetch(param_codes=sys.argv[2].split(",") if len(sys.argv) > 2 else None, samples=("primary", "under2000"), tag="u2000",
+                    exclude_primary_stations=True)
