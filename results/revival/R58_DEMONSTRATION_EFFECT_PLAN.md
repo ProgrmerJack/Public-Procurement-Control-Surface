@@ -63,3 +63,16 @@ If any fails: reported, diagnosed, not relaxed; the estimate is not computed.
 * If the bar holds, the estimate is computed once for outcomes (a), (b), (c) at 50 km, with 25 and 100 km as
   secondary, and for regular districts only (charters excluded) as a stated secondary sample.
 * If it fails, the direction is closed for these data: district-level adoption is too sparse to see spread.
+
+## R58b result (2026-12-05; `results/revival/r58b_demonstration_effect.json`): fails on precision; closed for these data
+* Sample 18,942 non-selected districts. Balance holds (joint randomisation p = 0.47; every variable above 0.45).
+  Variation holds (SD 0.73).
+* Precision: the test could see ±0.96 points per nearby winner. A selectee has on average 40.9 non-selected
+  districts within 50 km (median 19), so the bound on total spread is 0.39 districts per selectee, about half the
+  direct effect, against the bar of a quarter (0.19). The estimate was not computed.
+* Base rates of any later commitment: 4.3% among non-applicants, 22.3% among prioritised losers, 37.9% among
+  non-prioritised losers.
+* As stated before the run, the direction is closed for these data: later adoption is too rare at district level to
+  detect spread of the size that would matter. What would lift it: pooling the 2023 and 2024 lottery rounds when
+  their delivery data mature, or bus-level adoption timing.
+* The identification itself worked (balance held in both samples). That is worth keeping for a later round.

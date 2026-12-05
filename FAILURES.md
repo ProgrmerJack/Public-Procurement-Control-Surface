@@ -254,3 +254,8 @@ Rule: a randomisation bar must permute treatment status, not dates within the tr
 Tried: R55 gate, pre-lottery years and random fake labels only; SEDA district scores, ED Data Express absenteeism.
 Failed: detectable effect ±0.02 SD against a benchmark of 0.008–0.015 SD (awards replaced a median 16.7% of a fleet); no absenteeism file after 2022-23.
 Rule: district averages cannot see a few buses; wait for 2023-24+ attendance, pool later lottery rounds, or use pupil- or route-level data.
+
+## 2026-12-05 — Bus lottery demonstration effect (winners nearby → later adoption): closed after one redesign (precision)
+Tried: R58 then R58b; recentred exposure to randomly drawn winners within 50 km; 917, 1,534, then 18,942 non-selected districts.
+Failed: balance held, but precision allows only ±0.96 points per nearby winner; with 41 neighbours per winner that bounds spread at half the direct effect (bar: a quarter).
+Rule: with a 4% base rate of later adoption, one lottery round cannot see neighbour effects; pool rounds or use adoption timing before retrying.

@@ -406,6 +406,324 @@ def stage_fetch(param_codes=None, chunk=40, samples=("primary",), tag="primary")
                   open(f"{outd}/manifest_{tag}.json", "w"))
 
 
+# ----------------------------------------------------------------------------------------------- 5. bar 1: presence only
+def stage_presence():
+    """Bar 1 from the station-presence files ONLY (station, year, number of analyses); no value is read here."""
+    ev, pr = get_events_pairs("primary")
+    out = {}
+    for code, name in PARAMS.items():
+        M = load_presence(code)
+        A = M.values
+        cs = np.c_[np.zeros(len(M), int), A.cumsum(1)]
+        idx = pd.Series(np.arange(len(M)), index=M.index)
+
+        def cnt(si, lo, hi):
+            lo, hi = max(lo, 2000), min(hi, 2024)
+            return cs[si, hi - 2000 + 1] - cs[si, lo - 2000]
+        p = pr[pr.site.isin(M.index)].copy()
+        si = idx.loc[p.site].values
+        p["before5"] = [cnt(s_, y - 5, y - 1) for s_, y in zip(si, p.year)]      # years Y-5..Y-1 with >= 1 analysis (commissioning year excluded)
+        p["after5"] = [cnt(s_, y + 1, y + 5) for s_, y in zip(si, p.year)]       # years Y+1..Y+5 (presence only; capped by 2024)
+        p["ok"] = (p.before5 >= 3) & (p.after5 >= 3)
+        res = {}
+        for km in (5, 10, 20):
+            q = p[p.km <= km]
+            d = set(q[(q.dir == "down") & q.ok].code)
+            u = set(q[(q.dir == "up") & q.ok].code)
+            res[f"{km}km"] = {"events_with_usable_downstream_station": len(d), "of_which_also_usable_upstream_station": len(d & u),
+                              "events_with_usable_upstream_station": len(u)}
+        d20 = set(p[(p.dir == "down") & p.ok].code)
+        u20 = set(p[(p.dir == "up") & p.ok].code)
+        both = d20 & u20
+        evf = ev.assign(has_down=ev.index.isin(d20), has_both=ev.index.isin(both))
+        res["20km_by_event_year"] = {int(y): [int(len(g)), int(g.has_down.sum()), int(g.has_both.sum())] for y, g in evf.groupby("year")}
+        res["20km_by_event_year_note"] = "[primary events, with usable downstream station, with usable downstream and upstream]"
+        flagfree = ev[~ev.flag_hard & ~ev.flag_soft].index
+        res["20km_flag_free_events"] = {"n_events": int(len(flagfree)), "with_usable_downstream": len(d20 & set(flagfree)), "with_both": len(both & set(flagfree))}
+        nj = ev[~ev.flag_jan1].index
+        res["20km_excluding_all_jan1_dates"] = {"n_events": int(len(nj)), "with_usable_downstream": len(d20 & set(nj)), "with_both": len(both & set(nj))}
+        res["20km_by_size"] = {sz: {"events": int((ev["size"] == sz).sum()), "with_usable_downstream": len(d20 & set(ev[ev["size"] == sz].index)),
+                                    "with_both": len(both & set(ev[ev["size"] == sz].index))} for sz in ["2000-9999", "10000+"]}
+        res["20km_by_coordinate_source"] = {cs_: {"events": int((ev.coord_source == cs_).sum()), "with_usable_downstream": len(d20 & set(ev[ev.coord_source == cs_].index))}
+                                            for cs_ in ["discharge_point", "plant"]}
+        res["events_with_any_station_with_presence_downstream"] = int(p[p.dir == "down"].code.nunique())
+        out[name] = res
+    # network coverage of the primary events
+    es = pd.read_parquet(f"{DER}/event_snap.parquet").set_index("code")
+    out["primary_events_snapped_to_river_network"] = {"n": int(len(ev)), "snapped": int(es.snapped.reindex(ev.index).sum()),
+                                                      "snap_tolerance_km": SNAP_TOL_KM}
+    out["gate_bar_1_definition"] = ("ammonium; station-years with >=1 analysis (presence files); >=3 in Y-5..Y-1 and >=3 in Y+1..Y+5 (Y excluded), "
+                                    "downstream station within 20 km along HydroRIVERS; after-years never read as values")
+    json.dump(out, open(f"{DER}/bar1_presence.json", "w"), indent=1)
+    return out
+
+
+# ----------------------------------------------------------------------------------------------- 6. values: load with the cutoff drop
+OK_UNITS = {"1335": {"169", "162"}, "1313": {"175"}, "1433": {"176", "162"}, "1350": {"177"}}
+
+
+def load_values(code, samples=("primary",), strict=False, tag="primary"):
+    """annual station table. EVERY station-year at or after the station's cutoff year is dropped here, before any statistic, and asserted gone.
+    cutoff = min true commissioning year over the events (of `samples`) the station is paired with; strict=True uses all dated plants."""
+    name = PARAMS[code]
+    fs = sorted(glob.glob(f"{VALS}/{name}/{tag}_cut*_*.parquet"))
+    d = pd.concat([pd.read_parquet(f) for f in fs], ignore_index=True)
+    d = d[d.code_station.notna()].copy()
+    cut = station_cutoffs(("all_dated",) if strict else samples)
+    if strict:
+        cut = pd.concat([cut, station_cutoffs(samples)], axis=1).min(axis=1)
+    d["year"] = pd.to_datetime(d.date_prelevement).dt.year
+    d["cutoff"] = d.code_station.map(cut)
+    n0 = len(d)
+    d = d[d.cutoff.notna()]
+    n_nocut = n0 - len(d)
+    late = d.year >= d.cutoff
+    n_late = int(late.sum())
+    d = d[~late]                                                               # <-- the drop
+    assert (d.year < d.cutoff).all(), "a value dated at or after a station's cutoff year survived"      # <-- the assertion
+    assert d.year.max() < cut.reindex(d.code_station).max() if len(d) else True
+    stats = {"rows_loaded": int(n0), "rows_without_cutoff": int(n_nocut), "rows_dropped_at_or_after_cutoff": n_late}
+    # keep water analyses: support unknown(0)/water(3); fraction raw(23)/aqueous phase(3); expected units; a result present
+    keep = d.code_support.isin(["0", "3"]) & d.code_fraction.isin(["23", "3"]) & d.code_unite.isin(OK_UNITS[code]) & d.resultat.notna() & (d.code_remarque != "0")
+    stats["rows_dropped_support_fraction_unit_or_missing"] = int((~keep).sum())
+    d = d[keep].copy()
+    lq = d.limite_quantification
+    rem_below = d.code_remarque.isin(["10", "2"])
+    # remark 10 with a value above the recorded quantification limit is an inconsistent flag: treated as quantified
+    inconsistent = rem_below & lq.notna() & (d.resultat > lq)
+    below = rem_below & ~inconsistent
+    d["below"] = below
+    d["limit"] = np.where(below, np.where(lq.notna(), lq, d.resultat), np.nan)
+    d["val"] = np.where(below, 0.5 * d.limit, d.resultat)
+    bad = ~(d.val > 0)
+    stats["rows_nonpositive_dropped"] = int(bad.sum())
+    stats["rows_remark_below_but_value_above_recorded_LQ_treated_as_quantified"] = int(inconsistent.sum())
+    d = d[~bad].copy()
+    d["lv"] = np.log(d.val)
+    g = d.groupby(["code_station", "year"]).agg(ly=("lv", "mean"), n=("lv", "size"), n_below=("below", "sum"),
+                                                 lim_med=("limit", "median"), lim_min=("limit", "min"), lim_max=("limit", "max")).reset_index()
+    g = g.rename(columns={"code_station": "site"})
+    g["share_below"] = g.n_below / g.n
+    g["cutoff"] = g.site.map(cut)
+    assert (g.year < g.cutoff).all()
+    stats["station_years"] = int(len(g)); stats["stations"] = int(g.site.nunique()); stats["analyses"] = int(len(d))
+    stats["analyses_below_limit_share"] = float(d.below.mean())
+    stats["limit_used_quantiles_mg_per_L_(0,10,50,90,100)"] = [float(x) for x in np.nanpercentile(d.limit, [0, 10, 50, 90, 100])] if d.below.any() else None
+    return g, stats
+
+
+# ----------------------------------------------------------------------------------------------- 7. design: stacks, FWL regression, randomisation
+def station_basin(pr, ev):
+    """basin (circonscription administrative de bassin of the Sandre plant layer) of a station = basin of its nearest paired primary event"""
+    x = pr.sort_values("km").drop_duplicates("site")
+    return pd.Series(ev.basin.reindex(x.code).values, index=x.site.values)
+
+
+def build_stacks(ev, pr, sy, spec):
+    """Placebo stacks from pre-event station-years only. For event e with true year Y: fake year F = Y - 4, window F-5..F+3 truncated at Y-1
+    (and, per station, at its cutoff-1 because later station-years do not exist in `sy`). t = year - F; t = 0 dropped unless spec['keep_t0'].
+    Returns rows for design 'a' (upstream controls) and design 'b' (downstream stations of events >= 5 years later)."""
+    NPRE, NPOST = spec.get("min_pre", 3), spec.get("min_post", 2)
+    basin = station_basin(pr, ev)
+    sy = sy[sy.site.isin(pr.site.unique())]
+    by_site = {s: g.set_index("year").ly for s, g in sy.groupby("site")}
+    down = pr[pr.dir == "down"]
+    up = pr[pr.dir == "up"]
+    dmin = down.groupby("site").year.min()                 # earliest event year for which the station is downstream
+    sites_by_dmin = dmin.sort_values()
+    rows_a, rows_b = [], []
+    stats = {"events_considered": int(len(ev))}
+
+    def window_rows(site, Y, F):
+        ser = by_site.get(site)
+        if ser is None:
+            return None
+        yrs = [y for y in ser.index if F - 5 <= y <= Y - 1 and (y != F or spec.get("keep_t0", False))]
+        pre = [y for y in yrs if y < F]
+        post = [y for y in yrs if y > F or (y == F and spec.get("keep_t0", False))]
+        if len(pre) < NPRE or len(post) < NPOST:
+            return None
+        return [(y, ser.loc[y]) for y in yrs]
+
+    n_ev_a = n_ev_b = 0
+    for code, e in ev.iterrows():
+        Y = int(e.year); F = Y - 4
+        D = down[down.code == code].site.unique()
+        U = up[up.code == code].site.unique()
+        Dr = {s: window_rows(s, Y, F) for s in D}
+        Dr = {s: r for s, r in Dr.items() if r is not None and s in basin.index}
+        if not Dr:
+            continue
+        Ur = {s: window_rows(s, Y, F) for s in U if s not in Dr}
+        Ur = {s: r for s, r in Ur.items() if r is not None and s in basin.index}
+        if Ur:
+            n_ev_a += 1
+            for s, r in Dr.items():
+                for y, v in r:
+                    rows_a.append((code, s, y - F, y, v, 1, basin[s]))
+            for s, r in Ur.items():
+                for y, v in r:
+                    rows_a.append((code, s, y - F, y, v, 0, basin[s]))
+        # design b: stations whose earliest downstream event is >= Y + 5 years later, not paired with this event
+        paired_here = set(D) | set(U)
+        later = sites_by_dmin[sites_by_dmin >= Y + 5].index
+        Cr = {}
+        for s in later:
+            if s in paired_here or s not in basin.index:
+                continue
+            r = window_rows(s, Y, F)
+            if r is not None:
+                Cr[s] = r
+        if Cr:
+            n_ev_b += 1
+            for s, r in Dr.items():
+                for y, v in r:
+                    rows_b.append((code, s, y - F, y, v, 1, basin[s]))
+            for s, r in Cr.items():
+                for y, v in r:
+                    rows_b.append((code, s, y - F, y, v, 0, basin[s]))
+    cols = ["stack", "site", "t", "year", "y", "treat", "basin"]
+    A = pd.DataFrame(rows_a, columns=cols)
+    B = pd.DataFrame(rows_b, columns=cols)
+    stats["events_in_design_a"] = n_ev_a
+    stats["events_in_design_b"] = n_ev_b
+    return A, B, stats
+
+
+class FE:
+    """alternating-projection absorber for station x stack and basin x year x stack effects"""
+    def __init__(self, df):
+        self.stack = pd.factorize(df.stack)[0]
+        g1 = pd.factorize(df.stack.astype(str) + "|" + df.site.astype(str))[0]
+        g2 = pd.factorize(df.stack.astype(str) + "|" + df.basin.astype(str) + "|" + df.year.astype(str))[0]
+        self.groups = [(g1, np.bincount(g1)), (g2, np.bincount(g2))]
+        self.G = int(self.stack.max() + 1) if len(df) else 0
+        self.iters = []
+
+    def demean(self, v, tol=1e-11, maxit=3000):
+        r = v.astype(float).copy()
+        for it in range(maxit):
+            old = r.copy()
+            for ids, cnt in self.groups:
+                r -= (np.bincount(ids, weights=r, minlength=len(cnt)) / cnt)[ids]
+            if np.max(np.abs(r - old)) < tol:
+                break
+        self.iters.append(it)
+        return r
+
+
+def estimate(fe, ytil, x, want_se=True):
+    xt = fe.demean(x)
+    den = float(xt @ xt)
+    if den < 1e-12:
+        return np.nan, np.nan, 0
+    b = float(xt @ ytil) / den
+    if not want_se:
+        return b, np.nan, 0
+    e = ytil - b * xt
+    sc = np.bincount(fe.stack, weights=xt * e, minlength=fe.G)
+    act = np.bincount(fe.stack, weights=np.abs(xt), minlength=fe.G) > 1e-12
+    G = int(act.sum())
+    var = float((sc ** 2).sum()) / den ** 2 * (G / (G - 1) if G > 1 else np.nan)
+    return b, math.sqrt(var) if var == var else np.nan, G
+
+
+def permute_labels(df, mode, rng):
+    """mode 'a': permute downstream/upstream labels among the stations of each event (stack).
+       mode 'b': permute treated status among the stations of each stack within each basin. Counts are preserved. Station-level labels (all years of a station move together)."""
+    st = df.drop_duplicates(["stack", "site"])[["stack", "site", "basin", "treat"]].reset_index(drop=True)
+    keys = ["stack"] if mode == "a" else ["stack", "basin"]
+    new = st.treat.values.copy()
+    grp = st.groupby(keys).indices
+    for _, idx in grp.items():
+        if len(idx) > 1:
+            new[idx] = rng.permutation(st.treat.values[idx])
+    st["treat_p"] = new
+    m = df[["stack", "site"]].merge(st[["stack", "site", "treat_p"]], on=["stack", "site"], how="left")
+    return m.treat_p.values.astype(float)
+
+
+def run_design(df, mode, label, ndraw=NDRAW, seed=SEED):
+    if len(df) == 0:
+        return {"label": label, "n_rows": 0}
+    fe = FE(df)
+    ytil = fe.demean(df.y.values)
+    b, se, G = estimate(fe, ytil, df.treat.values.astype(float))
+    rng = np.random.default_rng(seed)
+    draws = []
+    for i in range(ndraw):
+        xp = permute_labels(df, mode, rng)
+        bb, _, _ = estimate(fe, ytil, xp, want_se=False)
+        draws.append(bb)
+    draws = np.array(draws)
+    ok = draws[~np.isnan(draws)]
+    lo, hi = np.percentile(ok, [2.5, 97.5])
+    nst = df.drop_duplicates(["stack", "site"])
+    return {"label": label, "n_rows": int(len(df)), "n_stacks_events": int(df.stack.nunique()),
+            "n_station_stack_pairs": int(len(nst)), "n_distinct_stations": int(df.site.nunique()),
+            "n_treated_station_stack_pairs": int(nst.treat.sum()), "n_control_station_stack_pairs": int((nst.treat == 0).sum()),
+            "clusters_with_variation": G, "estimate": b, "se_cluster_plant": se, "ci95_normal": [b - 1.96 * se, b + 1.96 * se] if se == se else None,
+            "rand_draws_valid": int(len(ok)), "rand_p2.5": float(lo), "rand_p97.5": float(hi), "rand_centre": float((lo + hi) / 2),
+            "rand_half_width": float((hi - lo) / 2), "rand_mean": float(ok.mean()), "rand_sd": float(ok.std(ddof=1)),
+            "estimate_inside_interval": bool(lo <= b <= hi), "fe_iterations_max": int(max(fe.iters)) if fe.iters else None}
+
+
+def bar3(sy, pr_down_sites):
+    d = sy[sy.site.isin(pr_down_sites)]
+    return {"downstream_station_years_before_events": int(len(d)), "stations": int(d.site.nunique()),
+            "station_years_more_than_half_below_limit": int((d.share_below > 0.5).sum()),
+            "share_station_years_more_than_half_below_limit": float((d.share_below > 0.5).mean()),
+            "share_of_all_analyses_below_limit_(info)": float((d.n_below.sum() / d.n.sum())),
+            "station_years_all_analyses_below_limit_(info)": float((d.share_below == 1).mean()),
+            "limit_median_mg_per_L_(station_years_with_any_below)": float(d[d.n_below > 0].lim_med.median()) if (d.n_below > 0).any() else None}
+
+
+def stage_analyse(do_info=True):
+    ev, pr = get_events_pairs("primary")
+    res = {"run_date": "2026-12-05", "seed": SEED, "n_draws": NDRAW}
+    res["events"] = json.load(open(f"{DER}/events_summary.json"))
+    res["bar1_presence"] = json.load(open(f"{DER}/bar1_presence.json"))
+    down_sites = set(pr[pr.dir == "down"].site)
+    allr = {}
+    for code, name in PARAMS.items():
+        if not glob.glob(f"{VALS}/{name}/primary_cut*_*.parquet"):
+            allr[name] = {"status": "not fetched"}
+            continue
+        if name != "ammonium" and not do_info:
+            continue
+        sy, ls = load_values(code)
+        r = {"load": ls}
+        r["bar3_primary_downstream_station_years"] = bar3(sy, down_sites) if name == "ammonium" else None
+        if name == "ammonium":
+            # bar 3 also on the placebo-eligible downstream station-years
+            r["limit_by_year_median_of_below_rows"] = None
+        specs = {"main": {}, "t0_included_as_post": {"keep_t0": True}}
+        r["placebo"] = {}
+        for sk, spec in specs.items():
+            if sk != "main" and name != "ammonium":
+                continue
+            A, B, bs = build_stacks(ev, pr, sy, spec)
+            r["placebo"][sk] = {"stack_build": bs,
+                                "a_upstream_controls": run_design(A, "a", f"{name}/{sk}/a"),
+                                "b_later_downstream_controls": run_design(B, "b", f"{name}/{sk}/b")}
+        if name == "ammonium":
+            # sensitivities: strict cutoff (all dated plants), flag-free events
+            sy2, ls2 = load_values(code, strict=True)
+            A, B, bs = build_stacks(ev, pr, sy2, {})
+            r["placebo"]["strict_cutoff_all_dated_plants"] = {"load": ls2, "stack_build": bs, "bar3": bar3(sy2, down_sites),
+                                                              "a_upstream_controls": run_design(A, "a", "strict/a"),
+                                                              "b_later_downstream_controls": run_design(B, "b", "strict/b")}
+            ff = ev[~ev.flag_hard & ~ev.flag_soft]
+            prf = pr[pr.code.isin(ff.index)]
+            A, B, bs = build_stacks(ff, prf, sy, {})
+            r["placebo"]["flag_free_events"] = {"stack_build": bs, "a_upstream_controls": run_design(A, "a", "flagfree/a"),
+                                                "b_later_downstream_controls": run_design(B, "b", "flagfree/b")}
+        allr[name] = r
+    res["water_quality"] = allr
+    json.dump(res, open(OUT, "w"), indent=1, default=str)
+    return res
+
+
 # ----------------------------------------------------------------------------------------------- main
 def stage_network():
     e = pd.read_parquet(f"{DER}/events_all.parquet")
@@ -443,5 +761,9 @@ if __name__ == "__main__":
         print(json.dumps(s, indent=1, default=str))
     elif st == "network":
         stage_network()
+    elif st == "presence":
+        print(json.dumps(stage_presence(), indent=1)[:6000])
+    elif st == "analyse":
+        stage_analyse()
     elif st == "fetch":
         stage_fetch(param_codes=sys.argv[2].split(",") if len(sys.argv) > 2 else None)

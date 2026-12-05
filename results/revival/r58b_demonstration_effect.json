@@ -1,0 +1,303 @@
+{
+ "gate_verdict": "GATE FAILS (precision (h x K))",
+ "plan": "results/revival/R58_DEMONSTRATION_EFFECT_PLAN.md (section R58b)",
+ "run_date": "2026-12-05",
+ "seed": 45,
+ "redraws": 2000,
+ "radii_km": [
+  50,
+  25,
+  100
+ ],
+ "sample": {
+  "definition": "districts not selected in 2022, in WRI adoption sheet, with EDGE coordinates and a state: all waitlisted (2022 losers, prioritised or not) + non-applicants; non-applicants exclude holders of a 2022-round bus on neither list and candidate IDs of the 6 unmatched selectees (as first run); fixed effects state x applicant status",
+  "N": 18942,
+  "N_by_status": {
+   "non_applicant": 17408,
+   "prioritised_loser": 917,
+   "non_prioritised_loser": 617
+  },
+  "states": 53,
+  "state_x_status_cells": 145,
+  "non_applicants_excluded_2022_round_bus_holders": 17,
+  "non_applicants_excluded_ambiguous_candidates": 8,
+  "waitlisted_in_sample_that_are_also_candidate_ids_of_unmatched_selectees_(kept,_as_first_run)": 0,
+  "base_rate_outcomes": {
+   "a": {
+    "overall": 0.0627,
+    "non_applicant": 0.043,
+    "non_prioritised_loser": 0.3793,
+    "prioritised_loser": 0.2225
+   },
+   "b": {
+    "overall": 0.0279,
+    "non_applicant": 0.0181,
+    "non_prioritised_loser": 0.235,
+    "prioritised_loser": 0.0742
+   },
+   "c": {
+    "overall": 0.0308,
+    "non_applicant": 0.0217,
+    "non_prioritised_loser": 0.2366,
+    "prioritised_loser": 0.0654
+   }
+  },
+  "lea_type_counts": {
+   "Regular public school district that is not a component of a supervisory union": 12969,
+   "Independent charter district": 4142,
+   "Service agency": 685,
+   "Specialized public school district": 441,
+   "Other local education agency": 238,
+   "State operated agency": 188,
+   "Regular public school district that is a component of a supervisory union": 166,
+   "Supervisory union": 109,
+   "Federal operated agency": 4
+  },
+  "regular_districts_N": 13135,
+  "regular_defined_as": [
+   "Regular public school district that is not a component of a supervisory union",
+   "Regular public school district that is a component of a supervisory union"
+  ],
+  "regular_N_by_status": {
+   "non_applicant": 11644,
+   "prioritised_loser": 882,
+   "non_prioritised_loser": 609
+  }
+ },
+ "K": {
+  "definition": "mean over matched 2022 selectees with coordinates of the number of sample districts within the radius",
+  "50km": {
+   "selectees_with_coords": 385,
+   "mean_K": 40.8519,
+   "median": 19.0,
+   "p5": 3.0,
+   "p95": 127.6,
+   "min": 0,
+   "max": 709,
+   "mean_if_all_385_matched_selectees_in_denominator_(no_coords_count_zero)": 40.8519
+  },
+  "25km": {
+   "selectees_with_coords": 385,
+   "mean_K": 15.1818,
+   "median": 4.0,
+   "p5": 0.0,
+   "p95": 44.6,
+   "min": 0,
+   "max": 424,
+   "mean_if_all_385_matched_selectees_in_denominator_(no_coords_count_zero)": 15.1818
+  },
+  "100km": {
+   "selectees_with_coords": 385,
+   "mean_K": 124.7558,
+   "median": 77.0,
+   "p5": 17.2,
+   "p95": 390.0,
+   "min": 0,
+   "max": 1027,
+   "mean_if_all_385_matched_selectees_in_denominator_(no_coords_count_zero)": 124.7558
+  },
+  "50km_regular_only": {
+   "mean_K": 24.574,
+   "median": 15.0,
+   "p5": 2.0,
+   "p95": 67.8
+  },
+  "25km_regular_only": {
+   "mean_K": 6.5325,
+   "median": 4.0,
+   "p5": 0.0,
+   "p95": 18.8
+  },
+  "100km_regular_only": {
+   "mean_K": 86.0883,
+   "median": 63.0,
+   "p5": 12.2,
+   "p95": 258.4
+  }
+ },
+ "gate": {
+  "balance": {
+   "sample": "R58b pooled sample, FE state x status, 50 km",
+   "N_complete_cases": 12577,
+   "fe_cells": 140,
+   "clusters_states": 49,
+   "chi2_actual": 9.0308,
+   "F_actual": 1.5051,
+   "statsmodels_F_matches": true,
+   "p_cluster_wald_F": 0.1967,
+   "redraw_chi2_mean": 10.0334,
+   "redraw_chi2_p95": 22.397,
+   "randomisation_p": 0.4673,
+   "randomisation_p_plain_share": 0.467,
+   "per_variable_p": {
+    "log_enrol": {
+     "coef_on_actual_exposure": -0.00678,
+     "p_cluster": 0.8849,
+     "randomisation_p": 0.913,
+     "fwl_equals_ols": true
+    },
+    "loc_suburb": {
+     "coef_on_actual_exposure": 0.0009,
+     "p_cluster": 0.9604,
+     "randomisation_p": 0.978,
+     "fwl_equals_ols": true
+    },
+    "loc_town": {
+     "coef_on_actual_exposure": 0.00595,
+     "p_cluster": 0.3865,
+     "randomisation_p": 0.5775,
+     "fwl_equals_ols": true
+    },
+    "loc_rural": {
+     "coef_on_actual_exposure": -0.00074,
+     "p_cluster": 0.959,
+     "randomisation_p": 0.974,
+     "fwl_equals_ols": true
+    },
+    "pov_rate": {
+     "coef_on_actual_exposure": -0.0022,
+     "p_cluster": 0.3805,
+     "randomisation_p": 0.4675,
+     "fwl_equals_ols": true
+    },
+    "pre_oct22": {
+     "coef_on_actual_exposure": 0.00653,
+     "p_cluster": 0.6796,
+     "randomisation_p": 0.84,
+     "fwl_equals_ols": true
+    }
+   },
+   "dropped_for_missing_covariate": 6365,
+   "bar": "joint randomisation p > 0.10",
+   "holds": true,
+   "cluster": "states"
+  },
+  "variation": {
+   "bar": "SD of recentred exposure >= 0.5 (50 km)",
+   "sd": 0.7321,
+   "holds": true
+  },
+  "precision": {
+   "bar": "h x K <= 0.19, h = 2.5-97.5 half-width of re-draw coefficient for outcome (a), 50 km, as a proportion",
+   "redraw_coef_mean": 3e-05,
+   "redraw_coef_sd": 0.00495,
+   "p2.5": -0.00993,
+   "p97.5": 0.00933,
+   "h_half_width_proportion": 0.00963,
+   "degenerate_draws": 0,
+   "K_50km": 40.85195,
+   "h_times_K": 0.39334,
+   "holds": false
+  },
+  "verdict": "GATE FAILS (precision (h x K))"
+ },
+ "verification": {
+  "old_gate_reproduction": {
+   "balance_randomisation_p": {
+    "new_code": 0.3198,
+    "first_run": 0.3198
+   },
+   "balance_chi2_actual": {
+    "new_code": 10.7176,
+    "first_run": 10.7176
+   },
+   "balance_per_variable_randomisation_p": {
+    "log_enrol": {
+     "new_code": 0.4265,
+     "first_run": 0.4265
+    },
+    "loc_suburb": {
+     "new_code": 0.1735,
+     "first_run": 0.1735
+    },
+    "loc_town": {
+     "new_code": 0.8145,
+     "first_run": 0.8145
+    },
+    "loc_rural": {
+     "new_code": 0.21,
+     "first_run": 0.21
+    },
+    "pov_rate": {
+     "new_code": 0.0305,
+     "first_run": 0.0305
+    },
+    "pre_oct22": {
+     "new_code": 0.8815,
+     "first_run": 0.8815
+    }
+   },
+   "variation_sd_primary": {
+    "new_code": 0.7551,
+    "first_run": 0.7551
+   },
+   "precision_half_width_pp_primary": {
+    "new_code": 4.06,
+    "first_run": 4.0604
+   },
+   "precision_half_width_pp_secondary": {
+    "new_code": 3.524,
+    "first_run": 3.5238
+   },
+   "all_match_(tolerance_5e-4)": true
+  },
+  "K_hand_check_three_selectees": [
+   {
+    "selectee": "5308190",
+    "state": "WA",
+    "hand_count_by_radius": {
+     "25": 7,
+     "50": 35,
+     "100": 106
+    },
+    "script_count_by_radius": {
+     "50": 35,
+     "25": 7,
+     "100": 106
+    },
+    "match": true
+   },
+   {
+    "selectee": "3501470",
+    "state": "NM",
+    "hand_count_by_radius": {
+     "25": 3,
+     "50": 4,
+     "100": 8
+    },
+    "script_count_by_radius": {
+     "50": 4,
+     "25": 3,
+     "100": 8
+    },
+    "match": true
+   },
+   {
+    "selectee": "3620580",
+    "state": "NY",
+    "hand_count_by_radius": {
+     "25": 419,
+     "50": 709,
+     "100": 1027
+    },
+    "script_count_by_radius": {
+     "50": 709,
+     "25": 419,
+     "100": 1027
+    },
+    "match": true
+   }
+  ],
+  "K_hand_check_all_match": true,
+  "noise_outcome_new_sample_50km": "not run: gate failed, and by the stop rule no coefficient on actual exposure is computed (noise included)"
+ },
+ "estimate": "not computed: gate failed",
+ "choices_not_fixed_by_plan": [
+  "Location = NCES EDGE LEA geocode point, as first run. Exposure, 2,000 re-draws (seed 45, state x priority group, same pool) and recentring identical to first run (asserted).",
+  "Applicant status: prioritised loser = waitlisted with waitlist prioritised flag Yes; non-prioritised loser = waitlisted flag No; non-applicant = neither list. Exclusions applied to non-applicants only, as in the first run.",
+  "K = mean over the matched selectees WITH coordinates (the ones that generate exposure) of the number of sample districts within 50 km; the mean over all 385 is also stored. K for 25/100 km and for regular-only is recomputed for that radius/sample.",
+  "Balance: same joint statistic as first run (state-clustered Wald of actual exposure on log enrolment, suburb/town/rural, child poverty, pre-Oct-2022 committed buses, controlling expected exposure and state-x-status FE); clustering by state, not by FE cell.",
+  "Regular districts = the two 'Regular public school district' LEA types in the WRI sheet; all other types (charter, service agency, specialised, supervisory union, etc.) excluded in the secondary sample.",
+  "Randomisation p for the estimates = share of re-draw coefficients with |b| >= |actual|; implied total spread scales the coefficient (proportion) by K."
+ ]
+}
