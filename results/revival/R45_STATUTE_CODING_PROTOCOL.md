@@ -183,3 +183,21 @@ all three.
 ### The 13 tools with no text found
 Bounded, not imputed: the funnel is recomputed with all 13 coded 0 at every layer (the reported case) and with
 all 13 coded as the law-firm majority coded them in the surveys.
+
+### Verdict rule for "above pre-rule practice" (added 2026-12-05, before the baselines are re-sourced)
+Written after the first baselines were seen, so it is post hoc; it is fixed here before any figure is re-sourced.
+* **Baseline:** the share of the covered public purchases that already met the rule's numeric threshold in the
+  last year with data before the rule was adopted. A whole-market share may stand in for public purchases; it is
+  then flagged "market proxy".
+* **Accepted sources:** official statistics, government or audit reports, peer-reviewed studies, and statistics
+  published directly by an industry body. Trade press, search-engine summaries and third-party aggregators are
+  not accepted; a rule left with only those is "unknown".
+* **Verdict per tool and product group**, with r = baseline ÷ required share:
+  * binds: r ≤ 0.75 for the whole group named;
+  * partly: 0.75 < r < 1, or the rule binds for only part of the group, or its threshold is defined to follow the
+    market (for example "top label class" lists that are revised with the market);
+  * slack: r ≥ 1;
+  * unknown: no accepted pre-rule figure.
+* **Sensitivity:** thresholds 0.5 and 0.9 in place of 0.75.
+* **Record per row:** the figure, its year, a verbatim quote of at most 40 words, the document and page, the URL,
+  and whether it is public purchases or a market proxy.
