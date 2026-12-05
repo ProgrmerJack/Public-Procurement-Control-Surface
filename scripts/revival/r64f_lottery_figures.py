@@ -139,8 +139,12 @@ def figure2():
     tot = lambda key: [res[key]["groups"][c]["total"]["benefit_usd_per_additional_bus"] / 1000 for c in classes]
     my2010, my2005, fleet17 = tot("MY2010"), tot("MY2005"), tot("fleet2017")
     cost = j["benefits"]["incremental_cost_published"] / 1000
-    fed = j["lottery_inputs"]["federal_usd_per_additional_bus"]["main_462369"] / 1000
-    assert cost == 156 and round(fed) == 462
+    # federal dollars per additional bus: the agency's current awards (R68 A3), not the award at selection
+    import json as _json, os as _os
+    _r68 = _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "results", "revival", "r68_award_records.json")))
+    fed_src = _r68["A3_dollars"]["c_dollars_per_additional_bus"]["bases"]["export_total_awarded_(absent_selectees_count_zero)"]["previous_divisor"]["point"]
+    fed = fed_src / 1000
+    assert cost == 156 and round(fed) == 419
     assert all(a < b < c for a, b, c in zip(my2010, fleet17, my2005))
 
     n = len(classes)
@@ -179,7 +183,7 @@ def figure2():
     axR.set_xlabel("Published benefit per bus (thousand 2022 US$)")
 
     for xv, text, ha, dx, yt in [(cost, "Extra lifetime cost of an\nelectric bus, $156,000", "left", 6, 4.5),
-                             (fed, "Federal award per\nadditional bus, $462,000", "right", -6, 2.0)]:
+                             (fed, "Federal award per\nadditional bus, $419,000", "right", -6, 2.0)]:
         axR.axvline(xv, color=INK2, linewidth=0.8, zorder=2)
         axR.text(xv + dx, yt, text, fontsize=7, color=INK, ha=ha, va="center", linespacing=1.25)
 
@@ -207,8 +211,8 @@ def figure2():
     for nm, s, a, b, c in zip(names, shares, my2010, fleet17, my2005):
         print(f"  {nm:20s} share {s:5.2f}%  {a:7.2f} / {b:7.2f} / {c:7.2f}")
     print(f"  reference lines: cost {cost:.0f}k (source {j['benefits']['incremental_cost_published']}), "
-          f"federal outlay {fed:.3f}k (source {j['lottery_inputs']['federal_usd_per_additional_bus']['main_462369']}; "
-          f"label rounds to $462,000)")
+          f"federal award {fed:.3f}k (source {fed_src}; "
+          f"label rounds to $419,000)")
 
 
 if __name__ == "__main__":
