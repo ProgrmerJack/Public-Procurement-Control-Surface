@@ -1,0 +1,5181 @@
+{
+ "plan": "results/revival/R60_POLAND_WASTEWATER_PLAN.md version 2",
+ "run_date": "2026-12-05 15:58",
+ "events_and_plants": {
+  "header_codes_over_the_six_date_columns_2023_2024": {
+   "2023": [
+    "BN",
+    "M",
+    "MO",
+    "R",
+    "RM",
+    "L"
+   ],
+   "2024": [
+    "BN",
+    "M",
+    "MO",
+    "R",
+    "RM",
+    "L"
+   ]
+  },
+  "mapping": {
+   "rule": "2018-2022: one cell per plant and year holds the investment type completed in the report year; text mapped by clsinv: 'BN' or 'budowa nowej' -> BN new build; 'M' or text starting 'modernizacja' (also with a leading letter c/d/e/f) -> M modernisation; 'R' or text starting 'rozbudowa' -> R extension; 'RM' or text containing 'rozbudowa i' -> RM extension with modernisation; 'MO' or 'gospodarki osadowej' -> MO sludge part only (ignored as an event, kept for the pool exclusion); 'L' or 'likwidac' -> L liquidation (ignored as event, kept for the pool exclusion); text containing 'kilka' -> several (type unstated; counts as works); 'n.d.', 'nie dotyczy', '-', blank -> no record; anything else -> other (no works: 2018 'dane posiada Urząd Gminy'; 2022 'Montaż kotłowni gazowej'). The one text 'Modernizacja stacji transformatorowej Oczyszczalni Ścieków w Mokrej Prawej' (2022) starts with 'modernizacja' and is therefore coded M, as in the earlier counts (r59).  2023 and 2024: six date columns headed BN, M, MO, R, RM, L (technical-acceptance date of the completed investment); a date present = a record of that type; the year of the record is the year of the date. There is no 'several' category in 2023-2024.",
+   "sludge_only": "2018-2022: code MO; 2023-2024: only the MO date column filled (a plant with MO and another type that year has works through the other type)",
+   "liquidation": "code L in all years"
+  },
+  "records_by_year_and_type": {
+   "2018|none": 1573,
+   "2018|BN": 13,
+   "2018|L": 3,
+   "2018|M": 54,
+   "2018|MO": 36,
+   "2018|R": 8,
+   "2018|RM": 59,
+   "2018|other": 1,
+   "2019|none": 1532,
+   "2019|BN": 16,
+   "2019|L": 2,
+   "2019|M": 66,
+   "2019|MO": 22,
+   "2019|R": 13,
+   "2019|RM": 58,
+   "2019|several": 31,
+   "2020|none": 1484,
+   "2020|BN": 24,
+   "2020|L": 5,
+   "2020|M": 63,
+   "2020|MO": 29,
+   "2020|R": 8,
+   "2020|RM": 50,
+   "2020|several": 36,
+   "2021|none": 1481,
+   "2021|BN": 14,
+   "2021|L": 6,
+   "2021|M": 68,
+   "2021|MO": 24,
+   "2021|R": 3,
+   "2021|RM": 36,
+   "2021|several": 32,
+   "2022|none": 1396,
+   "2022|BN": 3,
+   "2022|L": 4,
+   "2022|M": 101,
+   "2022|MO": 39,
+   "2022|R": 8,
+   "2022|RM": 45,
+   "2022|other": 1,
+   "2022|several": 56,
+   "2023|none": 1431,
+   "2023|BN": 9,
+   "2023|L": 5,
+   "2023|M": 107,
+   "2023|MO": 46,
+   "2023|R": 14,
+   "2023|RM": 50,
+   "2024|none": 1462,
+   "2024|BN": 5,
+   "2024|M": 77,
+   "2024|MO": 44,
+   "2024|R": 6,
+   "2024|RM": 57
+  },
+  "n_records": 11816,
+  "n_plants_in_any_file": 2110,
+  "typed_records_outside_2018_2024_dropped": 0,
+  "duplicate_plant_year_type_records_collapsed": 1,
+  "N_events_plants_with_works_type_BN_M_R_RM_several": 812,
+  "events_by_first_year": {
+   "2018": 134,
+   "2019": 158,
+   "2020": 122,
+   "2021": 96,
+   "2022": 130,
+   "2023": 99,
+   "2024": 73
+  },
+  "events_by_first_year_and_types_that_year": {
+   "2018": {
+    "RM": 59,
+    "M": 54,
+    "R": 8,
+    "BN": 13
+   },
+   "2019": {
+    "several": 29,
+    "M": 54,
+    "R": 12,
+    "RM": 49,
+    "BN": 14
+   },
+   "2020": {
+    "several": 23,
+    "RM": 31,
+    "M": 45,
+    "BN": 17,
+    "R": 6
+   },
+   "2021": {
+    "several": 14,
+    "M": 38,
+    "RM": 33,
+    "BN": 9,
+    "R": 2
+   },
+   "2022": {
+    "several": 31,
+    "RM": 30,
+    "M": 59,
+    "R": 8,
+    "BN": 2
+   },
+   "2023": {
+    "RM": 35,
+    "M": 51,
+    "BN": 7,
+    "R": 5,
+    "M,RM": 1
+   },
+   "2024": {
+    "RM": 37,
+    "M": 27,
+    "M,R": 1,
+    "R": 4,
+    "BN": 4
+   }
+  },
+  "events_with_multi_year_run(last_year>first_year)": 156,
+  "run_length_distribution": {
+   "1": 656,
+   "2": 117,
+   "3": 26,
+   "4": 10,
+   "5": 2,
+   "7": 1
+  },
+  "plants_flagged_later_separate_run": 116,
+  "flagged_later_run_by_first_year": {
+   "2018": 45,
+   "2019": 34,
+   "2020": 18,
+   "2021": 9,
+   "2022": 10,
+   "2023": 0,
+   "2024": 0
+  },
+  "events_with_coordinates": 810,
+  "events_coordinate_source": {
+   "discharge point": 809,
+   "none": 2,
+   "plant": 1
+  },
+  "plants_with_any_recorded_works_2018_2024": 929,
+  "plants_with_any_recorded_works_not_event(sludge_only_or_liquidation_only)": 117,
+  "plants_with_any_recorded_works_without_coordinates": 1,
+  "gate_events_first_year_2021_2024": 398,
+  "events_snapped_to_network_1.5km": 706,
+  "events_not_placeable_on_network(no_coordinates_or_not_snapped)": 106,
+  "events_without_coordinates": 2,
+  "gate_events_2021_2024_snapped": 338,
+  "works_plants_snapped(any_recorded_works)": 807
+ },
+ "stations": {
+  "programme_rows": 37483,
+  "programme_files": [
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2022-2027",
+   "2023",
+   "2024",
+   "2025",
+   "2026"
+  ],
+  "programme_years": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026,
+   2027
+  ],
+  "distinct_ppk_codes_in_programme": 4635,
+  "rows_without_numeric_coordinates": 3,
+  "stations_in_programme_files": 4635,
+  "with_numeric_coordinate": 4635,
+  "without_any_numeric_coordinate": 0,
+  "coordinate_shift_gt_1km_max_pairwise(dropped)": 103,
+  "coordinate_shift_gt_1km_measured_from_earliest_year(for_comparison)": 103,
+  "stations_with_more_than_one_coordinate_pair": 426,
+  "earliest_programme_year_distribution": {
+   "2016": 1369,
+   "2017": 714,
+   "2018": 1137,
+   "2019": 500,
+   "2020": 261,
+   "2021": 93,
+   "2022": 320,
+   "2023": 166,
+   "2024": 74,
+   "2027": 1
+  },
+  "voivodeship_missing": 0,
+  "steps": {
+   "1 stations in the programme files (any programme year 2016-2027)": 4635,
+   "2 with a coordinate": 4635,
+   "3 coordinates stable (max pairwise shift <= 1 km); dropped: 103": 4532,
+   "4 snapped to HydroRIVERS within 1.5 km": 4314,
+   "5 exposed (down- or upstream within 20 km along the river of >= 1 event plant)": 1851,
+   "5a   of which downstream of >= 1 event plant": 1009,
+   "5b   of which upstream of >= 1 event plant": 1159,
+   "5c   of which both down- and upstream (of different or the same plants)": 317,
+   "5d   unexposed stations 'same point' (|distance| <= 0.1 km) with an event plant and no other exposure": 37,
+   "6 shared: exposed to event plants with different first years (dropped from the primary analysis)": 492,
+   "7 exposed and not shared": 1359
+  },
+  "event_plants_with_coordinates_not_snapped(within_20km_straight_line_pool_rule)": 104,
+  "load_cutoff_distribution": {
+   "0": 321,
+   "2018": 350,
+   "2019": 474,
+   "2020": 250,
+   "2021": 184,
+   "2022": 256,
+   "2023": 208,
+   "2024": 2592
+  }
+ },
+ "results_loading": {
+  "rows_total_by_year": {
+   "2016": 445123,
+   "2017": 481855,
+   "2018": 576525,
+   "2019": 912093,
+   "2020": 597349,
+   "2021": 522201,
+   "2022": 509710,
+   "2023": 528180,
+   "2024": 508540,
+   "2025": 503826
+  },
+  "rule": "rows dated at or after the station's cut-off: presence counted, value/flag/limit never parsed; kept rows asserted to be dated before the cut-off",
+  "counts_by_year_and_key": {
+   "2016|BOD5|kept": 8941,
+   "2016|BOD5|rows": 9558,
+   "2016|BOD5|withheld_at_or_after_cutoff": 617,
+   "2016|NH4|kept": 7972,
+   "2016|NH4|rows": 8498,
+   "2016|NH4|withheld_at_or_after_cutoff": 526,
+   "2016|TP|kept": 8474,
+   "2016|TP|rows": 8971,
+   "2016|TP|withheld_at_or_after_cutoff": 497,
+   "2017|BOD5|flag_found_left_of_header_position": 923,
+   "2017|BOD5|kept": 8837,
+   "2017|BOD5|rows": 9561,
+   "2017|BOD5|unit_not_recognised_excluded": 121,
+   "2017|BOD5|withheld_at_or_after_cutoff": 603,
+   "2017|NH4|flag_found_left_of_header_position": 899,
+   "2017|NH4|flagged_without_own_limit": 178,
+   "2017|NH4|kept": 9300,
+   "2017|NH4|rows": 10063,
+   "2017|NH4|unit_not_recognised_excluded": 121,
+   "2017|NH4|withheld_at_or_after_cutoff": 642,
+   "2017|TP|flag_found_left_of_header_position": 765,
+   "2017|TP|kept": 8635,
+   "2017|TP|rows": 9298,
+   "2017|TP|unit_not_recognised_excluded": 121,
+   "2017|TP|withheld_at_or_after_cutoff": 542,
+   "2018|BOD5|kept": 9435,
+   "2018|BOD5|rows": 11250,
+   "2018|BOD5|unit_not_recognised_excluded": 11,
+   "2018|BOD5|withheld_at_or_after_cutoff": 1804,
+   "2018|NH4|kept": 9939,
+   "2018|NH4|rows": 11842,
+   "2018|NH4|unit_not_recognised_excluded": 1,
+   "2018|NH4|withheld_at_or_after_cutoff": 1902,
+   "2018|TP|kept": 9961,
+   "2018|TP|rows": 11869,
+   "2018|TP|unit_not_recognised_excluded": 1,
+   "2018|TP|withheld_at_or_after_cutoff": 1907,
+   "2019|BOD5|kept": 9104,
+   "2019|BOD5|rows": 12162,
+   "2019|BOD5|withheld_at_or_after_cutoff": 3058,
+   "2019|NH4|kept": 9791,
+   "2019|NH4|rows": 12995,
+   "2019|NH4|withheld_at_or_after_cutoff": 3204,
+   "2019|TP|kept": 9817,
+   "2019|TP|rows": 13017,
+   "2019|TP|withheld_at_or_after_cutoff": 3200,
+   "2020|BOD5|kept": 7613,
+   "2020|BOD5|quantified_without_value_excluded": 4,
+   "2020|BOD5|rows": 10746,
+   "2020|BOD5|withheld_at_or_after_cutoff": 3129,
+   "2020|NH4|kept": 8136,
+   "2020|NH4|rows": 11391,
+   "2020|NH4|withheld_at_or_after_cutoff": 3255,
+   "2020|TP|kept": 8129,
+   "2020|TP|rows": 11467,
+   "2020|TP|withheld_at_or_after_cutoff": 3338,
+   "2021|BOD5|kept": 7161,
+   "2021|BOD5|rows": 11356,
+   "2021|BOD5|withheld_at_or_after_cutoff": 4195,
+   "2021|NH4|kept": 7456,
+   "2021|NH4|rows": 11750,
+   "2021|NH4|withheld_at_or_after_cutoff": 4294,
+   "2021|TP|kept": 7455,
+   "2021|TP|rows": 11811,
+   "2021|TP|withheld_at_or_after_cutoff": 4356,
+   "2022|BOD5|kept": 8207,
+   "2022|BOD5|rows": 13777,
+   "2022|BOD5|withheld_at_or_after_cutoff": 5570,
+   "2022|NH4|kept": 8212,
+   "2022|NH4|rows": 13734,
+   "2022|NH4|withheld_at_or_after_cutoff": 5522,
+   "2022|TP|kept": 8212,
+   "2022|TP|quantified_without_value_excluded": 1,
+   "2022|TP|rows": 13758,
+   "2022|TP|withheld_at_or_after_cutoff": 5545,
+   "2023|BOD5|kept": 7448,
+   "2023|BOD5|rows": 12721,
+   "2023|BOD5|withheld_at_or_after_cutoff": 5273,
+   "2023|NH4|kept": 7458,
+   "2023|NH4|rows": 12738,
+   "2023|NH4|withheld_at_or_after_cutoff": 5280,
+   "2023|TP|kept": 7458,
+   "2023|TP|rows": 12762,
+   "2023|TP|withheld_at_or_after_cutoff": 5304,
+   "2024|BOD5|rows": 12500,
+   "2024|BOD5|withheld_at_or_after_cutoff": 12500,
+   "2024|NH4|rows": 12544,
+   "2024|NH4|withheld_at_or_after_cutoff": 12544,
+   "2024|TP|rows": 12565,
+   "2024|TP|withheld_at_or_after_cutoff": 12565,
+   "2025|BOD5|rows": 14549,
+   "2025|BOD5|withheld_at_or_after_cutoff": 14549,
+   "2025|NH4|rows": 14495,
+   "2025|NH4|withheld_at_or_after_cutoff": 14495,
+   "2025|TP|rows": 14545,
+   "2025|TP|withheld_at_or_after_cutoff": 14545
+  },
+  "kept_rows": 203151,
+  "kept_rows_by_parameter": {
+   "BOD5": 66746,
+   "NH4": 68264,
+   "TP": 68141
+  },
+  "max_year_kept_by_station_cutoff_check": "assertion passed: every kept row year < its station's load cut-off",
+  "presence_stations_by_parameter_year": {
+   "NH4": {
+    "2016": 979,
+    "2017": 1003,
+    "2018": 1263,
+    "2019": 1337,
+    "2020": 1189,
+    "2021": 1336,
+    "2022": 1150,
+    "2023": 1060,
+    "2024": 1036,
+    "2025": 1197
+   },
+   "BOD5": {
+    "2016": 1088,
+    "2017": 1010,
+    "2018": 1267,
+    "2019": 1336,
+    "2020": 1191,
+    "2021": 1342,
+    "2022": 1144,
+    "2023": 1051,
+    "2024": 1027,
+    "2025": 1192
+   },
+   "TP": {
+    "2016": 990,
+    "2017": 914,
+    "2018": 1264,
+    "2019": 1339,
+    "2020": 1184,
+    "2021": 1338,
+    "2022": 1152,
+    "2023": 1062,
+    "2024": 1038,
+    "2025": 1199
+   }
+  }
+ },
+ "units_all_rows_unit_strings": {
+  "BOD5|2016": {
+   "mg O2/l": 9558
+  },
+  "BOD5|2017": {
+   "(blank)": 121,
+   "mg / l O2": 260,
+   "mg O2 /l": 138,
+   "mg O2/l": 3571,
+   "mg o2/l": 1,
+   "mg/l": 2193,
+   "mg/l O2": 2014,
+   "mgO2/l": 1263
+  },
+  "BOD5|2018": {
+   "(blank)": 1,
+   "2.2": 10,
+   "mg / l O2": 403,
+   "mg O2/l": 5398,
+   "mg/l": 2708,
+   "mg/l   O2": 222,
+   "mg/l O2": 2024,
+   "mgO2/l": 484
+  },
+  "BOD5|2019": {
+   "mg O2 / l": 390,
+   "mg O2/l": 8494,
+   "mg/dm3 O2": 437,
+   "mg/dm³ O₂": 107,
+   "mg/l": 600,
+   "mg/l   O2": 342,
+   "mg/l O2": 1695,
+   "mgO2/l": 97
+  },
+  "BOD5|2020": {
+   "mg O2/l": 10746
+  },
+  "BOD5|2021": {
+   "mg O2/l": 11356
+  },
+  "BOD5|2022": {
+   "mg O2/l": 13777
+  },
+  "BOD5|2023": {
+   "mg O2/l": 12721
+  },
+  "BOD5|2024": {
+   "mg O2/l": 12500
+  },
+  "BOD5|2025": {
+   "mg O2/l": 14549
+  },
+  "NH4|2016": {
+   "mg N-NH4/l": 8498
+  },
+  "NH4|2017": {
+   "(blank)": 121,
+   "mg / l NNH4": 265,
+   "mg N-NH4 /l": 126,
+   "mg N-NH4/l": 3214,
+   "mg NNH4/l": 405,
+   "mg/N-NH4l": 1,
+   "mg/l": 3415,
+   "mg/l N": 2,
+   "mg/l N-NH4": 1274,
+   "mgN-NH4/l": 1218,
+   "mgN/l": 22
+  },
+  "NH4|2018": {
+   "(blank)": 1,
+   "mg / l NNH4": 415,
+   "mg N-NH4/l": 5799,
+   "mg/l": 3662,
+   "mg/l   N": 222,
+   "mg/l N-NH4": 1171,
+   "mgN-NH4/l": 438,
+   "mgN/l": 134
+  },
+  "NH4|2019": {
+   "(blank)": 1,
+   "mg N-NH4/l": 9223,
+   "mg NNH4 / l": 390,
+   "mg NNH4/l": 1,
+   "mg/dm3": 462,
+   "mg/dm³": 107,
+   "mg/l": 1409,
+   "mg/l   N": 342,
+   "mg/l N-NH4": 1036,
+   "mgN-NH4/l": 24
+  },
+  "NH4|2020": {
+   "mg/l": 11391
+  },
+  "NH4|2021": {
+   "mg/l": 11750
+  },
+  "NH4|2022": {
+   "mg/l": 13734
+  },
+  "NH4|2023": {
+   "mg/l": 12738
+  },
+  "NH4|2024": {
+   "mg/l": 12544
+  },
+  "NH4|2025": {
+   "mg/l": 14495
+  },
+  "TP|2016": {
+   "mg P/l": 8971
+  },
+  "TP|2017": {
+   "(blank)": 121,
+   "mg / l P": 241,
+   "mg P /l": 126,
+   "mg P/l": 3396,
+   "mg/l": 2856,
+   "mg/l P": 1286,
+   "mgP/l": 1272
+  },
+  "TP|2018": {
+   "(blank)": 1,
+   "mg / l P": 415,
+   "mg P/l": 5361,
+   "mg/l": 3412,
+   "mg/l   P": 222,
+   "mg/l P": 1522,
+   "mgP/l": 936
+  },
+  "TP|2019": {
+   "mg P / l": 390,
+   "mg P/l": 9235,
+   "mg/dm3": 498,
+   "mg/dm³": 107,
+   "mg/l": 995,
+   "mg/l   P": 342,
+   "mg/l P": 1426,
+   "mgP/l": 24
+  },
+  "TP|2020": {
+   "mg/l": 11467
+  },
+  "TP|2021": {
+   "mg/l": 11811
+  },
+  "TP|2022": {
+   "mg/l": 13758
+  },
+  "TP|2023": {
+   "mg/l": 12762
+  },
+  "TP|2024": {
+   "mg/l": 12565
+  },
+  "TP|2025": {
+   "mg/l": 14545
+  }
+ },
+ "units_harmonisation": {
+  "recognised_as_mg_per_litre_of_the_stated_form": {
+   "NH4": [
+    "mg/l",
+    "mg/ln",
+    "mg/ln-nh4",
+    "mg/lnnh4",
+    "mg/n-nh4l",
+    "mgn-nh4/l",
+    "mgn/l",
+    "mgnnh4/l"
+   ],
+   "BOD5": [
+    "mg/l",
+    "mg/lo2",
+    "mgo2/l"
+   ],
+   "TP": [
+    "mg/l",
+    "mg/lp",
+    "mgp/l"
+   ]
+  },
+  "note": "The comparison key lower-cases, removes blanks, turns dm3 into l. Ammonium nitrogen: every recognised spelling (mg N-NH4/l, mgN/l, mg/l N-NH4, mg/l, mg/dm3 ...) is mg N per litre, the determinand being 'Azot amonowy'; BOD5: mg O2/l; total phosphorus: mg P/l (determinand 'Fosfor ogólny'). No microgram, no NH4+ or PO4 spelling occurs for these three determinands in any year (checked over all rows). Therefore no conversion factor is applied (all factors 1). Rows with a blank unit (121 per parameter in 2017) or the unit '2.2' (10 BOD5 rows in 2018) are excluded from the statistics and counted. 'Amoniak całkowity' and 'Amoniak niejonowy' (2016-17 only) are different determinands and are not used."
+ },
+ "below_limit_rule": {
+  "rows_kept_pre_cutoff": 203151,
+  "flagged_rows": 14037,
+  "flagged_rows_fallback_limit_used": 178,
+  "rows_dropped_no_value_and_no_limit_anywhere": 0,
+  "share_flagged_all_kept_rows": 0.0691,
+  "by_parameter_year": {
+   "BOD5|2016": {
+    "rows": 8941,
+    "flagged": 108,
+    "share_flagged": 0.0121,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.44
+   },
+   "BOD5|2017": {
+    "rows": 8837,
+    "flagged": 152,
+    "share_flagged": 0.0172,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.1
+   },
+   "BOD5|2018": {
+    "rows": 9435,
+    "flagged": 137,
+    "share_flagged": 0.0145,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.05
+   },
+   "BOD5|2019": {
+    "rows": 9104,
+    "flagged": 104,
+    "share_flagged": 0.0114,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.2
+   },
+   "BOD5|2020": {
+    "rows": 7613,
+    "flagged": 53,
+    "share_flagged": 0.007,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.44
+   },
+   "BOD5|2021": {
+    "rows": 7161,
+    "flagged": 75,
+    "share_flagged": 0.0105,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.4
+   },
+   "BOD5|2022": {
+    "rows": 8207,
+    "flagged": 62,
+    "share_flagged": 0.0076,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.4
+   },
+   "BOD5|2023": {
+    "rows": 7448,
+    "flagged": 42,
+    "share_flagged": 0.0056,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.5
+   },
+   "NH4|2016": {
+    "rows": 7972,
+    "flagged": 1796,
+    "share_flagged": 0.2253,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.002
+   },
+   "NH4|2017": {
+    "rows": 9300,
+    "flagged": 1871,
+    "share_flagged": 0.2012,
+    "fallback_used": 178,
+    "lowest_limit_used_for_fallback": 0.002
+   },
+   "NH4|2018": {
+    "rows": 9939,
+    "flagged": 1655,
+    "share_flagged": 0.1665,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.01
+   },
+   "NH4|2019": {
+    "rows": 9791,
+    "flagged": 2057,
+    "share_flagged": 0.2101,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.01
+   },
+   "NH4|2020": {
+    "rows": 8136,
+    "flagged": 1362,
+    "share_flagged": 0.1674,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.01
+   },
+   "NH4|2021": {
+    "rows": 7456,
+    "flagged": 1314,
+    "share_flagged": 0.1762,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.01
+   },
+   "NH4|2022": {
+    "rows": 8212,
+    "flagged": 958,
+    "share_flagged": 0.1167,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.01
+   },
+   "NH4|2023": {
+    "rows": 7458,
+    "flagged": 988,
+    "share_flagged": 0.1325,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.01
+   },
+   "TP|2016": {
+    "rows": 8474,
+    "flagged": 263,
+    "share_flagged": 0.031,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.001
+   },
+   "TP|2017": {
+    "rows": 8635,
+    "flagged": 140,
+    "share_flagged": 0.0162,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.005
+   },
+   "TP|2018": {
+    "rows": 9961,
+    "flagged": 224,
+    "share_flagged": 0.0225,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.005
+   },
+   "TP|2019": {
+    "rows": 9817,
+    "flagged": 172,
+    "share_flagged": 0.0175,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.005
+   },
+   "TP|2020": {
+    "rows": 8129,
+    "flagged": 183,
+    "share_flagged": 0.0225,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.005
+   },
+   "TP|2021": {
+    "rows": 7455,
+    "flagged": 130,
+    "share_flagged": 0.0174,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.005
+   },
+   "TP|2022": {
+    "rows": 8212,
+    "flagged": 126,
+    "share_flagged": 0.0153,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.005
+   },
+   "TP|2023": {
+    "rows": 7458,
+    "flagged": 65,
+    "share_flagged": 0.0087,
+    "fallback_used": 0,
+    "lowest_limit_used_for_fallback": 0.005
+   }
+  },
+  "by_parameter": {
+   "BOD5": {
+    "rows": 66746,
+    "flagged": 733,
+    "share_flagged": 0.011,
+    "flagged_with_fallback": 0,
+    "share_of_flagged_needing_fallback": 0.0
+   },
+   "NH4": {
+    "rows": 68264,
+    "flagged": 12001,
+    "share_flagged": 0.1758,
+    "flagged_with_fallback": 178,
+    "share_of_flagged_needing_fallback": 0.0148
+   },
+   "TP": {
+    "rows": 68141,
+    "flagged": 1303,
+    "share_flagged": 0.0191,
+    "flagged_with_fallback": 0,
+    "share_of_flagged_needing_fallback": 0.0
+   }
+  }
+ },
+ "analysis": {
+  "comparison_pool_steps": {
+   "P0 stations with >= 1 ammonium result row 2016-2025 (any outcome), all ppk codes in the result files": 4506,
+   "P1 of which in the programme files (hence with a coordinate)": 4495,
+   "P2 coordinates stable (shift <= 1 km)": 4393,
+   "P3 snapped to the river network (1.5 km)": 4193,
+   "P4 not downstream within 50 km of any plant with recorded works": 2634,
+   "P5 not within 0.1 km of a works plant's discharge point (boundary case, neither up nor downstream)": 2595,
+   "P6 not within 20 km (straight line) of an event plant that cannot be placed on the network = comparison pool": 1980,
+   "info: pool stations upstream of an event plant within 20 km (cut-off applies)": 468,
+   "info: pool stations shared between event plants with different first years (kept in the pool; plan lists no such exclusion)": 38,
+   "info: pool stations never exposed to an event plant": 1512
+  },
+  "event_side_station_steps": {
+   "S1 programme stations with coordinates, stable, snapped (step 4 of the station table)": 4314,
+   "S2 exposed within 20 km along the river": 1851,
+   "S3 exposed and not shared": 1359,
+   "S4 exposed, not shared, with >= 1 ammonium result row (the eligible stations, reading A)": 1319,
+   "S4a   of which downstream of >= 1 event plant": 576,
+   "S4b   of which upstream of >= 1 event plant": 771,
+   "exposed stations dropped as shared that have ammonium rows": 479
+  },
+  "readings": {
+   "A": {
+    "bar2_main_pair_counts": {
+     "diagnostics": {
+      "events_with_eligible_downstream_station": 345,
+      "events_with_eligible_upstream_station": 271,
+      "events_with_both": 150,
+      "downstream_choice_has_main_pair": 181,
+      "upstream_choice_has_main_pair": 131
+     },
+     "events_placed_on_network": 706,
+     "a_events_with_main_pair": 19,
+     "b_events_with_main_pair": 181,
+     "b_events_with_main_pair_and_at_least_one_pool_station_with_both_years_in_voivodeship_presence_only": 175,
+     "by_first_year": {
+      "2018": {
+       "events": 119,
+       "a": 0,
+       "b": 21,
+       "b_with_pool_station": 21
+      },
+      "2019": {
+       "events": 141,
+       "a": 10,
+       "b": 51,
+       "b_with_pool_station": 50
+      },
+      "2020": {
+       "events": 108,
+       "a": 3,
+       "b": 27,
+       "b_with_pool_station": 24
+      },
+      "2021": {
+       "events": 81,
+       "a": 0,
+       "b": 15,
+       "b_with_pool_station": 14
+      },
+      "2022": {
+       "events": 112,
+       "a": 3,
+       "b": 37,
+       "b_with_pool_station": 37
+      },
+      "2023": {
+       "events": 78,
+       "a": 3,
+       "b": 26,
+       "b_with_pool_station": 25
+      },
+      "2024": {
+       "events": 67,
+       "a": 0,
+       "b": 4,
+       "b_with_pool_station": 4
+      }
+     }
+    },
+    "gate_events": 338,
+    "placebo_two_year_diagnostics": {
+     "gate_events": 338,
+     "with_eligible_downstream_station": 168,
+     "with_eligible_upstream_station": 136,
+     "downstream_station_has_pair": 113,
+     "upstream_station_has_pair": 86,
+     "a_both_sides_same_pair": 8,
+     "b_downstream_with_pair": 113,
+     "b_units_sharing_a_station_with_another_plant": 4
+    },
+    "placebo_two_year_NH4": {
+     "design_a": {
+      "N": 8,
+      "estimate": -0.08374556923678989,
+      "interval_2_5": -0.4007298139695379,
+      "interval_97_5": 0.4273468986388385,
+      "half_width": 0.41403835630418817,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": 0.23111058365801687,
+      "units_before_requiring_this_parameter": 8
+     },
+     "design_b": {
+      "N": 111,
+      "n_strata": 59,
+      "n_comparison_station_observations": 987,
+      "estimate": 0.0597371835718302,
+      "interval_2_5": -0.12626704349123083,
+      "interval_97_5": 0.13608896770328724,
+      "half_width": 0.13117800559725903,
+      "estimate_inside_interval": true,
+      "events_dropped_no_comparison_station": 2,
+      "units_before_requiring_this_parameter": 113,
+      "comparison_stations_per_stratum_median": 15.0
+     },
+     "balance_bar4_level_at_first_placebo_year": {
+      "N_events": 111,
+      "n_strata": 59,
+      "mean_difference_in_log_units": 0.4482275400230611,
+      "pooled_within_stratum_sd": 1.0616036002953149,
+      "standardised_difference": 0.42221742644653243,
+      "per_stratum_version": 0.501672663867274,
+      "n_strata_in_per_stratum_version": 58
+     },
+     "balance_bar4_level_mean_of_both_placebo_years": {
+      "N_events": 111,
+      "n_strata": 59,
+      "mean_difference_in_log_units": 0.47809613180897614,
+      "pooled_within_stratum_sd": 1.0063458674854886,
+      "standardised_difference": 0.4750813286525174,
+      "per_stratum_version": 0.527391519273673,
+      "n_strata_in_per_stratum_version": 58
+     },
+     "units_a": [
+      {
+       "plant": "PLDO0070",
+       "first_year": 2022,
+       "down": "PL02S1401_1263",
+       "up": "PL02S1401_1269",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": -1.0055,
+       "d_up": -1.2098
+      },
+      {
+       "plant": "PLDO0661",
+       "first_year": 2023,
+       "down": "PL02S1401_1361",
+       "up": "PL02S1401_3443",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": -0.5879,
+       "d_up": -0.4904
+      },
+      {
+       "plant": "PLLO0160",
+       "first_year": 2022,
+       "down": "PL01S0901_0198",
+       "up": "PL01S0901_3211",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": -1.5716,
+       "d_up": -0.594
+      },
+      {
+       "plant": "PLLU0080",
+       "first_year": 2022,
+       "down": "PL02S0401_3490",
+       "up": "PL02S0401_3439",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": -0.0813,
+       "d_up": 0.6627
+      },
+      {
+       "plant": "PLLU0150",
+       "first_year": 2023,
+       "down": "PL02S0401_3209",
+       "up": "PL02S0401_0672",
+       "pair": [
+        2019,
+        2022
+       ],
+       "d_down": -0.6714,
+       "d_up": 0.0497
+      },
+      {
+       "plant": "PLSL5190",
+       "first_year": 2022,
+       "down": "PL01S1301_1691",
+       "up": "PL01S1301_2148",
+       "pair": [
+        2017,
+        2020
+       ],
+       "d_down": 0.1994,
+       "d_up": -0.3875
+      },
+      {
+       "plant": "PLWL0040",
+       "first_year": 2024,
+       "down": "PL02S0501_0753",
+       "up": "PL02S0501_0604",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": -0.0938,
+       "d_up": -0.4922
+      },
+      {
+       "plant": "PLWL0250",
+       "first_year": 2023,
+       "down": "PL02S0501_3270",
+       "up": "PL02S0501_3273",
+       "pair": [
+        2017,
+        2020
+       ],
+       "d_down": 0.1804,
+       "d_up": -0.5003
+      }
+     ],
+     "units_b": [
+      {
+       "plant": "PLDO0070",
+       "first_year": 2022,
+       "down": "PL02S1401_1263",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -1.0055
+      },
+      {
+       "plant": "PLDO0250",
+       "first_year": 2022,
+       "down": "PL02S1401_1351",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.3484
+      },
+      {
+       "plant": "PLDO0320",
+       "first_year": 2021,
+       "down": "PL02S1401_1311",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -0.5522
+      },
+      {
+       "plant": "PLDO0330",
+       "first_year": 2023,
+       "down": "PL02S1401_3224",
+       "pair": [
+        2021,
+        2022
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.3723
+      },
+      {
+       "plant": "PLDO0460",
+       "first_year": 2022,
+       "down": "PL06S1401_0002",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.5935
+      },
+      {
+       "plant": "PLDO0500",
+       "first_year": 2023,
+       "down": "PL02S1401_1345",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -0.0581
+      },
+      {
+       "plant": "PLDO0661",
+       "first_year": 2023,
+       "down": "PL02S1401_1361",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -0.5879
+      },
+      {
+       "plant": "PLDO0781",
+       "first_year": 2023,
+       "down": "PL02S1401_1236",
+       "pair": [
+        2017,
+        2019
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.2938
+      },
+      {
+       "plant": "PLDO0800",
+       "first_year": 2022,
+       "down": "PL02S1401_2284",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -1.5251
+      },
+      {
+       "plant": "PLDO1020",
+       "first_year": 2023,
+       "down": "PL02S1401_1293",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.1209
+      },
+      {
+       "plant": "PLDO1260N",
+       "first_year": 2023,
+       "down": "PL02S1401_0413",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -0.3205
+      },
+      {
+       "plant": "PLDO6000",
+       "first_year": 2024,
+       "down": "PL02S1401_1329",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 1.7076
+      },
+      {
+       "plant": "PLKP0060",
+       "first_year": 2022,
+       "down": "PL01S0601_0959",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": 0.2503
+      },
+      {
+       "plant": "PLKP0120",
+       "first_year": 2023,
+       "down": "PL01S0601_1037",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": 1.4234
+      },
+      {
+       "plant": "PLKP0200",
+       "first_year": 2022,
+       "down": "PL01S0601_0968",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": -0.3982
+      },
+      {
+       "plant": "PLKP0440",
+       "first_year": 2021,
+       "down": "PL01S0601_1039",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": 0.5694
+      },
+      {
+       "plant": "PLKP0802",
+       "first_year": 2023,
+       "down": "PL01S0601_0958",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": -0.9988
+      },
+      {
+       "plant": "PLLE0020",
+       "first_year": 2021,
+       "down": "PL01S1101_1610",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -0.0272
+      },
+      {
+       "plant": "PLLE0050",
+       "first_year": 2023,
+       "down": "PL01S1101_3856",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": 0.0805
+      },
+      {
+       "plant": "PLLE0070",
+       "first_year": 2023,
+       "down": "PL01S1101_1559",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": 0.4775
+      },
+      {
+       "plant": "PLLE0170",
+       "first_year": 2024,
+       "down": "PL01S1101_0379",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -0.0238
+      },
+      {
+       "plant": "PLLE0310",
+       "first_year": 2024,
+       "down": "PL01S1101_0507",
+       "pair": [
+        2018,
+        2020
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -1.1636
+      },
+      {
+       "plant": "PLLE0590",
+       "first_year": 2024,
+       "down": "PL01S1101_3225",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -0.7012
+      },
+      {
+       "plant": "PLLE0720",
+       "first_year": 2021,
+       "down": "PL01S1101_1585",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -0.7476
+      },
+      {
+       "plant": "PLLE0770",
+       "first_year": 2022,
+       "down": "PL01S1101_1584",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -0.531
+      },
+      {
+       "plant": "PLLE1200N",
+       "first_year": 2023,
+       "down": "PL01S1101_1571",
+       "pair": [
+        2021,
+        2022
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": 0.4757
+      },
+      {
+       "plant": "PLLO0010",
+       "first_year": 2021,
+       "down": "PL02S0901_3293",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": 1.3339
+      },
+      {
+       "plant": "PLLO0110",
+       "first_year": 2022,
+       "down": "PL01S0901_0175",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": -0.841
+      },
+      {
+       "plant": "PLLO0160",
+       "first_year": 2022,
+       "down": "PL01S0901_0198",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": -1.5716
+      },
+      {
+       "plant": "PLLO0340",
+       "first_year": 2024,
+       "down": "PL01S0901_2087",
+       "pair": [
+        2019,
+        2023
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": 0.0982
+      },
+      {
+       "plant": "PLLO0380",
+       "first_year": 2022,
+       "down": "PL01S0901_1400",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": 0.2593
+      },
+      {
+       "plant": "PLLO0390",
+       "first_year": 2022,
+       "down": "PL01S0901_1434",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": -0.1873
+      },
+      {
+       "plant": "PLLO0411",
+       "first_year": 2023,
+       "down": "PL01S0901_3467",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": 0.1891
+      },
+      {
+       "plant": "PLLU0080",
+       "first_year": 2022,
+       "down": "PL02S0401_3490",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": -0.0813
+      },
+      {
+       "plant": "PLLU0150",
+       "first_year": 2023,
+       "down": "PL02S0401_3209",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": -0.6714
+      },
+      {
+       "plant": "PLLU0200",
+       "first_year": 2021,
+       "down": "PL02S0401_0691",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": 0.7617
+      },
+      {
+       "plant": "PLLU0460",
+       "first_year": 2023,
+       "down": "PL02S0401_1630",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": -0.6614
+      },
+      {
+       "plant": "PLLU0480",
+       "first_year": 2023,
+       "down": "PL02S0401_0669",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": 0.056
+      },
+      {
+       "plant": "PLMP0051",
+       "first_year": 2022,
+       "down": "PL01S1501_1848",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": 0.7776
+      },
+      {
+       "plant": "PLMP0330",
+       "first_year": 2022,
+       "down": "PL01S1501_3423",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.6341
+      },
+      {
+       "plant": "PLMP0830",
+       "first_year": 2023,
+       "down": "PL01S1501_1815",
+       "pair": [
+        2020,
+        2021
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": 0.8311
+      },
+      {
+       "plant": "PLMP0941",
+       "first_year": 2024,
+       "down": "PL01S1501_2185",
+       "pair": [
+        2016,
+        2017
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.2095
+      },
+      {
+       "plant": "PLMP0981",
+       "first_year": 2022,
+       "down": "PL01S1501_1848",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": 0.7776
+      },
+      {
+       "plant": "PLMP0982",
+       "first_year": 2022,
+       "down": "PL01S1501_1848",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": 0.7776
+      },
+      {
+       "plant": "PLMP0984",
+       "first_year": 2022,
+       "down": "PL01S1501_1870",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": 0.2639
+      },
+      {
+       "plant": "PLMP1200",
+       "first_year": 2024,
+       "down": "PL01S1501_1778",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.6807
+      },
+      {
+       "plant": "PLMP1470",
+       "first_year": 2023,
+       "down": "PL01S1501_1766",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.4617
+      },
+      {
+       "plant": "PLMP1860",
+       "first_year": 2024,
+       "down": "PL01S1501_0404",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.7111
+      },
+      {
+       "plant": "PLMP2262N",
+       "first_year": 2023,
+       "down": "PL01S1501_3407",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.4396
+      },
+      {
+       "plant": "PLMP6012",
+       "first_year": 2024,
+       "down": "PL01S1501_3635",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.4242
+      },
+      {
+       "plant": "PLMZ0020",
+       "first_year": 2022,
+       "down": "PL01S0701_1083",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 0.274
+      },
+      {
+       "plant": "PLMZ0050",
+       "first_year": 2024,
+       "down": "PL01S0701_3940",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 0.0959
+      },
+      {
+       "plant": "PLMZ0140",
+       "first_year": 2022,
+       "down": "PL01S0701_1228",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 0.7325
+      },
+      {
+       "plant": "PLMZ0470",
+       "first_year": 2023,
+       "down": "PL01S0701_3723",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": -1.0572
+      },
+      {
+       "plant": "PLMZ0510",
+       "first_year": 2024,
+       "down": "PL01S0701_4051",
+       "pair": [
+        2018,
+        2019
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": -3.5643
+      },
+      {
+       "plant": "PLMZ0681",
+       "first_year": 2022,
+       "down": "PL01S0701_0622",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": -0.9308
+      },
+      {
+       "plant": "PLMZ1700N",
+       "first_year": 2024,
+       "down": "PL01S0701_1098",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": -0.0041
+      },
+      {
+       "plant": "PLOP0311",
+       "first_year": 2022,
+       "down": "PL02S1201_0244",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "opolskie",
+       "d_down": -0.0151
+      },
+      {
+       "plant": "PLOP0420",
+       "first_year": 2023,
+       "down": "PL02S1201_1061",
+       "pair": [
+        2020,
+        2022
+       ],
+       "voivodeship": "opolskie",
+       "d_down": 0.3007
+      },
+      {
+       "plant": "PLOP0440",
+       "first_year": 2022,
+       "down": "PL02S1201_1049",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "opolskie",
+       "d_down": -1.0685
+      },
+      {
+       "plant": "PLPK0050",
+       "first_year": 2022,
+       "down": "PL01S1601_1904",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": 0.0887
+      },
+      {
+       "plant": "PLPK0110",
+       "first_year": 2023,
+       "down": "PL01S1601_3308",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": 0.7298
+      },
+      {
+       "plant": "PLPK0150",
+       "first_year": 2024,
+       "down": "PL01S1601_3686",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": -0.9823
+      },
+      {
+       "plant": "PLPK0390",
+       "first_year": 2023,
+       "down": "PL01S1601_0453",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": -0.669
+      },
+      {
+       "plant": "PLPK1440",
+       "first_year": 2021,
+       "down": "PL01S1601_2236",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": -0.0388
+      },
+      {
+       "plant": "PLPK1530",
+       "first_year": 2023,
+       "down": "PL01S1601_1966",
+       "pair": [
+        2021,
+        2022
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": 0.2369
+      },
+      {
+       "plant": "PLPL0030",
+       "first_year": 2023,
+       "down": "PL01S0801_1346",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "podlaskie",
+       "d_down": -0.1674
+      },
+      {
+       "plant": "PLPL0100",
+       "first_year": 2023,
+       "down": "PL01S0801_1356",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "podlaskie",
+       "d_down": 0.1906
+      },
+      {
+       "plant": "PLPL0151",
+       "first_year": 2022,
+       "down": "PL01S0801_1370",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "podlaskie",
+       "d_down": -0.9742
+      },
+      {
+       "plant": "PLPM0090",
+       "first_year": 2024,
+       "down": "PL01S0201_0791",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.5109
+      },
+      {
+       "plant": "PLPM0450",
+       "first_year": 2022,
+       "down": "PL01S0201_0747",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.4471
+      },
+      {
+       "plant": "PLPM0620",
+       "first_year": 2022,
+       "down": "PL01S0201_3321",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": -0.7481
+      },
+      {
+       "plant": "PLPM0700",
+       "first_year": 2022,
+       "down": "PL01S0201_0845",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": -0.4649
+      },
+      {
+       "plant": "PLPM0710",
+       "first_year": 2024,
+       "down": "PL01S0201_3576",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.793
+      },
+      {
+       "plant": "PLPM0790N",
+       "first_year": 2024,
+       "down": "PL01S0201_0826",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.2625
+      },
+      {
+       "plant": "PLPM0870N",
+       "first_year": 2023,
+       "down": "PL01S0201_0852",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": -0.0327
+      },
+      {
+       "plant": "PLSL0020",
+       "first_year": 2022,
+       "down": "PL01S1301_1691",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.1994
+      },
+      {
+       "plant": "PLSL0111",
+       "first_year": 2022,
+       "down": "PL01S1301_1700",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.0402
+      },
+      {
+       "plant": "PLSL0430",
+       "first_year": 2021,
+       "down": "PL01S1301_2151",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.2251
+      },
+      {
+       "plant": "PLSL0470",
+       "first_year": 2021,
+       "down": "PL02S1301_1214",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.4013
+      },
+      {
+       "plant": "PLSL0700",
+       "first_year": 2022,
+       "down": "PL02S1301_1200",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.4079
+      },
+      {
+       "plant": "PLSL0810",
+       "first_year": 2023,
+       "down": "PL01S1301_3949",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.9083
+      },
+      {
+       "plant": "PLSL1080",
+       "first_year": 2022,
+       "down": "PL01S1301_2164",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "śląskie",
+       "d_down": -0.5508
+      },
+      {
+       "plant": "PLSL1240N",
+       "first_year": 2021,
+       "down": "PL01S1301_1698",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.92
+      },
+      {
+       "plant": "PLSL1340N",
+       "first_year": 2023,
+       "down": "PL02S1301_1169",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.7843
+      },
+      {
+       "plant": "PLSL1430N",
+       "first_year": 2021,
+       "down": "PL02S1301_1206",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.4835
+      },
+      {
+       "plant": "PLSL1460N",
+       "first_year": 2024,
+       "down": "PL02S1301_3838",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "śląskie",
+       "d_down": -0.5997
+      },
+      {
+       "plant": "PLSL5010",
+       "first_year": 2022,
+       "down": "PL01S1301_3954",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.605
+      },
+      {
+       "plant": "PLSL5100",
+       "first_year": 2023,
+       "down": "PL02S1301_1203",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "śląskie",
+       "d_down": -1.3801
+      },
+      {
+       "plant": "PLSL5190",
+       "first_year": 2022,
+       "down": "PL01S1301_1691",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.1994
+      },
+      {
+       "plant": "PLWL0012",
+       "first_year": 2024,
+       "down": "PL02S0501_0614",
+       "pair": [
+        2018,
+        2020
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.4577
+      },
+      {
+       "plant": "PLWL0040",
+       "first_year": 2024,
+       "down": "PL02S0501_0753",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.0938
+      },
+      {
+       "plant": "PLWL0080",
+       "first_year": 2023,
+       "down": "PL02S0501_0913",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.7624
+      },
+      {
+       "plant": "PLWL0150",
+       "first_year": 2023,
+       "down": "PL02S0501_3250",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.1537
+      },
+      {
+       "plant": "PLWL0160",
+       "first_year": 2023,
+       "down": "PL02S0501_0816",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 1.539
+      },
+      {
+       "plant": "PLWL0230",
+       "first_year": 2024,
+       "down": "PL02S0501_0753",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.0938
+      },
+      {
+       "plant": "PLWL0250",
+       "first_year": 2023,
+       "down": "PL02S0501_3270",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.1804
+      },
+      {
+       "plant": "PLWL0260",
+       "first_year": 2022,
+       "down": "PL02S0501_3267",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.1734
+      },
+      {
+       "plant": "PLWL0560",
+       "first_year": 2024,
+       "down": "PL02S0501_0877",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.2814
+      },
+      {
+       "plant": "PLWL0570",
+       "first_year": 2022,
+       "down": "PL02S0501_3268",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.5968
+      },
+      {
+       "plant": "PLWL0810",
+       "first_year": 2023,
+       "down": "PL02S0501_0874",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.2184
+      },
+      {
+       "plant": "PLWL1032",
+       "first_year": 2022,
+       "down": "PL02S0501_0810",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.5254
+      },
+      {
+       "plant": "PLWL1130",
+       "first_year": 2022,
+       "down": "PL02S0501_3264",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.3909
+      },
+      {
+       "plant": "PLWM0020",
+       "first_year": 2023,
+       "down": "PL01S0301_0882",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.4182
+      },
+      {
+       "plant": "PLWM0040",
+       "first_year": 2022,
+       "down": "PL01S0301_0879",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.6957
+      },
+      {
+       "plant": "PLWM0090",
+       "first_year": 2023,
+       "down": "PL01S0301_3543",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": 1.0633
+      },
+      {
+       "plant": "PLWM0120",
+       "first_year": 2022,
+       "down": "PL01S0301_0870",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": 0.5739
+      },
+      {
+       "plant": "PLWM0170",
+       "first_year": 2022,
+       "down": "PL01S0301_0908",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": 0.0529
+      },
+      {
+       "plant": "PLWM0311",
+       "first_year": 2021,
+       "down": "PL01S0301_0952",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.0433
+      },
+      {
+       "plant": "PLWM0520",
+       "first_year": 2022,
+       "down": "PL08S0301_3046",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.211
+      },
+      {
+       "plant": "PLWM0630",
+       "first_year": 2021,
+       "down": "PL01S0301_3537",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.1543
+      },
+      {
+       "plant": "PLZA0012",
+       "first_year": 2023,
+       "down": "PL02S0101_0478",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "zachodniopomorskie",
+       "d_down": -0.2169
+      },
+      {
+       "plant": "PLZA0370",
+       "first_year": 2022,
+       "down": "PL02S0101_0565",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "zachodniopomorskie",
+       "d_down": -0.5282
+      }
+     ]
+    },
+    "placebo_two_year_BOD5": {
+     "design_a": {
+      "N": 8,
+      "estimate": 0.010301091686589325,
+      "interval_2_5": -0.3394322734390908,
+      "interval_97_5": 0.35051397988943356,
+      "half_width": 0.34497312666426216,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": 0.18171326075436983,
+      "units_before_requiring_this_parameter": 8
+     },
+     "design_b": {
+      "N": 108,
+      "n_strata": 56,
+      "n_comparison_station_observations": 1000,
+      "estimate": -0.012157219518955332,
+      "interval_2_5": -0.06933698606699511,
+      "interval_97_5": 0.07063101899200853,
+      "half_width": 0.06998400252950182,
+      "estimate_inside_interval": true,
+      "events_dropped_no_comparison_station": 2,
+      "units_before_requiring_this_parameter": 113,
+      "comparison_stations_per_stratum_median": 15.0
+     }
+    },
+    "placebo_two_year_TP": {
+     "design_a": {
+      "N": 8,
+      "estimate": 0.10552502529325758,
+      "interval_2_5": -0.4248979433065582,
+      "interval_97_5": 0.4139586950533569,
+      "half_width": 0.4194283191799576,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": 0.227006285345609,
+      "units_before_requiring_this_parameter": 8
+     },
+     "design_b": {
+      "N": 108,
+      "n_strata": 56,
+      "n_comparison_station_observations": 979,
+      "estimate": -0.02500410434737589,
+      "interval_2_5": -0.08544443977128974,
+      "interval_97_5": 0.08347920508769519,
+      "half_width": 0.08446182242949246,
+      "estimate_inside_interval": true,
+      "events_dropped_no_comparison_station": 3,
+      "units_before_requiring_this_parameter": 113,
+      "comparison_stations_per_stratum_median": 15.0
+     }
+    },
+    "placebo_six_year_diagnostics": {
+     "gate_events": 338,
+     "with_eligible_downstream_station": 168,
+     "with_eligible_upstream_station": 136,
+     "downstream_station_has_pair": 25,
+     "upstream_station_has_pair": 12,
+     "a_both_sides_same_pair": 1,
+     "b_downstream_with_pair": 25,
+     "b_units_sharing_a_station_with_another_plant": 0
+    },
+    "placebo_six_year_NH4": {
+     "design_a": {
+      "N": 1,
+      "estimate": -0.42457775446884227,
+      "interval_2_5": -0.42457775446884227,
+      "interval_97_5": 0.42457775446884227,
+      "half_width": 0.42457775446884227,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": null,
+      "units_before_requiring_this_parameter": 1
+     },
+     "design_b": {
+      "N": 25,
+      "n_strata": 17,
+      "n_comparison_station_observations": 216,
+      "estimate": 0.2709181911619119,
+      "interval_2_5": -0.3003498170253226,
+      "interval_97_5": 0.35021247828566443,
+      "half_width": 0.32528114765549354,
+      "estimate_inside_interval": true,
+      "events_dropped_no_comparison_station": 0,
+      "units_before_requiring_this_parameter": 25,
+      "comparison_stations_per_stratum_median": 11.0
+     },
+     "balance_bar4_level_at_first_placebo_year": {
+      "N_events": 25,
+      "n_strata": 17,
+      "mean_difference_in_log_units": 0.36270807958601375,
+      "pooled_within_stratum_sd": 1.0234748694240818,
+      "standardised_difference": 0.3543888476618021,
+      "per_stratum_version": 0.20163708414081724,
+      "n_strata_in_per_stratum_version": 17
+     },
+     "balance_bar4_level_mean_of_both_placebo_years": {
+      "N_events": 25,
+      "n_strata": 17,
+      "mean_difference_in_log_units": 0.4981671751669697,
+      "pooled_within_stratum_sd": 0.9398097931365648,
+      "standardised_difference": 0.530072338897814,
+      "per_stratum_version": 0.41000097175824024,
+      "n_strata_in_per_stratum_version": 17
+     },
+     "units_a": [
+      {
+       "plant": "PLLU0150",
+       "first_year": 2023,
+       "down": "PL02S0401_3209",
+       "up": "PL02S0401_0672",
+       "pair": [
+        2016,
+        2022
+       ],
+       "d_down": -0.1407,
+       "d_up": 0.2839
+      }
+     ],
+     "units_b": [
+      {
+       "plant": "PLDO1020",
+       "first_year": 2023,
+       "down": "PL02S1401_1293",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 1.0077
+      },
+      {
+       "plant": "PLDO6000",
+       "first_year": 2024,
+       "down": "PL02S1401_1329",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 3.1048
+      },
+      {
+       "plant": "PLKP0120",
+       "first_year": 2023,
+       "down": "PL01S0601_1037",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": -0.1194
+      },
+      {
+       "plant": "PLLE1200N",
+       "first_year": 2023,
+       "down": "PL01S1101_1571",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": 0.9105
+      },
+      {
+       "plant": "PLLO0340",
+       "first_year": 2024,
+       "down": "PL01S0901_2087",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": -0.0562
+      },
+      {
+       "plant": "PLLO0411",
+       "first_year": 2023,
+       "down": "PL01S0901_3467",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": 0.5299
+      },
+      {
+       "plant": "PLLU0150",
+       "first_year": 2023,
+       "down": "PL02S0401_3209",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": -0.1407
+      },
+      {
+       "plant": "PLLU0460",
+       "first_year": 2023,
+       "down": "PL02S0401_1630",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": -0.3522
+      },
+      {
+       "plant": "PLMP1200",
+       "first_year": 2024,
+       "down": "PL01S1501_1778",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.6839
+      },
+      {
+       "plant": "PLMP1470",
+       "first_year": 2023,
+       "down": "PL01S1501_1766",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.7264
+      },
+      {
+       "plant": "PLMZ0050",
+       "first_year": 2024,
+       "down": "PL01S0701_3940",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 0.9212
+      },
+      {
+       "plant": "PLMZ1700N",
+       "first_year": 2024,
+       "down": "PL01S0701_1098",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 1.5228
+      },
+      {
+       "plant": "PLPL0030",
+       "first_year": 2023,
+       "down": "PL01S0801_1346",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "podlaskie",
+       "d_down": -0.8427
+      },
+      {
+       "plant": "PLPL0100",
+       "first_year": 2023,
+       "down": "PL01S0801_1356",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "podlaskie",
+       "d_down": -0.2163
+      },
+      {
+       "plant": "PLPM0090",
+       "first_year": 2024,
+       "down": "PL01S0201_0791",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": -0.1781
+      },
+      {
+       "plant": "PLPM0710",
+       "first_year": 2024,
+       "down": "PL01S0201_3576",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.9683
+      },
+      {
+       "plant": "PLPM0790N",
+       "first_year": 2024,
+       "down": "PL01S0201_0826",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.3632
+      },
+      {
+       "plant": "PLPM0870N",
+       "first_year": 2023,
+       "down": "PL01S0201_0852",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": -0.0961
+      },
+      {
+       "plant": "PLSL1340N",
+       "first_year": 2023,
+       "down": "PL02S1301_1169",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 1.2897
+      },
+      {
+       "plant": "PLSL1460N",
+       "first_year": 2024,
+       "down": "PL02S1301_3838",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "śląskie",
+       "d_down": -1.2084
+      },
+      {
+       "plant": "PLSL5100",
+       "first_year": 2023,
+       "down": "PL02S1301_1203",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "śląskie",
+       "d_down": -0.2221
+      },
+      {
+       "plant": "PLWL0080",
+       "first_year": 2023,
+       "down": "PL02S0501_0913",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 1.8161
+      },
+      {
+       "plant": "PLWL0560",
+       "first_year": 2024,
+       "down": "PL02S0501_0877",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.2786
+      },
+      {
+       "plant": "PLWL0810",
+       "first_year": 2023,
+       "down": "PL02S0501_0874",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.2814
+      },
+      {
+       "plant": "PLWM0020",
+       "first_year": 2023,
+       "down": "PL01S0301_0882",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.5387
+      }
+     ]
+    },
+    "placebo_six_year_BOD5": {
+     "design_a": {
+      "N": 1,
+      "estimate": -0.06517667318362319,
+      "interval_2_5": -0.06517667318362319,
+      "interval_97_5": 0.06517667318362319,
+      "half_width": 0.06517667318362319,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": null,
+      "units_before_requiring_this_parameter": 1
+     },
+     "design_b": {
+      "N": 24,
+      "n_strata": 16,
+      "n_comparison_station_observations": 215,
+      "estimate": 0.19943442907744588,
+      "interval_2_5": -0.17132249351479942,
+      "interval_97_5": 0.18108691243788427,
+      "half_width": 0.17620470297634183,
+      "estimate_inside_interval": false,
+      "events_dropped_no_comparison_station": 0,
+      "units_before_requiring_this_parameter": 25,
+      "comparison_stations_per_stratum_median": 11.5
+     }
+    },
+    "placebo_six_year_TP": {
+     "design_a": {
+      "N": 1,
+      "estimate": -0.17926542356325625,
+      "interval_2_5": -0.17926542356325625,
+      "interval_97_5": 0.17926542356325625,
+      "half_width": 0.17926542356325625,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": null,
+      "units_before_requiring_this_parameter": 1
+     },
+     "design_b": {
+      "N": 25,
+      "n_strata": 17,
+      "n_comparison_station_observations": 229,
+      "estimate": 0.1951813553774903,
+      "interval_2_5": -0.1844669811980537,
+      "interval_97_5": 0.18522970679944767,
+      "half_width": 0.18484834399875066,
+      "estimate_inside_interval": false,
+      "events_dropped_no_comparison_station": 0,
+      "units_before_requiring_this_parameter": 25,
+      "comparison_stations_per_stratum_median": 12.0
+     }
+    }
+   },
+   "B": {
+    "bar2_main_pair_counts": {
+     "diagnostics": {
+      "events_with_eligible_downstream_station": 345,
+      "events_with_eligible_upstream_station": 271,
+      "events_with_both": 150,
+      "downstream_choice_has_main_pair": 222,
+      "upstream_choice_has_main_pair": 179
+     },
+     "events_placed_on_network": 706,
+     "a_events_with_main_pair": 33,
+     "b_events_with_main_pair": 222,
+     "b_events_with_main_pair_and_at_least_one_pool_station_with_both_years_in_voivodeship_presence_only": 214,
+     "by_first_year": {
+      "2018": {
+       "events": 119,
+       "a": 0,
+       "b": 27,
+       "b_with_pool_station": 27
+      },
+      "2019": {
+       "events": 141,
+       "a": 15,
+       "b": 54,
+       "b_with_pool_station": 53
+      },
+      "2020": {
+       "events": 108,
+       "a": 6,
+       "b": 34,
+       "b_with_pool_station": 30
+      },
+      "2021": {
+       "events": 81,
+       "a": 1,
+       "b": 22,
+       "b_with_pool_station": 20
+      },
+      "2022": {
+       "events": 112,
+       "a": 5,
+       "b": 46,
+       "b_with_pool_station": 46
+      },
+      "2023": {
+       "events": 78,
+       "a": 6,
+       "b": 32,
+       "b_with_pool_station": 31
+      },
+      "2024": {
+       "events": 67,
+       "a": 0,
+       "b": 7,
+       "b_with_pool_station": 7
+      }
+     }
+    },
+    "gate_events": 338,
+    "placebo_two_year_diagnostics": {
+     "gate_events": 338,
+     "with_eligible_downstream_station": 168,
+     "with_eligible_upstream_station": 136,
+     "downstream_station_has_pair": 138,
+     "upstream_station_has_pair": 109,
+     "a_both_sides_same_pair": 13,
+     "b_downstream_with_pair": 138,
+     "b_units_sharing_a_station_with_another_plant": 6
+    },
+    "placebo_two_year_NH4": {
+     "design_a": {
+      "N": 13,
+      "estimate": 0.014326323926778402,
+      "interval_2_5": -0.27061771464113177,
+      "interval_97_5": 0.2882786833740338,
+      "half_width": 0.2794481990075828,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": 0.15331874734586753,
+      "units_before_requiring_this_parameter": 13
+     },
+     "design_b": {
+      "N": 135,
+      "n_strata": 69,
+      "n_comparison_station_observations": 1080,
+      "estimate": 0.06501573815496695,
+      "interval_2_5": -0.13645675308505012,
+      "interval_97_5": 0.12589318880911887,
+      "half_width": 0.1311749709470845,
+      "estimate_inside_interval": true,
+      "events_dropped_no_comparison_station": 3,
+      "units_before_requiring_this_parameter": 138,
+      "comparison_stations_per_stratum_median": 14.0
+     },
+     "balance_bar4_level_at_first_placebo_year": {
+      "N_events": 135,
+      "n_strata": 69,
+      "mean_difference_in_log_units": 0.39215198279593305,
+      "pooled_within_stratum_sd": 1.0413690960291,
+      "standardised_difference": 0.3765734784057532,
+      "per_stratum_version": 0.4651459748332613,
+      "n_strata_in_per_stratum_version": 68
+     },
+     "balance_bar4_level_mean_of_both_placebo_years": {
+      "N_events": 135,
+      "n_strata": 69,
+      "mean_difference_in_log_units": 0.4246598518734163,
+      "pooled_within_stratum_sd": 0.9793911891216219,
+      "standardised_difference": 0.4335957445709485,
+      "per_stratum_version": 0.4918123269084802,
+      "n_strata_in_per_stratum_version": 68
+     },
+     "units_a": [
+      {
+       "plant": "PLDO0070",
+       "first_year": 2022,
+       "down": "PL02S1401_1263",
+       "up": "PL02S1401_1269",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": -1.0055,
+       "d_up": -1.2098
+      },
+      {
+       "plant": "PLDO0140",
+       "first_year": 2021,
+       "down": "PL02S1401_1378",
+       "up": "PL02S1401_3225",
+       "pair": [
+        2019,
+        2020
+       ],
+       "d_down": -0.0676,
+       "d_up": -0.281
+      },
+      {
+       "plant": "PLDO0320",
+       "first_year": 2021,
+       "down": "PL02S1401_1311",
+       "up": "PL02S1401_3481",
+       "pair": [
+        2016,
+        2019
+       ],
+       "d_down": -0.5522,
+       "d_up": -0.7901
+      },
+      {
+       "plant": "PLDO0500",
+       "first_year": 2023,
+       "down": "PL02S1401_1345",
+       "up": "PL02S1401_2008",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": -0.0581,
+       "d_up": 0.076
+      },
+      {
+       "plant": "PLDO0661",
+       "first_year": 2023,
+       "down": "PL02S1401_1361",
+       "up": "PL02S1401_3443",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": -0.5879,
+       "d_up": -0.4904
+      },
+      {
+       "plant": "PLLO0160",
+       "first_year": 2022,
+       "down": "PL01S0901_0198",
+       "up": "PL01S0901_3211",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": -1.5716,
+       "d_up": -0.594
+      },
+      {
+       "plant": "PLLU0080",
+       "first_year": 2022,
+       "down": "PL02S0401_3490",
+       "up": "PL02S0401_3439",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": -0.0813,
+       "d_up": 0.6627
+      },
+      {
+       "plant": "PLLU0150",
+       "first_year": 2023,
+       "down": "PL02S0401_3209",
+       "up": "PL02S0401_0672",
+       "pair": [
+        2019,
+        2022
+       ],
+       "d_down": -0.6714,
+       "d_up": 0.0497
+      },
+      {
+       "plant": "PLOP0160",
+       "first_year": 2022,
+       "down": "PL02S1201_1087",
+       "up": "PL02S1201_1088",
+       "pair": [
+        2017,
+        2020
+       ],
+       "d_down": -0.3018,
+       "d_up": -0.1487
+      },
+      {
+       "plant": "PLPK0730",
+       "first_year": 2023,
+       "down": "PL01S1601_0329",
+       "up": "PL01S1601_0324",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": 1.0574,
+       "d_up": 0.3653
+      },
+      {
+       "plant": "PLSL5190",
+       "first_year": 2022,
+       "down": "PL01S1301_1691",
+       "up": "PL01S1301_2148",
+       "pair": [
+        2017,
+        2020
+       ],
+       "d_down": 0.1994,
+       "d_up": -0.3875
+      },
+      {
+       "plant": "PLWL0040",
+       "first_year": 2024,
+       "down": "PL02S0501_0753",
+       "up": "PL02S0501_0604",
+       "pair": [
+        2018,
+        2021
+       ],
+       "d_down": -0.0938,
+       "d_up": -0.4922
+      },
+      {
+       "plant": "PLWL0250",
+       "first_year": 2023,
+       "down": "PL02S0501_3270",
+       "up": "PL02S0501_3273",
+       "pair": [
+        2017,
+        2020
+       ],
+       "d_down": 0.1804,
+       "d_up": -0.5003
+      }
+     ],
+     "units_b": [
+      {
+       "plant": "PLDO0070",
+       "first_year": 2022,
+       "down": "PL02S1401_1263",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -1.0055
+      },
+      {
+       "plant": "PLDO0140",
+       "first_year": 2021,
+       "down": "PL02S1401_1378",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -0.0676
+      },
+      {
+       "plant": "PLDO0250",
+       "first_year": 2022,
+       "down": "PL02S1401_1351",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.3484
+      },
+      {
+       "plant": "PLDO0320",
+       "first_year": 2021,
+       "down": "PL02S1401_1311",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -0.5522
+      },
+      {
+       "plant": "PLDO0330",
+       "first_year": 2023,
+       "down": "PL02S1401_3224",
+       "pair": [
+        2021,
+        2022
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.3723
+      },
+      {
+       "plant": "PLDO0430",
+       "first_year": 2024,
+       "down": "PL02S1401_1215",
+       "pair": [
+        2022,
+        2023
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.1411
+      },
+      {
+       "plant": "PLDO0460",
+       "first_year": 2022,
+       "down": "PL06S1401_0002",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.5935
+      },
+      {
+       "plant": "PLDO0500",
+       "first_year": 2023,
+       "down": "PL02S1401_1345",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -0.0581
+      },
+      {
+       "plant": "PLDO0661",
+       "first_year": 2023,
+       "down": "PL02S1401_1361",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -0.5879
+      },
+      {
+       "plant": "PLDO0781",
+       "first_year": 2023,
+       "down": "PL02S1401_1236",
+       "pair": [
+        2017,
+        2019
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.2938
+      },
+      {
+       "plant": "PLDO0800",
+       "first_year": 2022,
+       "down": "PL02S1401_2284",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -1.5251
+      },
+      {
+       "plant": "PLDO1020",
+       "first_year": 2023,
+       "down": "PL02S1401_1293",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.1209
+      },
+      {
+       "plant": "PLDO1260N",
+       "first_year": 2023,
+       "down": "PL02S1401_0413",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -0.3205
+      },
+      {
+       "plant": "PLDO6000",
+       "first_year": 2024,
+       "down": "PL02S1401_1329",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 1.7076
+      },
+      {
+       "plant": "PLKP0060",
+       "first_year": 2022,
+       "down": "PL01S0601_0959",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": 0.2503
+      },
+      {
+       "plant": "PLKP0120",
+       "first_year": 2023,
+       "down": "PL01S0601_1037",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": 1.4234
+      },
+      {
+       "plant": "PLKP0200",
+       "first_year": 2022,
+       "down": "PL01S0601_0968",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": -0.3982
+      },
+      {
+       "plant": "PLKP0210",
+       "first_year": 2021,
+       "down": "PL02S0601_0936",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": 1.9082
+      },
+      {
+       "plant": "PLKP0440",
+       "first_year": 2021,
+       "down": "PL01S0601_1039",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": 0.5694
+      },
+      {
+       "plant": "PLKP0802",
+       "first_year": 2023,
+       "down": "PL01S0601_0958",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": -0.9988
+      },
+      {
+       "plant": "PLLE0020",
+       "first_year": 2021,
+       "down": "PL01S1101_1610",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -0.0272
+      },
+      {
+       "plant": "PLLE0050",
+       "first_year": 2023,
+       "down": "PL01S1101_3856",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": 0.0805
+      },
+      {
+       "plant": "PLLE0070",
+       "first_year": 2023,
+       "down": "PL01S1101_1559",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": 0.4775
+      },
+      {
+       "plant": "PLLE0170",
+       "first_year": 2024,
+       "down": "PL01S1101_0379",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -0.0238
+      },
+      {
+       "plant": "PLLE0310",
+       "first_year": 2024,
+       "down": "PL01S1101_0507",
+       "pair": [
+        2018,
+        2020
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -1.1636
+      },
+      {
+       "plant": "PLLE0590",
+       "first_year": 2024,
+       "down": "PL01S1101_3225",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -0.7012
+      },
+      {
+       "plant": "PLLE0680",
+       "first_year": 2023,
+       "down": "PL01S1101_1536",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": 0.6093
+      },
+      {
+       "plant": "PLLE0720",
+       "first_year": 2021,
+       "down": "PL01S1101_1585",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -0.7476
+      },
+      {
+       "plant": "PLLE0770",
+       "first_year": 2022,
+       "down": "PL01S1101_1584",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": -0.531
+      },
+      {
+       "plant": "PLLE1200N",
+       "first_year": 2023,
+       "down": "PL01S1101_1571",
+       "pair": [
+        2021,
+        2022
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": 0.4757
+      },
+      {
+       "plant": "PLLO0010",
+       "first_year": 2021,
+       "down": "PL02S0901_3293",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": 1.3339
+      },
+      {
+       "plant": "PLLO0110",
+       "first_year": 2022,
+       "down": "PL01S0901_0175",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": -0.841
+      },
+      {
+       "plant": "PLLO0160",
+       "first_year": 2022,
+       "down": "PL01S0901_0198",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": -1.5716
+      },
+      {
+       "plant": "PLLO0340",
+       "first_year": 2024,
+       "down": "PL01S0901_2087",
+       "pair": [
+        2019,
+        2023
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": 0.0982
+      },
+      {
+       "plant": "PLLO0380",
+       "first_year": 2022,
+       "down": "PL01S0901_1400",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": 0.2593
+      },
+      {
+       "plant": "PLLO0390",
+       "first_year": 2022,
+       "down": "PL01S0901_1434",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": -0.1873
+      },
+      {
+       "plant": "PLLO0411",
+       "first_year": 2023,
+       "down": "PL01S0901_3467",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": 0.1891
+      },
+      {
+       "plant": "PLLO5010",
+       "first_year": 2022,
+       "down": "PL02S1201_2258",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "opolskie",
+       "d_down": 0.1607
+      },
+      {
+       "plant": "PLLU0020",
+       "first_year": 2022,
+       "down": "PL02S0401_0617",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": -0.3107
+      },
+      {
+       "plant": "PLLU0080",
+       "first_year": 2022,
+       "down": "PL02S0401_3490",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": -0.0813
+      },
+      {
+       "plant": "PLLU0150",
+       "first_year": 2023,
+       "down": "PL02S0401_3209",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": -0.6714
+      },
+      {
+       "plant": "PLLU0200",
+       "first_year": 2021,
+       "down": "PL02S0401_0691",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": 0.7617
+      },
+      {
+       "plant": "PLLU0460",
+       "first_year": 2023,
+       "down": "PL02S0401_1630",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": -0.6614
+      },
+      {
+       "plant": "PLLU0480",
+       "first_year": 2023,
+       "down": "PL02S0401_0669",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": 0.056
+      },
+      {
+       "plant": "PLMP0051",
+       "first_year": 2022,
+       "down": "PL01S1501_1848",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": 0.7776
+      },
+      {
+       "plant": "PLMP0330",
+       "first_year": 2022,
+       "down": "PL01S1501_3423",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.6341
+      },
+      {
+       "plant": "PLMP0481",
+       "first_year": 2021,
+       "down": "PL01S1501_1824",
+       "pair": [
+        2017,
+        2019
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.1763
+      },
+      {
+       "plant": "PLMP0830",
+       "first_year": 2023,
+       "down": "PL01S1501_1815",
+       "pair": [
+        2020,
+        2021
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": 0.8311
+      },
+      {
+       "plant": "PLMP0941",
+       "first_year": 2024,
+       "down": "PL01S1501_2185",
+       "pair": [
+        2016,
+        2017
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.2095
+      },
+      {
+       "plant": "PLMP0981",
+       "first_year": 2022,
+       "down": "PL01S1501_1848",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": 0.7776
+      },
+      {
+       "plant": "PLMP0982",
+       "first_year": 2022,
+       "down": "PL01S1501_1848",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": 0.7776
+      },
+      {
+       "plant": "PLMP0984",
+       "first_year": 2022,
+       "down": "PL01S1501_1870",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": 0.2639
+      },
+      {
+       "plant": "PLMP1200",
+       "first_year": 2024,
+       "down": "PL01S1501_1778",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.6807
+      },
+      {
+       "plant": "PLMP1470",
+       "first_year": 2023,
+       "down": "PL01S1501_1766",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.4617
+      },
+      {
+       "plant": "PLMP1860",
+       "first_year": 2024,
+       "down": "PL01S1501_0404",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.7111
+      },
+      {
+       "plant": "PLMP2262N",
+       "first_year": 2023,
+       "down": "PL01S1501_3407",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.4396
+      },
+      {
+       "plant": "PLMP6012",
+       "first_year": 2024,
+       "down": "PL01S1501_3635",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.4242
+      },
+      {
+       "plant": "PLMZ0020",
+       "first_year": 2022,
+       "down": "PL01S0701_1083",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 0.274
+      },
+      {
+       "plant": "PLMZ0050",
+       "first_year": 2024,
+       "down": "PL01S0701_3940",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 0.0959
+      },
+      {
+       "plant": "PLMZ0140",
+       "first_year": 2022,
+       "down": "PL01S0701_1228",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 0.7325
+      },
+      {
+       "plant": "PLMZ0270",
+       "first_year": 2021,
+       "down": "PL01S0701_3715",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 1.0691
+      },
+      {
+       "plant": "PLMZ0470",
+       "first_year": 2023,
+       "down": "PL01S0701_3723",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": -1.0572
+      },
+      {
+       "plant": "PLMZ0510",
+       "first_year": 2024,
+       "down": "PL01S0701_4051",
+       "pair": [
+        2018,
+        2019
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": -3.5643
+      },
+      {
+       "plant": "PLMZ0681",
+       "first_year": 2022,
+       "down": "PL01S0701_0622",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": -0.9308
+      },
+      {
+       "plant": "PLMZ1070",
+       "first_year": 2024,
+       "down": "PL01S0701_1068",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 0.1565
+      },
+      {
+       "plant": "PLMZ1430N",
+       "first_year": 2024,
+       "down": "PL01S0701_2061",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 0.1582
+      },
+      {
+       "plant": "PLMZ1700N",
+       "first_year": 2024,
+       "down": "PL01S0701_1098",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": -0.0041
+      },
+      {
+       "plant": "PLOP0160",
+       "first_year": 2022,
+       "down": "PL02S1201_1087",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "opolskie",
+       "d_down": -0.3018
+      },
+      {
+       "plant": "PLOP0180",
+       "first_year": 2022,
+       "down": "PL02S1201_1040",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "opolskie",
+       "d_down": -0.015
+      },
+      {
+       "plant": "PLOP0311",
+       "first_year": 2022,
+       "down": "PL02S1201_0244",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "opolskie",
+       "d_down": -0.0151
+      },
+      {
+       "plant": "PLOP0420",
+       "first_year": 2023,
+       "down": "PL02S1201_1061",
+       "pair": [
+        2020,
+        2022
+       ],
+       "voivodeship": "opolskie",
+       "d_down": 0.3007
+      },
+      {
+       "plant": "PLOP0440",
+       "first_year": 2022,
+       "down": "PL02S1201_1049",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "opolskie",
+       "d_down": -1.0685
+      },
+      {
+       "plant": "PLOP6000",
+       "first_year": 2022,
+       "down": "PL02S1201_1040",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "opolskie",
+       "d_down": -0.015
+      },
+      {
+       "plant": "PLPK0020",
+       "first_year": 2022,
+       "down": "PL01S1601_3309",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": 0.6047
+      },
+      {
+       "plant": "PLPK0050",
+       "first_year": 2022,
+       "down": "PL01S1601_1904",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": 0.0887
+      },
+      {
+       "plant": "PLPK0110",
+       "first_year": 2023,
+       "down": "PL01S1601_3308",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": 0.7298
+      },
+      {
+       "plant": "PLPK0150",
+       "first_year": 2024,
+       "down": "PL01S1601_3686",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": -0.9823
+      },
+      {
+       "plant": "PLPK0300",
+       "first_year": 2022,
+       "down": "PL01S1601_3655",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": 0.0657
+      },
+      {
+       "plant": "PLPK0390",
+       "first_year": 2023,
+       "down": "PL01S1601_0453",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": -0.669
+      },
+      {
+       "plant": "PLPK0730",
+       "first_year": 2023,
+       "down": "PL01S1601_0329",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": 1.0574
+      },
+      {
+       "plant": "PLPK1440",
+       "first_year": 2021,
+       "down": "PL01S1601_2236",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": -0.0388
+      },
+      {
+       "plant": "PLPK1530",
+       "first_year": 2023,
+       "down": "PL01S1601_1966",
+       "pair": [
+        2021,
+        2022
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": 0.2369
+      },
+      {
+       "plant": "PLPK5020",
+       "first_year": 2024,
+       "down": "PL01S1601_3962",
+       "pair": [
+        2016,
+        2017
+       ],
+       "voivodeship": "podkarpackie",
+       "d_down": -0.2002
+      },
+      {
+       "plant": "PLPL0030",
+       "first_year": 2023,
+       "down": "PL01S0801_1346",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "podlaskie",
+       "d_down": -0.1674
+      },
+      {
+       "plant": "PLPL0100",
+       "first_year": 2023,
+       "down": "PL01S0801_1356",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "podlaskie",
+       "d_down": 0.1906
+      },
+      {
+       "plant": "PLPL0151",
+       "first_year": 2022,
+       "down": "PL01S0801_1370",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "podlaskie",
+       "d_down": -0.9742
+      },
+      {
+       "plant": "PLPL0180",
+       "first_year": 2021,
+       "down": "PL01S0801_1363",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "podlaskie",
+       "d_down": -0.604
+      },
+      {
+       "plant": "PLPM0090",
+       "first_year": 2024,
+       "down": "PL01S0201_0791",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.5109
+      },
+      {
+       "plant": "PLPM0200",
+       "first_year": 2021,
+       "down": "PL01S0201_3611",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.2435
+      },
+      {
+       "plant": "PLPM0450",
+       "first_year": 2022,
+       "down": "PL01S0201_0747",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.4471
+      },
+      {
+       "plant": "PLPM0620",
+       "first_year": 2022,
+       "down": "PL01S0201_3321",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": -0.7481
+      },
+      {
+       "plant": "PLPM0700",
+       "first_year": 2022,
+       "down": "PL01S0201_0845",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": -0.4649
+      },
+      {
+       "plant": "PLPM0710",
+       "first_year": 2024,
+       "down": "PL01S0201_3576",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.793
+      },
+      {
+       "plant": "PLPM0790N",
+       "first_year": 2024,
+       "down": "PL01S0201_0826",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.2625
+      },
+      {
+       "plant": "PLPM0870N",
+       "first_year": 2023,
+       "down": "PL01S0201_0852",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": -0.0327
+      },
+      {
+       "plant": "PLSL0020",
+       "first_year": 2022,
+       "down": "PL01S1301_1691",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.1994
+      },
+      {
+       "plant": "PLSL0111",
+       "first_year": 2022,
+       "down": "PL01S1301_1700",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.0402
+      },
+      {
+       "plant": "PLSL0430",
+       "first_year": 2021,
+       "down": "PL01S1301_2151",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.2251
+      },
+      {
+       "plant": "PLSL0470",
+       "first_year": 2021,
+       "down": "PL02S1301_1214",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.4013
+      },
+      {
+       "plant": "PLSL0700",
+       "first_year": 2022,
+       "down": "PL02S1301_1200",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.4079
+      },
+      {
+       "plant": "PLSL0810",
+       "first_year": 2023,
+       "down": "PL01S1301_3949",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.9083
+      },
+      {
+       "plant": "PLSL1080",
+       "first_year": 2022,
+       "down": "PL01S1301_2164",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "śląskie",
+       "d_down": -0.5508
+      },
+      {
+       "plant": "PLSL1120",
+       "first_year": 2023,
+       "down": "PL02S1201_1024",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "opolskie",
+       "d_down": -0.7531
+      },
+      {
+       "plant": "PLSL1240N",
+       "first_year": 2021,
+       "down": "PL01S1301_1698",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.92
+      },
+      {
+       "plant": "PLSL1340N",
+       "first_year": 2023,
+       "down": "PL02S1301_1169",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.7843
+      },
+      {
+       "plant": "PLSL1430N",
+       "first_year": 2021,
+       "down": "PL02S1301_1206",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.4835
+      },
+      {
+       "plant": "PLSL1460N",
+       "first_year": 2024,
+       "down": "PL02S1301_3838",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "śląskie",
+       "d_down": -0.5997
+      },
+      {
+       "plant": "PLSL5010",
+       "first_year": 2022,
+       "down": "PL01S1301_3954",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.605
+      },
+      {
+       "plant": "PLSL5100",
+       "first_year": 2023,
+       "down": "PL02S1301_1203",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "śląskie",
+       "d_down": -1.3801
+      },
+      {
+       "plant": "PLSL5190",
+       "first_year": 2022,
+       "down": "PL01S1301_1691",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 0.1994
+      },
+      {
+       "plant": "PLWL0012",
+       "first_year": 2024,
+       "down": "PL02S0501_0614",
+       "pair": [
+        2018,
+        2020
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.4577
+      },
+      {
+       "plant": "PLWL0040",
+       "first_year": 2024,
+       "down": "PL02S0501_0753",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.0938
+      },
+      {
+       "plant": "PLWL0080",
+       "first_year": 2023,
+       "down": "PL02S0501_0913",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.7624
+      },
+      {
+       "plant": "PLWL0150",
+       "first_year": 2023,
+       "down": "PL02S0501_3250",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.1537
+      },
+      {
+       "plant": "PLWL0160",
+       "first_year": 2023,
+       "down": "PL02S0501_0816",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 1.539
+      },
+      {
+       "plant": "PLWL0170",
+       "first_year": 2022,
+       "down": "PL02S0901_0974",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": 0.3251
+      },
+      {
+       "plant": "PLWL0230",
+       "first_year": 2024,
+       "down": "PL02S0501_0753",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.0938
+      },
+      {
+       "plant": "PLWL0250",
+       "first_year": 2023,
+       "down": "PL02S0501_3270",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.1804
+      },
+      {
+       "plant": "PLWL0260",
+       "first_year": 2022,
+       "down": "PL02S0501_3267",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.1734
+      },
+      {
+       "plant": "PLWL0560",
+       "first_year": 2024,
+       "down": "PL02S0501_0877",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.2814
+      },
+      {
+       "plant": "PLWL0570",
+       "first_year": 2022,
+       "down": "PL02S0501_3268",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.5968
+      },
+      {
+       "plant": "PLWL0810",
+       "first_year": 2023,
+       "down": "PL02S0501_0874",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.2184
+      },
+      {
+       "plant": "PLWL1032",
+       "first_year": 2022,
+       "down": "PL02S0501_0810",
+       "pair": [
+        2018,
+        2021
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.5254
+      },
+      {
+       "plant": "PLWL1130",
+       "first_year": 2022,
+       "down": "PL02S0501_3264",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.3909
+      },
+      {
+       "plant": "PLWM0020",
+       "first_year": 2023,
+       "down": "PL01S0301_0882",
+       "pair": [
+        2019,
+        2022
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.4182
+      },
+      {
+       "plant": "PLWM0040",
+       "first_year": 2022,
+       "down": "PL01S0301_0879",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.6957
+      },
+      {
+       "plant": "PLWM0090",
+       "first_year": 2023,
+       "down": "PL01S0301_3543",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": 1.0633
+      },
+      {
+       "plant": "PLWM0120",
+       "first_year": 2022,
+       "down": "PL01S0301_0870",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": 0.5739
+      },
+      {
+       "plant": "PLWM0170",
+       "first_year": 2022,
+       "down": "PL01S0301_0908",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": 0.0529
+      },
+      {
+       "plant": "PLWM0311",
+       "first_year": 2021,
+       "down": "PL01S0301_0952",
+       "pair": [
+        2017,
+        2020
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.0433
+      },
+      {
+       "plant": "PLWM0390",
+       "first_year": 2024,
+       "down": "PL01S0201_0751",
+       "pair": [
+        2020,
+        2023
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": -1.4866
+      },
+      {
+       "plant": "PLWM0520",
+       "first_year": 2022,
+       "down": "PL08S0301_3046",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.211
+      },
+      {
+       "plant": "PLWM0630",
+       "first_year": 2021,
+       "down": "PL01S0301_3537",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.1543
+      },
+      {
+       "plant": "PLZA0011",
+       "first_year": 2022,
+       "down": "PL02S0101_0480",
+       "pair": [
+        2020,
+        2021
+       ],
+       "voivodeship": "zachodniopomorskie",
+       "d_down": 0.1256
+      },
+      {
+       "plant": "PLZA0012",
+       "first_year": 2023,
+       "down": "PL02S0101_0478",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "zachodniopomorskie",
+       "d_down": -0.2169
+      },
+      {
+       "plant": "PLZA0160",
+       "first_year": 2023,
+       "down": "PL02S0101_0478",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "zachodniopomorskie",
+       "d_down": -0.2169
+      },
+      {
+       "plant": "PLZA0230",
+       "first_year": 2021,
+       "down": "PL02S0101_0454",
+       "pair": [
+        2016,
+        2019
+       ],
+       "voivodeship": "zachodniopomorskie",
+       "d_down": 0.0929
+      },
+      {
+       "plant": "PLZA0370",
+       "first_year": 2022,
+       "down": "PL02S0101_0565",
+       "pair": [
+        2019,
+        2020
+       ],
+       "voivodeship": "zachodniopomorskie",
+       "d_down": -0.5282
+      }
+     ]
+    },
+    "placebo_two_year_BOD5": {
+     "design_a": {
+      "N": 13,
+      "estimate": 0.03992020068241527,
+      "interval_2_5": -0.20708960373233504,
+      "interval_97_5": 0.21384140718146422,
+      "half_width": 0.21046550545689963,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": 0.11766854021587099,
+      "units_before_requiring_this_parameter": 13
+     },
+     "design_b": {
+      "N": 132,
+      "n_strata": 66,
+      "n_comparison_station_observations": 1095,
+      "estimate": -0.004678167585647454,
+      "interval_2_5": -0.06006812146660365,
+      "interval_97_5": 0.05775860866270855,
+      "half_width": 0.058913365064656095,
+      "estimate_inside_interval": true,
+      "events_dropped_no_comparison_station": 3,
+      "units_before_requiring_this_parameter": 138,
+      "comparison_stations_per_stratum_median": 15.0
+     }
+    },
+    "placebo_two_year_TP": {
+     "design_a": {
+      "N": 13,
+      "estimate": 0.05865619522141974,
+      "interval_2_5": -0.27770163869545766,
+      "interval_97_5": 0.28821843159949223,
+      "half_width": 0.2829600351474749,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": 0.1505196580538546,
+      "units_before_requiring_this_parameter": 13
+     },
+     "design_b": {
+      "N": 130,
+      "n_strata": 64,
+      "n_comparison_station_observations": 1066,
+      "estimate": -0.029029871624654535,
+      "interval_2_5": -0.07809755289941654,
+      "interval_97_5": 0.0743904594413436,
+      "half_width": 0.07624400617038007,
+      "estimate_inside_interval": true,
+      "events_dropped_no_comparison_station": 4,
+      "units_before_requiring_this_parameter": 138,
+      "comparison_stations_per_stratum_median": 14.5
+     }
+    },
+    "placebo_six_year_diagnostics": {
+     "gate_events": 338,
+     "with_eligible_downstream_station": 168,
+     "with_eligible_upstream_station": 136,
+     "downstream_station_has_pair": 34,
+     "upstream_station_has_pair": 23,
+     "a_both_sides_same_pair": 3,
+     "b_downstream_with_pair": 34,
+     "b_units_sharing_a_station_with_another_plant": 1
+    },
+    "placebo_six_year_NH4": {
+     "design_a": {
+      "N": 3,
+      "estimate": 0.6020801525742675,
+      "interval_2_5": -0.8851319888868291,
+      "interval_97_5": 0.8851319888868291,
+      "half_width": 0.8851319888868291,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": 0.5203912509057265,
+      "units_before_requiring_this_parameter": 3
+     },
+     "design_b": {
+      "N": 34,
+      "n_strata": 18,
+      "n_comparison_station_observations": 240,
+      "estimate": 0.22173007078358611,
+      "interval_2_5": -0.2996133062353688,
+      "interval_97_5": 0.2909523912103443,
+      "half_width": 0.29528284872285654,
+      "estimate_inside_interval": true,
+      "events_dropped_no_comparison_station": 0,
+      "units_before_requiring_this_parameter": 34,
+      "comparison_stations_per_stratum_median": 11.5
+     },
+     "balance_bar4_level_at_first_placebo_year": {
+      "N_events": 34,
+      "n_strata": 18,
+      "mean_difference_in_log_units": 0.33121339471111266,
+      "pooled_within_stratum_sd": 1.0084646052618649,
+      "standardised_difference": 0.3284333361656332,
+      "per_stratum_version": 0.2630677902700919,
+      "n_strata_in_per_stratum_version": 18
+     },
+     "balance_bar4_level_mean_of_both_placebo_years": {
+      "N_events": 34,
+      "n_strata": 18,
+      "mean_difference_in_log_units": 0.4420784301029059,
+      "pooled_within_stratum_sd": 0.9089664096743705,
+      "standardised_difference": 0.486352878827807,
+      "per_stratum_version": 0.43906133435965394,
+      "n_strata_in_per_stratum_version": 18
+     },
+     "units_a": [
+      {
+       "plant": "PLDO1260N",
+       "first_year": 2023,
+       "down": "PL02S1401_1249",
+       "up": "PL02S1401_1243",
+       "pair": [
+        2016,
+        2022
+       ],
+       "d_down": 0.902,
+       "d_up": -0.0654
+      },
+      {
+       "plant": "PLLU0150",
+       "first_year": 2023,
+       "down": "PL02S0401_3209",
+       "up": "PL02S0401_0672",
+       "pair": [
+        2016,
+        2022
+       ],
+       "d_down": -0.1407,
+       "d_up": 0.2839
+      },
+      {
+       "plant": "PLWL0080",
+       "first_year": 2023,
+       "down": "PL02S0501_0913",
+       "up": "PL02S0501_0819",
+       "pair": [
+        2016,
+        2022
+       ],
+       "d_down": 1.8161,
+       "d_up": 0.5527
+      }
+     ],
+     "units_b": [
+      {
+       "plant": "PLDO0430",
+       "first_year": 2024,
+       "down": "PL02S1401_1215",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": -0.063
+      },
+      {
+       "plant": "PLDO1020",
+       "first_year": 2023,
+       "down": "PL02S1401_1293",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 1.0077
+      },
+      {
+       "plant": "PLDO1260N",
+       "first_year": 2023,
+       "down": "PL02S1401_1249",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 0.902
+      },
+      {
+       "plant": "PLDO6000",
+       "first_year": 2024,
+       "down": "PL02S1401_1329",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "dolnośląskie",
+       "d_down": 3.1048
+      },
+      {
+       "plant": "PLKP0120",
+       "first_year": 2023,
+       "down": "PL01S0601_1037",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "kujawsko-pomorskie",
+       "d_down": -0.1194
+      },
+      {
+       "plant": "PLLE0310",
+       "first_year": 2024,
+       "down": "PL01S1101_3872",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": 0.1168
+      },
+      {
+       "plant": "PLLE1200N",
+       "first_year": 2023,
+       "down": "PL01S1101_1571",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "lubelskie",
+       "d_down": 0.9105
+      },
+      {
+       "plant": "PLLO0340",
+       "first_year": 2024,
+       "down": "PL01S0901_2087",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": -0.0562
+      },
+      {
+       "plant": "PLLO0411",
+       "first_year": 2023,
+       "down": "PL01S0901_3467",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "łódzkie",
+       "d_down": 0.5299
+      },
+      {
+       "plant": "PLLU0150",
+       "first_year": 2023,
+       "down": "PL02S0401_3209",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": -0.1407
+      },
+      {
+       "plant": "PLLU0460",
+       "first_year": 2023,
+       "down": "PL02S0401_1630",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "lubuskie",
+       "d_down": -0.3522
+      },
+      {
+       "plant": "PLMP0830",
+       "first_year": 2023,
+       "down": "PL01S1501_1828",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.0979
+      },
+      {
+       "plant": "PLMP0941",
+       "first_year": 2024,
+       "down": "PL01S1501_1778",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.6839
+      },
+      {
+       "plant": "PLMP1200",
+       "first_year": 2024,
+       "down": "PL01S1501_1778",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.6839
+      },
+      {
+       "plant": "PLMP1470",
+       "first_year": 2023,
+       "down": "PL01S1501_1766",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -0.7264
+      },
+      {
+       "plant": "PLMP1860",
+       "first_year": 2024,
+       "down": "PL01S1501_1829",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "małopolskie",
+       "d_down": -1.0476
+      },
+      {
+       "plant": "PLMZ0050",
+       "first_year": 2024,
+       "down": "PL01S0701_3940",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 0.9212
+      },
+      {
+       "plant": "PLMZ1070",
+       "first_year": 2024,
+       "down": "PL01S0701_1068",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 0.6398
+      },
+      {
+       "plant": "PLMZ1700N",
+       "first_year": 2024,
+       "down": "PL01S0701_1098",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "mazowieckie",
+       "d_down": 1.5228
+      },
+      {
+       "plant": "PLPL0030",
+       "first_year": 2023,
+       "down": "PL01S0801_1346",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "podlaskie",
+       "d_down": -0.8427
+      },
+      {
+       "plant": "PLPL0100",
+       "first_year": 2023,
+       "down": "PL01S0801_1356",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "podlaskie",
+       "d_down": -0.2163
+      },
+      {
+       "plant": "PLPM0090",
+       "first_year": 2024,
+       "down": "PL01S0201_0791",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": -0.1781
+      },
+      {
+       "plant": "PLPM0710",
+       "first_year": 2024,
+       "down": "PL01S0201_3576",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.9683
+      },
+      {
+       "plant": "PLPM0790N",
+       "first_year": 2024,
+       "down": "PL01S0201_0826",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.3632
+      },
+      {
+       "plant": "PLPM0870N",
+       "first_year": 2023,
+       "down": "PL01S0201_0852",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": -0.0961
+      },
+      {
+       "plant": "PLSL0810",
+       "first_year": 2023,
+       "down": "PL01S1301_1724",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "śląskie",
+       "d_down": -0.2255
+      },
+      {
+       "plant": "PLSL1340N",
+       "first_year": 2023,
+       "down": "PL02S1301_1169",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "śląskie",
+       "d_down": 1.2897
+      },
+      {
+       "plant": "PLSL1460N",
+       "first_year": 2024,
+       "down": "PL02S1301_3838",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "śląskie",
+       "d_down": -1.2084
+      },
+      {
+       "plant": "PLSL5100",
+       "first_year": 2023,
+       "down": "PL02S1301_1203",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "śląskie",
+       "d_down": -0.2221
+      },
+      {
+       "plant": "PLWL0080",
+       "first_year": 2023,
+       "down": "PL02S0501_0913",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 1.8161
+      },
+      {
+       "plant": "PLWL0560",
+       "first_year": 2024,
+       "down": "PL02S0501_0877",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": 0.2786
+      },
+      {
+       "plant": "PLWL0810",
+       "first_year": 2023,
+       "down": "PL02S0501_0874",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "wielkopolskie",
+       "d_down": -0.2814
+      },
+      {
+       "plant": "PLWM0020",
+       "first_year": 2023,
+       "down": "PL01S0301_0882",
+       "pair": [
+        2016,
+        2022
+       ],
+       "voivodeship": "warmińsko-mazurskie",
+       "d_down": -0.5387
+      },
+      {
+       "plant": "PLWM0390",
+       "first_year": 2024,
+       "down": "PL01S0201_0751",
+       "pair": [
+        2017,
+        2023
+       ],
+       "voivodeship": "pomorskie",
+       "d_down": 0.1788
+      }
+     ]
+    },
+    "placebo_six_year_BOD5": {
+     "design_a": {
+      "N": 3,
+      "estimate": 0.2099638119546351,
+      "interval_2_5": -0.2534149274103839,
+      "interval_97_5": 0.2534149274103839,
+      "half_width": 0.2534149274103839,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": 0.15316198070141612,
+      "units_before_requiring_this_parameter": 3
+     },
+     "design_b": {
+      "N": 33,
+      "n_strata": 17,
+      "n_comparison_station_observations": 239,
+      "estimate": 0.14477500176190802,
+      "interval_2_5": -0.1585196624694735,
+      "interval_97_5": 0.1492053512718159,
+      "half_width": 0.15386250687064468,
+      "estimate_inside_interval": true,
+      "events_dropped_no_comparison_station": 0,
+      "units_before_requiring_this_parameter": 34,
+      "comparison_stations_per_stratum_median": 12.0
+     }
+    },
+    "placebo_six_year_TP": {
+     "design_a": {
+      "N": 3,
+      "estimate": 0.18991343629752203,
+      "interval_2_5": -0.758908570581716,
+      "interval_97_5": 0.758908570581716,
+      "half_width": 0.758908570581716,
+      "estimate_inside_interval": true,
+      "se_of_mean_by_formula": 0.6329967582989912,
+      "units_before_requiring_this_parameter": 3
+     },
+     "design_b": {
+      "N": 34,
+      "n_strata": 18,
+      "n_comparison_station_observations": 253,
+      "estimate": 0.15074087197453734,
+      "interval_2_5": -0.16314685717902924,
+      "interval_97_5": 0.1648497008606705,
+      "half_width": 0.16399827901984987,
+      "estimate_inside_interval": true,
+      "events_dropped_no_comparison_station": 0,
+      "units_before_requiring_this_parameter": 34,
+      "comparison_stations_per_stratum_median": 12.0
+     }
+    }
+   }
+  },
+  "bar3_flagged_share": {
+   "all_stations_downstream_within_20km_of_any_event_plant": {
+    "stations_with_ammonium_pre_cutoff": 708,
+    "station_years": 1078,
+    "station_years_over_half_flagged": 112,
+    "share": 0.1039,
+    "rows": 10891,
+    "share_of_rows_flagged": 0.1661
+   },
+   "same_excluding_shared_stations": {
+    "stations_with_ammonium_pre_cutoff": 436,
+    "station_years": 723,
+    "station_years_over_half_flagged": 67,
+    "share": 0.0927,
+    "rows": 7335,
+    "share_of_rows_flagged": 0.1562
+   },
+   "nearest_eligible_downstream_stations_of_gate_events_reading_A": {
+    "stations": 109,
+    "station_years": 256,
+    "station_years_over_half_flagged": 17,
+    "share": 0.0664
+   },
+   "nearest_eligible_downstream_stations_of_gate_events_reading_B": {
+    "stations": 132,
+    "station_years": 317,
+    "station_years_over_half_flagged": 25,
+    "share": 0.0789
+   }
+  },
+  "_cut_pidx_len": 4635
+ },
+ "gate_table": {
+  "A": [
+   {
+    "bar": "1 pre-trend and precision, design (a)",
+    "judged_on": "N=8 plants",
+    "verdict": "FAIL (estimate -0.084, interval [-0.401, 0.427], half-width 0.414; inside=True, half-width<=0.15=False)"
+   },
+   {
+    "bar": "1 pre-trend and precision, design (b)",
+    "judged_on": "N=111 plants",
+    "verdict": "PASS (estimate 0.060, interval [-0.126, 0.136], half-width 0.131; inside=True, half-width<=0.15=True)"
+   },
+   {
+    "bar": "2 sample, design (a) >= 100",
+    "judged_on": "N=19 events",
+    "verdict": "FAIL"
+   },
+   {
+    "bar": "2 sample, design (b) >= 150",
+    "judged_on": "N=181 events",
+    "verdict": "PASS"
+   },
+   {
+    "bar": "3 flagged share < 40%",
+    "judged_on": "112 of 1078 station-years",
+    "verdict": "PASS"
+   },
+   {
+    "bar": "4 balance for (b) |SMD| <= 0.25",
+    "judged_on": "N=111 event units",
+    "verdict": "FAIL (level at first placebo year 0.422; mean of both placebo years 0.475)"
+   }
+  ],
+  "B": [
+   {
+    "bar": "1 pre-trend and precision, design (a)",
+    "judged_on": "N=13 plants",
+    "verdict": "FAIL (estimate 0.014, interval [-0.271, 0.288], half-width 0.279; inside=True, half-width<=0.15=False)"
+   },
+   {
+    "bar": "1 pre-trend and precision, design (b)",
+    "judged_on": "N=135 plants",
+    "verdict": "PASS (estimate 0.065, interval [-0.136, 0.126], half-width 0.131; inside=True, half-width<=0.15=True)"
+   },
+   {
+    "bar": "2 sample, design (a) >= 100",
+    "judged_on": "N=33 events",
+    "verdict": "FAIL"
+   },
+   {
+    "bar": "2 sample, design (b) >= 150",
+    "judged_on": "N=222 events",
+    "verdict": "PASS"
+   },
+   {
+    "bar": "3 flagged share < 40%",
+    "judged_on": "112 of 1078 station-years",
+    "verdict": "PASS"
+   },
+   {
+    "bar": "4 balance for (b) |SMD| <= 0.25",
+    "judged_on": "N=135 event units",
+    "verdict": "FAIL (level at first placebo year 0.377; mean of both placebo years 0.434)"
+   }
+  ]
+ },
+ "elapsed_seconds": 220
+}

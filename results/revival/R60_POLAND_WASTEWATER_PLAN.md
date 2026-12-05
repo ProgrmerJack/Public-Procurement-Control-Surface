@@ -82,3 +82,37 @@ plants); non-unique pairs and multiple stations per side; a randomisation bar th
 zero"); permutation at station level where treatment is by plant; no basin field in the data (voivodeship used);
 a contaminated comparison pool (410 stations 20–50 km downstream, 645 near plants off the network); an ambiguous
 rule for flagged values; cost and heterogeneity claims with no estimator (removed); shifting station coordinates.
+
+## Gate result (2026-12-05; `results/revival/r60_poland_wastewater_gate.json`; no value at or after a cut-off was read)
+| Bar | (a) within plant | (b) across plants |
+|---|---|---|
+| 1 Placebo and precision | FAIL: 8–13 plants; half-width 0.28–0.41 | PASS: 111–135 plants; placebo +0.06, interval about [−0.13, +0.14], half-width 0.131 |
+| 2 Sample | FAIL: 19–33 plants (bar 100) | PASS: 181–222 (bar 150) |
+| 3 Quantification limit | PASS: 10.4% | PASS |
+| 4 Balance | — | FAIL: event stations start with higher ammonium (0.38–0.48 standard deviations; bar 0.25) |
+
+* Nothing was estimated.
+* Diagnosis. (a) is closed for Poland by the data: three-yearly sampling, shared stations and the need for the
+  same pair of years on both sides leave only 19–33 plants. (b) has no detectable pre-trend and adequate precision
+  for an effect of the size reported in France (about 0.3), but compares works on dirtier rivers with cleaner
+  rivers. That is a specific, fixable flaw.
+* Units were consistent across all ten years; 17.6% of ammonium results were below the limit.
+
+## R60b: across-plant design with comparison stations matched on starting level (specified 2026-12-05 before running)
+The within-plant design cannot be run in Poland, so this is now the only Polish design; it is weaker than (a)
+because it relies on other rivers, and is labelled so.
+* Event units, stations, year pairs, flag rule and comparison pool as in version 2.
+* Matching: each event station is compared with pool stations in the same voivodeship and the same pair of years
+  whose log ammonium in the first year of the pair lies within 0.25 pool standard deviations of its own. The
+  comparison value is the mean change of its matches. Event stations with no match are dropped and counted.
+* Statistic: mean over event units of own change minus matched comparison change. Inference: 1,000 permutations of
+  event status among all units within voivodeship and year pair, re-matching in each draw; 2.5–97.5 percentiles.
+* Gate, on placebo pairs for plants with first year 2021–2024:
+  1. placebo estimate inside its interval; half-width at most 0.15;
+  2. at least 150 event units with a main pair and at least one match (presence for the "after" year; the match
+     uses the "before" year, which is pre-cut-off);
+  3. balance on variables not matched on: 5-day biochemical oxygen demand and total phosphorus levels in the first
+     year of the pair, standardised difference at most 0.25 each;
+  4. matched share: at least 80% of event units keep a match.
+* If all four hold, the estimate is run once on main pairs: ammonium primary; oxygen demand and phosphorus
+  secondary. If not, Poland is closed for link 3 and the French design with yearly data becomes the only route.
