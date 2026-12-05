@@ -55,3 +55,55 @@ If all hold, the estimate is run once. If the pre-trend bar fails, nothing is es
   basin and year is what removes them, and it is the assumption a reader should question.
 * The effect is of being newly bound, not of a given plant upgrade.
 * Station coverage before 2006 is thinner than later.
+
+## Review result (2026-12-05): the specification fails before running; not run
+The second agent tested it against the plant exports and station presence (no river value read). Demonstrated:
+* **No comparison inside the treated basins.** The 2006 orders covered whole basins. Newly bound plants sit in
+  Seine-Normandie, Loire-Bretagne, Artois-Picardie and Rhône-Méditerranée; comparison plants sit mostly in
+  Adour-Garonne and Rhin-Meuse. Within basin the real contrast is 44 plants against about 75.
+* **First stage fails:** 37% of the 691 plants have a "requirement met" date in 2007–2015 (bar 50%). More than
+  40% were already compliant before the order.
+* **Deadline fields are unstable:** they agree across export years for 24–48% of plants (bar 90%); 332 plants show
+  a 1998 deadline in early exports and 2013 later. Zone-order dates agree for 99%.
+* Also: "nearest station" ambiguous (flips the sample bar), outcome forms not named (nitrate was never fetched),
+  size class undefined, shared stations unhandled, basin labels differ between export years, and my "about 640
+  plants" was one year's count (the union is 691).
+Diagnosis: the zone orders do give regulatory timing, but I compared the wrong groups and classified on an
+unstable field. The finding that over 40% of "newly bound" plants were already compliant is itself the key: it
+splits the bound plants into those the rule asked something of and those it did not.
+
+## R62b (specified 2026-12-05, after the review, before any river value is read; to be reviewed again)
+* **Question.** Within the basins covered by the 2006 phosphorus zone orders, did rivers improve below large plants
+  that were newly bound and not yet compliant, relative to rivers below (i) large plants that were bound but
+  already compliant and (ii) smaller plants that were not bound?
+* **Sentence each outcome would change.** Effect where the rule asked for more, none where it did not: "Phosphorus
+  fell by X% below plants the 2006 orders newly bound and that were not yet compliant; it did not change below
+  plants already compliant." Any other pattern is reported as it is; a fall below already-compliant plants as
+  large as below the others would mean the contrast is not the rule.
+* **Fields used.** Phosphorus zone-order date (stable across exports; conflicts dropped), size band ("Tranche
+  obligation"), and the date the phosphorus requirement was met, taken from the earliest export year in which it
+  is filled; plants whose met date differs by more than one year between exports are dropped and counted.
+* **Groups, all in basins where the phosphorus order is dated 2006.** G1: band 10,000 population-equivalents and
+  above, order 2006, met date 2007 or later, or blank. G2: same band and order, met date 2005 or earlier. Met
+  dates in 2006 are excluded (many are 1 January placeholders). G3: band 2,000–10,000 in the same basins, with no
+  phosphorus requirement recorded.
+* **Outcome.** Annual station mean of log total phosphorus (primary; orthophosphate secondary), 2000–2019; flagged
+  values at half the row's limit. Nitrogen is not tested: nitrate was not collected.
+* **Stations.** For each plant, the nearest downstream station within 20 km along HydroRIVERS among those with at
+  least three annual values in 2000–2005 and five in 2007–2019. The unit is the station. A station serving plants
+  of different groups is dropped; one serving several plants of one group counts once.
+* **Design.** Event study by calendar year relative to 2006, station effects and basin-by-year effects (basin as
+  labelled in the 2020 export); contrasts G1−G3, G2−G3 and G1−G2; primary window 2014–2016 against 2003–2005;
+  1,000 permutations of group labels across stations within basin, 2.5–97.5 percentiles.
+* **Gate (no river value dated 2006 or later is read).**
+  1. At least 100 stations in each group (presence only).
+  2. Pre-trend, 2000–2002 to 2003–2005, for each contrast: inside its interval, half-width at most 0.15.
+  3. Level balance in 2003–2005 within basin, G1 against G3, at most 0.25 standard deviations; otherwise matched
+     on level (caliper 0.25) with at least 80% of G1 stations keeping a match.
+  4. First stage: at least half of G1 plants with a met date have it in 2007–2015; the share of G1 with a blank
+     met date is reported and must be under 40%.
+  5. Met-date agreement across export years (same year) for at least 80% of plants classified into G1 or G2.
+  6. Under 40% of 2000–2005 station-years mostly below the quantification limit.
+  If all hold, the estimate is run once. If the pre-trend bar fails for G1−G3, nothing is estimated.
+* **Stop.** This is the last specification for the river-quality link on these data. If its review or gate fails,
+  the link is closed for France, and the stop rule of the unified plan (R56) is applied as written.
