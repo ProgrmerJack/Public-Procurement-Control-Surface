@@ -1155,3 +1155,32 @@ Its one assumption: the first layer counts in-force tools only (all listed tools
 * Human validation (40-tool sheet) and a legally trained second coder. All three coders are models.
 * The tool-boundary rule (is an implementing text part of the tool?) needs a decision before human coding.
 * Figure: `results/revival/figures/fig_funnel_gt.png` (two panels; tracker values as outlined bars).
+
+### R46 desk review (fresh-context reviewer, 2026-12-05; package = R46 audit as configuration A, plus A with the
+### tender-text audit, the pre-registered cost test and the ferry quasi-experiment as configuration B)
+* **Verdict:** A borderline, leaning decline: sent to review 15% as an Analysis, 4% as an Article. B decline: 5% and
+  7% ("reads as a project archive"). Advice: A as an Analysis. "No feasible change gets this to an Article"
+  (15% or less even after every fix).
+* **New result, if it holds:** 7.4 Gt → 5.1 under a binding rule → 0.93 numeric → 0.12 above prior practice → 0.004
+  shown as met.
+* **Biggest reason to decline:** the measurement is unvalidated. No human coded any tool; the last two layers rest on
+  12 of 41 baseline rows with 13 of 73 source checks mismatched.
+* **Law-firm codes do not validate the model codes** (firms agree at α = 0.14; statute confirms 52–72% of ticks).
+* **Minimum to make the numbers citable:** fix the tool-boundary rule; two humans independent of the author, with
+  legal and language competence, code from self-retrieved texts every tool in the numeric layer plus the random 30;
+  human check of every baseline and compliance row. Author-only validation from coder A's excerpts is not enough.
+* **Ranked changes (probability as an Analysis after each):** human validation (30%); repair layers 5–6 (38%);
+  reframe (42%); procurement-law and input-output co-authors plus one in-frame metered outcome case (45–50%).
+* **Defects it found, all accepted:**
+  * Germany coded "met" with no shares, and Italy "part-met" on a looser measure: both violate the protocol's
+    definitions (fixed: new status "reported, not comparable", commit 353b65a);
+  * "every layer is an upper bound" is wrong: untexted tools are coded zero and jurisdictions outside the frame
+    (Norway) are missing;
+  * the binding layer is mostly China's general procurement law, so the 69% → 19% drop is partly definitional;
+  * excluding China, statute coding finds more environmental coverage than the law firms (0.84 vs 0.59 Gt), which
+    cuts against "trackers overstate";
+  * China's energy-saving list dates from 2007, so "not moved" misdescribes a mature rule;
+  * the denominator needs the WEF/BCG 2022 comparison; 88 vs 93 tools is unexplained;
+  * protocol and amendments are one day apart, so "pre-specified" means hours.
+* Note on the three reviews so far (35–40%, 30%, 15%): different reviewers, and each package disclosed more
+  weaknesses than the last. Read them as a 15–30% band, not a trend.
