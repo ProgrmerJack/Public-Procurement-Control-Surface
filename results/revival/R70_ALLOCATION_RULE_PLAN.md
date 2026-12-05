@@ -55,3 +55,50 @@ buses going to priority districts would be Z%."
 ## What would change my mind
 If the additionality-adjusted ratio of rule 3 to rule 1 has an interval including 1, the claim is limited to
 benefit per awarded bus and the adjusted version is reported as inconclusive.
+
+## Result (MODELLED; `results/revival/r70_allocation_rule.json`; 2026-12-05; re-creation pending)
+1,930 of 1,937 applications could be placed in a county class (7 left out). They asked for 10,820 electric buses;
+2,333 were awarded to 374 districts. The programme capped each application at 25 buses; 144 applications are at the
+cap, 51 of them in large central metro counties.
+
+**Who applied and who was selected (applications / electric buses requested / selection rate by bus):**
+
+| County class | Priority applicants | Non-priority applicants |
+|---|---|---|
+| Large central metro | 84 / 1,030 / 31% | 162 / 1,371 / 8% |
+| Large fringe metro | 103 / 724 / 29% | 185 / 1,168 / 0.3% |
+| Medium metro | 182 / 1,474 / 30% | 141 / 792 / 6% |
+| Small metro | 151 / 833 / 40% | 71 / 334 / 0.3% |
+| Micropolitan | 307 / 1,239 / 29% | 66 / 182 / 4% |
+| Non-core (most rural) | 441 / 1,551 / 32% | 37 / 122 / 7% |
+
+**The same 2,333 buses under each rule (published health benefit per bus, average 2017 bus):**
+
+| Rule | To large central metro | To non-core | To priority districts | Health benefit per bus | Ratio to as-run |
+|---|---|---|---|---|---|
+| 1. As run | 17.9% | 21.8% | 92.5% | 38,302 | 1 |
+| 2. Plain lottery over all requests | 22.2% | 15.5% | 63.3% | 43,011 | 1.12 |
+| 3. Ranked by published benefit | 100% | 0% | 42.9% | 85,800 | 2.24 |
+| 4. Priority kept, ranked within it | 44.2% | 0% | 100% | 61,114 | 1.60 |
+| 5. Priority only, proportional | 15.0% | 22.6% | 100% | 36,687 | 0.96 |
+
+* With climate added (40,400 per bus everywhere) rule 3 is 1.60 times rule 1. Across vintage and toxicity cases the
+  rule 3 ratio runs from 1.33 to 3.09.
+* **Additional delivered buses per bus awarded, from the lottery, by class:** large central 0.90 (0.69–1.08); large
+  fringe 1.05 (0.86–1.21); medium 0.83 (0.65–0.99); small 0.73 (0.56–0.88); micropolitan 0.88 (0.77–0.96); non-core
+  0.84 (0.74–0.93). No class is flagged as uninformative, and no class differs clearly from the others.
+* **Adjusted for additionality:** rule 3 is 2.31 times rule 1 (1.93–2.58); rule 4 is 1.68 times (1.58–1.77). The
+  intervals carry the lottery's sampling only. The rule 3 interval excludes 1 in every case.
+* The first two rows reproduce the reviewer's rough figures (38,300; 43,000; 85,800).
+
+**Reading (mine).**
+* The priority rule is not what cost the health benefit. A plain lottery with no priority would have carried only
+  12% more, and would have sent 63% of buses to priority districts instead of 93%.
+* The loss comes from drawing at random among priority applicants. Keeping every bus in priority districts and
+  filling requests from the largest cities downward would have carried 1.6 times the published health benefit
+  (1.7 after the additionality adjustment). Priority applicants in large central metro counties alone asked for
+  1,030 electric buses and received about 31%.
+* The cost of that alternative is plain in the table: no bus would have gone to rural priority districts.
+* Not adjusted for: the truncation of large districts' requests by the 25-bus cap (which understates what a
+  ranked rule could do), within-class differences, and how districts would have applied under another rule.
+* Sample note: the additionality ratios here use the 368 / 917 sample; R69 will restate them on the main sample.

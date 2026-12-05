@@ -1,0 +1,1510 @@
+{
+ "label": "MODELLED: accounting on published per-bus values (Choma, Robinson and Nadeau, PNAS 2024; results/revival/r65_parameters.csv) and the 2022 applicant lists; not an estimate of health effects of the programme",
+ "plan": "results/revival/R70_ALLOCATION_RULE_PLAN.md",
+ "run_date": "2026-12-05",
+ "values_source": "results/revival/r65_parameters.csv rows with unit '2022 USD per bus' (base 2017 average = published Fig. 1A; 2010 and 2005 and all higher-toxicity rows = derived per-mile x 156,214 in R65); climate 40,400 per bus",
+ "selectee_id_fills_from_agency_award_table": {
+  "26": "0620790",
+  "139": "2300069",
+  "205": "2800960",
+  "263": "3904912",
+  "273": "4013530"
+ },
+ "unclassed": {
+  "applications": 7,
+  "of_which_selectees": 3,
+  "of_which_waitlist": 4,
+  "total_buses_requested": 45,
+  "electric_buses_requested": 45,
+  "electric_buses_awarded": 30,
+  "rows": [
+   {
+    "arm": "selected",
+    "id": "6000030",
+    "state": "AS",
+    "county_fips": "60010",
+    "total_requested": 1,
+    "electric_requested": 1,
+    "prior": true
+   },
+   {
+    "arm": "selected",
+    "id": null,
+    "state": "CA",
+    "county_fips": null,
+    "total_requested": 4,
+    "electric_requested": 4,
+    "prior": false
+   },
+   {
+    "arm": "selected",
+    "id": "7200030",
+    "state": "PR",
+    "county_fips": "72127",
+    "total_requested": 25,
+    "electric_requested": 25,
+    "prior": true
+   },
+   {
+    "arm": "waitlist",
+    "id": "0200780",
+    "state": "AK",
+    "county_fips": "02063",
+    "total_requested": 9,
+    "electric_requested": 9,
+    "prior": true
+   },
+   {
+    "arm": "waitlist",
+    "id": "BIE0007",
+    "state": "NM",
+    "county_fips": null,
+    "total_requested": 1,
+    "electric_requested": 1,
+    "prior": true
+   },
+   {
+    "arm": "waitlist",
+    "id": "BIE0004",
+    "state": "OK",
+    "county_fips": null,
+    "total_requested": 2,
+    "electric_requested": 2,
+    "prior": true
+   },
+   {
+    "arm": "waitlist",
+    "id": "5101190",
+    "state": "VA",
+    "county_fips": null,
+    "total_requested": 3,
+    "electric_requested": 3,
+    "prior": true
+   }
+  ],
+  "total_applications": 1937,
+  "total_electric_requested_all": 10865,
+  "total_electric_awarded_all": 2363,
+  "left_out_of_every_rule": true
+ },
+ "context_table": {
+  "note": "descriptive; classed applications only; selection rate by bus = electric buses awarded / electric buses requested; electric buses for selectees: electric_only -> all buses requested, non_electric -> 0, mixed_or_undetermined -> electric_buses_max of the crosswalk (the price-implied upper bound; same rule as r55)",
+  "by_priority_status": {
+   "priority": {
+    "Large central metro": {
+     "applications": 84,
+     "electric_buses_requested": 1030,
+     "selectees": 20,
+     "electric_buses_awarded": 314,
+     "selection_rate_by_application": 0.23809523809523808,
+     "selection_rate_by_bus": 0.3048543689320388
+    },
+    "Large fringe metro": {
+     "applications": 103,
+     "electric_buses_requested": 724,
+     "selectees": 27,
+     "electric_buses_awarded": 209,
+     "selection_rate_by_application": 0.2621359223300971,
+     "selection_rate_by_bus": 0.2886740331491713
+    },
+    "Medium metro": {
+     "applications": 182,
+     "electric_buses_requested": 1474,
+     "selectees": 52,
+     "electric_buses_awarded": 442,
+     "selection_rate_by_application": 0.2857142857142857,
+     "selection_rate_by_bus": 0.29986431478968795
+    },
+    "Small metro": {
+     "applications": 151,
+     "electric_buses_requested": 833,
+     "selectees": 51,
+     "electric_buses_awarded": 336,
+     "selection_rate_by_application": 0.33774834437086093,
+     "selection_rate_by_bus": 0.40336134453781514
+    },
+    "Micropolitan": {
+     "applications": 307,
+     "electric_buses_requested": 1239,
+     "selectees": 92,
+     "electric_buses_awarded": 358,
+     "selection_rate_by_application": 0.2996742671009772,
+     "selection_rate_by_bus": 0.28894269572235676
+    },
+    "Non-core": {
+     "applications": 441,
+     "electric_buses_requested": 1551,
+     "selectees": 130,
+     "electric_buses_awarded": 500,
+     "selection_rate_by_application": 0.2947845804988662,
+     "selection_rate_by_bus": 0.3223726627981947
+    },
+    "All classes": {
+     "applications": 1268,
+     "electric_buses_requested": 6851,
+     "selectees": 372,
+     "electric_buses_awarded": 2159,
+     "selection_rate_by_application": 0.29337539432176657,
+     "selection_rate_by_bus": 0.315136476426799
+    }
+   },
+   "non_priority": {
+    "Large central metro": {
+     "applications": 162,
+     "electric_buses_requested": 1371,
+     "selectees": 8,
+     "electric_buses_awarded": 103,
+     "selection_rate_by_application": 0.04938271604938271,
+     "selection_rate_by_bus": 0.07512764405543398
+    },
+    "Large fringe metro": {
+     "applications": 185,
+     "electric_buses_requested": 1168,
+     "selectees": 1,
+     "electric_buses_awarded": 3,
+     "selection_rate_by_application": 0.005405405405405406,
+     "selection_rate_by_bus": 0.0025684931506849314
+    },
+    "Medium metro": {
+     "applications": 141,
+     "electric_buses_requested": 792,
+     "selectees": 3,
+     "electric_buses_awarded": 51,
+     "selection_rate_by_application": 0.02127659574468085,
+     "selection_rate_by_bus": 0.06439393939393939
+    },
+    "Small metro": {
+     "applications": 71,
+     "electric_buses_requested": 334,
+     "selectees": 1,
+     "electric_buses_awarded": 1,
+     "selection_rate_by_application": 0.014084507042253521,
+     "selection_rate_by_bus": 0.0029940119760479044
+    },
+    "Micropolitan": {
+     "applications": 66,
+     "electric_buses_requested": 182,
+     "selectees": 2,
+     "electric_buses_awarded": 8,
+     "selection_rate_by_application": 0.030303030303030304,
+     "selection_rate_by_bus": 0.04395604395604396
+    },
+    "Non-core": {
+     "applications": 37,
+     "electric_buses_requested": 122,
+     "selectees": 1,
+     "electric_buses_awarded": 8,
+     "selection_rate_by_application": 0.02702702702702703,
+     "selection_rate_by_bus": 0.06557377049180328
+    },
+    "All classes": {
+     "applications": 662,
+     "electric_buses_requested": 3969,
+     "selectees": 16,
+     "electric_buses_awarded": 174,
+     "selection_rate_by_application": 0.02416918429003021,
+     "selection_rate_by_bus": 0.04383975812547241
+    }
+   },
+   "all": {
+    "Large central metro": {
+     "applications": 246,
+     "electric_buses_requested": 2401,
+     "selectees": 28,
+     "electric_buses_awarded": 417,
+     "selection_rate_by_application": 0.11382113821138211,
+     "selection_rate_by_bus": 0.17367763431903374
+    },
+    "Large fringe metro": {
+     "applications": 288,
+     "electric_buses_requested": 1892,
+     "selectees": 28,
+     "electric_buses_awarded": 212,
+     "selection_rate_by_application": 0.09722222222222222,
+     "selection_rate_by_bus": 0.11205073995771671
+    },
+    "Medium metro": {
+     "applications": 323,
+     "electric_buses_requested": 2266,
+     "selectees": 55,
+     "electric_buses_awarded": 493,
+     "selection_rate_by_application": 0.17027863777089783,
+     "selection_rate_by_bus": 0.2175639894086496
+    },
+    "Small metro": {
+     "applications": 222,
+     "electric_buses_requested": 1167,
+     "selectees": 52,
+     "electric_buses_awarded": 337,
+     "selection_rate_by_application": 0.23423423423423423,
+     "selection_rate_by_bus": 0.2887746358183376
+    },
+    "Micropolitan": {
+     "applications": 373,
+     "electric_buses_requested": 1421,
+     "selectees": 94,
+     "electric_buses_awarded": 366,
+     "selection_rate_by_application": 0.2520107238605898,
+     "selection_rate_by_bus": 0.25756509500351865
+    },
+    "Non-core": {
+     "applications": 478,
+     "electric_buses_requested": 1673,
+     "selectees": 131,
+     "electric_buses_awarded": 508,
+     "selection_rate_by_application": 0.27405857740585776,
+     "selection_rate_by_bus": 0.30364614465032874
+    },
+    "All classes": {
+     "applications": 1930,
+     "electric_buses_requested": 10820,
+     "selectees": 388,
+     "electric_buses_awarded": 2333,
+     "selection_rate_by_application": 0.20103626943005182,
+     "selection_rate_by_bus": 0.2156192236598891
+    }
+   }
+  }
+ },
+ "cap": {
+  "quote": "Each application may include up to 25 buses for replacement. School districts applying directly for funds",
+  "pdf_page": 8,
+  "printed_footer": "Page 6 of 18",
+  "file": "fy22_program_guide_P1014WNH.pdf",
+  "continuation_line": "may only submit one application to replace up to 25 buses. (same page)",
+  "cap_applies_to": "total buses per application (all fuels)",
+  "cap": 25,
+  "applications_at_cap_by_class": {
+   "Large central metro": {
+    "applications": 246,
+    "at_cap_total_buses_eq_25": 51,
+    "above_cap_total_gt_25": 0,
+    "electric_requested_eq_25": 49,
+    "at_cap_selectees": 13,
+    "at_cap_waitlist": 38
+   },
+   "Large fringe metro": {
+    "applications": 288,
+    "at_cap_total_buses_eq_25": 33,
+    "above_cap_total_gt_25": 0,
+    "electric_requested_eq_25": 29,
+    "at_cap_selectees": 3,
+    "at_cap_waitlist": 30
+   },
+   "Medium metro": {
+    "applications": 323,
+    "at_cap_total_buses_eq_25": 38,
+    "above_cap_total_gt_25": 0,
+    "electric_requested_eq_25": 34,
+    "at_cap_selectees": 9,
+    "at_cap_waitlist": 29
+   },
+   "Small metro": {
+    "applications": 222,
+    "at_cap_total_buses_eq_25": 16,
+    "above_cap_total_gt_25": 0,
+    "electric_requested_eq_25": 15,
+    "at_cap_selectees": 3,
+    "at_cap_waitlist": 13
+   },
+   "Micropolitan": {
+    "applications": 373,
+    "at_cap_total_buses_eq_25": 2,
+    "above_cap_total_gt_25": 0,
+    "electric_requested_eq_25": 2,
+    "at_cap_selectees": 0,
+    "at_cap_waitlist": 2
+   },
+   "Non-core": {
+    "applications": 478,
+    "at_cap_total_buses_eq_25": 4,
+    "above_cap_total_gt_25": 0,
+    "electric_requested_eq_25": 3,
+    "at_cap_selectees": 1,
+    "at_cap_waitlist": 3
+   },
+   "All classes": {
+    "applications": 1930,
+    "at_cap_total_buses_eq_25": 144,
+    "above_cap_total_gt_25": 0,
+    "electric_requested_eq_25": 132,
+    "at_cap_selectees": 29,
+    "at_cap_waitlist": 115
+   }
+  }
+ },
+ "inputs_summary": {
+  "classed_applications": 1930,
+  "N_electric_buses_awarded_to_classed_selectees": 2333,
+  "selectees_classed": 388,
+  "classed_selectees_with_electric_awarded_gt_0_(districts_served_rule1)": 374,
+  "electric_buses_requested_all_classed": 10820,
+  "electric_buses_requested_priority_classed": 6851,
+  "rule3_fill_order_by_2017_average_health": [
+   "Large central metro",
+   "Large fringe metro",
+   "Medium metro",
+   "Small metro",
+   "Micropolitan",
+   "Non-core"
+  ],
+  "rule3_marginal_class": "Large central metro",
+  "rule4_marginal_class": "Medium metro",
+  "requests_by_class_all": {
+   "Large central metro": 2401.0,
+   "Large fringe metro": 1892.0,
+   "Medium metro": 2266.0,
+   "Small metro": 1167.0,
+   "Micropolitan": 1421.0,
+   "Non-core": 1673.0
+  },
+  "requests_by_class_priority": {
+   "Large central metro": 1030.0,
+   "Large fringe metro": 724.0,
+   "Medium metro": 1474.0,
+   "Small metro": 833.0,
+   "Micropolitan": 1239.0,
+   "Non-core": 1551.0
+  },
+  "electric_awarded_by_class": {
+   "Large central metro": 417.0,
+   "Large fringe metro": 212.0,
+   "Medium metro": 493.0,
+   "Small metro": 337.0,
+   "Micropolitan": 366.0,
+   "Non-core": 508.0
+  },
+  "electric_awarded_sensitivity_mixed_at_min_total": 2283
+ },
+ "additionality": {
+  "definition": "class-level raw difference in mean delivered-or-operating buses (selected minus non-selected prioritised districts, R65 sample 368 selected / 917 non-selected, classed) x selected districts in the class, divided by electric buses awarded to those selected districts (crosswalk basis, same as above); bootstrap 2,000 draws, districts resampled within state x arm, seed 20261205, percentile 2.5 and 97.5",
+  "reproduces_R66_additional_bus_intervals_and_R65_point_values": true,
+  "draws_with_a_class_lacking_either_arm": 0,
+  "draws_with_any_class_zero_denominator": 0,
+  "flag_rule_primary": "flagged not informative if (p97.5 - p2.5) > 1.0, i.e. the interval is wider than the range 0.5 to 1.5; alternatives reported: reaches outside [0.5, 1.5]; covers all of [0.5, 1.5]",
+  "by_class": {
+   "Large central metro": {
+    "additional_buses_raw": 270.3896103896104,
+    "electric_awarded_to_selected_in_class": 300.0,
+    "ratio": 0.9012987012987014,
+    "p2.5": 0.6851780297580811,
+    "p97.5": 1.0828183008318673,
+    "bootstrap_median": 0.9007556770714664,
+    "flag_primary_width_gt_1": false,
+    "flag_alt_outside_0.5_1.5": false,
+    "flag_alt_covers_0.5_1.5": false
+   },
+   "Large fringe metro": {
+    "additional_buses_raw": 219.12987012987014,
+    "electric_awarded_to_selected_in_class": 209.0,
+    "ratio": 1.0484682781333499,
+    "p2.5": 0.8577199273808743,
+    "p97.5": 1.2135394358669123,
+    "bootstrap_median": 1.0437933076712682,
+    "flag_primary_width_gt_1": false,
+    "flag_alt_outside_0.5_1.5": false,
+    "flag_alt_covers_0.5_1.5": false
+   },
+   "Medium metro": {
+    "additional_buses_raw": 366.8759124087591,
+    "electric_awarded_to_selected_in_class": 442.0,
+    "ratio": 0.8300360009247943,
+    "p2.5": 0.6462362287383034,
+    "p97.5": 0.9874241056528994,
+    "bootstrap_median": 0.8313064563980315,
+    "flag_primary_width_gt_1": false,
+    "flag_alt_outside_0.5_1.5": false,
+    "flag_alt_covers_0.5_1.5": false
+   },
+   "Small metro": {
+    "additional_buses_raw": 244.0,
+    "electric_awarded_to_selected_in_class": 336.0,
+    "ratio": 0.7261904761904762,
+    "p2.5": 0.5548079175978948,
+    "p97.5": 0.8803658125755505,
+    "bootstrap_median": 0.7323629874553017,
+    "flag_primary_width_gt_1": false,
+    "flag_alt_outside_0.5_1.5": false,
+    "flag_alt_covers_0.5_1.5": false
+   },
+   "Micropolitan": {
+    "additional_buses_raw": 310.96774193548384,
+    "electric_awarded_to_selected_in_class": 354.0,
+    "ratio": 0.8784399489702933,
+    "p2.5": 0.7717925386096197,
+    "p97.5": 0.9573275018197921,
+    "bootstrap_median": 0.8780760892765365,
+    "flag_primary_width_gt_1": false,
+    "flag_alt_outside_0.5_1.5": false,
+    "flag_alt_covers_0.5_1.5": false
+   },
+   "Non-core": {
+    "additional_buses_raw": 395.2352941176471,
+    "electric_awarded_to_selected_in_class": 471.0,
+    "ratio": 0.8391407518421382,
+    "p2.5": 0.7395236136744626,
+    "p97.5": 0.926914649303259,
+    "bootstrap_median": 0.8390590849648258,
+    "flag_primary_width_gt_1": false,
+    "flag_alt_outside_0.5_1.5": false,
+    "flag_alt_covers_0.5_1.5": false
+   }
+  },
+  "awarded_in_lottery_sample_total": 2112.0,
+  "sample_note": "R65/R66 sample (368 selected, 917 non-selected); the five IDs filled from the agency table enter the applicant lists above but not this sample (R68 re-ran with a 372/889 sample; not used here)"
+ },
+ "rules": {
+  "1_as_run": {
+   "buses_by_class": {
+    "Large central metro": 417.0,
+    "Large fringe metro": 212.0,
+    "Medium metro": 493.0,
+    "Small metro": 337.0,
+    "Micropolitan": 366.0,
+    "Non-core": 508.0
+   },
+   "share_by_class": {
+    "Large central metro": 0.17873981997428204,
+    "Large fringe metro": 0.09087012430347192,
+    "Medium metro": 0.21131590227175312,
+    "Small metro": 0.14444920702957564,
+    "Micropolitan": 0.15687955422203173,
+    "Non-core": 0.21774539219888556
+   },
+   "total": 2333.0,
+   "share_to_priority_districts": 0.9254179168452636,
+   "priority_buses": 2159.0,
+   "districts_served": 374,
+   "share_large_central_metro": 0.17873981997428204,
+   "share_non_core": 0.21774539219888556,
+   "adjusted_flag": {
+    "classes_receiving_more_buses_than_rule1": [],
+    "flagged_not_informative_primary": false,
+    "flagged_alt_outside": false,
+    "flagged_alt_covers": false
+   }
+  },
+  "2_plain_lottery": {
+   "buses_by_class": {
+    "Large central metro": 517.7017560073937,
+    "Large fringe metro": 407.95157116451014,
+    "Medium metro": 488.5931608133087,
+    "Small metro": 251.62763401109058,
+    "Micropolitan": 306.3949168207024,
+    "Non-core": 360.73096118299446
+   },
+   "share_by_class": {
+    "Large central metro": 0.2219038817005545,
+    "Large fringe metro": 0.17486136783733824,
+    "Medium metro": 0.20942698706099816,
+    "Small metro": 0.1078558225508318,
+    "Micropolitan": 0.13133086876155267,
+    "Non-core": 0.15462107208872458
+   },
+   "total": 2333.0,
+   "share_to_priority_districts": 0.6331792975970425,
+   "priority_buses": 1477.2073012939002,
+   "districts_served": "not determined by the rule (expected values only; not computed)",
+   "share_large_central_metro": 0.2219038817005545,
+   "share_non_core": 0.15462107208872458,
+   "adjusted_flag": {
+    "classes_receiving_more_buses_than_rule1": [
+     "Large central metro",
+     "Large fringe metro"
+    ],
+    "flagged_not_informative_primary": false,
+    "flagged_alt_outside": false,
+    "flagged_alt_covers": false
+   }
+  },
+  "3_benefit_ranked": {
+   "buses_by_class": {
+    "Large central metro": 2333.0,
+    "Large fringe metro": 0.0,
+    "Medium metro": 0.0,
+    "Small metro": 0.0,
+    "Micropolitan": 0.0,
+    "Non-core": 0.0
+   },
+   "share_by_class": {
+    "Large central metro": 1.0,
+    "Large fringe metro": 0.0,
+    "Medium metro": 0.0,
+    "Small metro": 0.0,
+    "Micropolitan": 0.0,
+    "Non-core": 0.0
+   },
+   "total": 2333.0,
+   "share_to_priority_districts": 0.42898792169929195,
+   "priority_buses": 1000.8288213244481,
+   "districts_served": "not determined by the rule (expected values only; not computed)",
+   "share_large_central_metro": 1.0,
+   "share_non_core": 0.0,
+   "adjusted_flag": {
+    "classes_receiving_more_buses_than_rule1": [
+     "Large central metro"
+    ],
+    "flagged_not_informative_primary": false,
+    "flagged_alt_outside": false,
+    "flagged_alt_covers": false
+   }
+  },
+  "4_priority_kept_ranked_within": {
+   "buses_by_class": {
+    "Large central metro": 1030.0,
+    "Large fringe metro": 724.0,
+    "Medium metro": 579.0,
+    "Small metro": 0.0,
+    "Micropolitan": 0.0,
+    "Non-core": 0.0
+   },
+   "share_by_class": {
+    "Large central metro": 0.44149164166309474,
+    "Large fringe metro": 0.3103300471495928,
+    "Medium metro": 0.24817831118731248,
+    "Small metro": 0.0,
+    "Micropolitan": 0.0,
+    "Non-core": 0.0
+   },
+   "total": 2333.0,
+   "share_to_priority_districts": 1.0,
+   "priority_buses": 2333.0,
+   "districts_served": "not determined by the rule (expected values only; not computed)",
+   "share_large_central_metro": 0.44149164166309474,
+   "share_non_core": 0.0,
+   "adjusted_flag": {
+    "classes_receiving_more_buses_than_rule1": [
+     "Large central metro",
+     "Large fringe metro",
+     "Medium metro"
+    ],
+    "flagged_not_informative_primary": false,
+    "flagged_alt_outside": false,
+    "flagged_alt_covers": false
+   }
+  },
+  "5_priority_only_proportional": {
+   "buses_by_class": {
+    "Large central metro": 350.7502554371625,
+    "Large fringe metro": 246.54678149175302,
+    "Medium metro": 501.94745292658007,
+    "Small metro": 283.6650124069479,
+    "Micropolitan": 421.92190921033426,
+    "Non-core": 528.1685885272223
+   },
+   "share_by_class": {
+    "Large central metro": 0.15034301561815794,
+    "Large fringe metro": 0.10567800321121004,
+    "Medium metro": 0.21515107283608234,
+    "Small metro": 0.12158808933002481,
+    "Micropolitan": 0.180849511020289,
+    "Non-core": 0.22639030798423584
+   },
+   "total": 2333.0,
+   "share_to_priority_districts": 1.0,
+   "priority_buses": 2333.0,
+   "districts_served": "not determined by the rule (expected values only; not computed)",
+   "share_large_central_metro": 0.15034301561815794,
+   "share_non_core": 0.22639030798423584,
+   "adjusted_flag": {
+    "classes_receiving_more_buses_than_rule1": [
+     "Large fringe metro",
+     "Medium metro",
+     "Micropolitan",
+     "Non-core"
+    ],
+    "flagged_not_informative_primary": false,
+    "flagged_alt_outside": false,
+    "flagged_alt_covers": false
+   }
+  }
+ },
+ "benefit_comparison": {
+  "rule_order": [
+   "1_as_run",
+   "2_plain_lottery",
+   "3_benefit_ranked",
+   "4_priority_kept_ranked_within",
+   "5_priority_only_proportional"
+  ],
+  "label": "MODELLED; 2022 USD per electric bus awarded; adjusted = sum over classes of (buses x additional delivered per bus awarded x value) / N; intervals: bootstrap over the additionality ratios with allocations held fixed (percentiles 2.5, 97.5 of the ratio to rule 1 draw by draw)",
+  "cases": {
+   "base|2017_average|health": {
+    "per_awarded_bus": [
+     38301.50021431633,
+     43010.85027726432,
+     85800.0,
+     61114.10201457351,
+     36687.3157203328
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.1229547155228068,
+     2.2401211315459046,
+     1.595605959886926,
+     0.957855841547946
+    ],
+    "adjusted_per_awarded_bus": [
+     33534.18033762603,
+     38565.03285693262,
+     77331.42857142858,
+     56354.694176466626,
+     32248.118081340974
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.1500216337079179,
+     2.306047972332908,
+     1.6805150329926364,
+     0.9616492115406778
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.1272183411173329,
+     1.9305314320138869,
+     1.5774014906686378,
+     0.950732104191882
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.1704620129038668,
+     2.5838997652191664,
+     1.7666381717419724,
+     0.9758634536471419
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     29800.79756201132,
+     33954.21646131286,
+     58788.274953243344,
+     47634.233712709276,
+     28902.918491000208
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     36973.48132030099,
+     42616.4582337784,
+     92905.8102113742,
+     63873.15770050525,
+     35318.26660127876
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   },
+   "base|2017_average|health_plus_climate": {
+    "per_awarded_bus": [
+     78701.50021431633,
+     83410.85027726433,
+     126200.0,
+     101514.10201457351,
+     77087.3157203328
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.059838123163138,
+     1.6035272473375721,
+     1.289862349995044,
+     0.9794897874934041
+    ],
+    "adjusted_per_awarded_bus": [
+     68164.9857993122,
+     74141.64501924976,
+     113743.89610389611,
+     93897.76722651515,
+     67073.80752185211
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.0876793143848622,
+     1.6686557588198576,
+     1.3775073246984026,
+     0.9839920999811739
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.0639469872741105,
+     1.3539847326338077,
+     1.2741147215368487,
+     0.9736819980198893
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.1094282422077222,
+     1.9136502917180431,
+     1.4680879802689113,
+     0.9964633912114323
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     61914.10697929412,
+     66674.82404960661,
+     86469.46735546982,
+     80943.56435776122,
+     61372.145711972444
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     73920.67140072327,
+     80776.49643442762,
+     136651.66956498162,
+     105583.06833259367,
+     72366.37061776702
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   },
+   "base|2010|health": {
+    "per_awarded_bus": [
+     11312.357475353623,
+     12987.880045286507,
+     28118.52,
+     19277.664543506216,
+     10765.746032695957
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.1481143584423819,
+     2.4856463439439724,
+     1.7041244131036974,
+     0.9516801476749144
+    ],
+    "adjusted_per_awarded_bus": [
+     9965.425600499231,
+     11712.304425790991,
+     25343.18555844156,
+     17817.661249563545,
+     9522.657634717709
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.1752939508378095,
+     2.5431112101395814,
+     1.7879478472721673,
+     0.9555695879401939
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.152460394121701,
+     2.15433612566621,
+     1.6872277326730227,
+     0.9441902458788869
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.195708774662804,
+     2.8275902657807572,
+     1.870375254406434,
+     0.9704035274267401
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     8778.593529275427,
+     10229.642801665746,
+     19266.192133313198,
+     14954.103656520168,
+     8478.741770488181
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     11028.441339721228,
+     12998.87533553587,
+     30447.248048306876,
+     20234.61141500968,
+     10470.55447603513
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   },
+   "base|2010|health_plus_climate": {
+    "per_awarded_bus": [
+     51712.357475353616,
+     53387.8800452865,
+     68518.52,
+     59677.66454350622,
+     51165.746032695955
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.0324008158152806,
+     1.3249931611154315,
+     1.1540310180588635,
+     0.9894297713478218
+    ],
+    "adjusted_per_awarded_bus": [
+     44596.23106218539,
+     47288.91658810813,
+     61755.6530909091,
+     55360.73429961207,
+     44348.34707522884
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.0603792172968167,
+     1.3847729195948524,
+     1.2413769724714308,
+     0.9944415933577234
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.0364818755422882,
+     1.1104932511202426,
+     1.1453111144909631,
+     0.9846562458944121
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.0825353476309605,
+     1.6056169683792159,
+     1.3288433872659442,
+     1.005751305961162
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     40890.29817691016,
+     42972.32504823923,
+     46947.38453553966,
+     47874.375965899366,
+     40860.207520265925
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     47966.852090335065,
+     51147.14877286044,
+     74193.1074019143,
+     61844.40600619072,
+     47473.37350518492
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   },
+   "base|2005|health": {
+    "per_awarded_bus": [
+     78937.9540248607,
+     91603.77409981516,
+     206202.48,
+     139023.76415773682,
+     74804.86724857685
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.160452854794862,
+     2.6122095834287604,
+     1.7611776980431075,
+     0.9476413237796589
+    ],
+    "adjusted_per_awarded_bus": [
+     69715.00978510738,
+     82787.35606008602,
+     185850.02742857145,
+     128553.40499302435,
+     66338.78946160007
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.1875112162398516,
+     2.6658538527276088,
+     1.8439846080389724,
+     0.9515711131087219
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.1653408932395104,
+     2.273175892592398,
+     1.7447528618227348,
+     0.9401021405729847
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.207403907941709,
+     2.9504584320814815,
+     1.9233634948318776,
+     0.9666792566199945
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     61092.11450390229,
+     72162.30537603438,
+     141285.4089776301,
+     107493.14287312221,
+     58775.5790131757
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     77294.15681845068,
+     92142.2193137797,
+     223279.8190209171,
+     146122.49080625287,
+     73131.91250889731
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   },
+   "base|2005|health_plus_climate": {
+    "per_awarded_bus": [
+     119337.9540248607,
+     132003.77409981514,
+     246602.48,
+     179423.76415773682,
+     115204.86724857688
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.1061340474491115,
+     2.0664212154050112,
+     1.5034928797284304,
+     0.9653665356503196
+    ],
+    "adjusted_per_awarded_bus": [
+     104345.81524679353,
+     118363.96822240314,
+     222262.494961039,
+     166096.47804307283,
+     101164.4789021112
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.1343432215509033,
+     2.1300566240759613,
+     1.5917885892235324,
+     0.9695116058352892
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.1106419746768226,
+     1.767007261321536,
+     1.4850838538889681,
+     0.9584743797686185
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.1554699695616903,
+     2.4002035273712456,
+     1.681356943149808,
+     0.9835086128878819
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     93380.29344381741,
+     104977.41095246474,
+     168966.60137985658,
+     141029.482377363,
+     91319.74216940312
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     114250.10965533923,
+     130173.26934402103,
+     267025.6783745245,
+     187849.96583167592,
+     110039.00908578606
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   },
+   "higher_toxicity|2017_average|health": {
+    "per_awarded_bus": [
+     97848.35174453494,
+     114638.98658964879,
+     270250.22,
+     178932.99279897125,
+     92145.05447963801
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.1715985455631515,
+     2.761929201480842,
+     1.8286766165068802,
+     0.9417128938483579
+    ],
+    "adjusted_per_awarded_bus": [
+     86514.24439842225,
+     103573.97207767889,
+     243576.1723116883,
+     164965.26078395688,
+     81782.24071393716
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.1971898130519623,
+     2.8154458725889353,
+     1.906798839093431,
+     0.9453037622025238
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.1763925675168536,
+     2.4152134318573544,
+     1.8146860819583104,
+     0.9339056797197312
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.2166958648934973,
+     3.1053331020028376,
+     1.9819070315625353,
+     0.9606128757508182
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     75272.36693241904,
+     89723.21934267573,
+     185169.51328128792,
+     137527.61210067334,
+     72020.07552257527
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     96443.3386011196,
+     115751.00811493516,
+     292631.8840198383,
+     187973.58742562935,
+     90534.75890766353
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   },
+   "higher_toxicity|2017_average|health_plus_climate": {
+    "per_awarded_bus": [
+     138248.35174453494,
+     155038.9865896488,
+     310650.22,
+     219332.99279897125,
+     132545.054479638
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.1214526946125243,
+     2.247044656084156,
+     1.5865143419884689,
+     0.9587460017213377
+    ],
+    "adjusted_per_awarded_bus": [
+     121145.0498601084,
+     139150.584239996,
+     279988.63984415587,
+     202508.33383400543,
+     116607.9301544483
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.14862790019633,
+     2.311185146792801,
+     1.671618725386228,
+     0.962548038810506
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.1256692322871358,
+     1.936119828901656,
+     1.5666408464714667,
+     0.9516075695524421
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.1689206166357387,
+     2.5903696390287134,
+     1.7588816304685355,
+     0.9769411978535377
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     107715.80856869656,
+     122423.34847159417,
+     212850.7056835144,
+     170987.32011145353,
+     104623.05788350155
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     133377.06050986238,
+     153653.7205411033,
+     336377.7433734457,
+     229494.42078361873,
+     127620.83335560941
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   },
+   "higher_toxicity|2010|health": {
+    "per_awarded_bus": [
+     23601.30424774968,
+     27992.004247689463,
+     68734.16,
+     44596.31822546078,
+     22147.752678441106
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.186036328918493,
+     2.9123034591003005,
+     1.8895700744891215,
+     0.938412235440456
+    ],
+    "adjusted_per_awarded_bus": [
+     20952.888929535246,
+     25384.171554968234,
+     61950.00914285715,
+     41190.99213548107,
+     19741.029536770493
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.2114879070058278,
+     2.956633300123701,
+     1.96588605389962,
+     0.9421626584839806
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.190734869248472,
+     2.5557892474811053,
+     1.8753361652058982,
+     0.9304921653910523
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.230534444555321,
+     3.2419480452683938,
+     2.0370020706438448,
+     0.9578583417384222
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     18141.871856118592,
+     21888.300052623083,
+     47095.1363258767,
+     34268.786288324256,
+     17285.261070626744
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     23435.82881889547,
+     28422.429146491642,
+     74426.60634030569,
+     46999.92602319541,
+     21904.769958741937
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   },
+   "higher_toxicity|2010|health_plus_climate": {
+    "per_awarded_bus": [
+     64001.30424774968,
+     68392.00424768946,
+     109134.16,
+     84996.31822546077,
+     62547.752678441095
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.0686032894414672,
+     1.7051865002241298,
+     1.3280404083085429,
+     0.9772887195598098
+    ],
+    "adjusted_per_awarded_bus": [
+     55583.6943912214,
+     60960.78371728536,
+     98362.47667532468,
+     78734.06518552959,
+     54566.71897728162
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.0967386098559364,
+     1.7696282651348836,
+     1.4164957196145718,
+     0.9817037096026422
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.072579350522368,
+     1.4427012528665246,
+     1.3113968724097798,
+     0.9711553564939419
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.1185464238573122,
+     2.02052438661751,
+     1.5077337998096012,
+     0.9946724111695995
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     50377.039703698436,
+     54667.047022879604,
+     74776.32872810317,
+     67532.45054571498,
+     49864.094146456555
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     60373.12771472796,
+     66499.84842824374,
+     118172.46569391312,
+     88526.15318713624,
+     58907.64492267656
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   },
+   "higher_toxicity|2005|health": {
+    "per_awarded_bus": [
+     228794.9213801972,
+     275014.747,
+     706087.28,
+     449199.2828204029,
+     213552.58697708367
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.2020142114212298,
+     3.086114305949423,
+     1.963327158271802,
+     0.9333799268306976
+    ],
+    "adjusted_per_awarded_bus": [
+     203861.91404232738,
+     250121.47765829484,
+     636395.5484675325,
+     415185.77578501037,
+     191068.27385084282
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.2269161644698514,
+     3.1216990748718234,
+     2.036602951244764,
+     0.9372435981895655
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.2065671060911414,
+     2.7257072242285068,
+     1.952836110898945,
+     0.9255400798115754
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.2454123271394073,
+     3.40436078117239,
+     2.104109631748116,
+     0.953043535740635
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     175402.6976378075,
+     214394.84154038323,
+     483795.49134764244,
+     344686.01332526875,
+     166224.06996886033
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     228708.85775538004,
+     281233.7769356722,
+     764564.2287685948,
+     474395.08994257206,
+     212650.67789736428
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   },
+   "higher_toxicity|2005|health_plus_climate": {
+    "per_awarded_bus": [
+     269194.92138019716,
+     315414.74700000003,
+     746487.28,
+     489599.2828204029,
+     253952.58697708364
+    ],
+    "ratio_to_rule1": [
+     1.0,
+     1.1716964992609364,
+     2.7730362674476297,
+     1.8187537874420663,
+     0.9433780759125614
+    ],
+    "adjusted_per_awarded_bus": [
+     238492.7195040135,
+     285698.089820612,
+     672808.0160000001,
+     452728.84883505886,
+     225893.963291354
+    ],
+    "adjusted_ratio_to_rule1": [
+     1.0,
+     1.1979321231053515,
+     2.821084087594873,
+     1.89829211464646,
+     0.9471734137676789
+    ],
+    "adjusted_ratio_p2.5": [
+     1.0,
+     1.1765079502610125,
+     2.424437304732915,
+     1.8028104985868225,
+     0.9355844555139946
+    ],
+    "adjusted_ratio_p97.5": [
+     1.0,
+     1.2171504924395153,
+     3.1038308558947696,
+     1.9744722429347064,
+     0.9626962200056921
+    ],
+    "adjusted_per_awarded_bus_p2.5": [
+     207808.03563898226,
+     247501.8920339483,
+     511476.683749869,
+     377134.30480614916,
+     199146.5822824828
+    ],
+    "adjusted_per_awarded_bus_p97.5": [
+     265584.2729292629,
+     318562.7717516007,
+     808310.0881222023,
+     515520.1847746524,
+     249616.78989951886
+    ],
+    "draws_with_rule1_adjusted_total_nonpositive": 0
+   }
+  }
+ },
+ "plan_change_of_mind_check": {
+  "adjusted_ratio_rule3_to_rule1_interval_includes_1": {
+   "base|2017_average|health": false,
+   "base|2017_average|health_plus_climate": false,
+   "base|2010|health": false,
+   "base|2010|health_plus_climate": false,
+   "base|2005|health": false,
+   "base|2005|health_plus_climate": false,
+   "higher_toxicity|2017_average|health": false,
+   "higher_toxicity|2017_average|health_plus_climate": false,
+   "higher_toxicity|2010|health": false,
+   "higher_toxicity|2010|health_plus_climate": false,
+   "higher_toxicity|2005|health": false,
+   "higher_toxicity|2005|health_plus_climate": false
+  }
+ },
+ "verification": {
+  "totals_equal_N_under_every_rule": [
+   2333.0,
+   2333.0,
+   2333.0,
+   2333.0,
+   2333.0
+  ],
+  "N": 2333.0,
+  "shares_sum_to_one": [
+   1.0,
+   0.9999999999999999,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "rule3_fill_order_descending_values": [
+   {
+    "class": "Large central metro",
+    "published_2017_health_per_bus": 85800.0,
+    "requests": 2401.0,
+    "buses_rule3": 2333.0
+   },
+   {
+    "class": "Large fringe metro",
+    "published_2017_health_per_bus": 43200.0,
+    "requests": 1892.0,
+    "buses_rule3": 0.0
+   },
+   {
+    "class": "Medium metro",
+    "published_2017_health_per_bus": 39600.0,
+    "requests": 2266.0,
+    "buses_rule3": 0.0
+   },
+   {
+    "class": "Small metro",
+    "published_2017_health_per_bus": 26400.0,
+    "requests": 1167.0,
+    "buses_rule3": 0.0
+   },
+   {
+    "class": "Micropolitan",
+    "published_2017_health_per_bus": 20400.0,
+    "requests": 1421.0,
+    "buses_rule3": 0.0
+   },
+   {
+    "class": "Non-core",
+    "published_2017_health_per_bus": 16800.0,
+    "requests": 1673.0,
+    "buses_rule3": 0.0
+   }
+  ],
+  "rule3_order_strictly_descending_and_identical_for_all_value_sets": true,
+  "rule3_filled_classes_equal_requests_except_marginal": true,
+  "rule4_filled_classes_equal_priority_requests_except_marginal": true,
+  "hand_check_2017_average_health": {
+   "rule1_terms": [
+    {
+     "class": "Large central metro",
+     "buses": 417.0,
+     "value": 85800.0,
+     "product": 35778600.0
+    },
+    {
+     "class": "Large fringe metro",
+     "buses": 212.0,
+     "value": 43200.0,
+     "product": 9158400.0
+    },
+    {
+     "class": "Medium metro",
+     "buses": 493.0,
+     "value": 39600.0,
+     "product": 19522800.0
+    },
+    {
+     "class": "Small metro",
+     "buses": 337.0,
+     "value": 26400.0,
+     "product": 8896800.0
+    },
+    {
+     "class": "Micropolitan",
+     "buses": 366.0,
+     "value": 20400.0,
+     "product": 7466400.0
+    },
+    {
+     "class": "Non-core",
+     "buses": 508.0,
+     "value": 16800.0,
+     "product": 8534400.0
+    }
+   ],
+   "rule1_sum": 89357400.0,
+   "rule1_per_bus": 38301.50021431633,
+   "rule3_terms": [
+    {
+     "class": "Large central metro",
+     "buses": 2333.0,
+     "value": 85800.0,
+     "product": 200171400.0
+    },
+    {
+     "class": "Large fringe metro",
+     "buses": 0.0,
+     "value": 43200.0,
+     "product": 0.0
+    },
+    {
+     "class": "Medium metro",
+     "buses": 0.0,
+     "value": 39600.0,
+     "product": 0.0
+    },
+    {
+     "class": "Small metro",
+     "buses": 0.0,
+     "value": 26400.0,
+     "product": 0.0
+    },
+    {
+     "class": "Micropolitan",
+     "buses": 0.0,
+     "value": 20400.0,
+     "product": 0.0
+    },
+    {
+     "class": "Non-core",
+     "buses": 0.0,
+     "value": 16800.0,
+     "product": 0.0
+    }
+   ],
+   "rule3_sum": 200171400.0,
+   "rule3_per_bus": 85800.0,
+   "ratio": 2.2401211315459046,
+   "equals_script_values": true
+  }
+ },
+ "not_computed_or_choices": [
+  "Electric buses awarded to selectees: electric_only rows = all buses; non_electric = 0; mixed_or_undetermined (12 rows) = electric_buses_max from the crosswalk (the price-implied upper bound, as in r55). The sensitivity total with the minimum is in inputs_summary. The selectee list does not give the electric count for mixed rows; the choice is mine.",
+  "Priority status for waitlisted and selected applicants = May 2022 priority list by district ID (waitlist applicants not on the list count as non-priority), as in r66; not the waitlist flag.",
+  "Rule 3 and 4: the marginal class gets the remaining buses, spread in proportion to requests within the class; classes before it are filled to their requests. Share to priority under rule 3 = buses x priority share of requests, class by class (expected value).",
+  "Districts served is determined only under rule 1; for rules 2 to 5 no expected district counts were computed.",
+  "Adjusted figure = sum(buses x additionality ratio x value)/N per awarded bus; the ratio to rule 1 is the adjusted total over rule 1's adjusted total. Interval = bootstrap of the additionality ratios only (allocations fixed).",
+  "Flag rule: 'spans more than 0.5 to 1.5' read as interval width > 1.0 (primary); two alternative readings are in the JSON.",
+  "Additionality sample is the R65/R66 sample (368 selected, 917 non-selected), not the R68 re-run sample (372 / 889).",
+  "Selectee Morongo (no federal district ID) cannot be classed and is left out; selectees are 391 applications, waitlist 1,546."
+ ]
+}
