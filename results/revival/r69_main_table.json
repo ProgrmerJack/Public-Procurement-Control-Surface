@@ -1,0 +1,2162 @@
+{
+ "plan": "results/revival/R68_AWARD_RECORDS_PLAN.md, section 'R69, specified before running: one table, one sample'",
+ "run_date": "2026-12-05",
+ "specification": {
+  "priority": "May 2022 priority list, both arms",
+  "selected_arm": "October 2022 selectees matched by name/ID, plus the selectees the agency's award table resolves to a federal district ID",
+  "estimation_sample": "districts in states with both arms; all levels, counts and differences below are on it unless stated",
+  "difference": "state fixed effects OLS, state-clustered SE (CRV1)",
+  "randomisation": "within-state permutation of selection, 1000 draws, seed 20261205; p = (1 + #{|perm| >= |obs|}) / (1000 + 1)"
+ },
+ "reproduction_check_r68_A1_rerun": {
+  "N_all_in_sheet": {
+   "selected": 372,
+   "non_selected": 889
+  },
+  "N_estimation_sample_(states_with_both_arms)": {
+   "selected": 369,
+   "non_selected": 889
+  },
+  "states_with_both_arms": 47,
+  "expected": {
+   "selected": 372,
+   "non_selected": 889,
+   "delivered_share": [
+    0.7588,
+    0.0331
+   ],
+   "delivered_mean_buses": [
+    4.7797,
+    0.5132
+   ],
+   "any_stage_share": 0.6302
+  },
+  "this_run": {
+   "all_delivered_or_operating|share_with_ge1": {
+    "difference": 0.7588,
+    "se_state_clustered": 0.0331,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 0.8374,
+    "mean_non_selected": 0.0787
+   },
+   "all_delivered_or_operating|mean_buses": {
+    "difference": 4.7797,
+    "se_state_clustered": 0.5132,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 5.29,
+    "mean_non_selected": 0.4769
+   },
+   "all_committed|share_with_ge1": {
+    "difference": 0.6302,
+    "se_state_clustered": 0.0338,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 0.8509,
+    "mean_non_selected": 0.2227
+   },
+   "all_committed|mean_buses": {
+    "difference": 4.3024,
+    "se_state_clustered": 0.8052,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 6.7019,
+    "mean_non_selected": 2.3971
+   }
+  },
+  "equal_to_stored_r68_json_new_(all_fields_except_randomisation_p)": {
+   "all_delivered_or_operating|share_with_ge1": true,
+   "all_delivered_or_operating|mean_buses": true,
+   "all_committed|share_with_ge1": true,
+   "all_committed|mean_buses": true
+  },
+  "with_r66_default_seed_45_equal_to_stored_r68_json_new_(incl_randomisation_p)": {
+   "all_delivered_or_operating|share_with_ge1": true,
+   "all_delivered_or_operating|mean_buses": true,
+   "all_committed|share_with_ge1": true,
+   "all_committed|mean_buses": true
+  },
+  "reproduced": true,
+  "overrides_applied_(crosswalk_row_id: export_ID)": {
+   "26": "0620790",
+   "139": "2300069",
+   "205": "2800960",
+   "263": "3904912",
+   "273": "4013530"
+  },
+  "override_districts_in_estimation_sample": {
+   "0620790": true,
+   "2300069": true,
+   "2800960": false,
+   "3904912": true,
+   "4013530": true
+  }
+ },
+ "data": {
+  "adoption_data": "WRI v10 (June 2026) bus-level sheet",
+  "latest_stage_quarter_recorded": "2025 Q4"
+ },
+ "item1_levels_and_differences": {
+  "sample": {
+   "selected": 369,
+   "non_selected": 889,
+   "states_with_both_arms": 47
+  },
+  "readings": {
+   "a_recorded_delivered_or_operating": {
+    "definition": "adoption data: >=1 electric bus with status Delivered or Operating (any funding source)",
+    "share_with_ge1_bus": {
+     "difference": 0.7588,
+     "se_state_clustered": 0.0331,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "states": 47,
+     "selected_count": 309,
+     "selected_denominator": 369,
+     "non_selected_count": 70,
+     "non_selected_denominator": 889,
+     "share_selected": 0.8374,
+     "share_non_selected": 0.0787
+    },
+    "mean_buses": {
+     "difference": 4.7797,
+     "se_state_clustered": 0.5132,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "n_selected": 369,
+     "n_non_selected": 889,
+     "states": 47,
+     "buses_selected": 1952,
+     "buses_non_selected": 424,
+     "mean_buses_selected": 5.29,
+     "mean_buses_non_selected": 0.4769
+    }
+   },
+   "b_agency_completion_records": {
+    "definition": "(a) OR an agency-table project (funding year 2022 or 2023) with status 'Project Complete' and >=1 electric bus",
+    "share_with_ge1_bus": {
+     "difference": 0.7434,
+     "se_state_clustered": 0.0309,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "states": 47,
+     "selected_count": 314,
+     "selected_denominator": 369,
+     "non_selected_count": 95,
+     "non_selected_denominator": 889,
+     "share_selected": 0.8509,
+     "share_non_selected": 0.1069
+    },
+    "mean_buses": {
+     "difference": 4.8457,
+     "se_state_clustered": 0.5345,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "n_selected": 369,
+     "n_non_selected": 889,
+     "states": 47,
+     "buses_selected": 2027,
+     "buses_non_selected": 537,
+     "mean_buses_selected": 5.4932,
+     "mean_buses_non_selected": 0.604
+    },
+    "mean_buses_definition": "per district: max(adoption-data delivered or operating buses, electric buses on the qualifying agency projects summed over both funding years)",
+    "mean_buses_alternative_sum_of_both_sources": {
+     "difference": 9.1786,
+     "se_state_clustered": 0.959,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "n_selected": 369,
+     "n_non_selected": 889,
+     "states": 47,
+     "buses_selected": 3662,
+     "buses_non_selected": 579,
+     "mean_buses_selected": 9.9241,
+     "mean_buses_non_selected": 0.6513
+    },
+    "agency_only_districts_(not_in_a)": {
+     "selected": 5,
+     "non_selected": 25
+    }
+   },
+   "c_rebates_funded_or_closed_out": {
+    "definition": "(a) OR an agency-table project (either funding year) with status 'Project Complete' or 'Funds Awarded' and >=1 electric bus",
+    "share_with_ge1_bus": {
+     "difference": 0.726,
+     "se_state_clustered": 0.0317,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "states": 47,
+     "selected_count": 315,
+     "selected_denominator": 369,
+     "non_selected_count": 112,
+     "non_selected_denominator": 889,
+     "share_selected": 0.8537,
+     "share_non_selected": 0.126
+    },
+    "mean_buses": {
+     "difference": 4.6886,
+     "se_state_clustered": 0.5541,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "n_selected": 369,
+     "n_non_selected": 889,
+     "states": 47,
+     "buses_selected": 2058,
+     "buses_non_selected": 756,
+     "mean_buses_selected": 5.5772,
+     "mean_buses_non_selected": 0.8504
+    },
+    "mean_buses_definition": "per district: max(adoption-data delivered or operating buses, electric buses on the qualifying agency projects summed over both funding years)",
+    "mean_buses_alternative_sum_of_both_sources": {
+     "difference": 9.529,
+     "se_state_clustered": 1.0669,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "n_selected": 369,
+     "n_non_selected": 889,
+     "states": 47,
+     "buses_selected": 3906,
+     "buses_non_selected": 854,
+     "mean_buses_selected": 10.5854,
+     "mean_buses_non_selected": 0.9606
+    },
+    "agency_only_districts_(not_in_a)": {
+     "selected": 6,
+     "non_selected": 42
+    }
+   },
+   "d_any_agency_project": {
+    "definition": "(a) OR any agency-table project (either funding year, any status) with >=1 electric bus",
+    "share_with_ge1_bus": {
+     "difference": 0.7156,
+     "se_state_clustered": 0.0323,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "states": 47,
+     "selected_count": 315,
+     "selected_denominator": 369,
+     "non_selected_count": 121,
+     "non_selected_denominator": 889,
+     "share_selected": 0.8537,
+     "share_non_selected": 0.1361
+    },
+    "mean_buses": {
+     "difference": 4.7703,
+     "se_state_clustered": 0.5843,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "n_selected": 369,
+     "n_non_selected": 889,
+     "states": 47,
+     "buses_selected": 2100,
+     "buses_non_selected": 789,
+     "mean_buses_selected": 5.6911,
+     "mean_buses_non_selected": 0.8875
+    },
+    "mean_buses_definition": "per district: max(adoption-data delivered or operating buses, electric buses on the qualifying agency projects summed over both funding years)",
+    "mean_buses_alternative_sum_of_both_sources": {
+     "difference": 9.6065,
+     "se_state_clustered": 1.0995,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "n_selected": 369,
+     "n_non_selected": 889,
+     "states": 47,
+     "buses_selected": 3948,
+     "buses_non_selected": 891,
+     "mean_buses_selected": 10.6992,
+     "mean_buses_non_selected": 1.0022
+    },
+    "agency_only_districts_(not_in_a)": {
+     "selected": 6,
+     "non_selected": 51
+    }
+   },
+   "e_any_stage_adoption_data": {
+    "definition": "adoption data: >=1 electric bus at any stage (awarded, ordered, delivered, operating)",
+    "share_with_ge1_bus": {
+     "difference": 0.6302,
+     "se_state_clustered": 0.0338,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "states": 47,
+     "selected_count": 314,
+     "selected_denominator": 369,
+     "non_selected_count": 198,
+     "non_selected_denominator": 889,
+     "share_selected": 0.8509,
+     "share_non_selected": 0.2227
+    },
+    "mean_buses": {
+     "difference": 4.3024,
+     "se_state_clustered": 0.8052,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "n_selected": 369,
+     "n_non_selected": 889,
+     "states": 47,
+     "buses_selected": 2473,
+     "buses_non_selected": 2131,
+     "mean_buses_selected": 6.7019,
+     "mean_buses_non_selected": 2.3971
+    }
+   }
+  }
+ },
+ "item2_by_quarter": {
+  "sample": "estimation sample (all counts, shares, differences and SE on the same 369 / 889 districts)",
+  "series_a": "bus status Delivered or Operating; dated by the earliest recorded quarter among the delivery / first-operating stage columns the bus has reached",
+  "series_e": "any stage; dated by the earliest recorded quarter among the stage columns the bus has reached",
+  "undated_buses": "a bus with no recorded date in its series' stage columns is counted from the last recorded quarter only (r64e rule)",
+  "last_recorded_quarter": "2025 Q4",
+  "table": [
+   {
+    "quarter": "2022 Q4",
+    "a_selected_count": 11,
+    "a_selected_of": 369,
+    "a_non_selected_count": 22,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.0298,
+    "a_share_non_selected": 0.0247,
+    "a_diff": 0.0038,
+    "a_se": 0.0082,
+    "e_selected_count": 313,
+    "e_selected_of": 369,
+    "e_non_selected_count": 62,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8482,
+    "e_share_non_selected": 0.0697,
+    "e_diff": 0.7768,
+    "e_se": 0.0314
+   },
+   {
+    "quarter": "2023 Q1",
+    "a_selected_count": 23,
+    "a_selected_of": 369,
+    "a_non_selected_count": 39,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.0623,
+    "a_share_non_selected": 0.0439,
+    "a_diff": 0.022,
+    "a_se": 0.0139,
+    "e_selected_count": 313,
+    "e_selected_of": 369,
+    "e_non_selected_count": 65,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8482,
+    "e_share_non_selected": 0.0731,
+    "e_diff": 0.7738,
+    "e_se": 0.0315
+   },
+   {
+    "quarter": "2023 Q2",
+    "a_selected_count": 60,
+    "a_selected_of": 369,
+    "a_non_selected_count": 42,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.1626,
+    "a_share_non_selected": 0.0472,
+    "a_diff": 0.1184,
+    "a_se": 0.029,
+    "e_selected_count": 314,
+    "e_selected_of": 369,
+    "e_non_selected_count": 67,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8509,
+    "e_share_non_selected": 0.0754,
+    "e_diff": 0.7746,
+    "e_se": 0.0322
+   },
+   {
+    "quarter": "2023 Q3",
+    "a_selected_count": 139,
+    "a_selected_of": 369,
+    "a_non_selected_count": 44,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.3767,
+    "a_share_non_selected": 0.0495,
+    "a_diff": 0.3205,
+    "a_se": 0.0496,
+    "e_selected_count": 314,
+    "e_selected_of": 369,
+    "e_non_selected_count": 68,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8509,
+    "e_share_non_selected": 0.0765,
+    "e_diff": 0.7739,
+    "e_se": 0.0323
+   },
+   {
+    "quarter": "2023 Q4",
+    "a_selected_count": 208,
+    "a_selected_of": 369,
+    "a_non_selected_count": 52,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.5637,
+    "a_share_non_selected": 0.0585,
+    "a_diff": 0.4991,
+    "a_se": 0.0495,
+    "e_selected_count": 314,
+    "e_selected_of": 369,
+    "e_non_selected_count": 120,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8509,
+    "e_share_non_selected": 0.135,
+    "e_diff": 0.7192,
+    "e_se": 0.0336
+   },
+   {
+    "quarter": "2024 Q1",
+    "a_selected_count": 259,
+    "a_selected_of": 369,
+    "a_non_selected_count": 57,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.7019,
+    "a_share_non_selected": 0.0641,
+    "a_diff": 0.6319,
+    "a_se": 0.0469,
+    "e_selected_count": 314,
+    "e_selected_of": 369,
+    "e_non_selected_count": 120,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8509,
+    "e_share_non_selected": 0.135,
+    "e_diff": 0.7192,
+    "e_se": 0.0336
+   },
+   {
+    "quarter": "2024 Q2",
+    "a_selected_count": 289,
+    "a_selected_of": 369,
+    "a_non_selected_count": 57,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.7832,
+    "a_share_non_selected": 0.0641,
+    "a_diff": 0.7176,
+    "a_se": 0.037,
+    "e_selected_count": 314,
+    "e_selected_of": 369,
+    "e_non_selected_count": 195,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8509,
+    "e_share_non_selected": 0.2193,
+    "e_diff": 0.6327,
+    "e_se": 0.0339
+   },
+   {
+    "quarter": "2024 Q3",
+    "a_selected_count": 300,
+    "a_selected_of": 369,
+    "a_non_selected_count": 58,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.813,
+    "a_share_non_selected": 0.0652,
+    "a_diff": 0.7462,
+    "a_se": 0.0361,
+    "e_selected_count": 314,
+    "e_selected_of": 369,
+    "e_non_selected_count": 195,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8509,
+    "e_share_non_selected": 0.2193,
+    "e_diff": 0.6327,
+    "e_se": 0.0339
+   },
+   {
+    "quarter": "2024 Q4",
+    "a_selected_count": 306,
+    "a_selected_of": 369,
+    "a_non_selected_count": 59,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.8293,
+    "a_share_non_selected": 0.0664,
+    "a_diff": 0.7625,
+    "a_se": 0.0335,
+    "e_selected_count": 314,
+    "e_selected_of": 369,
+    "e_non_selected_count": 198,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8509,
+    "e_share_non_selected": 0.2227,
+    "e_diff": 0.6302,
+    "e_se": 0.0338
+   },
+   {
+    "quarter": "2025 Q1",
+    "a_selected_count": 308,
+    "a_selected_of": 369,
+    "a_non_selected_count": 59,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.8347,
+    "a_share_non_selected": 0.0664,
+    "a_diff": 0.7677,
+    "a_se": 0.0327,
+    "e_selected_count": 314,
+    "e_selected_of": 369,
+    "e_non_selected_count": 198,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8509,
+    "e_share_non_selected": 0.2227,
+    "e_diff": 0.6302,
+    "e_se": 0.0338
+   },
+   {
+    "quarter": "2025 Q2",
+    "a_selected_count": 308,
+    "a_selected_of": 369,
+    "a_non_selected_count": 60,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.8347,
+    "a_share_non_selected": 0.0675,
+    "a_diff": 0.7667,
+    "a_se": 0.0326,
+    "e_selected_count": 314,
+    "e_selected_of": 369,
+    "e_non_selected_count": 198,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8509,
+    "e_share_non_selected": 0.2227,
+    "e_diff": 0.6302,
+    "e_se": 0.0338
+   },
+   {
+    "quarter": "2025 Q3",
+    "a_selected_count": 309,
+    "a_selected_of": 369,
+    "a_non_selected_count": 65,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.8374,
+    "a_share_non_selected": 0.0731,
+    "a_diff": 0.764,
+    "a_se": 0.0326,
+    "e_selected_count": 314,
+    "e_selected_of": 369,
+    "e_non_selected_count": 198,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8509,
+    "e_share_non_selected": 0.2227,
+    "e_diff": 0.6302,
+    "e_se": 0.0338
+   },
+   {
+    "quarter": "2025 Q4",
+    "a_selected_count": 309,
+    "a_selected_of": 369,
+    "a_non_selected_count": 70,
+    "a_non_selected_of": 889,
+    "a_share_selected": 0.8374,
+    "a_share_non_selected": 0.0787,
+    "a_diff": 0.7588,
+    "a_se": 0.0331,
+    "e_selected_count": 314,
+    "e_selected_of": 369,
+    "e_non_selected_count": 198,
+    "e_non_selected_of": 889,
+    "e_share_selected": 0.8509,
+    "e_share_non_selected": 0.2227,
+    "e_diff": 0.6302,
+    "e_se": 0.0338
+   }
+  ],
+  "check_last_quarter_equals_item1_(a)_and_(e)": {
+   "a": true,
+   "e": true
+  }
+ },
+ "item3_non_selected_arm_levels": {
+  "sample": "non-selected arm of the estimation sample, N = 889",
+  "category_definition": "bus-level exclusive funding category, first match wins in the order rebate2022 > later_csb > other_federal > strict_nonfederal > unknown (r54b add_categories); a district counts in every category in which it has a bus, so district counts overlap",
+  "districts_with_bus_delivered_or_operating": {
+   "count": 70,
+   "of": 889,
+   "share": 0.0787
+  },
+  "districts_with_bus_at_any_stage": {
+   "count": 198,
+   "of": 889,
+   "share": 0.2227
+  },
+  "by_category_delivered_or_operating": {
+   "strict_nonfederal": {
+    "label": "strictly non-federal",
+    "count": 45,
+    "of": 889,
+    "share": 0.0506,
+    "buses": 166
+   },
+   "later_csb": {
+    "label": "later federal rebate or grant round (CSB Rebate Round 3 / Grant Round 2)",
+    "count": 12,
+    "of": 889,
+    "share": 0.0135,
+    "buses": 143
+   },
+   "other_federal": {
+    "label": "other federal (Clean Heavy-Duty, DERA, ARP, CMAQ)",
+    "count": 12,
+    "of": 889,
+    "share": 0.0135,
+    "buses": 65
+   },
+   "unknown": {
+    "label": "unknown (all four funding fields blank)",
+    "count": 6,
+    "of": 889,
+    "share": 0.0067,
+    "buses": 18
+   },
+   "rebate2022": {
+    "label": "pulled into the 2022 round (CSB Rebate Round 1)",
+    "count": 5,
+    "of": 889,
+    "share": 0.0056,
+    "buses": 32
+   },
+   "_districts_with_bus_in_more_than_one_category": 6
+  },
+  "by_category_any_stage": {
+   "strict_nonfederal": {
+    "label": "strictly non-federal",
+    "count": 57,
+    "of": 889,
+    "share": 0.0641,
+    "buses": 240
+   },
+   "later_csb": {
+    "label": "later federal rebate or grant round (CSB Rebate Round 3 / Grant Round 2)",
+    "count": 146,
+    "of": 889,
+    "share": 0.1642,
+    "buses": 1434
+   },
+   "other_federal": {
+    "label": "other federal (Clean Heavy-Duty, DERA, ARP, CMAQ)",
+    "count": 18,
+    "of": 889,
+    "share": 0.0202,
+    "buses": 405
+   },
+   "unknown": {
+    "label": "unknown (all four funding fields blank)",
+    "count": 8,
+    "of": 889,
+    "share": 0.009,
+    "buses": 20
+   },
+   "rebate2022": {
+    "label": "pulled into the 2022 round (CSB Rebate Round 1)",
+    "count": 5,
+    "of": 889,
+    "share": 0.0056,
+    "buses": 32
+   },
+   "_districts_with_bus_in_more_than_one_category": 28
+  },
+  "later_federal_award_with_no_delivery_recorded": {
+   "definition_primary": "later federal award = a bus funded by CSB Rebate Round 3 or Grant Round 2 at any stage in the adoption data (later_csb_federal flag) OR a funding-year-2023 project with >=1 electric bus in the agency table; no delivery recorded = reading (a) is zero, i.e. no electric bus of any funding source with status Delivered or Operating in the adoption data",
+   "primary_union": {
+    "count": 118,
+    "of": 889,
+    "share": 0.1327
+   },
+   "later_award_total_(union)": {
+    "count": 146,
+    "of": 889,
+    "share": 0.1642
+   },
+   "adoption_data_only_component": {
+    "count": 118,
+    "of": 889,
+    "share": 0.1327
+   },
+   "agency_table_2023_project_component": {
+    "count": 51,
+    "of": 889,
+    "share": 0.0574
+   },
+   "in_both_components": {
+    "count": 51,
+    "of": 889,
+    "share": 0.0574
+   },
+   "alternative_definition_no_later-round_bus_delivered_or_operating_(other_deliveries_allowed)": {
+    "count": 134,
+    "of": 889,
+    "share": 0.1507
+   },
+   "adoption_data_later_round_bus_any_stage_(count)": {
+    "count": 146,
+    "of": 889,
+    "share": 0.1642
+   },
+   "adoption_data_later_round_bus_delivered_or_operating_(count)": {
+    "count": 12,
+    "of": 889,
+    "share": 0.0135
+   }
+  },
+  "agency_table_2023_round_projects_in_non_selected_arm": {
+   "districts": 70,
+   "by_status": {
+    "Project Complete": {
+     "districts": 37,
+     "adoption_data_later_round_bus_delivered_or_operating": 2,
+     "adoption_data_any_bus_delivered_or_operating_(a)": 4,
+     "with_>=1_electric_bus_in_agency_table": 29
+    },
+    "Funds Awarded": {
+     "districts": 21,
+     "adoption_data_later_round_bus_delivered_or_operating": 3,
+     "adoption_data_any_bus_delivered_or_operating_(a)": 4,
+     "with_>=1_electric_bus_in_agency_table": 21
+    },
+    "Selected": {
+     "districts": 11,
+     "adoption_data_later_round_bus_delivered_or_operating": 0,
+     "adoption_data_any_bus_delivered_or_operating_(a)": 2,
+     "with_>=1_electric_bus_in_agency_table": 11
+    },
+    "Tentatively Selected": {
+     "districts": 1,
+     "adoption_data_later_round_bus_delivered_or_operating": 1,
+     "adoption_data_any_bus_delivered_or_operating_(a)": 1,
+     "with_>=1_electric_bus_in_agency_table": 1
+    }
+   },
+   "total_adoption_data_later_round_bus_delivered_or_operating": 6,
+   "total_adoption_data_any_bus_delivered_or_operating_(a)": 11,
+   "note": "'delivered' = adoption data show >=1 bus funded by CSB Rebate Round 3 / Grant Round 2 with status Delivered or Operating (primary, as r68 A4); the count on any funding source is beside it"
+  }
+ },
+ "groups": {
+  "enrolment_third_cut_points": {
+   "q1_(1/3_quantile)": 575.0,
+   "q2_(2/3_quantile)": 1928.3333,
+   "n_nonmissing": 1250,
+   "rule": "low: enrolment <= q1; middle: q1 < enrolment <= q2; high: > q2; quantiles of the non-missing CCD 2021-22 enrolment over the estimation sample (selected and non-selected pooled)"
+  },
+  "locale": "NCES EDGE 2021-22 locale code // 10: 1 city, 2 suburb, 3 town, 4 rural",
+  "group_sizes": {
+   "enrolment_third": {
+    "low": {
+     "selected": 126,
+     "non_selected": 292
+    },
+    "middle": {
+     "selected": 120,
+     "non_selected": 295
+    },
+    "high": {
+     "selected": 119,
+     "non_selected": 298
+    },
+    "missing": {
+     "selected": 4,
+     "non_selected": 4
+    }
+   },
+   "locale": {
+    "city": {
+     "selected": 37,
+     "non_selected": 84
+    },
+    "suburb": {
+     "selected": 21,
+     "non_selected": 71
+    },
+    "town": {
+     "selected": 52,
+     "non_selected": 113
+    },
+    "rural": {
+     "selected": 259,
+     "non_selected": 621
+    },
+    "missing": {
+     "selected": 0,
+     "non_selected": 0
+    }
+   }
+  }
+ },
+ "item4_non_conversion_selected_arm": {
+  "sample": "selected arm of the estimation sample, N = 369",
+  "fuel_class": "from the October 2022 selectee list's award prices (crosswalk fuel_class): electric_only / mixed_or_undetermined = 'electric or mixed'; non_electric = the CNG / propane awards",
+  "definitions": {
+   "i": "no bus funded by CSB Rebate Round 1 at any stage (awarded, ordered, delivered, operating) in the adoption data; denominator = selected districts with an electric or mixed award",
+   "ii": "the district ID has no row for funding year 2022 in the agency's award table (also shown: no row for either funding year)"
+  },
+  "fuel_class_counts": {
+   "electric_only": 347,
+   "non_electric": 14,
+   "mixed_or_undetermined": 8
+  },
+  "overall": {
+   "selected_districts": 369,
+   "i_no_2022_round_bus_at_any_stage_among_electric_or_mixed_awards": {
+    "count": 43,
+    "of": 355,
+    "share": 0.1211
+   },
+   "ii_absent_from_agency_table_(funding_year_2022)_all_selected": {
+    "count": 42,
+    "of": 369,
+    "share": 0.1138
+   },
+   "ii_absent_from_agency_table_(funding_year_2022)_among_electric_or_mixed": {
+    "count": 38,
+    "of": 355,
+    "share": 0.107
+   },
+   "ii_absent_from_agency_table_(either_funding_year)_all_selected": {
+    "count": 41,
+    "of": 369,
+    "share": 0.1111
+   }
+  },
+  "by_enrolment_third": {
+   "low": {
+    "selected_districts": 126,
+    "i_no_2022_round_bus_at_any_stage_among_electric_or_mixed_awards": {
+     "count": 20,
+     "of": 122,
+     "share": 0.1639
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_all_selected": {
+     "count": 19,
+     "of": 126,
+     "share": 0.1508
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_among_electric_or_mixed": {
+     "count": 17,
+     "of": 122,
+     "share": 0.1393
+    },
+    "ii_absent_from_agency_table_(either_funding_year)_all_selected": {
+     "count": 19,
+     "of": 126,
+     "share": 0.1508
+    }
+   },
+   "middle": {
+    "selected_districts": 120,
+    "i_no_2022_round_bus_at_any_stage_among_electric_or_mixed_awards": {
+     "count": 16,
+     "of": 116,
+     "share": 0.1379
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_all_selected": {
+     "count": 16,
+     "of": 120,
+     "share": 0.1333
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_among_electric_or_mixed": {
+     "count": 15,
+     "of": 116,
+     "share": 0.1293
+    },
+    "ii_absent_from_agency_table_(either_funding_year)_all_selected": {
+     "count": 15,
+     "of": 120,
+     "share": 0.125
+    }
+   },
+   "high": {
+    "selected_districts": 119,
+    "i_no_2022_round_bus_at_any_stage_among_electric_or_mixed_awards": {
+     "count": 6,
+     "of": 113,
+     "share": 0.0531
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_all_selected": {
+     "count": 7,
+     "of": 119,
+     "share": 0.0588
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_among_electric_or_mixed": {
+     "count": 6,
+     "of": 113,
+     "share": 0.0531
+    },
+    "ii_absent_from_agency_table_(either_funding_year)_all_selected": {
+     "count": 7,
+     "of": 119,
+     "share": 0.0588
+    }
+   },
+   "missing": {
+    "selected_districts": 4,
+    "i_no_2022_round_bus_at_any_stage_among_electric_or_mixed_awards": {
+     "count": 1,
+     "of": 4,
+     "share": 0.25
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_all_selected": {
+     "count": 0,
+     "of": 4,
+     "share": 0.0
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_among_electric_or_mixed": {
+     "count": 0,
+     "of": 4,
+     "share": 0.0
+    },
+    "ii_absent_from_agency_table_(either_funding_year)_all_selected": {
+     "count": 0,
+     "of": 4,
+     "share": 0.0
+    }
+   }
+  },
+  "by_locale": {
+   "city": {
+    "selected_districts": 37,
+    "i_no_2022_round_bus_at_any_stage_among_electric_or_mixed_awards": {
+     "count": 4,
+     "of": 33,
+     "share": 0.1212
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_all_selected": {
+     "count": 4,
+     "of": 37,
+     "share": 0.1081
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_among_electric_or_mixed": {
+     "count": 4,
+     "of": 33,
+     "share": 0.1212
+    },
+    "ii_absent_from_agency_table_(either_funding_year)_all_selected": {
+     "count": 4,
+     "of": 37,
+     "share": 0.1081
+    }
+   },
+   "suburb": {
+    "selected_districts": 21,
+    "i_no_2022_round_bus_at_any_stage_among_electric_or_mixed_awards": {
+     "count": 0,
+     "of": 21,
+     "share": 0.0
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_all_selected": {
+     "count": 0,
+     "of": 21,
+     "share": 0.0
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_among_electric_or_mixed": {
+     "count": 0,
+     "of": 21,
+     "share": 0.0
+    },
+    "ii_absent_from_agency_table_(either_funding_year)_all_selected": {
+     "count": 0,
+     "of": 21,
+     "share": 0.0
+    }
+   },
+   "town": {
+    "selected_districts": 52,
+    "i_no_2022_round_bus_at_any_stage_among_electric_or_mixed_awards": {
+     "count": 6,
+     "of": 51,
+     "share": 0.1176
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_all_selected": {
+     "count": 6,
+     "of": 52,
+     "share": 0.1154
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_among_electric_or_mixed": {
+     "count": 5,
+     "of": 51,
+     "share": 0.098
+    },
+    "ii_absent_from_agency_table_(either_funding_year)_all_selected": {
+     "count": 5,
+     "of": 52,
+     "share": 0.0962
+    }
+   },
+   "rural": {
+    "selected_districts": 259,
+    "i_no_2022_round_bus_at_any_stage_among_electric_or_mixed_awards": {
+     "count": 33,
+     "of": 250,
+     "share": 0.132
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_all_selected": {
+     "count": 32,
+     "of": 259,
+     "share": 0.1236
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_among_electric_or_mixed": {
+     "count": 29,
+     "of": 250,
+     "share": 0.116
+    },
+    "ii_absent_from_agency_table_(either_funding_year)_all_selected": {
+     "count": 32,
+     "of": 259,
+     "share": 0.1236
+    }
+   },
+   "missing": {
+    "selected_districts": 0,
+    "i_no_2022_round_bus_at_any_stage_among_electric_or_mixed_awards": {
+     "count": 0,
+     "of": 0,
+     "share": null
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_all_selected": {
+     "count": 0,
+     "of": 0,
+     "share": null
+    },
+    "ii_absent_from_agency_table_(funding_year_2022)_among_electric_or_mixed": {
+     "count": 0,
+     "of": 0,
+     "share": null
+    },
+    "ii_absent_from_agency_table_(either_funding_year)_all_selected": {
+     "count": 0,
+     "of": 0,
+     "share": null
+    }
+   }
+  },
+  "cross_tab_among_electric_or_mixed_(i)_by_(ii)": {
+   "no_bus_and_absent": 38,
+   "no_bus_and_present": 5,
+   "bus_and_absent": 0,
+   "bus_and_present": 312
+  },
+  "agency_status_of_selected_present_in_fy2022_table": {
+   "Project Complete": 308,
+   "Funds Awarded": 19
+  }
+ },
+ "item5_heterogeneity_reading_a": {
+  "sample": "estimation sample; each group's difference is a separate-sample estimate (state FE within the group, states with both arms in the group, state-clustered SE)",
+  "outcome": "(a) recorded as delivered or operating",
+  "equality_test": "statistic = variance (ddof = 1) of the group-specific differences (group 'missing' excluded); permutation of selection within state over the whole estimation sample, 1000 draws, seed 20261205 (same permutations as item 1); p = (1 + #{perm statistic >= observed}) / (valid draws + 1); draws with an undefined group difference are dropped and counted",
+  "splits": {
+   "enrolment_third": {
+    "groups": {
+     "low": {
+      "districts": 418,
+      "selected": 126,
+      "non_selected": 292,
+      "share": {
+       "difference": 0.7558,
+       "se_state_clustered": 0.0602,
+       "p_cluster": 0.0,
+       "selected_used": 123,
+       "non_selected_used": 277,
+       "states_used": 28,
+       "mean_selected_in_group": 0.813,
+       "mean_non_selected_in_group": 0.0505
+      },
+      "mean_buses": {
+       "difference": 2.2229,
+       "se_state_clustered": 0.47,
+       "p_cluster": 0.0,
+       "selected_used": 123,
+       "non_selected_used": 277,
+       "states_used": 28,
+       "mean_selected_in_group": 2.2033,
+       "mean_non_selected_in_group": 0.0542
+      }
+     },
+     "middle": {
+      "districts": 415,
+      "selected": 120,
+      "non_selected": 295,
+      "share": {
+       "difference": 0.7847,
+       "se_state_clustered": 0.0425,
+       "p_cluster": 0.0,
+       "selected_used": 118,
+       "non_selected_used": 279,
+       "states_used": 33,
+       "mean_selected_in_group": 0.822,
+       "mean_non_selected_in_group": 0.043
+      },
+      "mean_buses": {
+       "difference": 3.8243,
+       "se_state_clustered": 0.4513,
+       "p_cluster": 0.0,
+       "selected_used": 118,
+       "non_selected_used": 279,
+       "states_used": 33,
+       "mean_selected_in_group": 3.8983,
+       "mean_non_selected_in_group": 0.1039
+      }
+     },
+     "high": {
+      "districts": 417,
+      "selected": 119,
+      "non_selected": 298,
+      "share": {
+       "difference": 0.7373,
+       "se_state_clustered": 0.0501,
+       "p_cluster": 0.0,
+       "selected_used": 117,
+       "non_selected_used": 278,
+       "states_used": 29,
+       "mean_selected_in_group": 0.8889,
+       "mean_non_selected_in_group": 0.1331
+      },
+      "mean_buses": {
+       "difference": 8.5903,
+       "se_state_clustered": 1.025,
+       "p_cluster": 0.0,
+       "selected_used": 117,
+       "non_selected_used": 278,
+       "states_used": 29,
+       "mean_selected_in_group": 9.9915,
+       "mean_non_selected_in_group": 1.0863
+      }
+     },
+     "missing": {
+      "districts": 8,
+      "selected": 4,
+      "non_selected": 4,
+      "share": {
+       "difference": null,
+       "se_state_clustered": null,
+       "p_cluster": null,
+       "note": "not estimable: ZeroDivisionError",
+       "selected_used": 3,
+       "non_selected_used": 2,
+       "states_used": 1,
+       "mean_selected_in_group": 0.3333,
+       "mean_non_selected_in_group": 0.0
+      },
+      "mean_buses": {
+       "difference": null,
+       "se_state_clustered": null,
+       "p_cluster": null,
+       "note": "not estimable: ZeroDivisionError",
+       "selected_used": 3,
+       "non_selected_used": 2,
+       "states_used": 1,
+       "mean_selected_in_group": 0.3333,
+       "mean_non_selected_in_group": 0.0
+      }
+     }
+    },
+    "equality_test": {
+     "groups_in_test": [
+      "low",
+      "middle",
+      "high"
+     ],
+     "share": {
+      "statistic_variance_of_group_differences": 0.00057,
+      "permutation_mean_of_statistic": 0.002594,
+      "randomisation_p": 0.8102,
+      "draws_used": 1000,
+      "draws_dropped_undefined": 0,
+      "group_differences_(unrounded_fwl)": {
+       "low": 0.755798,
+       "middle": 0.784696,
+       "high": 0.737337
+      }
+     },
+     "mean_buses": {
+      "statistic_variance_of_group_differences": 10.970304,
+      "permutation_mean_of_statistic": 0.328476,
+      "randomisation_p": 0.001,
+      "draws_used": 1000,
+      "draws_dropped_undefined": 0,
+      "group_differences_(unrounded_fwl)": {
+       "low": 2.22292,
+       "middle": 3.824297,
+       "high": 8.59026
+      }
+     }
+    }
+   },
+   "locale": {
+    "groups": {
+     "city": {
+      "districts": 121,
+      "selected": 37,
+      "non_selected": 84,
+      "share": {
+       "difference": 0.5823,
+       "se_state_clustered": 0.1308,
+       "p_cluster": 0.0,
+       "selected_used": 31,
+       "non_selected_used": 64,
+       "states_used": 18,
+       "mean_selected_in_group": 0.7419,
+       "mean_non_selected_in_group": 0.1719
+      },
+      "mean_buses": {
+       "difference": 12.5035,
+       "se_state_clustered": 2.9474,
+       "p_cluster": 0.0,
+       "selected_used": 31,
+       "non_selected_used": 64,
+       "states_used": 18,
+       "mean_selected_in_group": 13.4839,
+       "mean_non_selected_in_group": 0.9688
+      }
+     },
+     "suburb": {
+      "districts": 92,
+      "selected": 21,
+      "non_selected": 71,
+      "share": {
+       "difference": 0.9017,
+       "se_state_clustered": 0.0678,
+       "p_cluster": 0.0,
+       "selected_used": 20,
+       "non_selected_used": 39,
+       "states_used": 9,
+       "mean_selected_in_group": 1.0,
+       "mean_non_selected_in_group": 0.1026
+      },
+      "mean_buses": {
+       "difference": 11.8035,
+       "se_state_clustered": 1.862,
+       "p_cluster": 0.0,
+       "selected_used": 20,
+       "non_selected_used": 39,
+       "states_used": 9,
+       "mean_selected_in_group": 13.7,
+       "mean_non_selected_in_group": 2.4872
+      }
+     },
+     "town": {
+      "districts": 165,
+      "selected": 52,
+      "non_selected": 113,
+      "share": {
+       "difference": 0.7771,
+       "se_state_clustered": 0.0626,
+       "p_cluster": 0.0,
+       "selected_used": 49,
+       "non_selected_used": 94,
+       "states_used": 19,
+       "mean_selected_in_group": 0.8776,
+       "mean_non_selected_in_group": 0.1064
+      },
+      "mean_buses": {
+       "difference": 5.254,
+       "se_state_clustered": 0.671,
+       "p_cluster": 0.0,
+       "selected_used": 49,
+       "non_selected_used": 94,
+       "states_used": 19,
+       "mean_selected_in_group": 5.6327,
+       "mean_non_selected_in_group": 0.3404
+      }
+     },
+     "rural": {
+      "districts": 880,
+      "selected": 259,
+      "non_selected": 621,
+      "share": {
+       "difference": 0.7676,
+       "se_state_clustered": 0.0404,
+       "p_cluster": 0.0,
+       "selected_used": 259,
+       "non_selected_used": 603,
+       "states_used": 41,
+       "mean_selected_in_group": 0.8263,
+       "mean_non_selected_in_group": 0.058
+      },
+      "mean_buses": {
+       "difference": 3.0905,
+       "se_state_clustered": 0.346,
+       "p_cluster": 0.0,
+       "selected_used": 259,
+       "non_selected_used": 603,
+       "states_used": 41,
+       "mean_selected_in_group": 3.2587,
+       "mean_non_selected_in_group": 0.1575
+      }
+     },
+     "missing": {
+      "districts": 0,
+      "selected": 0,
+      "non_selected": 0,
+      "share": null,
+      "mean_buses": null
+     }
+    },
+    "equality_test": {
+     "groups_in_test": [
+      "city",
+      "suburb",
+      "town",
+      "rural"
+     ],
+     "share": {
+      "statistic_variance_of_group_differences": 0.017324,
+      "permutation_mean_of_statistic": 0.010362,
+      "randomisation_p": 0.1828,
+      "draws_used": 1000,
+      "draws_dropped_undefined": 0,
+      "group_differences_(unrounded_fwl)": {
+       "city": 0.582327,
+       "suburb": 0.901732,
+       "town": 0.777054,
+       "rural": 0.767649
+      }
+     },
+     "mean_buses": {
+      "statistic_variance_of_group_differences": 22.095292,
+      "permutation_mean_of_statistic": 4.220144,
+      "randomisation_p": 0.006,
+      "draws_used": 1000,
+      "draws_dropped_undefined": 0,
+      "group_differences_(unrounded_fwl)": {
+       "city": 12.503511,
+       "suburb": 11.803517,
+       "town": 5.254011,
+       "rural": 3.090499
+      }
+     }
+    }
+   }
+  }
+ },
+ "item6_balance_at_the_draw": {
+  "sample": "estimation sample",
+  "reading_a_at_2022_Q4": {
+   "a_selected_count": 11,
+   "a_selected_of": 369,
+   "a_non_selected_count": 22,
+   "a_non_selected_of": 889,
+   "a_share_selected": 0.0298,
+   "a_share_non_selected": 0.0247,
+   "a_diff": 0.0038,
+   "a_se": 0.0082,
+   "randomisation_p": 0.8601,
+   "quarter": "2022 Q4"
+  },
+  "buses_requested": {
+   "difference": 0.4493,
+   "se_state_clustered": 0.4123,
+   "p_cluster": 0.2758,
+   "randomisation_p": 0.2647,
+   "mean_selected": 6.0108,
+   "mean_non_selected": 5.5872,
+   "sum_selected": 2218.0,
+   "sum_non_selected": 4967.0,
+   "n_selected": 369,
+   "n_non_selected": 889,
+   "states": 47,
+   "variable": "selected: 'Total Number of Buses Requested' on the 2022-10-26 selectee list; non-selected: buses requested on the October 2022 waitlist",
+   "missing_values": 0,
+   "median_selected": 3.0,
+   "median_non_selected": 3.0
+  },
+  "joint_covariate_test_as_r54b": {
+   "covariates": [
+    "log_enrol",
+    "loc_suburb",
+    "loc_town",
+    "loc_rural",
+    "pov_rate",
+    "pre_oct22"
+   ],
+   "F": 2.0425,
+   "df_num": 6,
+   "df_den": 45,
+   "p_cluster_wald": 0.0794,
+   "randomisation_p_wald_chi2": 0.4875,
+   "clusters": 46,
+   "model": "winner ~ log enrolment + suburb + town + rural (city omitted) + poverty rate + pre-Oct-2022 buses + state FE (linear probability)",
+   "N_in_estimation_sample": 1258,
+   "N_used": 1224,
+   "N_dropped_total": 34,
+   "dropped_for_missing_covariate": 34,
+   "dropped_for_no_within_state_variation_after_that": 0,
+   "selected_used": 356,
+   "non_selected_used": 868,
+   "states_used": 46,
+   "numpy_matches_statsmodels": true,
+   "permutation_seed": 20261205
+  },
+  "covariate_differences_state_FE": {
+   "log_enrol": {
+    "winner_minus_loser": 0.0435,
+    "se_state_clustered": 0.0615,
+    "p": 0.4799,
+    "mean_winners": 7.1202,
+    "mean_losers": 7.0945
+   },
+   "loc_suburb": {
+    "winner_minus_loser": -0.0136,
+    "se_state_clustered": 0.0141,
+    "p": 0.3356,
+    "mean_winners": 0.059,
+    "mean_losers": 0.0806
+   },
+   "loc_town": {
+    "winner_minus_loser": 0.0182,
+    "se_state_clustered": 0.0155,
+    "p": 0.2409,
+    "mean_winners": 0.1404,
+    "mean_losers": 0.1279
+   },
+   "loc_rural": {
+    "winner_minus_loser": -0.018,
+    "se_state_clustered": 0.0246,
+    "p": 0.4627,
+    "mean_winners": 0.6994,
+    "mean_losers": 0.6959
+   },
+   "pov_rate": {
+    "winner_minus_loser": -0.0029,
+    "se_state_clustered": 0.0034,
+    "p": 0.3983,
+    "mean_winners": 0.1902,
+    "mean_losers": 0.1939
+   },
+   "pre_oct22": {
+    "winner_minus_loser": -0.081,
+    "se_state_clustered": 0.0665,
+    "p": 0.2235,
+    "mean_winners": 0.1938,
+    "mean_losers": 0.2846
+   }
+  }
+ },
+ "item7_dollars_per_additional_bus": {
+  "divisor": {
+   "selected_districts_in_states_with_both_arms": 369,
+   "difference_in_buses_(a)": 4.7797,
+   "se": 0.5132,
+   "additional_buses": 1763.71,
+   "interval": "total / (n_selected x (difference +/- 1.96 SE)); low uses difference + 1.96 SE, high uses difference - 1.96 SE"
+  },
+  "bases": {
+   "award_at_selection": {
+    "numerator_usd": 824730000.0,
+    "divisor_additional_buses": 1763.71,
+    "point": 467611.0,
+    "low_(difference_plus_1.96se)": 386313.0,
+    "high_(difference_minus_1.96se)": 592248.0
+   },
+   "agency_current_total_awarded_(absent_selectees_count_zero)": {
+    "numerator_usd": 749691556.68,
+    "divisor_additional_buses": 1763.71,
+    "point": 425065.0,
+    "low_(difference_plus_1.96se)": 351164.0,
+    "high_(difference_minus_1.96se)": 538362.0
+   },
+   "net_federal_obligations_spending_records_(unmatched_count_zero)": {
+    "numerator_usd": 816955000.0,
+    "divisor_additional_buses": 1763.71,
+    "point": 463203.0,
+    "low_(difference_plus_1.96se)": 382671.0,
+    "high_(difference_minus_1.96se)": 586664.0
+   }
+  },
+  "numerator_detail": {
+   "award_at_selection": {
+    "selected_districts": 369,
+    "usd": 824730000
+   },
+   "agency_current_total_awarded": {
+    "selected_districts_present_in_fy2022_table": 327,
+    "selected_districts_absent_counted_zero": 42,
+    "usd": 749691556.68
+   },
+   "net_obligations": {
+    "selected_districts_with_a_matched_award": 361,
+    "selected_districts": 369,
+    "coverage_share": 0.9783,
+    "matched_awards": 362,
+    "awards_with_a_negative_transaction": 0,
+    "usd": 816955000.0,
+    "coverage_rule": "state coverage; below 90% the spending-record figure would be reported as partial",
+    "coverage_rule_passed": true,
+    "unmatched_selected_districts": [
+     {
+      "state": "IN",
+      "name": "North Central Parke Comm Schl Corp",
+      "award_at_selection": 395000
+     },
+     {
+      "state": "KS",
+      "name": "Sterling",
+      "award_at_selection": 790000
+     },
+     {
+      "state": "SC",
+      "name": "Fairfield 01",
+      "award_at_selection": 3160000
+     },
+     {
+      "state": "TN",
+      "name": "Dickson County",
+      "award_at_selection": 90000
+     },
+     {
+      "state": "VA",
+      "name": "GOOCHLAND CO PBLC SCHS",
+      "award_at_selection": 1185000
+     },
+     {
+      "state": "WI",
+      "name": "Colfax School District",
+      "award_at_selection": 30000
+     },
+     {
+      "state": "WI",
+      "name": "Palmyra-Eagle Area School District",
+      "award_at_selection": 2370000
+     },
+     {
+      "state": "WI",
+      "name": "Parkview School District",
+      "award_at_selection": 150000
+     }
+    ],
+    "matching": "r68 A3(b): spending-record award descriptions '[CSB PROGRAM:] 2022 <name>', normalised name = selectee list name, export name for the ID, or federal directory name, same state of performance, unique match, in that order; net obligation = total_obligated_amount of the award summary"
+   }
+  }
+ },
+ "item8_awards_at_per_bus_cap": {
+  "definition": "Total Awarded / Total Number of Buses per project row of the agency table; all_electric = electric buses equal total buses (> 0), other = all remaining rows; priority status = the table's 'Prioritization' column (Yes / Yes, Self-Certified / No); mode on values rounded to cents",
+  "rows_with_zero_or_missing_buses_or_award": 3,
+  "by_funding_year": {
+   "2022": {
+    "all_projects": {
+     "projects": 366,
+     "projects_with_per_bus_defined": 364,
+     "projects_with_zero_total_awarded": 6,
+     "projects_with_zero_buses_(per_bus_undefined)": 2,
+     "min": 0.0,
+     "q25": 389515.52749999997,
+     "median": 394790.5,
+     "q75": 395000.0,
+     "max": 790000.0,
+     "mode": 395000.0,
+     "mode_ties": null,
+     "projects_exactly_at_mode": 134,
+     "share_exactly_at_mode": 0.3681,
+     "top_3_values_(value: projects)": {
+      "395000.0": 134,
+      "30000.0": 18,
+      "392266.0": 10
+     }
+    },
+    "by_award_type": {
+     "all_electric": {
+      "projects": 344,
+      "projects_with_per_bus_defined": 344,
+      "projects_with_zero_total_awarded": 6,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 0.0,
+      "q25": 391535.7125,
+      "median": 394946.55,
+      "q75": 395000.0,
+      "max": 790000.0,
+      "mode": 395000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 134,
+      "share_exactly_at_mode": 0.3895,
+      "top_3_values_(value: projects)": {
+       "395000.0": 134,
+       "392266.0": 10,
+       "0.0": 6
+      }
+     },
+     "other": {
+      "projects": 22,
+      "projects_with_per_bus_defined": 20,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 2,
+      "min": 30000.0,
+      "q25": 30000.0,
+      "median": 30000.0,
+      "q75": 30000.0,
+      "max": 249000.0,
+      "mode": 30000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 18,
+      "share_exactly_at_mode": 0.9,
+      "top_3_values_(value: projects)": {
+       "30000.0": 18,
+       "137352.94": 1,
+       "249000.0": 1
+      }
+     }
+    },
+    "by_priority_status": {
+     "Yes": {
+      "projects": 350,
+      "projects_with_per_bus_defined": 348,
+      "projects_with_zero_total_awarded": 6,
+      "projects_with_zero_buses_(per_bus_undefined)": 2,
+      "min": 0.0,
+      "q25": 389418.8125,
+      "median": 394763.5,
+      "q75": 395000.0,
+      "max": 790000.0,
+      "mode": 395000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 128,
+      "share_exactly_at_mode": 0.3678,
+      "top_3_values_(value: projects)": {
+       "395000.0": 128,
+       "30000.0": 18,
+       "392266.0": 10
+      }
+     },
+     "Yes, Self-Certified": {
+      "projects": 14,
+      "projects_with_per_bus_defined": 14,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 370000.0,
+      "q25": 394985.0,
+      "median": 395000.0,
+      "q75": 556250.0,
+      "max": 790000.0,
+      "mode": 395000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 6,
+      "share_exactly_at_mode": 0.4286,
+      "top_3_values_(value: projects)": {
+       "395000.0": 6,
+       "790000.0": 3,
+       "394980.0": 1
+      }
+     },
+     "No": {
+      "projects": 2,
+      "projects_with_per_bus_defined": 2,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 250000.0,
+      "q25": 252985.0825,
+      "median": 255970.16499999998,
+      "q75": 258955.2475,
+      "max": 261940.33,
+      "mode": 261940.33,
+      "mode_ties": [
+       261940.33,
+       250000.0
+      ],
+      "projects_exactly_at_mode": 1,
+      "share_exactly_at_mode": 0.5,
+      "top_3_values_(value: projects)": {
+       "261940.33": 1,
+       "250000.0": 1
+      }
+     }
+    },
+    "by_priority_status_and_award_type": {
+     "Yes | all_electric": {
+      "projects": 328,
+      "projects_with_per_bus_defined": 328,
+      "projects_with_zero_total_awarded": 6,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 0.0,
+      "q25": 391535.7125,
+      "median": 394900.1,
+      "q75": 395000.0,
+      "max": 790000.0,
+      "mode": 395000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 128,
+      "share_exactly_at_mode": 0.3902,
+      "top_3_values_(value: projects)": {
+       "395000.0": 128,
+       "392266.0": 10,
+       "0.0": 6
+      }
+     },
+     "Yes | other": {
+      "projects": 22,
+      "projects_with_per_bus_defined": 20,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 2,
+      "min": 30000.0,
+      "q25": 30000.0,
+      "median": 30000.0,
+      "q75": 30000.0,
+      "max": 249000.0,
+      "mode": 30000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 18,
+      "share_exactly_at_mode": 0.9,
+      "top_3_values_(value: projects)": {
+       "30000.0": 18,
+       "137352.94": 1,
+       "249000.0": 1
+      }
+     },
+     "Yes, Self-Certified | all_electric": {
+      "projects": 14,
+      "projects_with_per_bus_defined": 14,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 370000.0,
+      "q25": 394985.0,
+      "median": 395000.0,
+      "q75": 556250.0,
+      "max": 790000.0,
+      "mode": 395000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 6,
+      "share_exactly_at_mode": 0.4286,
+      "top_3_values_(value: projects)": {
+       "395000.0": 6,
+       "790000.0": 3,
+       "394980.0": 1
+      }
+     },
+     "Yes, Self-Certified | other": {
+      "projects": 0
+     },
+     "No | all_electric": {
+      "projects": 2,
+      "projects_with_per_bus_defined": 2,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 250000.0,
+      "q25": 252985.0825,
+      "median": 255970.16499999998,
+      "q75": 258955.2475,
+      "max": 261940.33,
+      "mode": 261940.33,
+      "mode_ties": [
+       261940.33,
+       250000.0
+      ],
+      "projects_exactly_at_mode": 1,
+      "share_exactly_at_mode": 0.5,
+      "top_3_values_(value: projects)": {
+       "261940.33": 1,
+       "250000.0": 1
+      }
+     },
+     "No | other": {
+      "projects": 0
+     }
+    }
+   },
+   "2023": {
+    "all_projects": {
+     "projects": 416,
+     "projects_with_per_bus_defined": 415,
+     "projects_with_zero_total_awarded": 0,
+     "projects_with_zero_buses_(per_bus_undefined)": 1,
+     "min": 24500.0,
+     "q25": 200000.0,
+     "median": 320384.62,
+     "q75": 345000.0,
+     "max": 756902.8,
+     "mode": 345000.0,
+     "mode_ties": null,
+     "projects_exactly_at_mode": 129,
+     "share_exactly_at_mode": 0.3108,
+     "top_3_values_(value: projects)": {
+      "345000.0": 129,
+      "200000.0": 85,
+      "25000.0": 46
+     }
+    },
+    "by_award_type": {
+     "all_electric": {
+      "projects": 340,
+      "projects_with_per_bus_defined": 340,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 65112.5,
+      "q25": 200000.0,
+      "median": 345000.0,
+      "q75": 345000.0,
+      "max": 756902.8,
+      "mode": 345000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 129,
+      "share_exactly_at_mode": 0.3794,
+      "top_3_values_(value: projects)": {
+       "345000.0": 129,
+       "200000.0": 85,
+       "690000.0": 16
+      }
+     },
+     "other": {
+      "projects": 76,
+      "projects_with_per_bus_defined": 75,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 1,
+      "min": 24500.0,
+      "q25": 25000.0,
+      "median": 25000.0,
+      "q75": 35000.0,
+      "max": 159000.0,
+      "mode": 25000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 46,
+      "share_exactly_at_mode": 0.6133,
+      "top_3_values_(value: projects)": {
+       "25000.0": 46,
+       "35000.0": 13,
+       "159000.0": 2
+      }
+     }
+    },
+    "by_priority_status": {
+     "Yes": {
+      "projects": 167,
+      "projects_with_per_bus_defined": 166,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 1,
+      "min": 35000.0,
+      "q25": 345000.0,
+      "median": 345000.0,
+      "q75": 345000.0,
+      "max": 718800.0,
+      "mode": 345000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 100,
+      "share_exactly_at_mode": 0.6024,
+      "top_3_values_(value: projects)": {
+       "345000.0": 100,
+       "690000.0": 13,
+       "35000.0": 10
+      }
+     },
+     "Yes, Self-Certified": {
+      "projects": 52,
+      "projects_with_per_bus_defined": 52,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 159000.0,
+      "q25": 345000.0,
+      "median": 345000.0,
+      "q75": 349161.80000000005,
+      "max": 756902.8,
+      "mode": 345000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 28,
+      "share_exactly_at_mode": 0.5385,
+      "top_3_values_(value: projects)": {
+       "345000.0": 28,
+       "690000.0": 3,
+       "592380.95": 2
+      }
+     },
+     "No": {
+      "projects": 197,
+      "projects_with_per_bus_defined": 197,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 24500.0,
+      "q25": 33000.0,
+      "median": 200000.0,
+      "q75": 200000.0,
+      "max": 404000.0,
+      "mode": 200000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 85,
+      "share_exactly_at_mode": 0.4315,
+      "top_3_values_(value: projects)": {
+       "200000.0": 85,
+       "25000.0": 46,
+       "400000.0": 12
+      }
+     }
+    },
+    "by_priority_status_and_award_type": {
+     "Yes | all_electric": {
+      "projects": 151,
+      "projects_with_per_bus_defined": 151,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 65112.5,
+      "q25": 345000.0,
+      "median": 345000.0,
+      "q75": 347800.0,
+      "max": 718800.0,
+      "mode": 345000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 100,
+      "share_exactly_at_mode": 0.6623,
+      "top_3_values_(value: projects)": {
+       "345000.0": 100,
+       "690000.0": 13,
+       "365000.0": 5
+      }
+     },
+     "Yes | other": {
+      "projects": 16,
+      "projects_with_per_bus_defined": 15,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 1,
+      "min": 35000.0,
+      "q25": 35000.0,
+      "median": 35000.0,
+      "q75": 39242.545,
+      "max": 159000.0,
+      "mode": 35000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 10,
+      "share_exactly_at_mode": 0.6667,
+      "top_3_values_(value: projects)": {
+       "35000.0": 10,
+       "43750.0": 1,
+       "55000.0": 1
+      }
+     },
+     "Yes, Self-Certified | all_electric": {
+      "projects": 51,
+      "projects_with_per_bus_defined": 51,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 265000.0,
+      "q25": 345000.0,
+      "median": 345000.0,
+      "q75": 349441.2,
+      "max": 756902.8,
+      "mode": 345000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 28,
+      "share_exactly_at_mode": 0.549,
+      "top_3_values_(value: projects)": {
+       "345000.0": 28,
+       "690000.0": 3,
+       "592380.95": 2
+      }
+     },
+     "Yes, Self-Certified | other": {
+      "projects": 1,
+      "projects_with_per_bus_defined": 1,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 159000.0,
+      "q25": 159000.0,
+      "median": 159000.0,
+      "q75": 159000.0,
+      "max": 159000.0,
+      "mode": 159000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 1,
+      "share_exactly_at_mode": 1.0,
+      "top_3_values_(value: projects)": {
+       "159000.0": 1
+      }
+     },
+     "No | all_electric": {
+      "projects": 138,
+      "projects_with_per_bus_defined": 138,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 145000.0,
+      "q25": 200000.0,
+      "median": 200000.0,
+      "q75": 200000.0,
+      "max": 404000.0,
+      "mode": 200000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 85,
+      "share_exactly_at_mode": 0.6159,
+      "top_3_values_(value: projects)": {
+       "200000.0": 85,
+       "400000.0": 12,
+       "145000.0": 4
+      }
+     },
+     "No | other": {
+      "projects": 59,
+      "projects_with_per_bus_defined": 59,
+      "projects_with_zero_total_awarded": 0,
+      "projects_with_zero_buses_(per_bus_undefined)": 0,
+      "min": 24500.0,
+      "q25": 25000.0,
+      "median": 25000.0,
+      "q75": 25000.0,
+      "max": 58333.33,
+      "mode": 25000.0,
+      "mode_ties": null,
+      "projects_exactly_at_mode": 46,
+      "share_exactly_at_mode": 0.7797,
+      "top_3_values_(value: projects)": {
+       "25000.0": 46,
+       "35000.0": 3,
+       "45000.0": 2
+      }
+     }
+    }
+   }
+  },
+  "programme_guides_on_disk": {
+   "fy22_program_guide_P1014WNH.pdf": {
+    "maximum_rebate_per_bus_by_class_and_priority": {
+     "Table 2 heading": {
+      "quote": "Table 2: Maximum Bus Funding Amount per Replacement School Bus",
+      "found_verbatim": true,
+      "pdf_page": 8,
+      "printed_page": "6 of 18"
+     },
+     "prioritized row (ZE Class 7+, ZE Class 3-6, CNG 7+, CNG 3-6, Propane 7+, Propane 3-6)": {
+      "quote": "$375,000 $285,000 $45,000 $30,000 $30,000 $25,000",
+      "found_verbatim": true,
+      "pdf_page": 8,
+      "printed_page": "6 of 18"
+     },
+     "not prioritized row (same order)": {
+      "quote": "$250,000 $190,000 $30,000 $20,000 $20,000 $15,000",
+      "found_verbatim": true,
+      "pdf_page": 8,
+      "printed_page": "6 of 18"
+     },
+     "sentence": {
+      "quote": "The maximum rebate amount per bus is dependent on (1) the bus fuel type, (2) the bus size, 9 and (3) whether the school district to be served by the buses meets one or more prioritization criteria.",
+      "found_verbatim": true,
+      "pdf_page": 8,
+      "printed_page": "6 of 18"
+     }
+    },
+    "maximum_charging_infrastructure_per_ZE_bus_(Class 3+)": {
+     "Table 3 heading": {
+      "quote": "Table 3: Maximum Charging Infrastructure Amount per Replacement ZE School Bus",
+      "found_verbatim": true,
+      "pdf_page": 9,
+      "printed_page": "7 of 18"
+     },
+     "prioritized": {
+      "quote": "districts that meet one or $20,000",
+      "found_verbatim": true,
+      "pdf_page": 9,
+      "printed_page": "7 of 18"
+     },
+     "not prioritized": {
+      "quote": "districts that are not $13,000",
+      "found_verbatim": true,
+      "pdf_page": 9,
+      "printed_page": "7 of 18"
+     }
+    },
+    "values_as_read": {
+     "bus_USD": {
+      "prioritized": {
+       "ZE_class_7+": 375000,
+       "ZE_class_3-6": 285000,
+       "CNG_7+": 45000,
+       "CNG_3-6": 30000,
+       "propane_7+": 30000,
+       "propane_3-6": 25000
+      },
+      "not_prioritized": {
+       "ZE_class_7+": 250000,
+       "ZE_class_3-6": 190000,
+       "CNG_7+": 30000,
+       "CNG_3-6": 20000,
+       "propane_7+": 20000,
+       "propane_3-6": 15000
+      }
+     },
+     "charger_USD_per_ZE_bus_(class_3+)": {
+      "prioritized": 20000,
+      "not_prioritized": 13000
+     },
+     "bus_plus_charger_USD_ZE": {
+      "prioritized": {
+       "class_7+": 395000,
+       "class_3-6": 305000
+      },
+      "not_prioritized": {
+       "class_7+": 263000,
+       "class_3-6": 203000
+      },
+      "note": "sums of Table 2 and Table 3 figures; the guide gives them separately"
+     }
+    }
+   },
+   "fy23_program_guide_P101HJVJ.pdf": {
+    "maximum_funding_per_bus_by_class_and_priority": {
+     "Table 4 heading": {
+      "quote": "Table 4: Maximum Funding Amount per Replacement School Bus",
+      "found_verbatim": true,
+      "pdf_page": 17,
+      "printed_page": "16 of 33"
+     },
+     "sentence_combined": {
+      "quote": "See Table 4 below for the amounts that EPA will allocate for selected applicants. Funding levels include combined bus and EV charging infrastructure.",
+      "found_verbatim": true,
+      "pdf_page": 16,
+      "printed_page": "15 of 33"
+     },
+     "sentence_ADA_shipping": {
+      "quote": "Applicants are able to request up to $20,000 per bus in additional funds for ADA-compliant replacement buses equipped with wheelchair lifts.",
+      "found_verbatim": true,
+      "pdf_page": 16,
+      "printed_page": "15 of 33"
+     },
+     "sentence_shipping": {
+      "quote": "can be awarded up to an additional $20,000 per bus for increased shipping costs if selected for funding",
+      "found_verbatim": true,
+      "pdf_page": 16,
+      "printed_page": "15 of 33"
+     }
+    },
+    "table_4_form": "the table is an image in the PDF (no extractable text)",
+    "ocr_check_of_table_image": {
+     "attempted": true,
+     "pdf_page": 17,
+     "printed_page": "16 of 33",
+     "tokens_found_in_ocr_of_the_table_image": {
+      "$345,000": true,
+      "$265,000": true,
+      "$200,000": false,
+      "$145,000": true,
+      "$45,000": true,
+      "$30,000": true,
+      "$35,000": true,
+      "$25,000": true,
+      "$20,000": true
+     }
+    },
+    "values_as_read_from_the_rendered_table_image": {
+     "bus_plus_charging_USD": {
+      "prioritized": {
+       "ZE_class_7+": 345000,
+       "ZE_class_3-6": 265000,
+       "CNG_7+": 45000,
+       "CNG_3-6": 30000,
+       "propane_7+": 35000,
+       "propane_3-6": 30000
+      },
+      "not_prioritized": {
+       "ZE_class_7+": 200000,
+       "ZE_class_3-6": 145000,
+       "CNG_7+": 30000,
+       "CNG_3-6": 20000,
+       "propane_7+": 25000,
+       "propane_3-6": 20000
+      }
+     },
+     "separate_amounts": "ZE entries are labelled '(Bus + Charging Infrastructure)'; the guide gives no separate charger amount for 2023",
+     "extra_per_bus_not_in_table": "up to USD 20,000 per bus for ADA-compliant buses with wheelchair lifts; up to USD 20,000 per bus for shipping to AK, HI, PR, USVI, GU, AS, CNMI",
+     "note": "values transcribed by the executor from the rendered table image; the OCR check above is a machine confirmation of the tokens only"
+    }
+   }
+  }
+ },
+ "not_computed_as_specified_or_caveats": [
+  "Item 1 mean buses for readings (b)-(d): the spec gives no bus-count rule for agency-table projects; used per district max(adoption-data delivered or operating buses, summed electric buses on the qualifying agency projects); the sum of both sources is in the JSON beside it.",
+  "Item 3 'later federal award with no delivery recorded': definition stated in the item (adoption-data later-round bus at any stage OR a FY2023 agency project with >=1 electric bus; no delivery = reading (a) zero); alternatives beside it.",
+  "Item 4: thirds of enrolment use cut points from the estimation sample pooled over both arms (the same groups as item 5), not thirds within the selected arm; 'absent from the agency's award table' is absent from funding year 2022 rows (either-year count beside it).",
+  "Item 5: group differences are separate-sample state-FE estimates; groups with no state holding both arms have no estimate; the 'missing' group is reported but excluded from the equality test.",
+  "Item 6: the joint covariate test is r54b.balance() run on this sample; its permutation seed is set to 20261205 (r54b's own constant is 45).",
+  "Item 7: FY2023 and FY2022 agency-table rows are not mixed: 'Total Awarded' is taken from the funding-year-2022 row for the selected district's ID only.",
+  "Item 8: FY2023 guide Table 4 is an image in the PDF; its values are transcribed from the rendered page (and OCR-checked at the token level), not machine-quoted. OCR (tesseract) returned 8 of the 9 value tokens; it read the not-prioritised ZE Class 7+ cell as '\u00a3500,000', while the rendered image shows $200,000 (value used).",
+  "Randomisation p-values use seed 20261205; the reproduction check also gives the r66-default seed-45 run, which matches r68's stored file."
+ ]
+}
