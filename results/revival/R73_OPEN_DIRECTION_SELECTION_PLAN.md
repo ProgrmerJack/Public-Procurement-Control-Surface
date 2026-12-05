@@ -51,3 +51,20 @@ line only while it costs little; the first gets the effort. If none passes, I sa
 Public data only; pages that open normally; no account creation, no forms, no contact with anyone; no software
 installation or third-party code without the author's explicit go-ahead; downloads treated as untrusted; plans
 committed before results; failures recorded in `FAILURES.md`.
+
+## Stage 1 results (prior work), recorded as each search returns
+
+### Gas flaring: closed as a lead (2026-12-05)
+Verdict of the search: partly taken, and what is left does not carry the headline.
+* Taken: company pledges (a working paper in its third version, November 2025: reported flaring down 22–37%;
+  satellite analysis for North and West Africa) and leakage through asset sales at global asset level (a draft of
+  April 2026 on about 20,000 assets in 120 countries with commercial ownership data: flaring rises 40% within two
+  years when the last pledged owner exits). Venezuela sanctions are also done.
+* Left: government endorsers with site-level data; rules against pledges against sanctions; a decomposition of the
+  2022–2025 rise.
+* Why what is left is not pursued: the dated national flaring rules sit on a World Bank site that returned a block;
+  ownership histories are commercial data; the public site file's operator field is a snapshot; and two groups
+  with better data are already circulating drafts.
+* Diagnosis: not a failure of the question. It is closed for this project because the parts that remain need data
+  we cannot open and rivals are ahead. It would reopen if the regulations database opens normally.
+* Search limits: about 16 searches; several indexes blocked or rate-limited; conference programmes not searched.
