@@ -1527,5 +1527,121 @@
     }
    }
   }
+ },
+ "gate_table": {
+  "bar1_counts": {
+   "bar": ">= 300 primary-sample events with a usable downstream station",
+   "events_primary": 2050,
+   "events_with_usable_downstream_station": 1085,
+   "of_which_also_usable_upstream": 480,
+   "result": "PASS"
+  },
+  "bar2_placebo": {
+   "bar": "randomisation interval centre within +-0.03, placebo estimate inside the interval, half-width <= 0.15 (ammonium)",
+   "a_upstream_controls": {
+    "centre": -0.003088393987936769,
+    "centre_within_0.03": true,
+    "estimate": 0.09137897138262167,
+    "interval": [
+     -0.09471664170131842,
+     0.08853985372544489
+    ],
+    "estimate_inside_interval": false,
+    "half_width": 0.09162824771338166,
+    "half_width_at_most_0.15": true,
+    "result": "FAIL"
+   },
+   "b_later_downstream_controls": {
+    "centre": -0.0009275516045808493,
+    "centre_within_0.03": true,
+    "estimate": 0.040620155947446016,
+    "interval": [
+     -0.05712636784401562,
+     0.05527126463485392
+    ],
+    "estimate_inside_interval": true,
+    "half_width": 0.05619881623943477,
+    "half_width_at_most_0.15": true,
+    "result": "PASS"
+   },
+   "result": "FAIL (at least one of the two comparisons fails)"
+  },
+  "bar3_quantification_limit": {
+   "bar": "< 40% of downstream station-years with more than half of the ammonium analyses below the limit",
+   "share": 0.2098360655737705,
+   "result": "PASS"
+  },
+  "bar4_prior_work": {
+   "bar": "no published French or European study with this design found",
+   "found": "Favre and Demoor 2024 (CGDD working paper, Rhin-Meuse, difference-in-differences, new treatment works, ammonium -26%)",
+   "result": "FAIL (a French comparison-design study of the same question was found; its unit is the water body, not plant-level downstream/upstream)"
+  }
+ },
+ "prior_work": {
+  "searches_run": [
+   "effect of wastewater treatment plant upgrade on river water quality difference-in-differences upstream downstream France",
+   "Europe wastewater treatment plant commissioning river ammonium phosphorus downstream before after upstream control study Urban Waste Water Treatment Directive effectiveness",
+   "effet de la mise en service d'une station d'epuration sur la qualite de la riviere en aval ammonium phosphore etude avant-apres amont-aval France",
+   "Hub'Eau Naiades station d'epuration nouvelle impact evolution concentrations cours d'eau causal evaluation directive eaux residuaires urbaines"
+  ],
+  "opened": [
+   {
+    "ref": "Favre M., Demoor L. (2024), Impact environnemental de l'action des agences de l'eau: une evaluation econometrique sur le bassin Rhin-Meuse, CGDD document de travail 66 (March 2024)",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/publications/document_travail_66_impact_environnemental_agences_eau_mars2024_1.pdf",
+    "read": "PDF text extracted (abstract, introduction, literature review, objectives)",
+    "content": "difference-in-differences on 617 river water bodies of the Rhin-Meuse basin; water bodies receiving a new wastewater treatment works financed by the water agency 2010-2015 versus non-beneficiary water bodies; abstract reports -26% mean ammonium and -11% maximum total phosphorus in the medium term. Water-body level, aid-funded operations, not plant-level downstream/upstream pairing. A French working paper with a comparison design on this question."
+   },
+   {
+    "ref": "Chabe-Ferret S., Mermet E., Missirian A., Reynaud A., Bouteloup A. (2026), Evaluation de l'impact des actions de police de l'eau sur la qualite des eaux de surface en France, TSE research report for the Cour des comptes",
+    "url": "https://www.actu-environnement.com/media/pdf/news-47982-Etude-TSE-efficacite-contrele-police-eau-mai-2026.pdf",
+    "read": "PDF text extracted; title page and table of contents only (first pages)",
+    "content": "about water-police enforcement actions, not plant commissioning; not a match for the question; findings not read"
+   },
+   {
+    "ref": "Flynn P., Marcus M. (2021), A Watershed Moment: The Clean Water Act and Infant Health, NBER WP 29152",
+    "url": "https://www.nber.org/system/files/working_papers/w29152/revisions/w29152.rev0.pdf",
+    "read": "PDF text extracted; abstract only",
+    "content": "United States; upstream versus downstream of treatment facilities before and after grant receipt (difference-in-differences, triple difference); outcome infant birth weight; states pollution fell downstream only at facilities required to upgrade. Not France or Europe."
+   }
+  ],
+  "not_opened_search_summary_only": "no other study is listed here; one Springer page (Wensum catchment, UK) redirected to a login handler and was not opened",
+  "second_hand_in_Favre_Demoor_intro": "Keiser and Shapiro (2019, US Clean Water Act grants, upstream/downstream triple difference); Chabe-Ferret et al. (2021, nitrates directive, France). Read only as described there."
+ },
+ "fetched": {
+  "ammonium/primary": {
+   "files": 99,
+   "rows_fetched": 138385,
+   "stations": 3715,
+   "chunk": 40,
+   "request": "analyse_pc, code_parametre, code_station list, date_debut 2000-01-01, date_fin = (cutoff-1)-12-31, fields=code_station,date_prelevement,resultat,code_remarque,limite_quantification,limite_detection,code_unite,symbole_unite,code_support,code_fraction,code_parametre"
+  },
+  "ammonium/u2000": {
+   "files": 81,
+   "rows_fetched": 96052,
+   "stations": 2943,
+   "chunk": 40,
+   "request": "analyse_pc, code_parametre, code_station list, date_debut 2000-01-01, date_fin = (cutoff-1)-12-31, fields=code_station,date_prelevement,resultat,code_remarque,limite_quantification,limite_detection,code_unite,symbole_unite,code_support,code_fraction,code_parametre"
+  },
+  "bod5/primary": {
+   "files": 99,
+   "rows_fetched": 133830,
+   "stations": 3639,
+   "chunk": 40,
+   "request": "analyse_pc, code_parametre, code_station list, date_debut 2000-01-01, date_fin = (cutoff-1)-12-31, fields=code_station,date_prelevement,resultat,code_remarque,limite_quantification,limite_detection,code_unite,symbole_unite,code_support,code_fraction,code_parametre"
+  },
+  "orthophosphate/primary": {
+   "files": 100,
+   "rows_fetched": 137799,
+   "stations": 3703,
+   "chunk": 40,
+   "request": "analyse_pc, code_parametre, code_station list, date_debut 2000-01-01, date_fin = (cutoff-1)-12-31, fields=code_station,date_prelevement,resultat,code_remarque,limite_quantification,limite_detection,code_unite,symbole_unite,code_support,code_fraction,code_parametre"
+  },
+  "total_phosphorus/primary": {
+   "files": 88,
+   "rows_fetched": 133590,
+   "stations": 3197,
+   "chunk": 40,
+   "request": "analyse_pc, code_parametre, code_station list, date_debut 2000-01-01, date_fin = (cutoff-1)-12-31, fields=code_station,date_prelevement,resultat,code_remarque,limite_quantification,limite_detection,code_unite,symbole_unite,code_support,code_fraction,code_parametre"
+  }
  }
 }

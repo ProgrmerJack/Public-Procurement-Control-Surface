@@ -259,3 +259,8 @@ Rule: district averages cannot see a few buses; wait for 2023-24+ attendance, po
 Tried: R58 then R58b; recentred exposure to randomly drawn winners within 50 km; 917, 1,534, then 18,942 non-selected districts.
 Failed: balance held, but precision allows only ±0.96 points per nearby winner; with 41 neighbours per winner that bounds spread at half the direct effect (bar: a quarter).
 Rule: with a 4% base rate of later adoption, one lottery round cannot see neighbour effects; pool rounds or use adoption timing before retrying.
+
+## 2026-12-05 — France: new treatment plants → downstream river quality: gate fails on a pre-trend (question open)
+Tried: R57 gate; 2,050 plants ≥ 2,000 EH commissioned 2005–2021, Hub'Eau stations paired along HydroRIVERS; placebo four years before commissioning, pre-event data only.
+Failed: downstream ammonium already rising before commissioning (+0.09 vs upstream, +0.04 vs later plants); 342 placeholder dates (2006-01-01); a 2024 ministry working paper already reports −26% at water-body level in one basin.
+Rule: plants are replaced when failing, so commissioning dates are not exogenous; take timing from regulatory deadlines or recorded treatment-level changes, show leads, and bound the effect.

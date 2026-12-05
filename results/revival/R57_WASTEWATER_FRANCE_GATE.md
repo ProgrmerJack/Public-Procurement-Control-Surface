@@ -41,3 +41,29 @@ population-equivalents or more, commissioned 2005–2021.
    limit; bar: under 40% in the primary sample (otherwise the outcome cannot move).
 4. Prior work: no published French or European study with this design found by a dedicated search.
 No concentration is compared across the true event date at the gate.
+
+## Gate result (2026-12-05; `results/revival/r57_wastewater_france_gate.json`; no value at or after any commissioning year was read)
+| Bar | Result |
+|---|---|
+| 1 Events with a usable downstream station | PASS: 1,085 (480 also with an upstream station); 845 and 358 after dropping suspect dates |
+| 2 Placebo four years early, unbiased and precise | FAIL: against upstream stations +0.091 (SE 0.039), just outside its interval [−0.095, 0.089]; against later-commissioned plants +0.041 (SE 0.025), inside [−0.057, 0.055]. Half-widths 0.092 and 0.056, both within the 0.15 bar |
+| 3 Ammonium mostly above the quantification limit | PASS: 21% of station-years mostly below it (bar 40%) |
+| 4 No published study with this design | FAIL as worded: a ministry working paper (Favre and Demoor 2024, Rhin-Meuse basin) compares water bodies with and without new treatment works and reports ammonium −26% |
+
+* Precision is not the problem: the test can see about ±0.06 to ±0.09 log points, against a published effect of
+  about 0.3.
+* The problem is a pre-trend. Downstream ammonium was already rising, relative to upstream and to other rivers, in
+  the four years before a new plant was commissioned. The information runs agree (suspect-date-free sample and
+  total phosphorus both outside their intervals). The plain reading: plants are replaced when the old one is
+  failing. A before-and-after contrast would then mix the plant's effect with the end of a deterioration.
+* Dates: 342 of 2,050 primary plants carry the placeholder date 2006-01-01, and 596 fall on a 1 January.
+* Diagnosis: the question is alive and the data can see an effect of the published size. The event definition is
+  what failed: commissioning dates of replacement plants are not exogenous. Not fatal; needs a different source of
+  timing.
+* This gate stays failed; the estimate as specified is not run. Next specification (R57b), to be written after the
+  intake of the yearly portal exports and the EU plant archives: events defined by a recorded rise in treatment
+  level, with timing taken from regulatory deadlines where possible (sensitive-zone designations and directive
+  compliance dates by size class), the full lead-and-lag path reported, and the effect bounded under stated
+  assumptions about the pre-trend.
+* Novelty: the French ministry paper must be cited. What remains new is national scale, plant-level upstream and
+  downstream pairing, cost and competition, and the second country.

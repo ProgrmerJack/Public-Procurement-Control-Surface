@@ -8,8 +8,10 @@ Run   python3 -I scripts/revival/r57_wastewater_france_gate.py <stage>
     network       HydroRIVERS snapping -> event-station pairs (down/up, along-river km <= 20)
     presence      bar 1 (presence files only; NO value is read)
     fetch [param] Hub'Eau analyses for paired stations, ONLY dates before each station's cutoff year (see below)
-    analyse       bars 2-3 and the information-only runs; writes results/revival/r57_wastewater_france_gate.json
-    all           events, network, presence, analyse   (fetch is run separately, it needs the network)
+    fetch_u2000   same for ammonium, stations paired only with plants under 2,000 PE (information run)
+    analyse [codes]  bars 2-3 and the information-only runs; writes results/revival/r57_wastewater_france_gate.json
+    gate          adds the gate table, prior-work list and fetch inventory to the JSON
+  Order actually run on 2026-12-05: events, network, presence, fetch (4 parameters), fetch_u2000 1335, analyse, gate.
 
 ABSOLUTE RULE (implemented in three places)
   No water-quality value dated in or after the true commissioning year of an event the station is paired with is
@@ -752,6 +754,74 @@ def stage_analyse(do_info=True, only=None):
     return res
 
 
+# ----------------------------------------------------------------------------------------------- 8. gate table
+PRIOR_WORK = {
+    "searches_run": ["effect of wastewater treatment plant upgrade on river water quality difference-in-differences upstream downstream France",
+                     "Europe wastewater treatment plant commissioning river ammonium phosphorus downstream before after upstream control study Urban Waste Water Treatment Directive effectiveness",
+                     "effet de la mise en service d'une station d'epuration sur la qualite de la riviere en aval ammonium phosphore etude avant-apres amont-aval France",
+                     "Hub'Eau Naiades station d'epuration nouvelle impact evolution concentrations cours d'eau causal evaluation directive eaux residuaires urbaines"],
+    "opened": [
+        {"ref": "Favre M., Demoor L. (2024), Impact environnemental de l'action des agences de l'eau: une evaluation econometrique sur le bassin Rhin-Meuse, CGDD document de travail 66 (March 2024)",
+         "url": "https://www.ecologie.gouv.fr/sites/default/files/publications/document_travail_66_impact_environnemental_agences_eau_mars2024_1.pdf",
+         "read": "PDF text extracted (abstract, introduction, literature review, objectives)",
+         "content": ("difference-in-differences on 617 river water bodies of the Rhin-Meuse basin; water bodies receiving a new wastewater treatment works financed by the water agency "
+                     "2010-2015 versus non-beneficiary water bodies; abstract reports -26% mean ammonium and -11% maximum total phosphorus in the medium term. Water-body level, "
+                     "aid-funded operations, not plant-level downstream/upstream pairing. A French working paper with a comparison design on this question.")},
+        {"ref": "Chabe-Ferret S., Mermet E., Missirian A., Reynaud A., Bouteloup A. (2026), Evaluation de l'impact des actions de police de l'eau sur la qualite des eaux de surface en France, TSE research report for the Cour des comptes",
+         "url": "https://www.actu-environnement.com/media/pdf/news-47982-Etude-TSE-efficacite-contrele-police-eau-mai-2026.pdf",
+         "read": "PDF text extracted; title page and table of contents only (first pages)",
+         "content": "about water-police enforcement actions, not plant commissioning; not a match for the question; findings not read"},
+        {"ref": "Flynn P., Marcus M. (2021), A Watershed Moment: The Clean Water Act and Infant Health, NBER WP 29152",
+         "url": "https://www.nber.org/system/files/working_papers/w29152/revisions/w29152.rev0.pdf",
+         "read": "PDF text extracted; abstract only",
+         "content": "United States; upstream versus downstream of treatment facilities before and after grant receipt (difference-in-differences, triple difference); outcome infant birth weight; states pollution fell downstream only at facilities required to upgrade. Not France or Europe."}],
+    "not_opened_search_summary_only": "no other study is listed here; one Springer page (Wensum catchment, UK) redirected to a login handler and was not opened",
+    "second_hand_in_Favre_Demoor_intro": "Keiser and Shapiro (2019, US Clean Water Act grants, upstream/downstream triple difference); Chabe-Ferret et al. (2021, nitrates directive, France). Read only as described there.",
+}
+
+
+def stage_gate():
+    r = json.load(open(OUT))
+    b1 = r["bar1_presence"]["ammonium"]["20km"]
+    am = r["water_quality"]["ammonium"]
+    pa, pb = am["placebo"]["main"]["a_upstream_controls"], am["placebo"]["main"]["b_later_downstream_controls"]
+
+    def bar2(x):
+        return {"centre": x["rand_centre"], "centre_within_0.03": abs(x["rand_centre"]) <= 0.03, "estimate": x["estimate"],
+                "interval": [x["rand_p2.5"], x["rand_p97.5"]], "estimate_inside_interval": x["estimate_inside_interval"],
+                "half_width": x["rand_half_width"], "half_width_at_most_0.15": x["rand_half_width"] <= 0.15}
+    ga, gb = bar2(pa), bar2(pb)
+    ok = lambda g: g["centre_within_0.03"] and g["estimate_inside_interval"] and g["half_width_at_most_0.15"]
+    share = am["bar3_primary_downstream_station_years"]["share_station_years_more_than_half_below_limit"]
+    r["gate_table"] = {
+        "bar1_counts": {"bar": ">= 300 primary-sample events with a usable downstream station", "events_primary": r["events"]["primary_sample_n"],
+                        "events_with_usable_downstream_station": b1["events_with_usable_downstream_station"],
+                        "of_which_also_usable_upstream": b1["of_which_also_usable_upstream_station"],
+                        "result": "PASS" if b1["events_with_usable_downstream_station"] >= 300 else "FAIL"},
+        "bar2_placebo": {"bar": "randomisation interval centre within +-0.03, placebo estimate inside the interval, half-width <= 0.15 (ammonium)",
+                         "a_upstream_controls": {**ga, "result": "PASS" if ok(ga) else "FAIL"},
+                         "b_later_downstream_controls": {**gb, "result": "PASS" if ok(gb) else "FAIL"},
+                         "result": "PASS" if ok(ga) and ok(gb) else "FAIL (at least one of the two comparisons fails)"},
+        "bar3_quantification_limit": {"bar": "< 40% of downstream station-years with more than half of the ammonium analyses below the limit",
+                                      "share": share, "result": "PASS" if share < 0.40 else "FAIL"},
+        "bar4_prior_work": {"bar": "no published French or European study with this design found",
+                            "found": "Favre and Demoor 2024 (CGDD working paper, Rhin-Meuse, difference-in-differences, new treatment works, ammonium -26%)",
+                            "result": "FAIL (a French comparison-design study of the same question was found; its unit is the water body, not plant-level downstream/upstream)"}}
+    r["prior_work"] = PRIOR_WORK
+    f = {}
+    for code, name in PARAMS.items():
+        for tg in ("primary", "u2000"):
+            fs = glob.glob(f"{VALS}/{name}/{tg}_cut*_*.parquet")
+            if fs:
+                f[f"{name}/{tg}"] = {"files": len(fs), "rows_fetched": int(sum(len(pd.read_parquet(x, columns=["code_station"])) for x in fs))}
+                mf = f"{VALS}/{name}/manifest_{tg}.json"
+                if os.path.exists(mf):
+                    f[f"{name}/{tg}"].update({k: v for k, v in json.load(open(mf)).items() if k in ("stations", "chunk", "request")})
+    r["fetched"] = f
+    json.dump(r, open(OUT, "w"), indent=1, default=str)
+    return r["gate_table"]
+
+
 # ----------------------------------------------------------------------------------------------- main
 def stage_network():
     e = pd.read_parquet(f"{DER}/events_all.parquet")
@@ -789,6 +859,8 @@ if __name__ == "__main__":
         print(json.dumps(s, indent=1, default=str))
     elif st == "network":
         stage_network()
+    elif st == "gate":
+        print(json.dumps(stage_gate(), indent=1))
     elif st == "presence":
         print(json.dumps(stage_presence(), indent=1)[:6000])
     elif st == "analyse":
