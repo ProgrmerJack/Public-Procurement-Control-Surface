@@ -218,3 +218,10 @@ official monitoring says, and makes no causal claim.
 * **Reported:** Gt in each status (ICIO, central codes), with "unmonitored" shown as its own segment; and the
   list of rows with their figures, years and quotes. A rule that took effect less than 12 months before the
   reference date is "too recent" and shown separately.
+
+### Correction to the monitored-compliance statuses (2026-12-05, post hoc, after a desk review of the first results)
+The first run coded Germany's federal administration "met" although its report gives no shares, and Italy
+"part-met" on a measure looser than the rule ("applied at least in part"). Neither satisfies the definitions
+above. A sixth status is added for such rows, shown as its own segment: **reported, not comparable** (official
+monitoring exists but does not report the rule's own measure). Precedence: met > part-met > not moved > reported,
+not comparable > unmonitored > too recent.
