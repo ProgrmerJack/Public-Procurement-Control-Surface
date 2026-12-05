@@ -61,3 +61,35 @@ and how much diesel and carbon it displaces?
   against the project; boards cited prices above the rebate, utility coordination and infrastructure cost, and
   concerns about maintenance and range. The inspector general found no significant supply-chain delay.
 * Six equality tests were run with no multiplicity correction; only the bus-count ones reject, which is mechanical.
+
+## Inputs found (2026-12-05; `research_notes/School bus lottery inputs/notes.md`) and what they change
+* **Step 2 (2023 round) waits on one file.** The agency publishes the 2023 selectees only through an interactive
+  table with an Excel export; there is no static file. The adoption dataset labels that round's buses ("Rebate
+  Program Round 3", 3,381 buses), which identifies winners who proceeded but not those who withdrew. An exact
+  intention-to-treat comparison needs the exported selectee table. Not run until it is supplied.
+* **Step 5 (checking the outcome data) cannot be completed from open sources.** Independent district-level counts
+  exist for few states and disagree in both directions: Florida's inventory lists 80 electric buses where the
+  adoption dataset has 182; Massachusetts' registry 18 against 55; New York's state voucher list has 409 approved
+  buses in 67 districts, of which 45 are completed, with names only. There is no sign of a general undercount of
+  non-federal buses, and no clean validation either. One targeted check is specified below.
+* **Step 4 parameters, with the case rule fixed here before computing** (the rule applies the plan's "ranges in the
+  sources" mechanically):
+  * annual miles per bus: 7,069 (state registry), 10,000 (the programme's own figure), 14,084 (national
+    laboratory and journal sources);
+  * diesel fuel economy: 6.32, 6.59, 7.36, 7.4 miles per gallon across sources;
+  * diesel CO2: 10.21 kg per gallon (agency factor);
+  * electric bus energy use: 1.35 (on-board), 1.54 (assumed in a journal study), 2.2 and 2.38 (metered) kWh per mile;
+  * grid: 767.2 lb CO2 per MWh, US average, latest agency edition (data year 2023); subregions range 242–1,543;
+  * service: 5 years required by the programme; 15 years assumed by the agency.
+  * **Cases.** Central: 10,000 miles, the median of the sourced fuel economies and of the sourced energy-use
+    values, US-average grid. Low savings: lowest miles, highest fuel economy, highest energy use. High savings:
+    highest miles, lowest fuel economy, lowest energy use. Grid: US average in all three, with the subregion
+    extremes as a separate sensitivity on the central case. Both service lengths reported. Dollars per additional
+    bus from R54b with its interval. Tailpipe and grid CO2 only; a published life-cycle figure (181 t CO2e less per
+    bus) is quoted beside the result, not used in it.
+
+## R64d: one targeted check of the outcome data (specified before running)
+New York has the largest state programme with a district list. Among New York's 2022 lottery applicants, by arm:
+how many districts appear on the state voucher list (approved; completed), and how many of those the adoption
+dataset records with a non-federal bus at any stage. Name matching within the state, exact after normalisation,
+ambiguous names listed and not assigned. Reported as counts; it bounds the undercount for one state only.
