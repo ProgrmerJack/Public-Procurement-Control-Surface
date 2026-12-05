@@ -430,3 +430,33 @@ one and I adopt it.
 8. **R54c re-created** by the checker from raw files.
 Nothing here changes the estimand. No result in this list can add a claim; each can only narrow, widen or relabel
 an existing one.
+
+## R66 result, items 1–5 (`results/revival/r66_lottery_repairs.json`; 2026-12-05; re-creation pending)
+Baseline reproduced exactly before each repair.
+1. **Priority rule.** The selectee list carries no priority flag, so the baseline took selected districts' status
+   from the May 2022 priority list and non-selected districts' status from the waitlist's own column. The 391
+   selectee rows reconcile as 365 in the estimation sample, 16 not on the May list, 6 without a unique district ID,
+   3 in places with no non-selected district, 1 absent from the adoption data.
+   * May 2022 list for both arms (368 / 889): delivered or operating **+76.0 points (SE 3.4)**, +4.76 buses (0.51);
+     any stage +63.1 points (3.4), +4.27 buses (0.80).
+   * Agency-side indicator for both arms (price per bus for selected, which is not in the plan and splits 16
+     districts two ways): +76.5 points (382 / 917) or +79.7 points (366 / 917; this version drops 14 non-electric
+     awards and is not comparable).
+   The headline does not depend on the rule. The symmetric May-list version becomes the main specification.
+2. **Buses requested** are balanced: 5.99 against 5.65; adjusted difference 0.42 (SE 0.42); p = 0.32, randomisation
+   p = 0.27.
+3. **Applications on neither list:** about 2,000 applications, 391 selectee rows, 1,546 waitlist rows, so about 63
+   (13 to 113 if the total is 1,950 to 2,050). If all 63 were selected priority districts with no bus, the selected
+   share falls from 84.0% to 71.7% and the raw difference from 76.0 to **63.7 points**.
+4. **Cost, relabelled.** (a) Award at selection per additional bus: USD 462,369 (381,901–585,800). (b) Removing
+   awards to the 56 selected districts with no bus from the round at any stage (USD 76.1 million): **USD 419,063
+   (346,131–530,933)**, a proxy for money spent. (c) The inspector general's programme totals: USD 865 million for
+   2,328 buses in 368 districts, USD 371,564 per funded bus.
+5. **Uncertainty (2,000 bootstrap draws within state and arm).** Share of additional buses: large central metro
+   15.0% (8.3–22.6); small metro, micropolitan and non-core together 52.6% (44.2–61.3); micropolitan and non-core
+   39.1% (31.4–47.0). Published benefit per additional bus: 51,249 (49,847–52,801) for a 2010 bus; 115,871
+   (105,341–127,630) for a 2005 bus; 77,276 (73,184–81,748) for the average 2017 bus. These intervals carry only the
+   sampling of districts, not the uncertainty of the published values.
+**Reading.** Two independent worst cases, the any-stage reading and the neither-list bound, each put the effect near
+63 points; they are different problems and could compound, so "at least 63" is not claimed. The defensible statement
+is 76 points as recorded, with each threat's size shown.

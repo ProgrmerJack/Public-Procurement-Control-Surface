@@ -1,0 +1,818 @@
+{
+ "plan": "results/revival/R64_LOTTERY_PAPER_PLAN.md, section 'R66, specified 2026-12-05 before running', items 1-5",
+ "run_date": "2026-12-05",
+ "randomisation": {
+  "seed": 45,
+  "draws": 1000,
+  "note": "as R54b: within-state permutation of selection; p = (1 + #{|perm| >= |obs|}) / (draws + 1)"
+ },
+ "bootstrap": {
+  "seed": 20261205,
+  "draws": 2000
+ },
+ "baseline_reproduction": {
+  "sample_N": {
+   "all_in_sheet": {
+    "selected": 368,
+    "non_selected": 917
+   },
+   "informative_states_(estimation_sample)": {
+    "selected": 365,
+    "non_selected": 917
+   }
+  },
+  "expected_from_task": {
+   "N_selected_all": 368,
+   "N_non_selected_all": 917,
+   "N_selected_informative": 365,
+   "N_non_selected_informative": 917,
+   "deliv_share": [
+    0.7617,
+    0.0333
+   ],
+   "deliv_mean": [
+    4.8157,
+    0.5177
+   ],
+   "any_share": [
+    0.6294,
+    0.034
+   ]
+  },
+  "estimates": {
+   "all_delivered_or_operating|share_with_ge1": {
+    "difference": 0.7617,
+    "se_state_clustered": 0.0333,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 0.8384,
+    "mean_non_selected": 0.0796
+   },
+   "all_delivered_or_operating|mean_buses": {
+    "difference": 4.8157,
+    "se_state_clustered": 0.5177,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 5.2685,
+    "mean_non_selected": 0.4656
+   },
+   "all_committed|share_with_ge1": {
+    "difference": 0.6294,
+    "se_state_clustered": 0.034,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 0.8521,
+    "mean_non_selected": 0.2279
+   },
+   "all_committed|mean_buses": {
+    "difference": 4.232,
+    "se_state_clustered": 0.7942,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 6.674,
+    "mean_non_selected": 2.4984
+   }
+  },
+  "check_against_stored_R54b_json": {
+   "all_delivered_or_operating|share_with_ge1": {
+    "this_script": [
+     0.7617,
+     0.0333,
+     0.0,
+     0.001
+    ],
+    "stored_R54b": [
+     0.7617,
+     0.0333,
+     0.0,
+     0.001
+    ],
+    "equal": true
+   },
+   "all_delivered_or_operating|mean_buses": {
+    "this_script": [
+     4.8157,
+     0.5177,
+     0.0,
+     0.001
+    ],
+    "stored_R54b": [
+     4.8157,
+     0.5177,
+     0.0,
+     0.001
+    ],
+    "equal": true
+   },
+   "all_committed|share_with_ge1": {
+    "this_script": [
+     0.6294,
+     0.034,
+     0.0,
+     0.001
+    ],
+    "stored_R54b": [
+     0.6294,
+     0.034,
+     0.0,
+     0.001
+    ],
+    "equal": true
+   },
+   "all_committed|mean_buses": {
+    "this_script": [
+     4.232,
+     0.7942,
+     0.0,
+     0.001
+    ],
+    "stored_R54b": [
+     4.232,
+     0.7942,
+     0.0,
+     0.001
+    ],
+    "equal": true
+   }
+  },
+  "reproduced": true
+ },
+ "item1_symmetric_priority_rule": {
+  "baseline_priority_assignment": {
+   "selected_arm": "crosswalk file /home/user/zdata/school_bus/epa/selectee_id_crosswalk.csv, field prioritised_per_2022_list (True / blank), which is the May 2022 priority list (2022-clean-school-bus-prioritized-applicant-list-2022-05.xlsx, 'List of Prioritized Districts': any 'Yes' in the rural, high-need, Impact Aid, Bureau-funded columns), looked up by NCES ID; blank counted as not prioritised",
+   "non_selected_arm": "waitlist PDF 2022-csb-applicant-waitlist_1.pdf (parsed by r54.parse_waitlist_2022), field 'Prioritized' == 'Yes' (the agency's flag on the waitlist)",
+   "so_baseline_uses_different_sources_in_the_two_arms": true,
+   "crosswalk_field_vs_May_list_recomputed_mismatches_among_385_matched": 0,
+   "selectee_list_has_a_priority_flag": false,
+   "selectee_list_note": "List-of-CSB-Rebate-FY2022-Selectees-Final.pdf columns: applicant, district name, state, buses requested, total rebate amount awarded; no priority column (epa/SOURCES.md: 'no priority flag'). The only agency-side indicator on it is the price per bus (price_implied_priority in the crosswalk: 'prioritised' / 'non_prioritised' / 'either')."
+  },
+  "selectee_list_rows": 391,
+  "selectee_list_in_and_out_of_estimation": {
+   "rows_on_list": 391,
+   "out_no_unique_district_ID": {
+    "n": 6,
+    "reason": "5 ambiguous (the list's district name matches two federal district IDs) and 1 unmatched (no federal district ID: Morongo Band of Mission Indians); cannot be linked to the adoption data or to a state-level district",
+    "rows": [
+     {
+      "row_id": 26,
+      "state": "CA",
+      "applicant_org": "LAKESIDE UNION SCHOOL DISTRICT",
+      "district_name_pdf": "Lakeside Union Elementary",
+      "buses": 14,
+      "amount_usd": 4990000,
+      "price_implied_priority": "prioritised",
+      "match_quality": "ambiguous",
+      "candidate_ids": "0620760;0620790"
+     },
+     {
+      "row_id": 31,
+      "state": "CA",
+      "applicant_org": "MORONGO BAND OF MISSION INDIANS",
+      "district_name_pdf": "Morongo School",
+      "buses": 4,
+      "amount_usd": 1580000,
+      "price_implied_priority": "prioritised",
+      "match_quality": "unmatched",
+      "candidate_ids": NaN
+     },
+     {
+      "row_id": 139,
+      "state": "ME",
+      "applicant_org": "THE LION ELECTRIC CO USA INC",
+      "district_name_pdf": "Pleasant Point",
+      "buses": 3,
+      "amount_usd": 1095000,
+      "price_implied_priority": "prioritised",
+      "match_quality": "ambiguous",
+      "candidate_ids": "2300003;2300069"
+     },
+     {
+      "row_id": 205,
+      "state": "MS",
+      "applicant_org": "CHICKASAW COUNTY SCHOOL DISTRICT",
+      "district_name_pdf": "CHICKASAW CO SCHOOL DIST",
+      "buses": 11,
+      "amount_usd": 4345000,
+      "price_implied_priority": "prioritised",
+      "match_quality": "ambiguous",
+      "candidate_ids": "2800200;2800960"
+     },
+     {
+      "row_id": 263,
+      "state": "OH",
+      "applicant_org": "EASTERN LOCAL SCHOOL DISTRICT",
+      "district_name_pdf": "Eastern Local School District",
+      "buses": 2,
+      "amount_usd": 790000,
+      "price_implied_priority": "prioritised",
+      "match_quality": "ambiguous",
+      "candidate_ids": "3904603;3904912"
+     },
+     {
+      "row_id": 273,
+      "state": "OK",
+      "applicant_org": "THE LION ELECTRIC CO USA INC",
+      "district_name_pdf": "GROVE",
+      "buses": 13,
+      "amount_usd": 5135000,
+      "price_implied_priority": "prioritised",
+      "match_quality": "ambiguous",
+      "candidate_ids": "4013500;4013530"
+     }
+    ]
+   },
+   "matched_to_one_district_ID": 385,
+   "out_matched_not_on_May_2022_priority_list": {
+    "n": 16,
+    "reason": "baseline sample keeps only prioritised districts; these 16 are not on the May 2022 list (levels only in R54b)",
+    "price_implied_priority": {
+     "prioritised": 13,
+     "non_prioritised": 2,
+     "either": 1
+    },
+    "fuel_class": {
+     "electric_only": 13,
+     "mixed_or_undetermined": 3
+    }
+   },
+   "matched_on_May_list": 369,
+   "out_on_list_but_not_in_WRI_district_sheet_or_no_state": {
+    "n": 1,
+    "reason": "not in the adoption data's district sheet (no recorded electric-bus commitment row), so no outcome",
+    "ids": [
+     "3300007"
+    ],
+    "state": [
+     "NH"
+    ]
+   },
+   "in_baseline_sample_(prioritised_in_sheet)": 368,
+   "out_of_estimation_sample_state_has_no_non_selected": {
+    "n": 3,
+    "reason": "state has no within-state contrast (no prioritised non-selected district in the sheet); contributes nothing to the state-fixed-effects estimate",
+    "states": {
+     "AS": 1,
+     "DC": 1,
+     "PR": 1
+    }
+   },
+   "in_estimation_sample": 365,
+   "reconciliation": "391 = 6 + 16 + 1 + 3 + 365"
+  },
+  "non_selected_arm_for_reference": {
+   "waitlist_rows": 1546,
+   "flagged_prioritised": 928,
+   "flagged_prioritised_and_in_sheet_(baseline_sample)": 917
+  },
+  "waitlist_flag_vs_May_list": {
+   "flag_yes_and_on_list": 900,
+   "flag_yes_not_on_list": 28,
+   "flag_no_but_on_list": 0,
+   "flag_no_not_on_list": 618,
+   "ids_on_waitlist_not_in_May_list_file_at_all": 646
+  },
+  "price_indicator_selected_matched": {
+   "prioritised": 367,
+   "either": 16,
+   "non_prioritised": 2
+  },
+  "price_indicator_among_baseline_368_selected": {
+   "prioritised": 353,
+   "either": 15
+  },
+  "re_estimation": {
+   "baseline": {
+    "definition": "selected: May 2022 list via crosswalk; non-selected: waitlist flag",
+    "N": {
+     "all_in_sheet": {
+      "selected": 368,
+      "non_selected": 917
+     },
+     "informative_states_(estimation_sample)": {
+      "selected": 365,
+      "non_selected": 917
+     }
+    },
+    "estimates": {
+     "all_delivered_or_operating|share_with_ge1": {
+      "difference": 0.7617,
+      "se_state_clustered": 0.0333,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001,
+      "mean_selected": 0.8384,
+      "mean_non_selected": 0.0796
+     },
+     "all_delivered_or_operating|mean_buses": {
+      "difference": 4.8157,
+      "se_state_clustered": 0.5177,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001,
+      "mean_selected": 5.2685,
+      "mean_non_selected": 0.4656
+     },
+     "all_committed|share_with_ge1": {
+      "difference": 0.6294,
+      "se_state_clustered": 0.034,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001,
+      "mean_selected": 0.8521,
+      "mean_non_selected": 0.2279
+     },
+     "all_committed|mean_buses": {
+      "difference": 4.232,
+      "se_state_clustered": 0.7942,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001,
+      "mean_selected": 6.674,
+      "mean_non_selected": 2.4984
+     }
+    }
+   },
+   "i_May_2022_list_both_arms": {
+    "definition": "priority = on the May 2022 priority list (any 'Yes'), both arms, by NCES ID; waitlisted districts not on the list count as not prioritised (includes charter districts the list says may self-certify)",
+    "N": {
+     "all_in_sheet": {
+      "selected": 368,
+      "non_selected": 889
+     },
+     "informative_states_(estimation_sample)": {
+      "selected": 365,
+      "non_selected": 889
+     }
+    },
+    "estimates": {
+     "all_delivered_or_operating|share_with_ge1": {
+      "difference": 0.7597,
+      "se_state_clustered": 0.0336,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001,
+      "mean_selected": 0.8384,
+      "mean_non_selected": 0.0787
+     },
+     "all_delivered_or_operating|mean_buses": {
+      "difference": 4.7584,
+      "se_state_clustered": 0.5138,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001,
+      "mean_selected": 5.2685,
+      "mean_non_selected": 0.4769
+     },
+     "all_committed|share_with_ge1": {
+      "difference": 0.6312,
+      "se_state_clustered": 0.0342,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001,
+      "mean_selected": 0.8521,
+      "mean_non_selected": 0.2227
+     },
+     "all_committed|mean_buses": {
+      "difference": 4.272,
+      "se_state_clustered": 0.7969,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001,
+      "mean_selected": 6.674,
+      "mean_non_selected": 2.3971
+     }
+    }
+   },
+   "ii_agency_flag_each_list": {
+    "exists": {
+     "selected_arm": "no priority flag on the selectee list; price-per-bus indicator used (price_implied_priority)",
+     "non_selected_arm": "waitlist 'Prioritized' flag (as baseline)"
+    },
+    "definition": "selected: price_implied_priority == 'prioritised'; non-selected: waitlist flag Yes. The 16 matched selectees whose price cannot separate the two cases ('either': 14 non-electric awards at USD 30,000 a bus, Hawaii DOE, Wilkes Co. GA) are shown two ways; the choice of how to treat 'either' is not in the plan and is mine",
+    "price_indicator_counts_matched_selectees": {
+     "prioritised": 367,
+     "either": 16,
+     "non_prioritised": 2
+    },
+    "ii_a_either_excluded": {
+     "N": {
+      "all_in_sheet": {
+       "selected": 366,
+       "non_selected": 917
+      },
+      "informative_states_(estimation_sample)": {
+       "selected": 363,
+       "non_selected": 917
+      }
+     },
+     "estimates": {
+      "all_delivered_or_operating|share_with_ge1": {
+       "difference": 0.797,
+       "se_state_clustered": 0.0311,
+       "p_cluster": 0.0,
+       "randomisation_p": 0.001,
+       "mean_selected": 0.876,
+       "mean_non_selected": 0.0796
+      },
+      "all_delivered_or_operating|mean_buses": {
+       "difference": 5.1889,
+       "se_state_clustered": 0.5139,
+       "p_cluster": 0.0,
+       "randomisation_p": 0.001,
+       "mean_selected": 5.7245,
+       "mean_non_selected": 0.4656
+      },
+      "all_committed|share_with_ge1": {
+       "difference": 0.6627,
+       "se_state_clustered": 0.0319,
+       "p_cluster": 0.0,
+       "randomisation_p": 0.001,
+       "mean_selected": 0.8898,
+       "mean_non_selected": 0.2279
+      },
+      "all_committed|mean_buses": {
+       "difference": 4.6257,
+       "se_state_clustered": 0.8155,
+       "p_cluster": 0.0,
+       "randomisation_p": 0.001,
+       "mean_selected": 7.27,
+       "mean_non_selected": 2.4984
+      }
+     },
+     "note": "'either' selectees dropped (priority undetermined); 'prioritised' price = priority; 'non_prioritised' (2: Colonial SD DE, Teton Co SD1 WY) not in the priority sample"
+    },
+    "ii_b_either_counted_prioritised": {
+     "N": {
+      "all_in_sheet": {
+       "selected": 382,
+       "non_selected": 917
+      },
+      "informative_states_(estimation_sample)": {
+       "selected": 378,
+       "non_selected": 917
+      }
+     },
+     "estimates": {
+      "all_delivered_or_operating|share_with_ge1": {
+       "difference": 0.7646,
+       "se_state_clustered": 0.0322,
+       "p_cluster": 0.0,
+       "randomisation_p": 0.001,
+       "mean_selected": 0.8439,
+       "mean_non_selected": 0.0796
+      },
+      "all_delivered_or_operating|mean_buses": {
+       "difference": 4.9936,
+       "se_state_clustered": 0.5196,
+       "p_cluster": 0.0,
+       "randomisation_p": 0.001,
+       "mean_selected": 5.5106,
+       "mean_non_selected": 0.4656
+      },
+      "all_committed|share_with_ge1": {
+       "difference": 0.6302,
+       "se_state_clustered": 0.0332,
+       "p_cluster": 0.0,
+       "randomisation_p": 0.001,
+       "mean_selected": 0.8571,
+       "mean_non_selected": 0.2279
+      },
+      "all_committed|mean_buses": {
+       "difference": 4.3714,
+       "se_state_clustered": 0.8125,
+       "p_cluster": 0.0,
+       "randomisation_p": 0.001,
+       "mean_selected": 6.9947,
+       "mean_non_selected": 2.4984
+      }
+     }
+    }
+   }
+  }
+ },
+ "item2_balance_buses_requested": {
+  "variable": "selected: 'Total Number of Buses Requested' on the 2022-10-26 selectee list (crosswalk column buses); non-selected: n_total (buses requested) on the October 2022 waitlist",
+  "sample": "baseline estimation sample (informative states)",
+  "N": {
+   "selected": 365,
+   "non_selected": 917
+  },
+  "mean_selected": 5.989,
+  "mean_non_selected": 5.6521,
+  "median_selected": 3.0,
+  "median_non_selected": 3.0,
+  "state_adjusted_difference": 0.4183,
+  "se_state_clustered": 0.4177,
+  "p_cluster": 0.3167,
+  "randomisation_p": 0.2697,
+  "missing_values": 0,
+  "also_on_all_in_sheet_sample_means": {
+   "selected_368": 6.0788,
+   "non_selected_917": 5.6521
+  }
+ },
+ "item3_applications_on_neither_list": {
+  "source_prior_work_notes": "research_notes/School bus lottery prior work/notes.md item 1 (EPA, Clean School Bus Program Fourth Report to Congress FY2024): '2022 rebate: ~2,000 applications requesting ~$4bn; ... 389 selectees announced Oct 2022'; item 10 (GAO-25-106887): '>1,500 applicants waitlisted after the 2022 lottery'",
+  "applications_total": {
+   "value": 2000,
+   "approximation": "'~2,000' (rounded; an error of +-50 either way is not excluded)"
+  },
+  "selectees_announced_public": {
+   "value": 389,
+   "approximation": "stated as 389 in the report; the selectee list on disk has 391 rows (2 more rows, e.g. one applicant with more than one row)"
+  },
+  "waitlist_public": {
+   "value": ">1,500",
+   "approximation": "lower bound only (GAO); the waitlist PDF on disk has 1,546 rows"
+  },
+  "selectee_rows_on_disk": 391,
+  "waitlist_rows_on_disk": 1546,
+  "neither_list": {
+   "main_2000_minus_391_minus_1546": 63,
+   "alt_2000_minus_389_minus_1546": 65,
+   "range_if_total_is_1950_to_2050_(rows_on_disk_391_and_1546)": [
+    13,
+    113
+   ],
+   "note": "the count depends mostly on the approximate total of '~2,000'; the plan's 'about 60' is the same calculation"
+  },
+  "inconsistent_figure_in_notes": {
+   "quote": "prior-work notes item 18 (Osia et al., IJERPH 2025): '1,918 applications to the 2022 rebate in AZ, ME, NC, WI'",
+   "if_taken_as_the_national_total": -19,
+   "comment": "as written (four states) it does not fit next to ~2,000 nationally; the note records it without a reconciling comment; not used for the main count; taken as a national total it would make the on-neither count negative"
+  },
+  "bound_selected_priority_districts_with_no_bus_added_to_selected_arm": {
+   "K_main": 63,
+   "assumption": "K extra selected prioritised districts, each with no bus delivered or operating, added to the selected arm; non-selected arm unchanged; raw (unadjusted) difference because the extra districts have no state",
+   "baseline_sample_368_selected_917_non_selected": {
+    "n_selected": 368,
+    "n_non_selected": 917,
+    "selected_with_bus": 309,
+    "share_selected_baseline": 0.8397,
+    "share_non_selected": 0.0796,
+    "raw_difference_share_baseline": 0.7601,
+    "mean_buses_selected_baseline": 5.3641,
+    "mean_buses_non_selected": 0.4656,
+    "raw_difference_mean_buses_baseline": 4.8985,
+    "K=63": {
+     "n_selected": 431,
+     "share_selected": 0.7169,
+     "raw_difference_share": 0.6373,
+     "mean_buses_selected": 4.58,
+     "raw_difference_mean_buses": 4.1144
+    },
+    "K=65": {
+     "n_selected": 433,
+     "share_selected": 0.7136,
+     "raw_difference_share": 0.634,
+     "mean_buses_selected": 4.5589,
+     "raw_difference_mean_buses": 4.0932
+    }
+   },
+   "informative_states_365_selected_917_non_selected": {
+    "n_selected": 365,
+    "n_non_selected": 917,
+    "selected_with_bus": 306,
+    "share_selected_baseline": 0.8384,
+    "share_non_selected": 0.0796,
+    "raw_difference_share_baseline": 0.7587,
+    "mean_buses_selected_baseline": 5.2685,
+    "mean_buses_non_selected": 0.4656,
+    "raw_difference_mean_buses_baseline": 4.8028,
+    "K=63": {
+     "n_selected": 428,
+     "share_selected": 0.715,
+     "raw_difference_share": 0.6353,
+     "mean_buses_selected": 4.493,
+     "raw_difference_mean_buses": 4.0273
+    },
+    "K=65": {
+     "n_selected": 430,
+     "share_selected": 0.7116,
+     "raw_difference_share": 0.632,
+     "mean_buses_selected": 4.4721,
+     "raw_difference_mean_buses": 4.0064
+    }
+   }
+  }
+ },
+ "item4_cost_relabelled": {
+  "a_award_at_selection_per_additional_bus": {
+   "label": "total award at selection (federal rebate awarded in October 2022, not money spent) for the 365 selected districts in the estimation sample, divided by 365 x 4.8157",
+   "numerator_usd": 812720000,
+   "districts": 365,
+   "denominator_additional_buses": 1757.73,
+   "difference_per_district": 4.8157,
+   "se": 0.5177,
+   "point": 462369.0,
+   "low_(difference_plus_1.96se)": 381901.0,
+   "high_(difference_minus_1.96se)": 585800.0,
+   "reproduces_462369_[381901,585800]": true
+  },
+  "b_proxy_for_funds_not_spent": {
+   "label": "numerator with the awards of selected districts that have no 2022-round bus at any stage (awarded, ordered, delivered or operating) in the adoption data removed; a proxy for funds not spent; denominator unchanged",
+   "districts_removed": 56,
+   "dollars_removed": 76120000,
+   "numerator_usd": 736600000,
+   "buses_awarded_by_removed_districts": 274,
+   "removed_by_fuel_class": {
+    "electric_only": 42,
+    "non_electric": 14
+   },
+   "dollars_removed_by_fuel_class": {
+    "electric_only": 73540000,
+    "non_electric": 2580000
+   },
+   "note": "the adoption data track electric buses only, so the 14 non-electric (CNG/propane) awards are always 'no 2022-round bus'; the plan's desk review quoted about 43 districts / USD 75 million on another basis, not recomputed here",
+   "point": 419063.0,
+   "low_(difference_plus_1.96se)": 346131.0,
+   "high_(difference_minus_1.96se)": 530933.0
+  },
+  "c_inspector_general_totals": {
+   "quoted_from": "research_notes/School bus lottery prior work/notes.md item 9, EPA OIG 26-N-0021 Summary Report, 1 Apr 2026: '2022 rebate: $865m, 2,328 buses (2,211 electric); 261 of 368 districts (71%) had completed closeout as of Oct 2025'; item 5, EPA OIG 25-P-0007: 'Audit of $836m; as of June 2024 only 22 of 360 (6.1%) recipients had completed closeout'",
+   "26-N-0021": {
+    "dollars": 865000000,
+    "buses": 2328,
+    "electric_buses": 2211,
+    "districts": 368,
+    "dollars_per_bus_all_2328": 371564.0,
+    "dollars_per_electric_bus_2211": 391226.0
+   },
+   "25-P-0007": {
+    "dollars": 836000000,
+    "recipients": 360,
+    "buses": null,
+    "dollars_per_bus": null,
+    "note": "the notes give no bus count for this report; dollars per bus not computed"
+   },
+   "not_used_in_the_estimates": true
+  },
+  "any_stage_dollar_figure": "dropped per the plan; not computed"
+ },
+ "item5_bootstrap": {
+  "design": "2,000 draws; districts resampled with replacement within state x arm among the 368 selected and 917 non-selected prioritised districts in the WRI district sheet (the R65 sample); districts without a county class (3) drop out after resampling; per draw: additional buses by class = (mean delivered-or-operating, selected - non-selected) x n selected in the class (raw, as R65), shares = class / sum, overall benefit per additional bus = sum(additional buses x total benefit per bus) / sum(additional buses), base variant (health + climate 40,400), published values and miles factor 156,214 exactly as r65_published_benefit.py",
+  "point_values_reproduce_stored_R65": true,
+  "draws": 2000,
+  "seed": 20261205,
+  "draws_with_a_class_lacking_either_arm_(additional_buses_set_to_0_for_that_class)": 0,
+  "draws_with_nonpositive_total_additional_buses": 0,
+  "per_class": {
+   "Large central metro": {
+    "additional_buses_raw": {
+     "p2.5": 139.3768,
+     "p97.5": 425.8759,
+     "bootstrap_median": 266.9264,
+     "bootstrap_sd": 71.9993,
+     "point": 270.3896,
+     "stored_R65": 270.3896
+    },
+    "share_of_additional_buses": {
+     "p2.5": 0.0826,
+     "p97.5": 0.2256,
+     "bootstrap_median": 0.1468,
+     "bootstrap_sd": 0.0361,
+     "point": 0.1497,
+     "stored_R65": 0.1497
+    }
+   },
+   "Large fringe metro": {
+    "additional_buses_raw": {
+     "p2.5": 122.0321,
+     "p97.5": 340.97,
+     "bootstrap_median": 215.6475,
+     "bootstrap_sd": 56.5309,
+     "point": 219.1299,
+     "stored_R65": 219.1299
+    },
+    "share_of_additional_buses": {
+     "p2.5": 0.069,
+     "p97.5": 0.1838,
+     "bootstrap_median": 0.1202,
+     "bootstrap_sd": 0.0296,
+     "point": 0.1213,
+     "stored_R65": 0.1213
+    }
+   },
+   "Medium metro": {
+    "additional_buses_raw": {
+     "p2.5": 226.8564,
+     "p97.5": 525.3635,
+     "bootstrap_median": 367.6803,
+     "bootstrap_sd": 76.4285,
+     "point": 366.8759,
+     "stored_R65": 366.8759
+    },
+    "share_of_additional_buses": {
+     "p2.5": 0.1296,
+     "p97.5": 0.2792,
+     "bootstrap_median": 0.2032,
+     "bootstrap_sd": 0.0384,
+     "point": 0.2031,
+     "stored_R65": 0.2031
+    }
+   },
+   "Small metro": {
+    "additional_buses_raw": {
+     "p2.5": 142.3041,
+     "p97.5": 357.924,
+     "bootstrap_median": 241.697,
+     "bootstrap_sd": 54.7552,
+     "point": 244.0,
+     "stored_R65": 244.0
+    },
+    "share_of_additional_buses": {
+     "p2.5": 0.0808,
+     "p97.5": 0.1933,
+     "bootstrap_median": 0.1347,
+     "bootstrap_sd": 0.0291,
+     "point": 0.1351,
+     "stored_R65": 0.1351
+    }
+   },
+   "Micropolitan": {
+    "additional_buses_raw": {
+     "p2.5": 220.0845,
+     "p97.5": 406.1448,
+     "bootstrap_median": 308.4597,
+     "bootstrap_sd": 47.7014,
+     "point": 310.9677,
+     "stored_R65": 310.9677
+    },
+    "share_of_additional_buses": {
+     "p2.5": 0.1199,
+     "p97.5": 0.2284,
+     "bootstrap_median": 0.1711,
+     "bootstrap_sd": 0.0272,
+     "point": 0.1721,
+     "stored_R65": 0.1721
+    }
+   },
+   "Non-core": {
+    "additional_buses_raw": {
+     "p2.5": 294.4557,
+     "p97.5": 499.1217,
+     "bootstrap_median": 392.3249,
+     "bootstrap_sd": 52.514,
+     "point": 395.2353,
+     "stored_R65": 395.2353
+    },
+    "share_of_additional_buses": {
+     "p2.5": 0.163,
+     "p97.5": 0.2796,
+     "bootstrap_median": 0.2175,
+     "bootstrap_sd": 0.0296,
+     "point": 0.2188,
+     "stored_R65": 0.2188
+    }
+   }
+  },
+  "combined_shares": {
+   "small_metro_micropolitan_non_core_(4+5+6)": {
+    "p2.5": 0.442,
+    "p97.5": 0.613,
+    "bootstrap_median": 0.5251,
+    "bootstrap_sd": 0.0432,
+    "point": 0.526
+   },
+   "micropolitan_non_core_(5+6)": {
+    "p2.5": 0.3144,
+    "p97.5": 0.4702,
+    "bootstrap_median": 0.3888,
+    "bootstrap_sd": 0.0393,
+    "point": 0.3909
+   }
+  },
+  "benefit_per_additional_bus_usd_by_vintage_case": {
+   "MY2010": {
+    "case": "model year 2010 diesel bus replaced",
+    "point": 51248.75,
+    "stored_R65": 51248.75,
+    "p2.5": 49847.08,
+    "p97.5": 52800.54,
+    "bootstrap_median": 51221.02,
+    "bootstrap_sd": 755.83
+   },
+   "MY2005": {
+    "case": "model year 2005 diesel bus replaced",
+    "point": 115871.12,
+    "stored_R65": 115871.12,
+    "p2.5": 105341.42,
+    "p97.5": 127630.17,
+    "bootstrap_median": 115623.8,
+    "bootstrap_sd": 5715.98
+   },
+   "fleet2017": {
+    "case": "average 2017 diesel fleet replaced",
+    "point": 77275.61,
+    "stored_R65": 77275.61,
+    "p2.5": 73184.14,
+    "p97.5": 81748.32,
+    "bootstrap_median": 77210.95,
+    "bootstrap_sd": 2160.23
+   }
+  },
+  "stored_R65_combined_shares_from_json": {
+   "small_metro_micropolitan_non_core": 0.526,
+   "micropolitan_non_core": 0.3909
+  }
+ },
+ "not_computed_as_specified_or_caveats": [
+  "Item 1 (ii): the selectee list carries no priority flag; the price-per-bus indicator is used and its 'either' category (16 matched selectees) is shown two ways (excluded; counted prioritised). That choice is not in the plan.",
+  "Item 1: randomisation p uses the R54b setting (seed 45, 1,000 draws) on each sample's own permutation matrix.",
+  "Item 3: 'neither' counts rest on '~2,000' applications (approximate) and on 391 rows on disk; the bound is raw (unadjusted) because the added districts have no state.",
+  "Item 4(c): the notes give no bus count for OIG 25-P-0007, so dollars per bus is computed only from 26-N-0021.",
+  "Item 5: three districts without a county class drop out after resampling, as in R65; a class with no selected or no non-selected district in a draw contributes 0 additional buses (count of such draws reported)."
+ ]
+}
