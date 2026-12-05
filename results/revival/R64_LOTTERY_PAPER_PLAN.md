@@ -479,3 +479,14 @@ is 76 points as recorded, with each threat's size shown.
    the adoption data show a delivered bus in 4 districts where the inventory shows none, which the date gap alone
    can explain. Massachusetts gives a state total only; the California files on disk are totals or not present.
    **New York remains the only validation of the non-selected group's buses.**
+
+## Independent re-creation of R54c and R66 items 1–4 (2026-12-05)
+A second analyst rebuilt both from raw files with an independently written waitlist parser (1,546 rows, 928 flagged
+as priority, of which 900 are on the May 2022 list). They had seen the R54c headline in a section title.
+* R54c: +76.97 points (SE 3.44) and +4.695 buses (SE 0.515), identical; selection shares 29.0% and 19.1%,
+  identical; balance p = 0.131, identical; permutation p 0.55 against 0.54.
+* R66: May-list rule 365 / 889 in states with both arms, +76.0 points (3.4), +4.76 buses (0.51), any stage +63.1
+  (3.4): identical. Buses requested p = 0.317, identical. 63 applications on neither list, identical; the bound is
+  63.5 points on 365 selected districts and 63.7 on 368; placing all 63 in one state instead of proportionally
+  gives up to 68. Cost 462,371 and 419,065 against 462,369 and 419,063 (rounding of the divisor).
+* Not independently rebuilt: the matching of selectee names to district IDs (re-created once under R54b and reused).
