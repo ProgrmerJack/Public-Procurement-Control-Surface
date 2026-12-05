@@ -63,3 +63,34 @@ If the gate fails, the result is recorded in `FAILURES.md` and the design is clo
 * Others have used the same satellite record to describe the switch-off wave (Beaudet, Kyba and Castets). The
   contribution here is the exposure contrast, which a search did not find published.
 * All communes received a partial price buffer in 2023, so the 2022 contrast is the cleanest.
+
+## Gate result (2026-12-05, pre-2022 data only; `results/revival/r49_street_light_gate.json`)
+| Bar | Result |
+|---|---|
+| At least 1,500 classifiable communes per band | 3,312 (6–9 employees) and 4,507 (10–19) |
+| Placebo half-width at most 2.5 points | 1.15 points; placebo estimate −0.03 (SE 0.65) |
+| At least half book their own electricity spending | 82% and 96% |
+
+* Pre-2022 switch-off share: 30.2% and 29.7%. Radiance pre-trends relative to 2018: within ±0.022 log points
+  (largest in 2014–15); zero within 0.005 on the arcsinh scale. Fake line (20–49 against 10–19): −0.53 points, p 0.37.
+* The headcount line binds, as expected: 99.4% of communes with receipts of EUR 1.5–2.5 million have ten or more
+  employees.
+* The gate passes. The estimate may be run.
+
+## Amendment before estimation (2026-12-05; no post-2021 outcome has been compared across groups)
+What the gate showed about exposure, and what follows:
+* **Headcount is measured in 2024, not 2021.** No historical band is open. The band is therefore a noisy marker of
+  2021–22 tariff status, and eligibility was self-attested in full-time equivalents, which the register does not
+  record. The estimate is an intention-to-treat effect of the band and understates the effect of actual exposure.
+* **About three quarters of communes in both bands belong to a grouping that holds the lighting competence,** and
+  the accounts do not show who pays the lighting bill. This also dilutes the contrast.
+* **So the first stage is run first and decides whether the outcome is read at all.** First stage: change in
+  electricity spending per inhabitant (account 60612) from 2021 to 2023, band 10–19 minus band 6–9, with
+  département fixed effects and randomisation inference. If it is not positive with a randomisation p below 0.05,
+  the design is closed as "exposure not separable" and the switch-off contrast is reported only as descriptive.
+* **Sample:** classifiable communes only (the placebo was clean there and not when too-dim communes were added).
+* **Order and outputs, fixed:** (1) first stage; (2) switch-off 2022Q3–2023Q4 among communes not switched off
+  before 2022; (3) monthly radiance event study from 2022-09; (4) persistence, 2024 and 2025; (5) fake line at 20
+  employees on the same post-2021 outcomes; (6) the local version around the personnel-spending level where the
+  band changes. All six are reported whatever they show.
+* **Not claimed in any case:** energy saved or biodiversity effects. The outcome is satellite-detected darkness.

@@ -1,0 +1,1023 @@
+{
+ "script": "scripts/revival/r49_street_light_gate.py",
+ "seed": 45,
+ "n_draws": 1000,
+ "masking": "All radiance months and switch-off dates from 2022-01 onward are discarded at load. Only the boolean `classifiable` (Cerema class != HT) derived from the full series is retained; full class letters are not.",
+ "dates": {
+  "today": "2026-12-05",
+  "placebo_event": "2019-09",
+  "placebo_window": "2019-07..2020-12 (2019Q3-2020Q4)",
+  "at_risk": "no extinction date before 2019-07"
+ },
+ "load_log": {
+  "cerema_n": 34875,
+  "ofgl_rows_2021": 34965,
+  "sirene_rows": 37775,
+  "sirene_band_year_counts": {
+   "2024": 34759,
+   "nan": 3016
+  },
+  "dgfip_2019_rows": 30674,
+  "dgfip_2019_principal_rows": 29058,
+  "dgfip_2020_rows": 30697,
+  "dgfip_2020_principal_rows": 29076,
+  "dgfip_2021_rows": 30635,
+  "dgfip_2021_principal_rows": 29007,
+  "banatic_commune_members": 34875
+ },
+ "step1_headcount_source": {
+  "source": "Insee Sirene legal-unit file (legal category 7210 = commune; siege rows), read through the public OpenDataSoft mirror public.opendatasoft.com dataset economicref-france-sirene-v3 (no key, no login); NOT through recherche-entreprises.api.gouv.fr, which closed the connection (curl 35, 'Connection reset by peer', ws_closed_mid_exchange at the egress proxy) on two attempts. api.insee.fr needs registration and was not used.",
+  "field": "trancheEffectifsUniteLegale (legal-unit band), with anneeEffectifsUniteLegale",
+  "reference_year_of_band": "2024 for every band that is filled (sirene file column anneeeffectifsunitelegale); it is the latest year, NOT 2021 (the year the administration judged). Data processed 2025-12 per the file.",
+  "reference_year_counts_in_file": {
+   "2024": 34759,
+   "nan": 3016
+  },
+  "historical_field": "None usable: the file has only the current band and `nombreperiodesunitelegale` (number of history periods); no earlier band values. The recherche-entreprises route that might expose history was unreachable.",
+  "base_communes_ofgl_2021": 34965,
+  "base_with_sirene_record": 34964,
+  "base_with_band_filled": 34964,
+  "base_band_missing": 1,
+  "base_band_missing_because_no_sirene_row": 1,
+  "base_siren_ceased_in_sirene": 171,
+  "band_counts_all_base_communes": {
+   "3-5": 9967,
+   "10-19": 5661,
+   "6-9": 5155,
+   "20-49": 4858,
+   "1-2": 4744,
+   "50-99": 1881,
+   "100-199": 1123,
+   "250-499": 514,
+   "non-employer": 291,
+   "500-999": 269,
+   "200-249": 233,
+   "1000-1999": 148,
+   "2000-4999": 76,
+   "0": 36,
+   "5000-9999": 5,
+   "10000+": 3,
+   "nan": 1
+  },
+  "headcount_proxy_used": false,
+  "frame_siren_ceased_in_sirene": 34,
+  "frame_siren_ceased_by_band": {
+   "6-9": 13,
+   "10-19": 21
+  }
+ },
+ "step2_frame": {
+  "definition": "Sirene band in {6-9, 10-19} and OFGL 2021 consolidated operating receipts <= EUR 2,000,000",
+  "receipts_measure": "OFGL 'Recettes de fonctionnement', montant (principal + annex - flows), 2021",
+  "by_band": {
+   "6-9": {
+    "N_band_all_receipts": 5155,
+    "N_receipts_le_2M": 5153,
+    "N_receipts_gt_2M": 2,
+    "share_receipts_gt_2M": 0.0003879728419010669,
+    "N_receipts_missing": 0,
+    "median_population": 439.0,
+    "median_receipts_2021_eur": 337503.97,
+    "median_receipts_bp_2021_eur": 323156.78,
+    "N_receipts_bp_le_2M_sensitivity": 5154,
+    "N_in_cerema_file": 5145,
+    "N_not_in_cerema_file": 8,
+    "N_too_dim_HT": 1833,
+    "N_classifiable": 3312,
+    "share_too_dim_among_in_cerema": 0.356268221574344,
+    "gate_bar_ge_1500_classifiable": true
+   },
+   "10-19": {
+    "N_band_all_receipts": 5661,
+    "N_receipts_le_2M": 5624,
+    "N_receipts_gt_2M": 37,
+    "share_receipts_gt_2M": 0.006535947712418301,
+    "N_receipts_missing": 0,
+    "median_population": 774.5,
+    "median_receipts_2021_eur": 607573.97,
+    "median_receipts_bp_2021_eur": 572954.87,
+    "N_receipts_bp_le_2M_sensitivity": 5641,
+    "N_in_cerema_file": 5616,
+    "N_not_in_cerema_file": 8,
+    "N_too_dim_HT": 1109,
+    "N_classifiable": 4507,
+    "share_too_dim_among_in_cerema": 0.19747150997150997,
+    "gate_bar_ge_1500_classifiable": true
+   }
+  },
+  "class_reporting_note": "Class distribution collapsed to HT (too dim) vs classifiable. The remaining class letters encode post-2021 events and a per-band tabulation of them would be a post-2021 outcome comparison across exposure groups, so it is not produced."
+ },
+ "step2_binding_condition": {
+  "cross_tab_all_communes_with_band": {
+   "headcount<10": {
+    "receipts<=2M": 20182,
+    "receipts>2M": 11
+   },
+   "headcount>=10": {
+    "receipts<=2M": 9661,
+    "receipts>2M": 5110
+   }
+  },
+  "note": "communes with headcount<10 and receipts>2M lose the regulated tariff through receipts only; communes with headcount>=10 and receipts<=2M lose it through headcount only",
+  "n_lose_by_receipts_only": 11,
+  "n_lose_by_headcount_only": 9661,
+  "n_lose_by_both": 5110,
+  "n_keep_eligibility_on_both_tests": 20182,
+  "band_10_19": {
+   "N": 5661,
+   "receipts_gt_2M": 37,
+   "share_receipts_gt_2M": 0.006535947712418301
+  },
+  "band_6_9": {
+   "N": 5155,
+   "receipts_gt_2M": 2,
+   "share_receipts_gt_2M": 0.0003879728419010669
+  },
+  "receipts_1.5_to_2.5M": {
+   "N_communes_with_band": 2062,
+   "share_headcount_ge10": 0.9936954413191077,
+   "share_headcount_lt10": 0.006304558680892337,
+   "share_band_6_9": 0.004364694471387003,
+   "share_band_10_19": 0.0475266731328807
+  }
+ },
+ "step5_local_first_stage": {
+  "running_variable": "OFGL 'Frais de personnel' 2021 (montant, consolidated), communes of the frame with spending > 0",
+  "n_frame_with_positive_personnel": 10762,
+  "conversion": "c* = personnel spending at which a logistic fit of P(band 10-19 | band in {6-9,10-19}) on log spending equals 0.5. It is an empirical conversion from the 2024 band, NOT a legal or payroll definition of ten employees.",
+  "logit_intercept": -36.9688446732185,
+  "logit_slope_per_log_point": 3.1246136702569327,
+  "c_star_eur": 137515.64478549807,
+  "median_personnel_band_6_9_eur": 100471.72,
+  "median_personnel_band_10_19_eur": 209528.83000000002,
+  "spending_ratio_at_P25": 0.7035619131134282,
+  "spending_ratio_at_P75": 1.4213390198664437,
+  "spending_ratio_at_P10": 0.4949993655838262,
+  "spending_ratio_at_P90": 2.02020460939491,
+  "share_band_10_19_ratio_0.7_to_1.0": 0.28171021377672206,
+  "share_band_10_19_ratio_1.0_to_1.3": 0.555370061213133,
+  "share_of_band_6_9_above_c_star": 0.23746599300427518,
+  "share_of_band_10_19_below_c_star": 0.17236467236467237,
+  "bins": [
+   {
+    "ratio_to_c_star": "[0.0,0.4)",
+    "N_band_6_9": 839,
+    "N_band_10_19": 94,
+    "share_band_10_19": 0.1007502679528403,
+    "N_classifiable": 535
+   },
+   {
+    "ratio_to_c_star": "[0.4,0.5)",
+    "N_band_6_9": 443,
+    "N_band_10_19": 75,
+    "share_band_10_19": 0.14478764478764478,
+    "N_classifiable": 311
+   },
+   {
+    "ratio_to_c_star": "[0.5,0.6)",
+    "N_band_6_9": 561,
+    "N_band_10_19": 90,
+    "share_band_10_19": 0.1382488479262673,
+    "N_classifiable": 415
+   },
+   {
+    "ratio_to_c_star": "[0.6,0.7)",
+    "N_band_6_9": 569,
+    "N_band_10_19": 116,
+    "share_band_10_19": 0.16934306569343066,
+    "N_classifiable": 434
+   },
+   {
+    "ratio_to_c_star": "[0.7,0.8)",
+    "N_band_6_9": 530,
+    "N_band_10_19": 171,
+    "share_band_10_19": 0.24393723252496433,
+    "N_classifiable": 475
+   },
+   {
+    "ratio_to_c_star": "[0.8,0.9)",
+    "N_band_6_9": 514,
+    "N_band_10_19": 191,
+    "share_band_10_19": 0.27092198581560284,
+    "N_classifiable": 494
+   },
+   {
+    "ratio_to_c_star": "[0.9,1.0)",
+    "N_band_6_9": 468,
+    "N_band_10_19": 231,
+    "share_band_10_19": 0.33047210300429186,
+    "N_classifiable": 488
+   },
+   {
+    "ratio_to_c_star": "[1.0,1.1)",
+    "N_band_6_9": 349,
+    "N_band_10_19": 284,
+    "share_band_10_19": 0.4486571879936809,
+    "N_classifiable": 450
+   },
+   {
+    "ratio_to_c_star": "[1.1,1.2)",
+    "N_band_6_9": 237,
+    "N_band_10_19": 361,
+    "share_band_10_19": 0.6036789297658863,
+    "N_classifiable": 453
+   },
+   {
+    "ratio_to_c_star": "[1.2,1.3)",
+    "N_band_6_9": 213,
+    "N_band_10_19": 353,
+    "share_band_10_19": 0.6236749116607774,
+    "N_classifiable": 432
+   },
+   {
+    "ratio_to_c_star": "[1.3,1.5)",
+    "N_band_6_9": 244,
+    "N_band_10_19": 758,
+    "share_band_10_19": 0.7564870259481038,
+    "N_classifiable": 766
+   },
+   {
+    "ratio_to_c_star": "[1.5,1.7)",
+    "N_band_6_9": 98,
+    "N_band_10_19": 703,
+    "share_band_10_19": 0.8776529338327091,
+    "N_classifiable": 627
+   },
+   {
+    "ratio_to_c_star": "[1.7,2.0)",
+    "N_band_6_9": 53,
+    "N_band_10_19": 894,
+    "share_band_10_19": 0.9440337909186906,
+    "N_classifiable": 792
+   },
+   {
+    "ratio_to_c_star": "[2.0,2.5)",
+    "N_band_6_9": 20,
+    "N_band_10_19": 828,
+    "share_band_10_19": 0.9764150943396226,
+    "N_classifiable": 719
+   },
+   {
+    "ratio_to_c_star": "[2.5,1000000000.0)",
+    "N_band_6_9": 8,
+    "N_band_10_19": 467,
+    "share_band_10_19": 0.9831578947368421,
+    "N_classifiable": 415
+   }
+  ],
+  "within_plus_minus_30pct": {
+   "N": 3902,
+   "N_band_6_9": 2311,
+   "N_band_10_19": 1591,
+   "N_in_cerema": 3897,
+   "N_classifiable": 2792,
+   "N_classifiable_band_6_9": 1553,
+   "N_classifiable_band_10_19": 1239
+  },
+  "reading_aid": "A sharp first stage would show share_band_10_19 jumping from near 0 to near 1 within a narrow ratio range."
+ },
+ "step3_who_pays": {
+  "note": "60612 covers buildings as well as lighting. 'Positive own spending' = net debit on account 60612 in the commune's PRINCIPAL budget (cbudg=1) joined on SIREN; a commune with no row that year is counted as zero (the extract holds only 60612 rows, so 'no row' = no balance on that account OR no filing; not separable). BANATIC membership is the 2026 export, not 2021. Primary reading of the bar = positive in all three years 2019-2021; any-year and 2021-only are reported as alternatives.",
+  "gate_bar": "at least half of communes near the line book electricity spending of their own",
+  "band_6-9_frame": {
+   "N": 5153,
+   "share_positive_all_three_years_2019_2021_principal_budget": 0.816029497380167,
+   "share_positive_any_year_2019_2021_principal_budget": 0.8274791383660004,
+   "share_positive_2021_principal_budget": 0.8208810401707743,
+   "share_positive_2019": 0.8222394721521444,
+   "share_positive_2020": 0.8237919658451388,
+   "share_positive_any_year_all_budgets": 0.8274791383660004,
+   "share_positive_all_three_years_all_budgets": 0.816029497380167,
+   "median_eur_per_inhabitant_mean_2019_2021_among_positive_any_year": 23.86082255515665,
+   "median_eur_per_inhabitant_2021_among_positive_2021": 24.536284797130456,
+   "median_eur_2021_among_positive_2021": 11581.535,
+   "share_in_grouping_with_lighting_competence_strict_OUI": 0.7572287987580051,
+   "share_in_grouping_with_lighting_competence_broad_incl_delegue_interet_communautaire": 0.7770230933436832,
+   "share_in_syndicate_type_grouping_with_lighting_competence": 0.7147292839122841,
+   "share_in_epci_type_grouping_with_lighting_competence": 0.09916553464001553,
+   "share_member_of_any_banatic_grouping": 0.9974771977488841,
+   "share_positive_all3_and_not_in_lighting_grouping_strict": 0.20163011837764408,
+   "share_positive_any_and_not_in_lighting_grouping_strict": 0.20492916747525713,
+   "share_no_60612_row_in_any_of_3_years": 0.1725208616339996
+  },
+  "band_6-9_frame_classifiable": {
+   "N": 3312,
+   "share_positive_all_three_years_2019_2021_principal_budget": 0.8288043478260869,
+   "share_positive_any_year_2019_2021_principal_budget": 0.8396739130434783,
+   "share_positive_2021_principal_budget": 0.832427536231884,
+   "share_positive_2019": 0.8354468599033816,
+   "share_positive_2020": 0.836352657004831,
+   "share_positive_any_year_all_budgets": 0.8396739130434783,
+   "share_positive_all_three_years_all_budgets": 0.8288043478260869,
+   "median_eur_per_inhabitant_mean_2019_2021_among_positive_any_year": 25.460464480874318,
+   "median_eur_per_inhabitant_2021_among_positive_2021": 26.009579158316633,
+   "median_eur_2021_among_positive_2021": 12919.93,
+   "share_in_grouping_with_lighting_competence_strict_OUI": 0.7306763285024155,
+   "share_in_grouping_with_lighting_competence_broad_incl_delegue_interet_communautaire": 0.7527173913043478,
+   "share_in_syndicate_type_grouping_with_lighting_competence": 0.6784420289855072,
+   "share_in_epci_type_grouping_with_lighting_competence": 0.09722222222222222,
+   "share_member_of_any_banatic_grouping": 0.998792270531401,
+   "share_positive_all3_and_not_in_lighting_grouping_strict": 0.2318840579710145,
+   "share_positive_any_and_not_in_lighting_grouping_strict": 0.2346014492753623,
+   "share_no_60612_row_in_any_of_3_years": 0.16032608695652173
+  },
+  "band_6-9_within_30pct_of_c_star": {
+   "N": 2311,
+   "share_positive_all_three_years_2019_2021_principal_budget": 0.8680225010817828,
+   "share_positive_any_year_2019_2021_principal_budget": 0.8771094764171354,
+   "share_positive_2021_principal_budget": 0.8719169190826482,
+   "share_positive_2019": 0.8723496321938555,
+   "share_positive_2020": 0.8745131977498918,
+   "share_positive_any_year_all_budgets": 0.8771094764171354,
+   "share_positive_all_three_years_all_budgets": 0.8680225010817828,
+   "median_eur_per_inhabitant_mean_2019_2021_among_positive_any_year": 24.640277078085642,
+   "median_eur_per_inhabitant_2021_among_positive_2021": 25.27239316239316,
+   "median_eur_2021_among_positive_2021": 13295.2,
+   "share_in_grouping_with_lighting_competence_strict_OUI": 0.7702293379489399,
+   "share_in_grouping_with_lighting_competence_broad_incl_delegue_interet_communautaire": 0.7940285590653396,
+   "share_in_syndicate_type_grouping_with_lighting_competence": 0.7265253137170056,
+   "share_in_epci_type_grouping_with_lighting_competence": 0.11207269580268282,
+   "share_member_of_any_banatic_grouping": 0.9987018606663782,
+   "share_positive_all3_and_not_in_lighting_grouping_strict": 0.20250973604500216,
+   "share_positive_any_and_not_in_lighting_grouping_strict": 0.2064041540458676,
+   "share_no_60612_row_in_any_of_3_years": 0.12289052358286456
+  },
+  "band_10-19_frame": {
+   "N": 5624,
+   "share_positive_all_three_years_2019_2021_principal_budget": 0.9598150782361309,
+   "share_positive_any_year_2019_2021_principal_budget": 0.9655049786628734,
+   "share_positive_2021_principal_budget": 0.9635490753911806,
+   "share_positive_2019": 0.9619487908961594,
+   "share_positive_2020": 0.9631934566145093,
+   "share_positive_any_year_all_budgets": 0.9658605974395448,
+   "share_positive_all_three_years_all_budgets": 0.9599928876244666,
+   "median_eur_per_inhabitant_mean_2019_2021_among_positive_any_year": 25.405641531764047,
+   "median_eur_per_inhabitant_2021_among_positive_2021": 26.28645056726094,
+   "median_eur_2021_among_positive_2021": 20817.48,
+   "share_in_grouping_with_lighting_competence_strict_OUI": 0.7544452347083926,
+   "share_in_grouping_with_lighting_competence_broad_incl_delegue_interet_communautaire": 0.7741820768136558,
+   "share_in_syndicate_type_grouping_with_lighting_competence": 0.7032361308677099,
+   "share_in_epci_type_grouping_with_lighting_competence": 0.10384068278805121,
+   "share_member_of_any_banatic_grouping": 0.9962660028449503,
+   "share_positive_all3_and_not_in_lighting_grouping_strict": 0.23648648648648649,
+   "share_positive_any_and_not_in_lighting_grouping_strict": 0.23790896159317212,
+   "share_no_60612_row_in_any_of_3_years": 0.0344950213371266
+  },
+  "band_10-19_frame_classifiable": {
+   "N": 4507,
+   "share_positive_all_three_years_2019_2021_principal_budget": 0.9618371422232084,
+   "share_positive_any_year_2019_2021_principal_budget": 0.967384069225649,
+   "share_positive_2021_principal_budget": 0.965609052584868,
+   "share_positive_2019": 0.9636121588639893,
+   "share_positive_2020": 0.965609052584868,
+   "share_positive_any_year_all_budgets": 0.9678278233858443,
+   "share_positive_all_three_years_all_budgets": 0.962059019303306,
+   "median_eur_per_inhabitant_mean_2019_2021_among_positive_any_year": 26.632699792354753,
+   "median_eur_per_inhabitant_2021_among_positive_2021": 27.29325552364275,
+   "median_eur_2021_among_positive_2021": 22020.675,
+   "share_in_grouping_with_lighting_competence_strict_OUI": 0.7483913911692922,
+   "share_in_grouping_with_lighting_competence_broad_incl_delegue_interet_communautaire": 0.767472820057688,
+   "share_in_syndicate_type_grouping_with_lighting_competence": 0.6915908586642999,
+   "share_in_epci_type_grouping_with_lighting_competence": 0.10516973596627469,
+   "share_member_of_any_banatic_grouping": 0.9980031062791214,
+   "share_positive_all3_and_not_in_lighting_grouping_strict": 0.243177279786998,
+   "share_positive_any_and_not_in_lighting_grouping_strict": 0.24406478810738852,
+   "share_no_60612_row_in_any_of_3_years": 0.03261593077435101
+  },
+  "band_10-19_within_30pct_of_c_star": {
+   "N": 1591,
+   "share_positive_all_three_years_2019_2021_principal_budget": 0.940289126335638,
+   "share_positive_any_year_2019_2021_principal_budget": 0.9478315524827152,
+   "share_positive_2021_principal_budget": 0.9453174104336896,
+   "share_positive_2019": 0.9428032683846638,
+   "share_positive_2020": 0.944688874921433,
+   "share_positive_any_year_all_budgets": 0.9484600879949717,
+   "share_positive_all_three_years_all_budgets": 0.940289126335638,
+   "median_eur_per_inhabitant_mean_2019_2021_among_positive_any_year": 23.15907535103239,
+   "median_eur_per_inhabitant_2021_among_positive_2021": 24.03731331325584,
+   "median_eur_2021_among_positive_2021": 16146.705,
+   "share_in_grouping_with_lighting_competence_strict_OUI": 0.7372721558768071,
+   "share_in_grouping_with_lighting_competence_broad_incl_delegue_interet_communautaire": 0.7517284726587052,
+   "share_in_syndicate_type_grouping_with_lighting_competence": 0.6838466373350094,
+   "share_in_epci_type_grouping_with_lighting_competence": 0.09868007542426147,
+   "share_member_of_any_banatic_grouping": 0.9956002514142049,
+   "share_positive_all3_and_not_in_lighting_grouping_strict": 0.25392834695160277,
+   "share_positive_any_and_not_in_lighting_grouping_strict": 0.25392834695160277,
+   "share_no_60612_row_in_any_of_3_years": 0.05216844751728473
+  },
+  "frame_both_bands": {
+   "N": 10777,
+   "share_positive_all_three_years_2019_2021_principal_budget": 0.8910643036095388,
+   "share_positive_any_year_2019_2021_principal_budget": 0.8995082119328199,
+   "share_positive_2021_principal_budget": 0.8953326528718567,
+   "share_positive_2019": 0.8951470724691473,
+   "share_positive_2020": 0.8965389254894683,
+   "share_positive_any_year_all_budgets": 0.8996937923355294,
+   "share_positive_all_three_years_all_budgets": 0.8911570938108936,
+   "median_eur_per_inhabitant_mean_2019_2021_among_positive_any_year": 24.7715005888236,
+   "median_eur_per_inhabitant_2021_among_positive_2021": 25.571291486291486,
+   "median_eur_2021_among_positive_2021": 16137.32,
+   "share_in_grouping_with_lighting_competence_strict_OUI": 0.7557761900343324,
+   "share_in_grouping_with_lighting_competence_broad_incl_delegue_interet_communautaire": 0.7755405029228913,
+   "share_in_syndicate_type_grouping_with_lighting_competence": 0.7087315579474808,
+   "share_in_epci_type_grouping_with_lighting_competence": 0.10160527048343695,
+   "share_member_of_any_banatic_grouping": 0.996845133153939,
+   "share_positive_all3_and_not_in_lighting_grouping_strict": 0.2198199870093718,
+   "share_positive_any_and_not_in_lighting_grouping_strict": 0.22213974204324025,
+   "share_no_60612_row_in_any_of_3_years": 0.10049178806718011
+  },
+  "within_30pct_of_c_star_both_bands": {
+   "N": 3902,
+   "share_positive_all_three_years_2019_2021_principal_budget": 0.8974884674525884,
+   "share_positive_any_year_2019_2021_principal_budget": 0.9059456688877499,
+   "share_positive_2021_principal_budget": 0.9018452075858534,
+   "share_positive_2019": 0.9010763710917479,
+   "share_positive_2020": 0.9031266017426961,
+   "share_positive_any_year_all_budgets": 0.9062019477191184,
+   "share_positive_all_three_years_all_budgets": 0.8974884674525884,
+   "median_eur_per_inhabitant_mean_2019_2021_among_positive_any_year": 23.851538778877888,
+   "median_eur_per_inhabitant_2021_among_positive_2021": 24.763378803777545,
+   "median_eur_2021_among_positive_2021": 14463.24,
+   "share_in_grouping_with_lighting_competence_strict_OUI": 0.756791389031266,
+   "share_in_grouping_with_lighting_competence_broad_incl_delegue_interet_communautaire": 0.7767811378780113,
+   "share_in_syndicate_type_grouping_with_lighting_competence": 0.7091235263967196,
+   "share_in_epci_type_grouping_with_lighting_competence": 0.10661199384930804,
+   "share_member_of_any_banatic_grouping": 0.9974372116863147,
+   "share_positive_all3_and_not_in_lighting_grouping_strict": 0.22347514095335724,
+   "share_positive_any_and_not_in_lighting_grouping_strict": 0.22578165043567403,
+   "share_no_60612_row_in_any_of_3_years": 0.09405433111225013
+  },
+  "within_30pct_of_c_star_both_bands_classifiable": {
+   "N": 2792,
+   "share_positive_all_three_years_2019_2021_principal_budget": 0.9007879656160458,
+   "share_positive_any_year_2019_2021_principal_budget": 0.910458452722063,
+   "share_positive_2021_principal_budget": 0.9054441260744985,
+   "share_positive_2019": 0.9050859598853869,
+   "share_positive_2020": 0.9072349570200573,
+   "share_positive_any_year_all_budgets": 0.9108166189111748,
+   "share_positive_all_three_years_all_budgets": 0.9007879656160458,
+   "median_eur_per_inhabitant_mean_2019_2021_among_positive_any_year": 25.11034135491303,
+   "median_eur_per_inhabitant_2021_among_positive_2021": 25.9181405657948,
+   "median_eur_2021_among_positive_2021": 15651.220000000001,
+   "share_in_grouping_with_lighting_competence_strict_OUI": 0.7306590257879656,
+   "share_in_grouping_with_lighting_competence_broad_incl_delegue_interet_communautaire": 0.7503581661891118,
+   "share_in_syndicate_type_grouping_with_lighting_competence": 0.6751432664756447,
+   "share_in_epci_type_grouping_with_lighting_competence": 0.09992836676217765,
+   "share_member_of_any_banatic_grouping": 0.9989255014326648,
+   "share_positive_all3_and_not_in_lighting_grouping_strict": 0.24785100286532952,
+   "share_positive_any_and_not_in_lighting_grouping_strict": 0.25,
+   "share_no_60612_row_in_any_of_3_years": 0.08954154727793696
+  }
+ },
+ "step4a_pre2022_switch_off_shares": {
+  "denominator": "classifiable communes of the frame, matched to Cerema; events = extinction dates <= 2021-12 only",
+  "band_6-9": {
+   "N": 3312,
+   "share_any_switch_off_before_2022": 0.3022342995169082,
+   "cumulative_share_first_switch_off_by_end_of_year": {
+    "2015": 0.06763285024154589,
+    "2016": 0.10628019323671498,
+    "2017": 0.14643719806763286,
+    "2018": 0.20018115942028986,
+    "2019": 0.2442632850241546,
+    "2020": 0.267512077294686,
+    "2021": 0.3022342995169082
+   },
+   "share_of_all_first_switch_off_in_year": {
+    "2015": 0.051328502415458936,
+    "2016": 0.03864734299516908,
+    "2017": 0.04015700483091787,
+    "2018": 0.05374396135265701,
+    "2019": 0.044082125603864736,
+    "2020": 0.0232487922705314,
+    "2021": 0.034722222222222224
+   },
+   "first_switch_off_rate_among_not_yet_switched_off": {
+    "2015": 0.0521792510742787,
+    "2016": 0.04145077720207254,
+    "2017": 0.04493243243243243,
+    "2018": 0.0629642730810046,
+    "2019": 0.05511513778784447,
+    "2020": 0.03076308429884139,
+    "2021": 0.04740313272877164
+   },
+   "share_with_events_before_2015_(first_ext_in_2014)": 0.016304347826086956
+  },
+  "band_10-19": {
+   "N": 4507,
+   "share_any_switch_off_before_2022": 0.29731528733081874,
+   "cumulative_share_first_switch_off_by_end_of_year": {
+    "2015": 0.06944752607055692,
+    "2016": 0.1096072775682272,
+    "2017": 0.14932327490570224,
+    "2018": 0.1961393388063013,
+    "2019": 0.23430219658309295,
+    "2020": 0.26336809407588196,
+    "2021": 0.29731528733081874
+   },
+   "share_of_all_first_switch_off_in_year": {
+    "2015": 0.05302862214333259,
+    "2016": 0.04015975149767029,
+    "2017": 0.03971599733747504,
+    "2018": 0.046816063900599066,
+    "2019": 0.03816285777679166,
+    "2020": 0.029065897492788994,
+    "2021": 0.03394719325493677
+   },
+   "first_switch_off_rate_among_not_yet_switched_off": {
+    "2015": 0.053913828107376494,
+    "2016": 0.043156890796375774,
+    "2017": 0.04460503364066783,
+    "2018": 0.055033907146583204,
+    "2019": 0.04747446867237096,
+    "2020": 0.03796001159084324,
+    "2021": 0.04608433734939759
+   },
+   "share_with_events_before_2015_(first_ext_in_2014)": 0.016418903927224317
+  },
+  "sensitivity_all_frame_communes_incl_HT_share_any_before_2022": {
+   "6-9": 0.1945578231292517,
+   "10-19": 0.2386039886039886
+  }
+ },
+ "step4b_placebo_switch_off_2019_09": {
+  "outcome": "any extinction dated 2019-07..2020-12, among communes with no extinction before 2019-07",
+  "contrast": "band 10-19 minus band 6-9, department fixed effects, SE clustered by department, RI = permute band within department",
+  "main_classifiable_frame": {
+   "n": 6143,
+   "n_treated": 3548,
+   "n_control": 2595,
+   "n_departments": 93,
+   "n_departments_with_both_groups": 92,
+   "mean_y_control": 0.0651252408477842,
+   "mean_y_treated": 0.06426155580608793,
+   "estimate": -0.00027163634623697953,
+   "se_cluster_dept": 0.006525149879881853,
+   "cr1_half_width_1.96se": 0.012789293764568431,
+   "ri_p2.5": -0.010701595917244795,
+   "ri_p97.5": 0.012223489928514486,
+   "ri_half_width": 0.01146254292287964,
+   "ri_two_sided_p": 0.955044955044955,
+   "ri_draws": 1000,
+   "ri_sd": 0.006052056973683206,
+   "estimate_pp": -0.027163634623697953,
+   "se_cluster_dept_pp": 0.6525149879881853,
+   "cr1_half_width_1.96se_pp": 1.2789293764568432,
+   "ri_p2.5_pp": -1.0701595917244795,
+   "ri_p97.5_pp": 1.2223489928514486,
+   "ri_half_width_pp": 1.146254292287964,
+   "ri_sd_pp": 0.6052056973683206,
+   "gate_bar_ri_half_width_le_2.5pp": true
+  },
+  "sensitivity_all_frame_incl_HT": {
+   "n": 9085,
+   "n_treated": 4657,
+   "n_control": 4428,
+   "n_departments": 93,
+   "n_departments_with_both_groups": 92,
+   "mean_y_control": 0.03816621499548329,
+   "mean_y_treated": 0.048958557010951254,
+   "estimate": 0.008985163922242833,
+   "se_cluster_dept": 0.004270221072242668,
+   "cr1_half_width_1.96se": 0.008369633301595628,
+   "ri_p2.5": -0.008745657726209732,
+   "ri_p97.5": 0.00807589101719398,
+   "ri_half_width": 0.008410774371701856,
+   "ri_two_sided_p": 0.030969030969030968,
+   "ri_draws": 1000,
+   "ri_sd": 0.004195982258205705,
+   "estimate_pp": 0.8985163922242834,
+   "se_cluster_dept_pp": 0.4270221072242668,
+   "cr1_half_width_1.96se_pp": 0.8369633301595628,
+   "ri_p2.5_pp": -0.8745657726209731,
+   "ri_p97.5_pp": 0.807589101719398,
+   "ri_half_width_pp": 0.8410774371701856,
+   "ri_sd_pp": 0.4195982258205705,
+   "gate_bar_ri_half_width_le_2.5pp": true
+  }
+ },
+ "step4c_event_study_log_radiance": {
+  "spec": "monthly log radiance 2014-01..2021-12, commune FE + department-by-month FE, band 10-19 x year dummies relative to 2018; separate DiD post coefficient with Post = months >= 2019-09; SE clustered by department; RI permutes band within department. Coefficients in log points (x100 = approx. percent).",
+  "main": {
+   "yearly": {
+    "2014": {
+     "estimate_log_points": 0.022353774843973825,
+     "se_cluster_dept": 0.00986291690333555,
+     "ri_p2.5": -0.02039926094429487,
+     "ri_p97.5": 0.021311328998416174,
+     "ri_half_width": 0.02085529497135552,
+     "ri_two_sided_p": 0.03196803196803197,
+     "ri_draws": 1000,
+     "ri_sd": 0.010345016438858155
+    },
+    "2015": {
+     "estimate_log_points": 0.017439979593458055,
+     "se_cluster_dept": 0.008735748127230214,
+     "ri_p2.5": -0.01799383349931489,
+     "ri_p97.5": 0.017794829294233042,
+     "ri_half_width": 0.017894331396773967,
+     "ri_two_sided_p": 0.058941058941058944,
+     "ri_draws": 1000,
+     "ri_sd": 0.009326438500232787
+    },
+    "2016": {
+     "estimate_log_points": 0.008691941514435234,
+     "se_cluster_dept": 0.006997011784867432,
+     "ri_p2.5": -0.015549839193016522,
+     "ri_p97.5": 0.014100420999928538,
+     "ri_half_width": 0.01482513009647253,
+     "ri_two_sided_p": 0.24975024975024976,
+     "ri_draws": 1000,
+     "ri_sd": 0.0076360145130383765
+    },
+    "2017": {
+     "estimate_log_points": -0.0006196769921601531,
+     "se_cluster_dept": 0.005157666602574758,
+     "ri_p2.5": -0.009909267912489634,
+     "ri_p97.5": 0.010486819325312353,
+     "ri_half_width": 0.010198043618900993,
+     "ri_two_sided_p": 0.9180819180819181,
+     "ri_draws": 1000,
+     "ri_sd": 0.0052101720677644745
+    },
+    "2019": {
+     "estimate_log_points": -0.0066158538513058415,
+     "se_cluster_dept": 0.0057247196771326924,
+     "ri_p2.5": -0.01097930898655781,
+     "ri_p97.5": 0.01084013368965082,
+     "ri_half_width": 0.010909721338104314,
+     "ri_two_sided_p": 0.23776223776223776,
+     "ri_draws": 1000,
+     "ri_sd": 0.005499403168495947
+    },
+    "2020": {
+     "estimate_log_points": 0.0010398823028211627,
+     "se_cluster_dept": 0.008237094608236293,
+     "ri_p2.5": -0.015898579916471086,
+     "ri_p97.5": 0.01584481591158078,
+     "ri_half_width": 0.015871697914025935,
+     "ri_two_sided_p": 0.9140859140859141,
+     "ri_draws": 1000,
+     "ri_sd": 0.008247317005781244
+    },
+    "2021": {
+     "estimate_log_points": -0.015660814919142712,
+     "se_cluster_dept": 0.010734438177851975,
+     "ri_p2.5": -0.019372758169001233,
+     "ri_p97.5": 0.018576187749818434,
+     "ri_half_width": 0.018974472959409835,
+     "ri_two_sided_p": 0.0959040959040959,
+     "ri_draws": 1000,
+     "ri_sd": 0.00951572398753499
+    }
+   },
+   "post_2019_09": {
+    "post_2019-09": {
+     "estimate_log_points": -0.01741730154650206,
+     "se_cluster_dept": 0.009720288892506188,
+     "ri_p2.5": -0.017809778089283836,
+     "ri_p97.5": 0.01643090303600109,
+     "ri_half_width": 0.017120340562642465,
+     "ri_two_sided_p": 0.04795204795204795,
+     "ri_draws": 1000,
+     "ri_sd": 0.008909517720458697
+    }
+   },
+   "n_communes": 6262,
+   "n_departments": 92,
+   "n_treated": 3751,
+   "n_control": 2511,
+   "n_dropped_nonpositive_or_missing_radiance_month": 1557
+  },
+  "sensitivity_asinh_radiance_keeps_nonpositive_months": {
+   "yearly": {
+    "2014": {
+     "estimate_log_points": -0.005162311500052801,
+     "se_cluster_dept": 0.010233922814918571,
+     "ri_p2.5": -0.018491416506482606,
+     "ri_p97.5": 0.017954844923587836,
+     "ri_half_width": 0.018223130715035223,
+     "ri_two_sided_p": 0.5414585414585414,
+     "ri_draws": 1000,
+     "ri_sd": 0.009004522899955498
+    },
+    "2015": {
+     "estimate_log_points": -0.004391735306333603,
+     "se_cluster_dept": 0.008693300699785016,
+     "ri_p2.5": -0.015635363714944374,
+     "ri_p97.5": 0.015357881007351427,
+     "ri_half_width": 0.015496622361147901,
+     "ri_two_sided_p": 0.5954045954045954,
+     "ri_draws": 1000,
+     "ri_sd": 0.007996376750603397
+    },
+    "2016": {
+     "estimate_log_points": -0.0013519308189553795,
+     "se_cluster_dept": 0.0070193834263381286,
+     "ri_p2.5": -0.01278524312994389,
+     "ri_p97.5": 0.011948429158479565,
+     "ri_half_width": 0.012366836144211728,
+     "ri_two_sided_p": 0.8031968031968032,
+     "ri_draws": 1000,
+     "ri_sd": 0.006341209451848055
+    },
+    "2017": {
+     "estimate_log_points": -0.004073913956593973,
+     "se_cluster_dept": 0.004323233732930274,
+     "ri_p2.5": -0.008584399813834695,
+     "ri_p97.5": 0.00819928493812655,
+     "ri_half_width": 0.008391842375980622,
+     "ri_two_sided_p": 0.35364635364635366,
+     "ri_draws": 1000,
+     "ri_sd": 0.0043877563685848515
+    },
+    "2019": {
+     "estimate_log_points": -0.0015050802108662984,
+     "se_cluster_dept": 0.005190001393224612,
+     "ri_p2.5": -0.009016320452444947,
+     "ri_p97.5": 0.00886413177790386,
+     "ri_half_width": 0.008940226115174404,
+     "ri_two_sided_p": 0.7232767232767233,
+     "ri_draws": 1000,
+     "ri_sd": 0.004456494392957914
+    },
+    "2020": {
+     "estimate_log_points": 0.003534923280397423,
+     "se_cluster_dept": 0.0065698358221614175,
+     "ri_p2.5": -0.012409407873020535,
+     "ri_p97.5": 0.01172888497412096,
+     "ri_half_width": 0.012069146423570747,
+     "ri_two_sided_p": 0.5714285714285714,
+     "ri_draws": 1000,
+     "ri_sd": 0.006330772505712002
+    },
+    "2021": {
+     "estimate_log_points": -0.0046288519770184494,
+     "se_cluster_dept": 0.008399779951136227,
+     "ri_p2.5": -0.015009798675422813,
+     "ri_p97.5": 0.014288285024912932,
+     "ri_half_width": 0.014649041850167872,
+     "ri_two_sided_p": 0.5414585414585414,
+     "ri_draws": 1000,
+     "ri_sd": 0.007503575089184282
+    }
+   },
+   "post_2019_09": {
+    "post_2019-09": {
+     "estimate_log_points": -0.0003216965755518877,
+     "se_cluster_dept": 0.007757835603761794,
+     "ri_p2.5": -0.014776894683519132,
+     "ri_p97.5": 0.013167506699308258,
+     "ri_half_width": 0.013972200691413694,
+     "ri_two_sided_p": 0.954045954045954,
+     "ri_draws": 1000,
+     "ri_sd": 0.007069392378238228
+    }
+   },
+   "n_communes": 7819,
+   "n_departments": 93,
+   "n_treated": 4507,
+   "n_control": 3312
+  }
+ },
+ "step4d_fake_line_20_49_vs_10_19": {
+  "N_by_band_classifiable_receipts_le_2M": {
+   "10-19": 4507,
+   "20-49": 3613
+  },
+  "N_by_band_classifiable_any_receipts": {
+   "10-19": 4543,
+   "20-49": 4497
+  },
+  "placebo_switch_off_2019_09_receipts_le_2M": {
+   "n": 6445,
+   "n_treated": 2897,
+   "n_control": 3548,
+   "n_departments": 95,
+   "n_departments_with_both_groups": 93,
+   "mean_y_control": 0.06426155580608793,
+   "mean_y_treated": 0.05937176389368312,
+   "estimate": -0.005287621280493115,
+   "se_cluster_dept": 0.006129628256270785,
+   "cr1_half_width_1.96se": 0.012014071382290738,
+   "ri_p2.5": -0.011759503365729259,
+   "ri_p97.5": 0.011555451846333942,
+   "ri_half_width": 0.0116574776060316,
+   "ri_two_sided_p": 0.37462537462537465,
+   "ri_draws": 1000,
+   "ri_sd": 0.006027765052813774,
+   "estimate_pp": -0.5287621280493116,
+   "se_cluster_dept_pp": 0.6129628256270785,
+   "cr1_half_width_1.96se_pp": 1.2014071382290739,
+   "ri_p2.5_pp": -1.1759503365729258,
+   "ri_p97.5_pp": 1.1555451846333942,
+   "ri_half_width_pp": 1.1657477606031599,
+   "ri_sd_pp": 0.6027765052813774,
+   "gate_bar_ri_half_width_le_2.5pp": true
+  },
+  "placebo_switch_off_2019_09_any_receipts_sensitivity": {
+   "n": 7188,
+   "n_treated": 3607,
+   "n_control": 3581,
+   "n_departments": 96,
+   "n_departments_with_both_groups": 93,
+   "mean_y_control": 0.06422786931024853,
+   "mean_y_treated": 0.05517050180205157,
+   "estimate": -0.009471473347388931,
+   "se_cluster_dept": 0.005884709309214087,
+   "cr1_half_width_1.96se": 0.011534030246059609,
+   "ri_p2.5": -0.010626572021675199,
+   "ri_p97.5": 0.011897852126907004,
+   "ri_half_width": 0.011262212074291102,
+   "ri_two_sided_p": 0.0979020979020979,
+   "ri_draws": 1000,
+   "ri_sd": 0.005606330616076577,
+   "estimate_pp": -0.9471473347388931,
+   "se_cluster_dept_pp": 0.5884709309214087,
+   "cr1_half_width_1.96se_pp": 1.153403024605961,
+   "ri_p2.5_pp": -1.0626572021675198,
+   "ri_p97.5_pp": 1.1897852126907005,
+   "ri_half_width_pp": 1.1262212074291102,
+   "ri_sd_pp": 0.5606330616076577,
+   "gate_bar_ri_half_width_le_2.5pp": true
+  },
+  "event_study_log_radiance_receipts_le_2M": {
+   "yearly": {
+    "2014": {
+     "estimate_log_points": 0.015410276633026057,
+     "se_cluster_dept": 0.009059198618172584,
+     "ri_p2.5": -0.019288955628025257,
+     "ri_p97.5": 0.019736882548214887,
+     "ri_half_width": 0.01951291908812007,
+     "ri_two_sided_p": 0.11488511488511488,
+     "ri_draws": 1000,
+     "ri_sd": 0.009728316980005048
+    },
+    "2015": {
+     "estimate_log_points": 0.023311809114133452,
+     "se_cluster_dept": 0.007852846301539452,
+     "ri_p2.5": -0.016548333116302397,
+     "ri_p97.5": 0.017702987137966985,
+     "ri_half_width": 0.017125660127134693,
+     "ri_two_sided_p": 0.005994005994005994,
+     "ri_draws": 1000,
+     "ri_sd": 0.008845804380592284
+    },
+    "2016": {
+     "estimate_log_points": 0.011299654279166776,
+     "se_cluster_dept": 0.006988395633875654,
+     "ri_p2.5": -0.013757968185966673,
+     "ri_p97.5": 0.01488843041875651,
+     "ri_half_width": 0.014323199302361592,
+     "ri_two_sided_p": 0.11188811188811189,
+     "ri_draws": 1000,
+     "ri_sd": 0.007166371785907222
+    },
+    "2017": {
+     "estimate_log_points": 0.0031698658762796005,
+     "se_cluster_dept": 0.005157268838704788,
+     "ri_p2.5": -0.009802463831629072,
+     "ri_p97.5": 0.009900141371194845,
+     "ri_half_width": 0.009851302601411958,
+     "ri_two_sided_p": 0.5164835164835165,
+     "ri_draws": 1000,
+     "ri_sd": 0.0049634823461287125
+    },
+    "2019": {
+     "estimate_log_points": 0.00687244822117143,
+     "se_cluster_dept": 0.005123114916962276,
+     "ri_p2.5": -0.00932521212433021,
+     "ri_p97.5": 0.009552317622492763,
+     "ri_half_width": 0.009438764873411488,
+     "ri_two_sided_p": 0.16083916083916083,
+     "ri_draws": 1000,
+     "ri_sd": 0.0047979606864340125
+    },
+    "2020": {
+     "estimate_log_points": 0.015712460919876974,
+     "se_cluster_dept": 0.007997610918051748,
+     "ri_p2.5": -0.014437898004540333,
+     "ri_p97.5": 0.015356250415080557,
+     "ri_half_width": 0.014897074209810445,
+     "ri_two_sided_p": 0.04195804195804196,
+     "ri_draws": 1000,
+     "ri_sd": 0.007529216285007445
+    },
+    "2021": {
+     "estimate_log_points": 0.004159012474731498,
+     "se_cluster_dept": 0.009294768663826669,
+     "ri_p2.5": -0.01822374112380256,
+     "ri_p97.5": 0.018714798179578825,
+     "ri_half_width": 0.01846926965169069,
+     "ri_two_sided_p": 0.6443556443556444,
+     "ri_draws": 1000,
+     "ri_sd": 0.009116885031620912
+    }
+   },
+   "post_2019_09": {
+    "post_2019-09": {
+     "estimate_log_points": -0.002428274755090198,
+     "se_cluster_dept": 0.008521493696689348,
+     "ri_p2.5": -0.017052220973611462,
+     "ri_p97.5": 0.016542452179133135,
+     "ri_half_width": 0.0167973365763723,
+     "ri_two_sided_p": 0.7752247752247752,
+     "ri_draws": 1000,
+     "ri_sd": 0.00823573458524588
+    }
+   },
+   "n_communes": 7073,
+   "n_departments": 95,
+   "n_treated": 3322,
+   "n_control": 3751
+  }
+ },
+ "gate_summary": {
+  "note": "Numbers against the pre-specified bars. No recommendation is made here.",
+  "classifiable_N_per_band": {
+   "6-9": {
+    "N": 3312,
+    "bar": 1500,
+    "above_bar": true
+   },
+   "10-19": {
+    "N": 4507,
+    "bar": 1500,
+    "above_bar": true
+   }
+  },
+  "placebo_2019_09_ri_half_width_pp": {
+   "value": 1.146254292287964,
+   "bar": 2.5,
+   "at_or_below_bar": true,
+   "estimate_pp": -0.027163634623697953
+  },
+  "own_electricity_spending_share_primary_all_three_years": {
+   "frame_6_9": 0.816029497380167,
+   "frame_10_19": 0.9598150782361309,
+   "within_30pct_both_bands": 0.8974884674525884,
+   "bar": 0.5
+  },
+  "share_in_grouping_with_lighting_competence_strict": {
+   "frame_6_9": 0.7572287987580051,
+   "frame_10_19": 0.7544452347083926,
+   "within_30pct_both_bands": 0.756791389031266
+  },
+  "pretrend_log_radiance_yearly_vs_2018": {
+   "2014": {
+    "est": 0.022353774843973825,
+    "se": 0.00986291690333555,
+    "ri_hw": 0.02085529497135552
+   },
+   "2015": {
+    "est": 0.017439979593458055,
+    "se": 0.008735748127230214,
+    "ri_hw": 0.017894331396773967
+   },
+   "2016": {
+    "est": 0.008691941514435234,
+    "se": 0.006997011784867432,
+    "ri_hw": 0.01482513009647253
+   },
+   "2017": {
+    "est": -0.0006196769921601531,
+    "se": 0.005157666602574758,
+    "ri_hw": 0.010198043618900993
+   },
+   "2019": {
+    "est": -0.0066158538513058415,
+    "se": 0.0057247196771326924,
+    "ri_hw": 0.010909721338104314
+   },
+   "2020": {
+    "est": 0.0010398823028211627,
+    "se": 0.008237094608236293,
+    "ri_hw": 0.015871697914025935
+   },
+   "2021": {
+    "est": -0.015660814919142712,
+    "se": 0.010734438177851975,
+    "ri_hw": 0.018974472959409835
+   }
+  },
+  "placebo_post_log_radiance": {
+   "est": -0.01741730154650206,
+   "se": 0.009720288892506188,
+   "ri_half_width": 0.017120340562642465
+  }
+ },
+ "caveats": [
+  "Headcount band is the 2024 legal-unit band from Sirene (via an OpenDataSoft mirror), not the 2021/2022 band the administration used; communes can have changed band. Only the current band is available.",
+  "recherche-entreprises.api.gouv.fr was unreachable from this machine (connection reset); not bypassed.",
+  "Communes whose SIREN changed or ceased (mergers into communes nouvelles) have no band and are excluded; no INSEE-code fallback was used because it would attach the merged entity's band to an old commune.",
+  "Receipts = OFGL consolidated 'Recettes de fonctionnement' 2021; the legal test (recettes reelles de fonctionnement, which entity) is not verified.",
+  "'Classifiable' (Cerema class != HT) is computed by Cerema from the full 2014-2025 series; using it as a sample filter imports a post-2021-derived selection. A sensitivity on all frame communes is given for the switch-off placebo only.",
+  "Cerema switch-off events are detected dates, not observed schedule changes; satellite passes after midnight; dates before 2015 are sparse and may reflect algorithm start-up.",
+  "The 2019-09 placebo window mirrors the 2022Q3-2023Q4 window of the plan; 'not switched off before' = no extinction dated before 2019-07.",
+  "RI permutes the band label within department keeping band counts per department fixed; the sharp null it tests is no association of band with the outcome, so its draws are centred near zero by construction. The CR1 half-width is shown only for comparison.",
+  "SE: CR1 clustered by department with G/(G-1) correction; commune and department-by-month fixed effects are nested in departments (no extra dof penalty).",
+  "60612 covers building electricity as well as lighting; absent rows treated as zero; BANATIC is the 2026 export; the grouping paying the lighting bill is inferred from competence, not observed.",
+  "The conversion from personnel spending to ten employees is an empirical logistic crossing against the 2024 band, not a payroll rule; personnel spending includes part-time and contractual staff and annex budgets.",
+  "Per-band tabulation of Cerema class letters other than HT is deliberately not produced (would reveal post-2021 outcomes by exposure group)."
+ ]
+}

@@ -262,3 +262,50 @@ Can a notice be mapped to a municipality? FILE results:
 6. LED arm: re-pull buyer town, postcode and NUTS-3 for street-lighting notices from TED (API or full XML); the files on disk lack postcode and NUTS. Obtain VIIRS monthly radiance for the EU if the arm is kept.
 7. Open the Cerema infra-communal layer (layer 0, 211,548 clusters) only if sub-commune analysis is wanted; it was not downloaded.
 8. Read the SSRN paper 7403127 and the two Beaudet working papers in full before deciding novelty: they already use the same outcome and the same period.
+
+---
+
+# Gate run (2026-12-05)
+
+Script `scripts/revival/r49_street_light_gate.py`; numbers in `results/revival/r49_street_light_gate.json`. Plan: `results/revival/R49_STREET_LIGHT_PLAN.md`. Pre-2022 outcome data only: the script drops every radiance month and every switch-off date from 2022-01 onward when it loads the Cerema file (asserted in code). The one post-2021-derived item kept is the boolean "classifiable" (Cerema class not HT); the other class letters encode post-2021 events and are not tabulated by band. Nothing dated 2022-01 or later was compared across exposure groups. Estimators were checked against explicit dummy-variable regressions on simulated panels (point estimates identical; clustered SE identical up to the degrees-of-freedom factor). Labels: FILE = computed from files on disk.
+
+## 1. Headcount band
+- recherche-entreprises.api.gouv.fr: connection reset twice (proxy log: ws_closed_mid_exchange); not bypassed. Files on data.gouv.fr unreachable (as before).
+- Source used (FILE): the Insee Sirene base as mirrored on the OpenDataSoft public portal (`economicref-france-sirene-v3`, no key or login), legal units of category 7210, siege rows: 37,775 rows, raw export in `/home/user/zdata/fr_lighting/sirene_bands/` with SOURCES.md. Field `trancheeffectifsunitelegale` (legal unit, not establishment).
+- Reference year of the band: 2024 for every filled band (34,759 rows); NOT 2021. No historical band values exist in the file. So a commune's band may differ from the one the administration saw in 2021-22 (measurement error of unknown size). No personnel-spending proxy was needed for the band itself.
+- Match: of 34,965 OFGL commune records for 2021, 34,964 have a Sirene row with a band (matched on SIREN only, no INSEE-code fallback, so merged communes are not given the new entity's band). 171 of the 34,965 SIRENs are marked ceased in Sirene (13 + 21 in the 6-9 and 10-19 frames).
+
+## 2. Sample frame (bands 6-9 and 10-19, OFGL 2021 consolidated operating receipts <= EUR 2 million)
+| | 6-9 | 10-19 |
+|---|---|---|
+| communes in band (any receipts) | 5,155 | 5,661 |
+| receipts > EUR 2M | 2 | 37 (0.65%) |
+| frame N (receipts <= 2M) | 5,153 | 5,624 |
+| median population | 439 | 775 |
+| median 2021 receipts (EUR) | 337,504 | 607,574 |
+| in Cerema file | 5,145 | 5,616 |
+| too dim (HT) | 1,833 (35.6%) | 1,109 (19.7%) |
+| classifiable | 3,312 | 4,507 |
+Binding condition: the headcount test. Among all communes with a band, headcount < 10 and receipts > 2M: 11; headcount >= 10 and receipts <= 2M: 9,661; both fail: 5,110. Among communes with 2021 receipts between 1.5 and 2.5 million (2,062), 99.4% are in a band of 10 or more employees. Receipts measure = consolidated; with principal-budget receipts the 10-19 count above EUR 2M is 20 instead of 37.
+
+## 3. Who pays (account 60612, principal budget, joined on SIREN; no row counted as zero; 60612 covers buildings as well as lighting)
+| | 6-9 frame | 10-19 frame | 6-9 within +/-30% of c* | 10-19 within +/-30% of c* |
+|---|---|---|---|---|
+| positive in all of 2019, 2020, 2021 | 81.6% | 96.0% | 86.8% | 94.0% |
+| positive in 2021 | 82.1% | 96.4% | 87.2% | 94.5% |
+| median EUR per inhabitant (mean 2019-21, positives) | 23.9 | 25.4 | 24.6 | 23.2 |
+| in a grouping with lighting competence (BANATIC, "OUI") | 75.7% | 75.4% | 77.0% | 73.7% |
+| positive all 3 years and not in such a grouping | 20.2% | 23.6% | 20.3% | 25.4% |
+Both bands together within +/-30% of c*: 89.7% positive in all three years. BANATIC is the 2026 export, and membership of a grouping that holds the competence does not say who pays the electricity bill.
+
+## 4. Pre-period outcome checks (events <= 2021-12, radiance <= 2021-12, classifiable communes of the frame)
+- 4a. Share with a detected switch-off dated before 2022: 30.2% (6-9, N 3,312) and 29.7% (10-19, N 4,507). Cumulative by end of year 2015..2021: 6-9: 6.8, 10.6, 14.6, 20.0, 24.4, 26.8, 30.2%; 10-19: 6.9, 11.0, 14.9, 19.6, 23.4, 26.3, 29.7%. Annual tables in the JSON.
+- 4b. Placebo 2019-09 (outcome: extinction dated 2019-07..2020-12 among communes with none before 2019-07; N 6,143, 93 départements, 3,548 in band 10-19): estimate -0.03 pp, clustered SE 0.65 pp, randomisation interval [-1.07, +1.22] pp, half-width 1.15 pp (bar 2.5 pp). Clustered 1.96 x SE = 1.28 pp. Sensitivity with HT communes included (N 9,085): +0.90 pp, RI half-width 0.84 pp, RI p 0.03 (mechanical: HT communes carry no events and the share of HT differs by band).
+- 4c. Event study, log radiance 2014-01..2021-12, commune and département-by-month FE, band 10-19 x year, reference 2018 (communes with any non-positive monthly value dropped: 1,557 of 7,819; N 6,262): 2014 +0.022 (SE 0.010), 2015 +0.017 (0.009), 2016 +0.009 (0.007), 2017 -0.001 (0.005), 2019 -0.007 (0.006), 2020 +0.001 (0.008), 2021 -0.016 (0.011). Placebo post (>= 2019-09): -0.017 (SE 0.010), RI half-width 0.017 (RI p 0.048). Sensitivity with arcsinh radiance keeping all 7,819 communes: 2014 -0.005, 2015 -0.004, 2016 -0.001, 2017 -0.004, 2019 -0.002, 2020 +0.004, 2021 -0.005 (SEs 0.004-0.010); post -0.0003 (SE 0.008, RI half-width 0.014). The log result depends on dropping the dimmest 20% of classifiable communes.
+- 4d. Fake line, band 20-49 (N 3,613 classifiable, receipts <= 2M) minus band 10-19 (4,507): placebo switch-off estimate -0.53 pp, SE 0.61, RI half-width 1.17 pp, RI p 0.37 (any receipts: -0.95 pp, half-width 1.13 pp, RI p 0.10). Event-study placebo: yearly coefficients 2014 +0.015, 2015 +0.023 (RI p 0.006), 2016 +0.011, 2017 +0.003, 2019 +0.007, 2020 +0.016 (RI p 0.04), 2021 +0.004; post -0.002 (SE 0.009, RI half-width 0.017).
+
+## 5. Local version (personnel spending 2021 as running variable)
+Logistic fit of P(band 10-19 | band in 6-9 or 10-19) on log personnel spending (10,762 frame communes with positive spending): crossing at c* = EUR 137,516 (empirical, from the 2024 band; not a payroll rule; the median spending is EUR 100,472 in band 6-9 and EUR 209,529 in band 10-19). Slope 3.12 per log point: the fitted probability goes from 25% to 75% between 0.70 and 1.42 times c*, and 10% to 90% between 0.49 and 2.02 times c*. Share in band 10-19 by ratio to c*: below 0.4: 10%; 0.4-0.5: 14%; 0.5-0.6: 14%; 0.6-0.7: 17%; 0.7-0.8: 24%; 0.8-0.9: 27%; 0.9-1.0: 33%; 1.0-1.1: 45%; 1.1-1.2: 60%; 1.2-1.3: 62%; 1.3-1.5: 76%; 1.5-1.7: 88%; 1.7-2.0: 94%; 2.0-2.5: 98%. Within +/-30% of c*: N 3,902 (2,311 band 6-9; 1,591 band 10-19); classifiable 2,792 (1,553; 1,239). The picture is a gradual, fuzzy rise, not a jump; 24% of band 6-9 communes lie above c* and 17% of band 10-19 below.
+
+## Limits of this run
+Band is 2024, not 2021. Receipts measure and legal entity not verified. "Classifiable" uses a post-2021-derived flag. Cerema dates are detected, not observed; no threshold or validation report was available. The own-spending measure (60612) mixes buildings and lighting and cannot tell who pays the lighting bill. No effect estimate beyond the pre-2022 placebo contrasts was computed.
