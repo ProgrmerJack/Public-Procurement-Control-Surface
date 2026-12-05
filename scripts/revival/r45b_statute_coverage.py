@@ -32,8 +32,12 @@ a partition of the numeric layer (residual is printed/stored); nested values: bi
 verdict columns (verdict = central, verdict_thr05, verdict_thr09). Legacy layer keys numeric_binds_beyond_practice (= binds) and numeric_binds_or_partly
 (= binds+partly) are kept; numeric_binds_partly_unknown is added.
 Monitored compliance (protocol Amendment 1): for the pieces in class binds, and separately in class partly, the status comes from the compliance rows of the
-tools that give the piece its verdict (a region- and/or tier-specific row overrides a blank row; precedence met > part-met > not moved > unmonitored > too recent;
-no row = unmonitored). Statuses are a partition of the class (residual stored).
+tools that give the piece its verdict (a region- and/or tier-specific row overrides a blank row; precedence met > part-met > not moved > reported, not comparable > unmonitored > too recent
+(protocol 'Correction to the monitored-compliance statuses', 2026-12-05; 'reported, not comparable' = official monitoring exists but does not report the
+rule's own measure); no row = unmonitored; an unknown status word raises). Statuses are a partition of the class (residual stored).
+Added 2026-12-05: coverage() also returns denominators_by_group_Gt (world / assessed / China / not assessed Gt per MRIO group) and, per layer, by_group_Gt_precise (5 dp);
+the ICIO central run gets by_product_group (per MRIO group: totals and Gt covered at every layer, excl. / incl. China) and layer_percentages (every layer as % of the
+excl.-China assessed denominator and of the world).
 Outputs: results/revival/r45_statute_coverage.json, r45_cell_emissions_icio.csv (region, tier, mrio_group, Gt, region_class), r45_tool_regions.csv"""
 import os, json
 from pathlib import Path
@@ -119,7 +123,7 @@ CODE_COLS = ["tool_id", "jurisdiction", "in_force_ref", "binding_on_buyers", "en
 VERDICT_ORDER = ["binds", "partly", "unknown", "slack"]            # precedence, strongest first
 VERDICT_WORDS = set(VERDICT_ORDER)
 VCOLS = {"central": "verdict", "thr05": "verdict_thr05", "thr09": "verdict_thr09"}
-STATUS_ORDER = ["met", "part-met", "not moved", "unmonitored", "too recent"]   # precedence, strongest first
+STATUS_ORDER = ["met", "part-met", "not moved", "reported, not comparable", "unmonitored", "too recent"]   # precedence, strongest first
 SUBP = ["vehicles_fuel", "elec_heat", "construction", "equipment", "food", "other", "pd_fleet", "pd_build"]
 SUBMAP = {"vehicles": ["vehicles_fuel", "pd_fleet"], "energy": ["elec_heat"], "buildings_ops": ["elec_heat", "pd_build"], "construction": ["construction"],
           "equipment": ["equipment"], "food": ["food"], "other": ["other"]}
@@ -379,12 +383,17 @@ def coverage(codes, P, col="proc_lo_Mt", fleet=0.5, sng_fallback=0.5, beyond=Non
         if VC is not None and layer in VERDICT_LAYERS: c, bg, cc, cbg = VC["nested_layer_mt"][layer]
         else: c, bg = covered(ASSESSED, layer); cc, cbg = covered(CN, layer)
         ex, inc, ch = block(c, bg, assessed), block(c + cc, {k: bg[k] + cbg[k] for k in GR}, ass_cn), block(cc, cbg, cn_tot)
-        out[layer] = {"Gt": ex["Gt"], "pct_assessed": ex["pct_assessed"], "pct_world": ex["pct_world"], "by_group_Gt": ex["by_group_Gt"],
+        prec = lambda d: {k: round(v/1e3, 5) for k, v in d.items()}
+        out[layer] = {"by_group_Gt_precise": {"excl_china": prec(bg), "incl_china": prec({k: bg[k] + cbg[k] for k in GR}), "china_alone": prec(cbg)}, "Gt": ex["Gt"], "pct_assessed": ex["pct_assessed"], "pct_world": ex["pct_world"], "by_group_Gt": ex["by_group_Gt"],
                       "incl_china_Gt": inc["Gt"], "pct_assessed_incl_china": inc["pct_assessed"], "pct_world_incl_china": inc["pct_world"], "china_alone_Gt": ch["Gt"],
                       "excl_china": ex, "incl_china": inc, "china_alone": ch}
     if VC is not None:
         num_ex, _ = covered(ASSESSED, "numeric"); num_cn, _ = covered(CN, "numeric")
         out["verdict_classes"] = {vk: format_classes(v, num_ex, num_cn, world, assessed, ass_cn, cn_tot, compliance is not None) for vk, v in VC["by_vkey"].items()}
+    grp_tot = lambda regs: {k: sum((E[r]["central"] + E[r]["sub"])*SHR[r][k] for r in regs) for k in GR}
+    gw, ga, gc = grp_tot(P.index), grp_tot(ASSESSED), grp_tot(CN)
+    out["denominators_by_group_Gt"] = {k: {"world": round(gw[k]/1e3, 5), "assessed_excl_china": round(ga[k]/1e3, 5), "china": round(gc[k]/1e3, 5),
+                                            "not_assessed": round((gw[k] - ga[k] - gc[k])/1e3, 5)} for k in GR}
     out["denominators_Gt"] = {"world": round(world/1e3, 2), "assessed": round(assessed/1e3, 2), "assessed_incl_china": round(ass_cn/1e3, 2), "china": round(cn_tot/1e3, 3)}
     out["denominators_pct_world"] = {"assessed": round(100*assessed/world, 1), "assessed_incl_china": round(100*ass_cn/world, 1)}
     out["china_Gt"] = round(cn_tot/1e3, 3); out["assessed_plus_china_pct_world"] = round(100*ass_cn/world, 1)
@@ -395,6 +404,28 @@ def coverage(codes, P, col="proc_lo_Mt", fleet=0.5, sng_fallback=0.5, beyond=Non
 def summ(res, layers=LAYERS):
     """compact view of a coverage() result: per layer excl / incl / China-alone blocks"""
     return {l: {k: {x: res[l][k][x] for x in ("Gt", "pct_world", "pct_assessed")} for k in ("excl_china", "incl_china", "china_alone")} for l in layers}
+
+PRODUCT_GROUP_LAYERS = ["paper", "binding", "env", "numeric", "numeric_binds_beyond_practice", "numeric_binds_or_partly", "numeric_binds_partly_unknown"]
+def by_product_group(res):
+    """Per MRIO product group (GR; vehicles_fuel = fuel for vehicles, elec_heat = energy / building operations electricity and heat,
+    public_direct = public-sector direct emissions, split fleet/building only inside the group weights): total public-procurement emissions (world; assessed
+    excl. China; China; not assessed) and the Gt covered at each layer, excl. China / incl. China / China alone. Layer keys: paper, binding (= 'binds public buyers'),
+    env, numeric; numeric_binds_beyond_practice (verdict binds), numeric_binds_or_partly, numeric_binds_partly_unknown."""
+    dg = res["denominators_by_group_Gt"]
+    return {"unit": "Gt CO2e per year (OECD ICIO 2022, central codes, central settings)",
+            "groups": {k: {"total": dg[k], "covered_Gt": {l: {rc: res[l]["by_group_Gt_precise"][rc][k] for rc in ("excl_china", "incl_china", "china_alone")} for l in PRODUCT_GROUP_LAYERS},
+                           "covered_pct_of_group_world": {l: {rc: round(100*res[l]["by_group_Gt_precise"][rc][k]/dg[k]["world"], 2) if dg[k]["world"] else None for rc in ("excl_china", "incl_china", "china_alone")} for l in PRODUCT_GROUP_LAYERS},
+                           "covered_pct_of_group_assessed_excl_china": {l: round(100*res[l]["by_group_Gt_precise"]["excl_china"][k]/dg[k]["assessed_excl_china"], 2) if dg[k]["assessed_excl_china"] else None for l in PRODUCT_GROUP_LAYERS}}
+                       for k in GR}}
+
+def layer_percentages(res):
+    """Every layer as a share of the excl.-China assessed denominator and of the world. excl_china: numerator and denominator both exclude China.
+    incl_china / china_alone: Gt over the matching denominator (assessed incl. China / China's own procurement) and over the world; pct_of_assessed_excl_china_denominator is
+    given for every numerator as asked, but for incl_china and china_alone the numerator is not inside that denominator (not like-for-like)."""
+    d = res["denominators_Gt"]; den = {"excl_china": d["assessed"], "incl_china": d["assessed_incl_china"], "china_alone": d["china"]}
+    return {"denominators_Gt": d, "layers": {l: {rc: {"Gt": res[l][rc]["Gt"], "pct_of_assessed_excl_china_denominator": round(100*res[l][rc]["Gt"]/d["assessed"], 2),
+                                                      "pct_of_matching_denominator": round(100*res[l][rc]["Gt"]/den[rc], 2), "pct_of_world": round(100*res[l][rc]["Gt"]/d["world"], 2)}
+                                             for rc in ("excl_china", "incl_china", "china_alone")} for l in LAYERS}}
 
 def coder_bound(C, which):
     """pre-specified coder interval: lower = both coders 1 (scope: intersection); upper = either coder 1 (scope: union)"""
@@ -533,6 +564,7 @@ if __name__ == "__main__":
             "sens_missing_scope_code_as_BR_(r44d_convention)": {"nested": summ(nested_mBR, LAYERS4), "unnested_each_layer_own_majority": summ(un_mBR, LAYERS4)},
             "tools_no_scope_code_env_or_numeric_not_covered": sorted(set(lg["no_scope_code"])), "tools_not_in_force_per_survey": lg["not_in_force"], "tools_empty_tier_set": lg["empty_tier_set"],
             "scope_valuation": R[mrio]["unverified_as_tracker"]["scope_valuation"]}
+    R["icio"]["by_product_group"] = by_product_group(R["icio"]["central"]); R["icio"]["layer_percentages"] = layer_percentages(R["icio"]["central"])
     # ---- exports: the cell table of the central ICIO run (so the funnel can be recomputed without r45b) and the regions each tool applies to
     P = load_P("icio"); E, SHR, _ = _emis(P, "proc_lo_Mt", 0.5)
     ASS = set(r for r in (set(EU) | set(JR.values())) if r in P.index and r not in UNASSESSED)
