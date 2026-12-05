@@ -12,3 +12,6 @@ france#2,scope_env,equipment;buildings_ops,"L. 234-1 with R. 234-4 (products inc
 france#2,scope_numeric,equipment;buildings_ops,"as scope_env"
 france#1,scope_env,,"Mandatory environmental criterion applied on 2025-12-31 only to contracts for renewable-energy production/storage installations (Climate law art. 35 IV); a negligible slice of public works and not a product group - not credited (both coders' broader groups enter the coder upper bound)"
 france#1,scope_numeric,,"as scope_env"
+china#4,scope_env,construction,"Must-select list (9 sub-classes) is all construction materials; equipment appears only in the optional list, where the 40% rule can be met without it (Annex 2 s. 2.0.2)"
+china#4,scope_numeric,construction,as scope_env
+china#9,in_force_ref,1,"Issued 2025-12-18 with no later effective date, so in force on the reference date; no pilot unit was designated until 2026-03-06 and env/numeric are blank, so it adds no coverage"
