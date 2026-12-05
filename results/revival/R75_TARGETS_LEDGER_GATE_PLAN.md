@@ -47,3 +47,37 @@ year, legal status, source document).
 ## Limits known in advance
 Targets revised before their deadline, conditional targets, base-year ambiguity, and targets set at or above past
 trend all need rules in the scoring plan; they are counted here where the fields allow and otherwise noted.
+
+## Amendment after review by a second analyst (2026-12-05, before any download). This section governs where it differs from the text above.
+The review found that the country bar could not fail (the renewables file alone covers more than 100 countries),
+that rows rather than distinct targets would be counted, that "scoreable without a judgement call" would in
+practice be judged by looking at outcomes, that a sample of 200 passages cannot support a projection, and that the
+pass, marginal and fail rules left gaps.
+
+**Scoreable, decided from metadata only.** A target is scoreable when all of these are filled from the source:
+country; metric from a fixed list; unit; direction; value; comparator (absolute level, or relative to a stated
+base year); base year where relative; one target year; scope where it matters (which gases and whether land use is
+included; electricity or final energy; which technologies and whether hydropower counts; sales or stock and which
+vehicles; capacity or generation); and when an independent outcome series has a non-missing entry for that country
+in the target year (and base year), **established from a coverage table of which country-years each series holds,
+without opening any outcome value.** Targets relative to a business-as-usual projection, conditional targets, and
+restoration areas (no independent series) are counted but are not scoreable.
+
+**Unit of count.** Distinct country, metric, target year and value combinations, after matching across sources.
+Types are assigned by a fixed precedence from the metric field; "other" does not count toward the type bar.
+
+**Passages.** Every annotated target passage is read, not a sample; a passage contributes a target only when all
+fields above are stated in it.
+
+**Deadlines.** Counts are given for target years up to 2023, 2024 and 2025 separately, because several outcome
+series do not yet reach 2025.
+
+**Decision table (replaces the bars above; every case falls in exactly one row).**
+| Scoreable distinct targets | Outside renewables | Types with 50 or more | Countries with a non-renewable target | Outcome |
+|---|---|---|---|---|
+| 600 or more | 200 or more | 4 or more | 40 or more | **Pass** |
+| 400 or more | any other combination | | | **Narrow**: a paper mostly on renewable targets, where the dataset's authors are ahead; not pursued in this form. The redesign needs the account-gated document corpus, which is the author's decision |
+| under 400 | | | | **Fail** |
+
+**Legal status.** If legal status is known for fewer than 70% of scoreable targets, the split by legal status is
+removed from the sentence.

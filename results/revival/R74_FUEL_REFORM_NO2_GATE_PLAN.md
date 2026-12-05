@@ -56,3 +56,55 @@ If the price file cannot be downloaded after one polite retry, the gate stops an
 ## Limits known in advance
 Country-level prices, not city prices; parallel-market prices are not seen; reforms often come with currency
 crises, which the event definition does not remove (to be handled in the estimation plan, not here).
+
+## Amendment after review by a second analyst (2026-12-05, before any download). This section governs where it differs from the text above.
+The review found that my event rule would count currency collapses as reforms, that my placebo drew from calmer
+country-months than real reforms occur in and reported no placebo mean, that the April 2020 control could not fail,
+that the 3% bar was unanchored, and that nothing fixed the order in which prices and satellite data are opened.
+
+**Order (blindness).** Stage A uses price data only: the event list, bar 1 and the border-leg count are produced,
+written to a file with its checksum and committed before any satellite file is opened. Stage B uses the frozen list.
+
+**Event (replaces the definition above).** A gasoline event is the first month in which the retail gasoline price
+rises by 20% or more over the previous month in both local currency and US dollars, in a series with no imputed or
+carried-forward value in the previous 12 months and with a month-on-month change under 2% in at least 6 of those 12
+months. Diesel events are defined the same way and listed separately; the main count is gasoline. A country with a
+further rise of 20% or more in months 1 to 12 after an event keeps one event, flagged "staged", with the cumulative
+12-month rise recorded. Usable: May 2019 to April 2024, outside February to December 2020. "Before the event" means
+the mean of the three preceding months. Prices in US dollars are as the database gives them (official rates;
+parallel-market prices are not seen, a stated limit).
+
+**Bar 1 (replaces).** At least 25 usable gasoline events in at least 15 countries; at least 60 cities of 500,000 or
+more in those countries; no single country holding more than 30% of those cities.
+
+**Outcome (pins).** The public monthly-mean tropospheric column product, version recorded, with the quality
+filtering applied by its producer. City value: mean of grid cells whose centres lie within 25 km. Each city's
+calendar-month mean is taken over months outside 2020 and outside the 12 months after any real event in its
+country. Pooled step: the mean over events of the mean over that country's cities (each event one vote), relative
+to cities in the same World Bank region with no real event within 24 months.
+
+**Placebo (replaces).** Every real event keeps its country and its cities. Each of 2,000 draws shifts all real
+events by one common offset drawn from 13 to 30 months earlier or later, plus a jitter of up to 3 months per
+country, keeping only draws in which no placebo window overlaps that country's real window or leaves the data.
+Reported: the placebo mean, its 2.5th and 97.5th percentiles, the same leaving out each country in turn, and the
+same excluding draws whose windows touch 2020.
+
+**Smallest effect that matters.** 0.1 times the median log price rise of the usable events (a fuel-use response of
+0.2 per unit of log price times half of urban nitrogen dioxide coming from road fuel; the prior-work notes span
+0.01 to 0.38 per unit).
+
+**Bar 2 (replaces).** Pass if the half-width (half the distance between the 2.5th and 97.5th percentiles) is at or
+below the smallest effect that matters; marginal if at or below twice it; fail above twice. **Whatever the
+half-width, fail if the absolute placebo mean exceeds half the smallest effect that matters.**
+
+**Bar 3 (replaces the April 2020 control, which is kept only as a description).** Injection test: subtract 3% from
+the treated cities' series from each placebo date onward and re-estimate; the design must recover a step between
+1.5% and 4.5%.
+
+**Bar 4 (border leg; replaces).** Counted in events, not event-neighbour pairs: at least 10 usable events having at
+least one land neighbour whose dollar price was 30% or more higher before the event and at least 3 cities of
+100,000 or more within 100 km of the shared border on the neighbour's side. And its own placebo half-width must be
+at or below twice the smallest effect that matters; otherwise the leg is recorded as undecidable and dropped.
+
+**Bar 5 (replaces).** The level shift at each known processing change, estimated across all cities, by World Bank
+region. If regions differ by more than 1 point, the gate fails unless a consistently reprocessed product is used.
