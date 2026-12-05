@@ -214,3 +214,8 @@ Rule: size a validation sample by the rarest code (aim for 20+ positives) before
 Tried: R45 verdicts took the earliest available compliance figure as the baseline (US 2008, Japan FY2001, UK 2007–09).
 Failed: a source check showed these post-date the rules; under the pre-stated rule six instruments moved from "binds" to "no baseline".
 Rule: record rule adoption and effective dates beside every baseline and reject any figure dated after adoption.
+
+## 2026-12-05 — Italian waste re-tendering → recycling (ISPRA × EU awards): closed at the gate
+Tried: R47 gate; 7,964 Italian refuse-collection notices matched to ISPRA municipal waste data 2010–2024; placebo-date event study.
+Failed: only 695 municipalities matched (69% of buyers are companies, consortia or central bodies), 68% southern; placebo estimates are not centred on zero (+1.8 / −5.7 points); ratio about 1.1, and 0.4 for operator changes.
+Rule: municipal waste designs need the national contract register (ANAC, not reachable here) to map contracts to municipalities; EU notices alone select too few.
