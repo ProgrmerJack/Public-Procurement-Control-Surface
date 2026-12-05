@@ -68,3 +68,19 @@ Verdict of the search: partly taken, and what is left does not carry the headlin
 * Diagnosis: not a failure of the question. It is closed for this project because the parts that remain need data
   we cannot open and rivals are ahead. It would reopen if the regulations database opens normally.
 * Search limits: about 16 searches; several indexes blocked or rate-limited; conference programmes not searched.
+
+### Targets that fell due: survives stage 1 (2026-12-05)
+Verdict of the search: partly taken; what is left is broad.
+* Done: the 2020 emission pledges (34 countries, measured emissions: 12 failed, 7 met on territorial emissions;
+  an earlier working paper on Kyoto and Copenhagen); EU 2020 targets; forest pledges; machine extraction of target
+  paragraphs without dates, values or scoring.
+* Left: one ledger across target types (renewables, coal dates, vehicles, efficiency, methane, forests, emissions)
+  for more than 100 countries, with dates and values read by machine and checked against hand-coded sets, scored on
+  independent data, with a share met and a split by legal status and income.
+* Found on the way: an open hand-coded dataset of national renewable targets (900 rows, 183 countries, 438 with a
+  target year of 2025 or earlier). It is a ready validation set and a ready first slice. Its authors presented
+  work on about 150 countries in 2025 and are the group most likely to publish something close.
+* Pitfalls to design around: base-year and scope mismatches; targets set at or above past trend; conditional and
+  revised targets; land use and offsets; self-reported outcomes; 2020 distorted by the pandemic.
+* Search limits: about 28 searches and 35 index queries; some indexes not queried; low confidence that nothing
+  exists on coal, vehicle, flaring or methane targets.
