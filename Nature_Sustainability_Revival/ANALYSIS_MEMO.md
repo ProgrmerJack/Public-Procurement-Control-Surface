@@ -1226,3 +1226,23 @@ an asset tracked by an outside system, and timing set by contract expiry or by l
 * Figure redrawn: law-firm bars shown without China; "reported, not on the rule's measure" as its own segment.
 * Still to do in the text: lead with the figures excluding China; describe the first two layers as "a listed
   instrument exists / is binding law", not as climate rules; replace "upper bound" with the two-sided statement.
+
+## R54–R62 — Unified-Article attempt: bus lottery plus wastewater (2026-12-05; plan `results/revival/R56_UNIFIED_ARTICLE_PLAN.md`)
+| Link | Case | Outcome |
+|---|---|---|
+| Additionality | US electric school-bus lottery 2022 (R54b) | **Clean, randomised, re-created:** 84.0% of 368 selected districts have a bus delivered or operating by end-2025 against 8.0% of 917 losers; +4.82 buses per district (SE 0.52); no crowding out (−0.09, SE 0.09). Balance borderline (p 0.09; randomisation p 0.52). |
+| Completion | Same | 13% of electric awards produced no bus (17% in the smallest districts, 7% in the largest); median 12 months to first delivery; about USD 462,000 of federal money per additional bus in service. Descriptive. |
+| Spread to neighbours | Same (R58, R58b) | Identification held (balance p 0.32–0.47); precision insufficient (bound = half the direct effect). Closed for one round. |
+| Attendance, test scores | Same (R55) | Cannot be decided yet: detectable ±0.02 SD against a benchmark of 0.008–0.015. |
+| Effectiveness (rivers) | France, works dates (R57) | Gate failed: rivers already worsening before new plants (+0.04 to +0.09); a 2024 ministry paper reports −26% in one basin. |
+| | Poland (R60, R60b) | Within-plant design has 19–33 plants; matched across-plant design keeps 76.8% of plants (bar 80%). Closed. |
+| | France, 2006 zone orders (R62, R62b) | Closed in review: no within-basin comparison; unstable deadline fields; 54 and 68 clean stations in the bound groups. |
+| | EU-wide | Not tested: the agency's river tables were unreachable all day. Plant rounds 2012–2022 are in hand (coastal regions). |
+| Cost | Wastewater | Not reached. |
+* Substantive finding across both countries: treatment works follow river deterioration, so works dates are not a
+  clean source of timing.
+* Position: the bus result stands on its own as a short randomised paper. The river-quality link is not
+  established in France or Poland. The unified Article is not supported by the evidence as of this date; the
+  plan's stop rule waits only on the untested EU-wide version.
+* Data supplied by the author and now on disk: Polish river results 2016–2025 and station programmes, nine French
+  portal exports 2016–2024, EU plant and discharge-point archives.

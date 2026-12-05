@@ -107,3 +107,20 @@ splits the bound plants into those the rule asked something of and those it did 
   If all hold, the estimate is run once. If the pre-trend bar fails for G1−G3, nothing is estimated.
 * **Stop.** This is the last specification for the river-quality link on these data. If its review or gate fails,
   the link is closed for France, and the stop rule of the unified plan (R56) is applied as written.
+
+## R62b review result (2026-12-05): fails before running; the river-quality link is closed for France on these data
+The second agent counted the groups and stations (no river value read).
+* **The sample bar fails under the plan's own order of operations.** The unit is the station and stations serving
+  plants of different groups are dropped: that leaves 54 stations for G1, 68 for G2 and 292 for G3 (bar: 100 in
+  each). 93 stations serve plants of more than one group, because bound and unbound plants sit on the same rivers.
+* **The met-date bar depends on an order I did not state:** 77% same-year agreement before dropping unstable
+  plants (fails), 95% after (passes).
+* Also demonstrated: no minimum number of analyses for an "annual value" (the sample count flips at six); size
+  band differs by export year for 67 plants; "same basins" for G3 is ambiguous (1,173 plants by order date, 1,396
+  by basin); 32 plants of 2,000–10,000 carry a requirement with a 2006 order, so the size threshold does not
+  cleanly separate bound from unbound; the first-stage bar is nearly mechanical (88% by construction); two bars
+  conflict on what stops the estimate.
+* Group sizes: G1 252 plants, G2 203, G3 1,173, in three basins.
+* As stated before the review, this was the last specification for this link on these data. Not run; closed.
+* What would lift it: more monitoring stations per group (the EU river tables may add some), or a rule for
+  assigning a shared station to its nearest plant, specified before any value is read and reviewed first.

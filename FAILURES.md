@@ -269,3 +269,8 @@ Rule: plants are replaced when failing, so commissioning dates are not exogenous
 Tried: R60 (within-plant and across-plant) and R60b (comparison rivers matched on starting ammonium); programme files 2018–2024 × inspectorate river data 2016–2025; pre-works data only.
 Failed: within-plant design has 19–33 plants (three-yearly sampling, shared stations); matched across-plant design keeps 76.8% of plants (bar 80%); placebo positive in both countries (+0.04 to +0.09).
 Rule: treatment works follow river deterioration; do not use works dates as if exogenous, and check sampling frequency before planning a within-plant design.
+
+## 2026-12-05 — France: 2006 sensitive-zone orders → rivers below newly bound plants: closed in review (twice)
+Tried: R62 (newly bound vs other basins) and R62b (bound-not-compliant vs bound-compliant vs unbound, within basin); plant exports 2016–2024 × Hub'Eau stations; reviewed on counts before any river value was read.
+Failed: zone orders cover whole basins (no within-basin comparison); deadline fields unstable across exports; after dropping stations shared between groups only 54 and 68 stations remain for the two bound groups (bar 100).
+Rule: have the second agent count groups, stations and field stability before writing bars; four of five specifications this week had defects only a count could show.
