@@ -1,0 +1,1068 @@
+{
+ "script": "scripts/revival/r53_switch_off_safety_gate.py",
+ "seed": 45,
+ "n_permutations": 500,
+ "bands": {
+  "night": "0:00-4:59",
+  "shoulder": "22:00-23:59 and 5:00-5:59",
+  "evening": "18:00-21:59",
+  "day": "6:00-17:59"
+ },
+ "labels": "all numbers are FILE (computed from files on disk in this run)",
+ "cog": {
+  "source": "INSEE COG 2025 (v_commune_2025.csv, v_mvt_commune_2025.csv, v_commune_comer_2025.csv)",
+  "n_current_communes": 34875,
+  "n_merger_rules": 1955,
+  "cerema_codes_all_in_COG2025": true
+ },
+ "groups": {
+  "n_cerema_communes": 34875,
+  "n_by_group": {
+   "unclassifiable": 12102,
+   "never": 10234,
+   "g2022_23": 6153,
+   "pre2022": 6022,
+   "g2024_25": 364
+  },
+  "definition": {
+   "unclassifiable": "Cerema class HT (too dim)",
+   "pre2022": "classifiable, first d_extinct before 2022-01",
+   "g2022_23": "classifiable, first d_extinct 2022-01..2023-12",
+   "g2024_25": "classifiable, first d_extinct 2024-01 or later (not used)",
+   "never": "classifiable, no d_extinct date (classes X, R, D, DR)"
+  },
+  "never_by_class": {
+   "X": 7248,
+   "R": 2396,
+   "D": 554,
+   "DR": 36
+  },
+  "g2022_23_by_class": {
+   "E": 4958,
+   "ER": 804,
+   "AE": 206,
+   "DE": 124,
+   "AER": 37,
+   "DER": 17,
+   "ADE": 6,
+   "ADER": 1
+  },
+  "pre2022_first_date_by_year": {
+   "2014": 285,
+   "2015": 1054,
+   "2016": 835,
+   "2017": 830,
+   "2018": 927,
+   "2019": 747,
+   "2020": 577,
+   "2021": 767
+  },
+  "g2022_23_first_date_by_year": {
+   "2022": 4077,
+   "2023": 2076
+  }
+ },
+ "mapping_tests": {
+  "Paris_pre2019_codes_valid": true,
+  "Paris_pre2019_n_distinct_arrondissement_codes": 20,
+  "Paris_pre2019_commune_level_code_75056_seen": "no",
+  "Paris_from2019_codes_valid": true,
+  "Paris_from2019_n_distinct_arrondissement_codes": 20,
+  "Paris_from2019_commune_level_code_75056_seen": "yes",
+  "Paris_arrondissements_in_COG_ARM_with_parent_75056": true,
+  "Paris_all_resolve_to_75056": true,
+  "Lyon_pre2019_codes_valid": true,
+  "Lyon_pre2019_n_distinct_arrondissement_codes": 9,
+  "Lyon_pre2019_commune_level_code_69123_seen": "yes",
+  "Lyon_from2019_codes_valid": true,
+  "Lyon_from2019_n_distinct_arrondissement_codes": 9,
+  "Lyon_from2019_commune_level_code_69123_seen": "no",
+  "Lyon_arrondissements_in_COG_ARM_with_parent_69123": true,
+  "Lyon_all_resolve_to_69123": true,
+  "Marseille_pre2019_codes_valid": true,
+  "Marseille_pre2019_n_distinct_arrondissement_codes": 16,
+  "Marseille_pre2019_commune_level_code_13055_seen": "yes",
+  "Marseille_from2019_codes_valid": true,
+  "Marseille_from2019_n_distinct_arrondissement_codes": 16,
+  "Marseille_from2019_commune_level_code_13055_seen": "yes",
+  "Marseille_arrondissements_in_COG_ARM_with_parent_13055": true,
+  "Marseille_all_resolve_to_13055": true,
+  "pre2019_Marseille_commune_code_13055_resolves": true,
+  "five_named_small_communes": {
+   "Bouillante": {
+    "insee_expected": "97106",
+    "present_pre2019": true,
+    "present_from2019": true,
+    "name_to_code_agrees_pre2019": true,
+    "name_to_code_agrees_from2019": true,
+    "year_files_with_name_match_pre2019": 5,
+    "year_files_with_name_match_from2019": 6,
+    "resolves_to_self": true
+   },
+   "Peypin": {
+    "insee_expected": "13073",
+    "present_pre2019": true,
+    "present_from2019": true,
+    "name_to_code_agrees_pre2019": true,
+    "name_to_code_agrees_from2019": true,
+    "year_files_with_name_match_pre2019": 4,
+    "year_files_with_name_match_from2019": 5,
+    "resolves_to_self": true
+   },
+   "Limonest": {
+    "insee_expected": "69116",
+    "present_pre2019": true,
+    "present_from2019": true,
+    "name_to_code_agrees_pre2019": true,
+    "name_to_code_agrees_from2019": true,
+    "year_files_with_name_match_pre2019": 5,
+    "year_files_with_name_match_from2019": 6,
+    "resolves_to_self": true
+   },
+   "Luzill\u00e9": {
+    "insee_expected": "37141",
+    "present_pre2019": true,
+    "present_from2019": true,
+    "name_to_code_agrees_pre2019": true,
+    "name_to_code_agrees_from2019": true,
+    "year_files_with_name_match_pre2019": 5,
+    "year_files_with_name_match_from2019": 4,
+    "resolves_to_self": true
+   },
+   "Saint-Jouvent": {
+    "insee_expected": "87152",
+    "present_pre2019": true,
+    "present_from2019": true,
+    "name_to_code_agrees_pre2019": true,
+    "name_to_code_agrees_from2019": true,
+    "year_files_with_name_match_pre2019": 3,
+    "year_files_with_name_match_from2019": 3,
+    "resolves_to_self": true
+   }
+  },
+  "all_pass": true
+ },
+ "national_by_year": {
+  "2014": {
+   "n_accidents": 59854,
+   "share_hour_usable": 1.0,
+   "share_commune_usable": 0.9998496341096669,
+   "share_hour_and_commune_usable": 0.9998496341096669,
+   "share_date_valid": 1.0,
+   "share_hour_0000": 0.0,
+   "share_hour_and_commune_usable_excluding_0000": 0.9998496341096669,
+   "n_commune_unusable": 9,
+   "commune_route": {
+    "direct": 51791,
+    "arrondissement": 7408,
+    "delegated_or_associated_commune": 522,
+    "merger_table": 124,
+    "unresolved": 9
+   },
+   "share_builtup": 0.6862030941958767,
+   "builtup_by_band": {
+    "night": 2301,
+    "shoulder": 2170,
+    "evening": 9447,
+    "day": 27154
+   },
+   "builtup_hour_usable_total": 41072
+  },
+  "2015": {
+   "n_accidents": 58654,
+   "share_hour_usable": 1.0,
+   "share_commune_usable": 1.0,
+   "share_hour_and_commune_usable": 1.0,
+   "share_date_valid": 1.0,
+   "share_hour_0000": 0.0,
+   "share_hour_and_commune_usable_excluding_0000": 1.0,
+   "n_commune_unusable": 0,
+   "commune_route": {
+    "direct": 51048,
+    "arrondissement": 6997,
+    "delegated_or_associated_commune": 491,
+    "merger_table": 118
+   },
+   "share_builtup": 0.6550107409554335,
+   "builtup_by_band": {
+    "night": 2239,
+    "shoulder": 2121,
+    "evening": 8739,
+    "day": 25320
+   },
+   "builtup_hour_usable_total": 38419
+  },
+  "2016": {
+   "n_accidents": 59432,
+   "share_hour_usable": 1.0,
+   "share_commune_usable": 0.9998822183335577,
+   "share_hour_and_commune_usable": 0.9998822183335577,
+   "share_date_valid": 1.0,
+   "share_hour_0000": 0.0,
+   "share_hour_and_commune_usable_excluding_0000": 0.9998822183335577,
+   "n_commune_unusable": 7,
+   "commune_route": {
+    "direct": 51138,
+    "arrondissement": 7624,
+    "delegated_or_associated_commune": 557,
+    "merger_table": 106,
+    "unresolved": 7
+   },
+   "share_builtup": 0.6445685825817741,
+   "builtup_by_band": {
+    "night": 2275,
+    "shoulder": 2224,
+    "evening": 8792,
+    "day": 25017
+   },
+   "builtup_hour_usable_total": 38308
+  },
+  "2017": {
+   "n_accidents": 60701,
+   "share_hour_usable": 1.0,
+   "share_commune_usable": 1.0,
+   "share_hour_and_commune_usable": 1.0,
+   "share_date_valid": 1.0,
+   "share_hour_0000": 0.0,
+   "share_hour_and_commune_usable_excluding_0000": 1.0,
+   "n_commune_unusable": 0,
+   "commune_route": {
+    "direct": 53142,
+    "arrondissement": 6798,
+    "delegated_or_associated_commune": 647,
+    "merger_table": 114
+   },
+   "share_builtup": 0.6336468921434573,
+   "builtup_by_band": {
+    "night": 2228,
+    "shoulder": 2307,
+    "evening": 8895,
+    "day": 25033
+   },
+   "builtup_hour_usable_total": 38463
+  },
+  "2018": {
+   "n_accidents": 57783,
+   "share_hour_usable": 1.0,
+   "share_commune_usable": 1.0,
+   "share_hour_and_commune_usable": 1.0,
+   "share_date_valid": 1.0,
+   "share_hour_0000": 0.0,
+   "share_hour_and_commune_usable_excluding_0000": 1.0,
+   "n_commune_unusable": 0,
+   "commune_route": {
+    "direct": 50643,
+    "arrondissement": 6547,
+    "delegated_or_associated_commune": 494,
+    "merger_table": 99
+   },
+   "share_builtup": 0.6413651073845249,
+   "builtup_by_band": {
+    "night": 2182,
+    "shoulder": 2234,
+    "evening": 8582,
+    "day": 24062
+   },
+   "builtup_hour_usable_total": 37060
+  },
+  "2019": {
+   "n_accidents": 58840,
+   "share_hour_usable": 1.0,
+   "share_commune_usable": 0.9999490142760027,
+   "share_hour_and_commune_usable": 0.9999490142760027,
+   "share_date_valid": 1.0,
+   "share_hour_0000": 0.0018524813052345343,
+   "share_hour_and_commune_usable_excluding_0000": 0.9980965329707682,
+   "n_commune_unusable": 3,
+   "commune_route": {
+    "direct": 49528,
+    "arrondissement": 8412,
+    "comer": 551,
+    "delegated_or_associated_commune": 313,
+    "merger_table": 33,
+    "unresolved": 3
+   },
+   "share_builtup": 0.6458871515975527,
+   "builtup_by_band": {
+    "night": 2371,
+    "shoulder": 2325,
+    "evening": 8577,
+    "day": 24731
+   },
+   "builtup_hour_usable_total": 38004
+  },
+  "2020": {
+   "n_accidents": 47744,
+   "share_hour_usable": 1.0,
+   "share_commune_usable": 1.0,
+   "share_hour_and_commune_usable": 1.0,
+   "share_date_valid": 1.0,
+   "share_hour_0000": 0.0015499329758713136,
+   "share_hour_and_commune_usable_excluding_0000": 0.9984500670241286,
+   "n_commune_unusable": 0,
+   "commune_route": {
+    "direct": 40244,
+    "arrondissement": 6772,
+    "comer": 503,
+    "delegated_or_associated_commune": 204,
+    "merger_table": 21
+   },
+   "share_builtup": 0.6447930630026809,
+   "builtup_by_band": {
+    "night": 1912,
+    "shoulder": 1747,
+    "evening": 7166,
+    "day": 19960
+   },
+   "builtup_hour_usable_total": 30785
+  },
+  "2021": {
+   "n_accidents": 56518,
+   "share_hour_usable": 1.0,
+   "share_commune_usable": 1.0,
+   "share_hour_and_commune_usable": 1.0,
+   "share_date_valid": 1.0,
+   "share_hour_0000": 0.0017870412965780814,
+   "share_hour_and_commune_usable_excluding_0000": 0.998212958703422,
+   "n_commune_unusable": 0,
+   "commune_route": {
+    "direct": 48400,
+    "arrondissement": 7423,
+    "comer": 475,
+    "delegated_or_associated_commune": 216,
+    "merger_table": 4
+   },
+   "share_builtup": 0.6425740472061998,
+   "builtup_by_band": {
+    "night": 1928,
+    "shoulder": 1950,
+    "evening": 8115,
+    "day": 24324
+   },
+   "builtup_hour_usable_total": 36317
+  },
+  "2022": {
+   "n_accidents": 55302,
+   "share_hour_usable": 1.0,
+   "share_commune_usable": 0.9999819174713392,
+   "share_hour_and_commune_usable": 0.9999819174713392,
+   "share_date_valid": 1.0,
+   "share_hour_0000": 0.0016093450508119056,
+   "share_hour_and_commune_usable_excluding_0000": 0.9983725724205272,
+   "n_commune_unusable": 1,
+   "commune_route": {
+    "direct": 47691,
+    "arrondissement": 7065,
+    "comer": 474,
+    "delegated_or_associated_commune": 67,
+    "merger_table": 4,
+    "no_code": 1
+   },
+   "share_builtup": 0.6335394741600665,
+   "builtup_by_band": {
+    "night": 2272,
+    "shoulder": 2129,
+    "evening": 8051,
+    "day": 22584
+   },
+   "builtup_hour_usable_total": 35036
+  },
+  "2023": {
+   "n_accidents": 54822,
+   "share_hour_usable": 1.0,
+   "share_commune_usable": 1.0,
+   "share_hour_and_commune_usable": 1.0,
+   "share_date_valid": 1.0,
+   "share_hour_0000": 0.0016234358469227681,
+   "share_hour_and_commune_usable_excluding_0000": 0.9983765641530772,
+   "n_commune_unusable": 0,
+   "commune_route": {
+    "direct": 47945,
+    "arrondissement": 6352,
+    "comer": 441,
+    "delegated_or_associated_commune": 82,
+    "merger_table": 2
+   },
+   "share_builtup": 0.6261354930502353,
+   "builtup_by_band": {
+    "night": 2264,
+    "shoulder": 2039,
+    "evening": 8033,
+    "day": 21990
+   },
+   "builtup_hour_usable_total": 34326
+  },
+  "2024": {
+   "n_accidents": 54402,
+   "share_hour_usable": 1.0,
+   "share_commune_usable": 1.0,
+   "share_hour_and_commune_usable": 1.0,
+   "share_date_valid": 1.0,
+   "share_hour_0000": 0.00022058012573067168,
+   "share_hour_and_commune_usable_excluding_0000": 0.9997794198742693,
+   "n_commune_unusable": 0,
+   "commune_route": {
+    "direct": 48167,
+    "arrondissement": 5680,
+    "comer": 493,
+    "delegated_or_associated_commune": 61,
+    "merger_table": 1
+   },
+   "share_builtup": 0.6251608396750119,
+   "builtup_by_band": {
+    "night": 2268,
+    "shoulder": 2131,
+    "evening": 7800,
+    "day": 21811
+   },
+   "builtup_hour_usable_total": 34010
+  }
+ },
+ "quality_bar": {
+  "threshold": 0.95,
+  "min_over_years_joint": 0.9998496341096669,
+  "min_over_years_hour": 1.0,
+  "min_over_years_commune": 0.9998496341096669,
+  "all_years_pass": true
+ },
+ "filtered_records_2014_2021": {
+  "n_records_all_hours_all_areas": 417040
+ },
+ "frame": {
+  "n_communes": {
+   "unclassifiable": 12102,
+   "never": 10234,
+   "g2022_23": 6153,
+   "pre2022": 6022,
+   "g2024_25": 364
+  },
+  "pre2022": {
+   "builtup_injury_accidents_by_year_and_band": {
+    "2014": {
+     "night": 138,
+     "shoulder": 141,
+     "evening": 684,
+     "day": 2121
+    },
+    "2015": {
+     "night": 137,
+     "shoulder": 134,
+     "evening": 582,
+     "day": 1742
+    },
+    "2016": {
+     "night": 113,
+     "shoulder": 125,
+     "evening": 496,
+     "day": 1493
+    },
+    "2017": {
+     "night": 99,
+     "shoulder": 88,
+     "evening": 416,
+     "day": 1222
+    },
+    "2018": {
+     "night": 80,
+     "shoulder": 74,
+     "evening": 336,
+     "day": 934
+    },
+    "2019": {
+     "night": 65,
+     "shoulder": 53,
+     "evening": 216,
+     "day": 731
+    },
+    "2020": {
+     "night": 38,
+     "shoulder": 21,
+     "evening": 98,
+     "day": 354
+    },
+    "2021": {
+     "night": 9,
+     "shoulder": 10,
+     "evening": 72,
+     "day": 178
+    }
+   },
+   "totals_by_band": {
+    "night": 679,
+    "shoulder": 646,
+    "evening": 2900,
+    "day": 8775
+   },
+   "n_communes_with_any_builtup_accident": 1925,
+   "n_communes_with_night_builtup_accident": 343,
+   "note": "only accidents dated before each commune's own detected date (month start)"
+  },
+  "g2022_23": {
+   "builtup_injury_accidents_by_year_and_band": {
+    "2014": {
+     "night": 303,
+     "shoulder": 279,
+     "evening": 1453,
+     "day": 4352
+    },
+    "2015": {
+     "night": 267,
+     "shoulder": 271,
+     "evening": 1304,
+     "day": 3873
+    },
+    "2016": {
+     "night": 208,
+     "shoulder": 265,
+     "evening": 1278,
+     "day": 3710
+    },
+    "2017": {
+     "night": 273,
+     "shoulder": 286,
+     "evening": 1347,
+     "day": 4141
+    },
+    "2018": {
+     "night": 304,
+     "shoulder": 300,
+     "evening": 1279,
+     "day": 3773
+    },
+    "2019": {
+     "night": 299,
+     "shoulder": 281,
+     "evening": 1285,
+     "day": 3911
+    },
+    "2020": {
+     "night": 247,
+     "shoulder": 237,
+     "evening": 1054,
+     "day": 3296
+    },
+    "2021": {
+     "night": 268,
+     "shoulder": 270,
+     "evening": 1270,
+     "day": 4289
+    }
+   },
+   "totals_by_band": {
+    "night": 2169,
+    "shoulder": 2189,
+    "evening": 10270,
+    "day": 31345
+   },
+   "n_communes_with_any_builtup_accident": 3565,
+   "n_communes_with_night_builtup_accident": 914,
+   "note": "all 2014-2021, which is before every 2022-2023 switch-off"
+  },
+  "never": {
+   "builtup_injury_accidents_by_year_and_band": {
+    "2014": {
+     "night": 1816,
+     "shoulder": 1717,
+     "evening": 7165,
+     "day": 20213
+    },
+    "2015": {
+     "night": 1789,
+     "shoulder": 1662,
+     "evening": 6643,
+     "day": 19106
+    },
+    "2016": {
+     "night": 1884,
+     "shoulder": 1773,
+     "evening": 6737,
+     "day": 18989
+    },
+    "2017": {
+     "night": 1760,
+     "shoulder": 1833,
+     "evening": 6770,
+     "day": 18537
+    },
+    "2018": {
+     "night": 1685,
+     "shoulder": 1764,
+     "evening": 6537,
+     "day": 18044
+    },
+    "2019": {
+     "night": 1846,
+     "shoulder": 1843,
+     "evening": 6462,
+     "day": 18200
+    },
+    "2020": {
+     "night": 1449,
+     "shoulder": 1352,
+     "evening": 5437,
+     "day": 14545
+    },
+    "2021": {
+     "night": 1473,
+     "shoulder": 1506,
+     "evening": 6101,
+     "day": 17640
+    }
+   },
+   "totals_by_band": {
+    "night": 13702,
+    "shoulder": 13450,
+    "evening": 51852,
+    "day": 145274
+   },
+   "n_communes_with_any_builtup_accident": 4751,
+   "n_communes_with_night_builtup_accident": 1278,
+   "note": "all 2014-2021"
+  }
+ },
+ "lum_0_5h_builtup_2014_2021": {
+  "g2022_23": {
+   "n": 2169,
+   "counts": {
+    "Nuit sans \u00e9clairage public": 299,
+    "Nuit avec \u00e9clairage public non allum\u00e9": 81,
+    "Nuit avec \u00e9clairage public allum\u00e9": 1769,
+    "Plein jour": 10,
+    "Cr\u00e9puscule ou aube": 10
+   },
+   "shares": {
+    "Nuit sans \u00e9clairage public": 0.13785154449054865,
+    "Nuit avec \u00e9clairage public non allum\u00e9": 0.03734439834024896,
+    "Nuit avec \u00e9clairage public allum\u00e9": 0.8155832180728446,
+    "Plein jour": 0.004610419548178884,
+    "Cr\u00e9puscule ou aube": 0.004610419548178884
+   },
+   "other_labels": {},
+   "by_year_night_lum": {
+    "2014": {
+     "Nuit sans \u00e9clairage public": 35,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 9,
+     "Nuit avec \u00e9clairage public allum\u00e9": 256,
+     "n": 303
+    },
+    "2015": {
+     "Nuit sans \u00e9clairage public": 33,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 12,
+     "Nuit avec \u00e9clairage public allum\u00e9": 221,
+     "n": 267
+    },
+    "2016": {
+     "Nuit sans \u00e9clairage public": 24,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 9,
+     "Nuit avec \u00e9clairage public allum\u00e9": 173,
+     "n": 208
+    },
+    "2017": {
+     "Nuit sans \u00e9clairage public": 31,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 14,
+     "Nuit avec \u00e9clairage public allum\u00e9": 227,
+     "n": 273
+    },
+    "2018": {
+     "Nuit sans \u00e9clairage public": 54,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 9,
+     "Nuit avec \u00e9clairage public allum\u00e9": 240,
+     "n": 304
+    },
+    "2019": {
+     "Nuit sans \u00e9clairage public": 46,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 9,
+     "Nuit avec \u00e9clairage public allum\u00e9": 239,
+     "n": 299
+    },
+    "2020": {
+     "Nuit sans \u00e9clairage public": 38,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 11,
+     "Nuit avec \u00e9clairage public allum\u00e9": 193,
+     "n": 247
+    },
+    "2021": {
+     "Nuit sans \u00e9clairage public": 38,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 8,
+     "Nuit avec \u00e9clairage public allum\u00e9": 220,
+     "n": 268
+    }
+   }
+  },
+  "never": {
+   "n": 13702,
+   "counts": {
+    "Nuit sans \u00e9clairage public": 998,
+    "Nuit avec \u00e9clairage public non allum\u00e9": 380,
+    "Nuit avec \u00e9clairage public allum\u00e9": 12217,
+    "Plein jour": 52,
+    "Cr\u00e9puscule ou aube": 55
+   },
+   "shares": {
+    "Nuit sans \u00e9clairage public": 0.07283608232374836,
+    "Nuit avec \u00e9clairage public non allum\u00e9": 0.02773317763830098,
+    "Nuit avec \u00e9clairage public allum\u00e9": 0.8916216610713764,
+    "Plein jour": 0.003795066413662239,
+    "Cr\u00e9puscule ou aube": 0.0040140125529119835
+   },
+   "other_labels": {},
+   "by_year_night_lum": {
+    "2014": {
+     "Nuit sans \u00e9clairage public": 123,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 50,
+     "Nuit avec \u00e9clairage public allum\u00e9": 1620,
+     "n": 1816
+    },
+    "2015": {
+     "Nuit sans \u00e9clairage public": 102,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 39,
+     "Nuit avec \u00e9clairage public allum\u00e9": 1632,
+     "n": 1789
+    },
+    "2016": {
+     "Nuit sans \u00e9clairage public": 110,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 48,
+     "Nuit avec \u00e9clairage public allum\u00e9": 1711,
+     "n": 1884
+    },
+    "2017": {
+     "Nuit sans \u00e9clairage public": 141,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 41,
+     "Nuit avec \u00e9clairage public allum\u00e9": 1566,
+     "n": 1760
+    },
+    "2018": {
+     "Nuit sans \u00e9clairage public": 122,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 68,
+     "Nuit avec \u00e9clairage public allum\u00e9": 1492,
+     "n": 1685
+    },
+    "2019": {
+     "Nuit sans \u00e9clairage public": 174,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 47,
+     "Nuit avec \u00e9clairage public allum\u00e9": 1605,
+     "n": 1846
+    },
+    "2020": {
+     "Nuit sans \u00e9clairage public": 112,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 43,
+     "Nuit avec \u00e9clairage public allum\u00e9": 1280,
+     "n": 1449
+    },
+    "2021": {
+     "Nuit sans \u00e9clairage public": 114,
+     "Nuit avec \u00e9clairage public non allum\u00e9": 44,
+     "Nuit avec \u00e9clairage public allum\u00e9": 1311,
+     "n": 1473
+    }
+   }
+  }
+ },
+ "panel": {
+  "n_communes": 16387,
+  "n_g2022_23": 6153,
+  "n_never": 10234,
+  "n_departements": 101,
+  "accident_totals": {
+   "night": 15871.0,
+   "evening": 62122.0,
+   "day": 176619.0
+  },
+  "accident_totals_g2022_23": {
+   "night": 2169.0,
+   "evening": 10270.0,
+   "day": 31345.0
+  },
+  "kh_victims_totals": {
+   "night": 5999.0,
+   "evening": 18851.0,
+   "day": 51046.0
+  },
+  "kh_victims_totals_g2022_23": {
+   "night": 1252.0,
+   "evening": 4802.0,
+   "day": 14155.0
+  },
+  "n_rows_commune_band": {
+   "night_accidents": 13643,
+   "evening_accidents_pseudo_treated": 13643,
+   "night_killed_or_hospitalised": 11715,
+   "evening_accidents_pseudo_treated_day_only_comparison": 11451
+  },
+  "quarters": 32,
+  "fake_date_range": "2018-01..2019-12 (real detected date minus 48 months)",
+  "exposure": "share of the three months of a quarter on/after the fake date month, in the treated band, g2022_23 communes"
+ },
+ "descriptive_night_share_by_year": {
+  "g2022_23": {
+   "2014": {
+    "night": 303.0,
+    "evening": 1453.0,
+    "day": 4352.0,
+    "night_share": 0.04960707269155206,
+    "night_over_day_plus_evening": 0.05219638242894057
+   },
+   "2015": {
+    "night": 267.0,
+    "evening": 1304.0,
+    "day": 3873.0,
+    "night_share": 0.049044819985304924,
+    "night_over_day_plus_evening": 0.05157427081321229
+   },
+   "2016": {
+    "night": 208.0,
+    "evening": 1278.0,
+    "day": 3710.0,
+    "night_share": 0.04003079291762895,
+    "night_over_day_plus_evening": 0.04170008019246191
+   },
+   "2017": {
+    "night": 273.0,
+    "evening": 1347.0,
+    "day": 4141.0,
+    "night_share": 0.04738760631834751,
+    "night_over_day_plus_evening": 0.04974489795918367
+   },
+   "2018": {
+    "night": 304.0,
+    "evening": 1279.0,
+    "day": 3773.0,
+    "night_share": 0.05675877520537715,
+    "night_over_day_plus_evening": 0.060174188440221696
+   },
+   "2019": {
+    "night": 299.0,
+    "evening": 1285.0,
+    "day": 3911.0,
+    "night_share": 0.054413102820746136,
+    "night_over_day_plus_evening": 0.05754426481909161
+   },
+   "2020": {
+    "night": 247.0,
+    "evening": 1054.0,
+    "day": 3296.0,
+    "night_share": 0.05373069393082445,
+    "night_over_day_plus_evening": 0.0567816091954023
+   },
+   "2021": {
+    "night": 268.0,
+    "evening": 1270.0,
+    "day": 4289.0,
+    "night_share": 0.04599279217436073,
+    "night_over_day_plus_evening": 0.04821010973196618
+   }
+  },
+  "never": {
+   "2014": {
+    "night": 1816.0,
+    "evening": 7165.0,
+    "day": 20213.0,
+    "night_share": 0.06220456258135233,
+    "night_over_day_plus_evening": 0.06633063043319454
+   },
+   "2015": {
+    "night": 1789.0,
+    "evening": 6643.0,
+    "day": 19106.0,
+    "night_share": 0.06496477594596557,
+    "night_over_day_plus_evening": 0.06947842634665424
+   },
+   "2016": {
+    "night": 1884.0,
+    "evening": 6737.0,
+    "day": 18989.0,
+    "night_share": 0.06823614632379572,
+    "night_over_day_plus_evening": 0.07323330482780067
+   },
+   "2017": {
+    "night": 1760.0,
+    "evening": 6770.0,
+    "day": 18537.0,
+    "night_share": 0.06502382975579118,
+    "night_over_day_plus_evening": 0.06954597542182005
+   },
+   "2018": {
+    "night": 1685.0,
+    "evening": 6537.0,
+    "day": 18044.0,
+    "night_share": 0.06415137440036549,
+    "night_over_day_plus_evening": 0.06854887921565436
+   },
+   "2019": {
+    "night": 1846.0,
+    "evening": 6462.0,
+    "day": 18200.0,
+    "night_share": 0.06963935415723556,
+    "night_over_day_plus_evening": 0.07485199902684292
+   },
+   "2020": {
+    "night": 1449.0,
+    "evening": 5437.0,
+    "day": 14545.0,
+    "night_share": 0.06761233726844292,
+    "night_over_day_plus_evening": 0.07251526373736362
+   },
+   "2021": {
+    "night": 1473.0,
+    "evening": 6101.0,
+    "day": 17640.0,
+    "night_share": 0.058419925438248595,
+    "night_over_day_plus_evening": 0.06204456425592856
+   }
+  }
+ },
+ "placebo": {
+  "night_accidents": {
+   "coef_log_points": 0.1509871874166477,
+   "own_solver_coef": 0.1509871872922945,
+   "se_clustered_departement": 0.08019241832082862,
+   "n_clusters": 101,
+   "n_obs_rows_pyfixest": 436576,
+   "ci95_clustered_normal": [
+    -0.0061899524921763815,
+    0.30816432732547183
+   ],
+   "pct_change_equivalent": 16.298175718565982,
+   "solver_iterations": 33,
+   "estimator": "Poisson pseudo-likelihood (pyfixest fepois, CRV1 by departement); commune-by-band and band-by-quarter effects",
+   "randomisation": {
+    "n_permutations": 500,
+    "p2.5": 0.10491474109231212,
+    "p97.5": 0.16480042135914272,
+    "half_width": 0.029942840133415298,
+    "mean": 0.1362101135081601,
+    "sd": 0.015350019321127388,
+    "estimate_inside_interval": true,
+    "two_sided_rand_p": 0.3473053892215569
+   },
+   "supplementary_randomisation_group_labels": {
+    "n_permutations": 500,
+    "p2.5": -0.17264753995311707,
+    "p97.5": 0.1676137823033547,
+    "half_width": 0.17013066112823588,
+    "mean": 0.01470742040488055,
+    "sd": 0.10240970947145726,
+    "estimate_inside_interval": true,
+    "two_sided_rand_p": 0.1656686626746507
+   }
+  },
+  "evening_accidents_pseudo_treated": {
+   "coef_log_points": 0.01177243407953663,
+   "own_solver_coef": 0.011772434073261711,
+   "se_clustered_departement": 0.06399192257878188,
+   "n_clusters": 101,
+   "n_obs_rows_pyfixest": 436576,
+   "ci95_clustered_normal": [
+    -0.11365173417487584,
+    0.1371966023339491
+   ],
+   "pct_change_equivalent": 1.1842001907812099,
+   "solver_iterations": 29,
+   "estimator": "Poisson pseudo-likelihood (pyfixest fepois, CRV1 by departement); commune-by-band and band-by-quarter effects",
+   "randomisation": {
+    "n_permutations": 500,
+    "p2.5": 0.0010092699613878362,
+    "p97.5": 0.03585035736564395,
+    "half_width": 0.017420543702128057,
+    "mean": 0.0191037915264136,
+    "sd": 0.008943613426859214,
+    "estimate_inside_interval": true,
+    "two_sided_rand_p": 0.3992015968063872
+   },
+   "supplementary_randomisation_group_labels": {
+    "n_permutations": 500,
+    "p2.5": -0.09343214444169518,
+    "p97.5": 0.10039564091997898,
+    "half_width": 0.09691389268083708,
+    "mean": 0.0030031238408828923,
+    "sd": 0.05164806401099985,
+    "estimate_inside_interval": true,
+    "two_sided_rand_p": 0.8822355289421158
+   }
+  },
+  "night_killed_or_hospitalised": {
+   "coef_log_points": 0.1307518450805337,
+   "own_solver_coef": 0.1307518450753339,
+   "se_clustered_departement": 0.060863126566527904,
+   "n_clusters": 101,
+   "n_obs_rows_pyfixest": 374880,
+   "ci95_clustered_normal": [
+    0.011460117010139007,
+    0.2500435731509284
+   ],
+   "pct_change_equivalent": 13.968492779622188,
+   "solver_iterations": 33,
+   "estimator": "Poisson pseudo-likelihood (pyfixest fepois, CRV1 by departement); commune-by-band and band-by-quarter effects",
+   "randomisation": {
+    "n_permutations": 500,
+    "p2.5": 0.06699039555188167,
+    "p97.5": 0.15389695965158476,
+    "half_width": 0.04345328204985154,
+    "mean": 0.11035296856264437,
+    "sd": 0.022010761991653284,
+    "estimate_inside_interval": true,
+    "two_sided_rand_p": 0.3373253493013972
+   },
+   "supplementary_randomisation_group_labels": {
+    "n_permutations": 500,
+    "p2.5": -0.11709537194686225,
+    "p97.5": 0.12961276188371534,
+    "half_width": 0.1233540669152888,
+    "mean": 0.0015900979047091836,
+    "sd": 0.06528474809350178,
+    "estimate_inside_interval": false,
+    "two_sided_rand_p": 0.03992015968063872
+   }
+  },
+  "evening_accidents_pseudo_treated_day_only_comparison": {
+   "coef_log_points": 0.01177243408349145,
+   "own_solver_coef": 0.011772434073261711,
+   "se_clustered_departement": 0.06398994953158066,
+   "n_clusters": 101,
+   "n_obs_rows_pyfixest": 366432,
+   "ci95_clustered_normal": [
+    -0.11364786699840664,
+    0.13719273516538955
+   ],
+   "pct_change_equivalent": 1.184200191181375,
+   "solver_iterations": 29,
+   "estimator": "Poisson pseudo-likelihood (pyfixest fepois, CRV1 by departement); commune-by-band and band-by-quarter effects"
+  }
+ },
+ "gate": {
+  "bar_1_placebo_estimate_inside_randomisation_interval": {
+   "judged_on": {
+    "estimate": 0.1509871874166477,
+    "p2.5": 0.10491474109231212,
+    "p97.5": 0.16480042135914272
+   },
+   "result": "PASS"
+  },
+  "bar_2_randomisation_half_width_le_0.10_log_points_night_accidents": {
+   "judged_on": 0.029942840133415298,
+   "result": "PASS"
+  },
+  "bar_3_commune_and_hour_identified_ge_95pct_every_year": {
+   "judged_on": 0.9998496341096669,
+   "result": "PASS"
+  },
+  "bar_4_commune_code_mappable_across_2019_format_change": {
+   "judged_on": "arrondissement and five-commune tests",
+   "result": "PASS"
+  },
+  "bar_5_prior_work_has_not_published_same_national_design": {
+   "judged_on": {
+    "same_national_design_found": false,
+    "set_by_hand": true,
+    "opened": [
+     "Steinbach et al. 2015 JECH (PMC4680141, via WebFetch summary): 62 local authorities in England and Wales, STATS19 2000-2013, controlled interrupted time series, day collisions as control, night rate ratios switch-off 0.97 (0.82-1.15), part-night 0.95 (0.84-1.07); dates supplied by local authorities, not satellite; not France",
+     "Assemblee nationale written question 12888 and answer (JO 15 Jan 2019 p. 402; pdftotext of the PDF): no safety review exists; states no increase in accidents observed with about 12,000 communes partly or fully switched off in Nov 2017; no data or method given",
+     "Beaudet research page (WebFetch summary): crime paper (municipality-year DiD 2017-2023, satellite-based national switch-off database) and VIIRS detection paper; no road-accident paper on the page"
+    ],
+    "uses_satellite_detected_dates_at_national_scale_in_France_for_road_casualties": "none found among what was opened"
+   },
+   "result": "PASS"
+  }
+ },
+ "runtime_seconds": 155.4081995487213
+}

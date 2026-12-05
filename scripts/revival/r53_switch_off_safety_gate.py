@@ -47,7 +47,16 @@ LUM_ORDER = ["Nuit sans éclairage public", "Nuit avec éclairage public non all
 KH = {"Tué", "Blessé hospitalisé"}
 
 # Prior-work verdict, filled in by hand after the searches (see research_notes/Switch-off road safety gate/notes.md, section 6)
-PRIOR_WORK = {"same_national_design_found": None, "note": "set below"}
+PRIOR_WORK = {"same_national_design_found": False,
+              "set_by_hand": True,
+              "opened": ["Steinbach et al. 2015 JECH (PMC4680141, via WebFetch summary): 62 local authorities in England and Wales, STATS19 2000-2013, "
+                         "controlled interrupted time series, day collisions as control, night rate ratios switch-off 0.97 (0.82-1.15), part-night 0.95 (0.84-1.07); "
+                         "dates supplied by local authorities, not satellite; not France",
+                         "Assemblee nationale written question 12888 and answer (JO 15 Jan 2019 p. 402; pdftotext of the PDF): no safety review exists; "
+                         "states no increase in accidents observed with about 12,000 communes partly or fully switched off in Nov 2017; no data or method given",
+                         "Beaudet research page (WebFetch summary): crime paper (municipality-year DiD 2017-2023, satellite-based national switch-off database) and "
+                         "VIIRS detection paper; no road-accident paper on the page"],
+              "uses_satellite_detected_dates_at_national_scale_in_France_for_road_casualties": "none found among what was opened"}
 
 
 def fold(s):
@@ -147,7 +156,9 @@ class Cog:
             if c in self.comer:
                 return "COMER:" + c, "comer"
             if c in self.parent:
-                c = self.parent[c]; route = "arrondissement_or_associated" if route == "direct" else route
+                if route == "direct":
+                    route = "arrondissement" if c in self.arm else "delegated_or_associated_commune"
+                c = self.parent[c]
                 continue
             if c in self.merge:
                 c = self.merge[c]; route = "merger_table"
@@ -229,7 +240,7 @@ def load_year_filtered(year, grp, cog):
     assert year in YEARS_GATE
     d = prep(read_raw(year), year, cog)
     d = d[d.date.notna() & d.hour_ok & d.code.notna()]
-    frame = grp[grp.group.isin(["pre2022", "g2022_23", "never"])][["code", "dep", "group", "cutoff", "fmonth"]]
+    frame = grp[grp.group.isin(["pre2022", "g2022_23", "never"])][["code", "dep", "group", "cutoff", "fmonth"]].rename(columns={"dep": "dep_cerema"})
     assert frame.cutoff.notna().all() and frame.code.is_unique
     d = d.merge(frame, on="code", how="inner", validate="m:1")
     d = d[d.date < d.cutoff].copy()                        # <- the filter, before any aggregation
@@ -240,7 +251,7 @@ def load_year_filtered(year, grp, cog):
     own = pd.to_datetime(p.fmonth.map(lambda m: f"{T0 + int(m) // 12}-{int(m) % 12 + 1:02d}-01"))
     assert (p.date < own).all(), "accident on/after own detected switch-off date"
     assert (d.date.dt.year == year).all()
-    out = d[["num_acc", "date", "hour", "band", "code", "group", "builtup", "lum", "n_kh", "dep", "fmonth", "cutoff"]]
+    out = d[["num_acc", "date", "hour", "band", "code", "group", "builtup", "lum", "n_kh", "dep_cerema", "fmonth", "cutoff"]]
     return out
 
 
@@ -269,7 +280,7 @@ def mapping_tests(cog):
         nm = d["nom_com"].map(lambda s: fold(s) if isinstance(s, str) else "")
         cm = d["com_name"].map(lambda s: fold(s) if isinstance(s, str) else "")
         for k in exp:
-            m = nm.str.match(rf"^{k.lower()} \d+$") | cm.str.match(rf"^{k.lower()} \d+( er| e| eme)?$") | cm.str.match(rf"^{k.lower()}( \d+)?( arrondissement)?$")
+            m = nm.str.match(rf"^{k.lower()} \d{{1,2}}$") | (cm == k.lower())
             seen[k][era] |= set(code[m & code.notna()])
         for k, c in five.items():
             key = fold(k)
@@ -284,12 +295,11 @@ def mapping_tests(cog):
     for k, (codes, parent) in exp.items():
         for era in ("pre2019", "from2019"):
             s = seen[k][era]
-            if k == "Marseille" and era == "pre2019":
-                ok = s <= (codes | {"13055"}) and len(s) > 0
-            else:
-                ok = s <= codes and len(s) >= (20 if k == "Paris" else 9 if k == "Lyon" else 16) * 0.9
+            ok = s <= (codes | {parent}) and len(s & codes) >= 0.9 * len(codes) if not (k == "Marseille" and era == "pre2019") \
+                else (s <= (codes | {parent}) and len(s) > 0)
             res[f"{k}_{era}_codes_valid"] = bool(ok)
-            res[f"{k}_{era}_n_distinct_codes"] = len(s)
+            res[f"{k}_{era}_n_distinct_arrondissement_codes"] = len(s & codes)
+            res[f"{k}_{era}_commune_level_code_{parent}_seen"] = "yes" if parent in s else "no"
         res[f"{k}_arrondissements_in_COG_ARM_with_parent_{parent}"] = bool(all(cog.arm.get(c) == parent for c in codes))
         res[f"{k}_all_resolve_to_{parent}"] = bool(all(cog.resolve(c)[0] == parent for c in codes))
     res["pre2019_Marseille_commune_code_13055_resolves"] = cog.resolve("13055")[0] == "13055"
@@ -359,13 +369,13 @@ class Fit:
     pass
 
 
-def poisson_fit(R, fmonth_c, warm=None, tol=1e-11, maxit=2000):
+def poisson_fit(R, fmonth_c, warm=None, tol=1e-11, maxit=2000, treated_row=None):
     """Poisson pseudo-likelihood with row (commune x band) effects and band x quarter effects and one treatment
     coefficient, by block coordinate ascent (exact block updates for the two sets of effects, Newton step for delta)."""
     Y = R["Y"]; b = R["b"]
     K = Y.shape[0]
     X = np.zeros_like(Y)
-    tr = np.where(R["treated_row"])[0]
+    tr = np.where(R["treated_row"] if treated_row is None else treated_row)[0]
     X[tr] = frac_exposed(fmonth_c[R["ci"][tr]])
     rowY = Y.sum(1)
     bands = R["bands_used"]
@@ -403,12 +413,17 @@ _G = {}
 
 
 def _perm_worker(args):
-    name, idx_chunk = args
+    name, idx_chunk, mode = args
     R = _G["R"][name]; basefit = _G["base"][name]
     out = []
     for i in idx_chunk:
-        F = _G["fm_perm"][i]
-        out.append((i, poisson_fit(R, F, warm=basefit).delta))
+        if mode == "dates":            # plan: fake dates permuted across the group's communes
+            out.append((i, poisson_fit(R, _G["fm_perm"][i], warm=basefit).delta))
+        else:                          # supplementary: group labels (with their fake dates) permuted across all communes
+            perm = _G["lab_perm"][i]
+            isB2 = _G["isB"][perm]; fm2 = _G["fm_full"][perm]
+            tr2 = (R["b"] == _G["tb"][name]) & isB2[R["ci"]]
+            out.append((i, poisson_fit(R, fm2, warm=basefit, treated_row=tr2).delta))
     return out
 
 
@@ -526,6 +541,18 @@ def main():
                     "n_rows_commune_band": {k: int(len(v["Y"])) for k, v in Rs.items()},
                     "quarters": NQ, "fake_date_range": "2018-01..2019-12 (real detected date minus 48 months)",
                     "exposure": "share of the three months of a quarter on/after the fake date month, in the treated band, g2022_23 communes"}
+    # descriptive: night share of night+evening+day built-up accidents by year, both groups (all pre-switch)
+    yr = np.arange(NQ) // 4
+    tr_ = {}
+    for gname, mask in (("g2022_23", isB), ("never", ~isB)):
+        rows = {}
+        for y in range(8):
+            qs = np.where(yr == y)[0]
+            n_, e_, d_ = (acc[mask][:, b, :][:, qs].sum() for b in range(3))
+            rows[T0 + y] = {"night": float(n_), "evening": float(e_), "day": float(d_), "night_share": float(n_ / (n_ + e_ + d_)),
+                            "night_over_day_plus_evening": float(n_ / (e_ + d_))}
+        tr_[gname] = rows
+    res["descriptive_night_share_by_year"] = tr_
     # permutations of the fake dates across the group's communes (seed 45)
     rng = np.random.default_rng(SEED)
     Bidx = np.where(isB)[0]
@@ -534,8 +561,10 @@ def main():
         p = rng.permutation(len(Bidx))
         fm = np.zeros(len(isB)); fm[Bidx] = fm_fake[Bidx][p]
         fm_perm.append(fm)
+    lab_perm = [rng.permutation(len(isB)) for _ in range(NPERM)]
     base = {}
-    _G["R"] = Rs; _G["fm_perm"] = fm_perm
+    _G["R"] = Rs; _G["fm_perm"] = fm_perm; _G["lab_perm"] = lab_perm; _G["isB"] = isB
+    _G["fm_full"] = np.where(isB, fm_fake, 0.0); _G["tb"] = {k: v[1] for k, v in specs.items()}
     pl = {}
     for name in specs:
         t1 = time.time()
@@ -555,21 +584,23 @@ def main():
         if name == "evening_accidents_pseudo_treated_day_only_comparison":
             continue               # point estimate only (no randomisation) for this sensitivity
         t1 = time.time()
-        chunks = [(name, list(range(i, NPERM, ncpu))) for i in range(ncpu)]
-        with mp.get_context("fork").Pool(ncpu) as pool:
-            outs = pool.map(_perm_worker, chunks)
-        d = np.full(NPERM, np.nan)
-        for o in outs:
-            for i, v in o:
-                d[i] = v
-        assert np.isfinite(d).all()
-        lo, hi = np.percentile(d, [2.5, 97.5])
-        c = pl[name]["coef_log_points"]
-        pl[name]["randomisation"] = {"n_permutations": NPERM, "p2.5": float(lo), "p97.5": float(hi), "half_width": float((hi - lo) / 2),
+        for mode in ("dates", "labels"):
+            chunks = [(name, list(range(i, NPERM, ncpu)), mode) for i in range(ncpu)]
+            with mp.get_context("fork").Pool(ncpu) as pool:
+                outs = pool.map(_perm_worker, chunks)
+            d = np.full(NPERM, np.nan)
+            for o in outs:
+                for i, v in o:
+                    d[i] = v
+            assert np.isfinite(d).all()
+            lo, hi = np.percentile(d, [2.5, 97.5])
+            c = pl[name]["coef_log_points"]
+            key = "randomisation" if mode == "dates" else "supplementary_randomisation_group_labels"
+            pl[name][key] = {"n_permutations": NPERM, "p2.5": float(lo), "p97.5": float(hi), "half_width": float((hi - lo) / 2),
                                      "mean": float(d.mean()), "sd": float(d.std(ddof=1)),
                                      "estimate_inside_interval": bool(lo <= c <= hi),
                                      "two_sided_rand_p": float((np.sum(np.abs(d - d.mean()) >= abs(c - d.mean())) + 1) / (NPERM + 1))}
-        print(name, "RI", pl[name]["randomisation"], f"{time.time()-t1:.0f}s", flush=True)
+            print(name, mode, pl[name][key], flush=True)
     res["placebo"] = pl
 
     # ---- gate table
@@ -581,7 +612,7 @@ def main():
         "bar_3_commune_and_hour_identified_ge_95pct_every_year": {"judged_on": res["quality_bar"]["min_over_years_joint"],
                                                                    "result": "PASS" if res["quality_bar"]["all_years_pass"] else "FAIL"},
         "bar_4_commune_code_mappable_across_2019_format_change": {"judged_on": "arrondissement and five-commune tests", "result": "PASS" if res["mapping_tests"]["all_pass"] else "FAIL"},
-        "bar_5_prior_work_has_not_published_same_national_design": {"judged_on": PRIOR_WORK, "result": "SET MANUALLY IN NOTES"},
+        "bar_5_prior_work_has_not_published_same_national_design": {"judged_on": PRIOR_WORK, "result": "PASS" if not PRIOR_WORK["same_national_design_found"] else "FAIL"},
     }
     res["gate"] = gate
     res["runtime_seconds"] = time.time() - t0
