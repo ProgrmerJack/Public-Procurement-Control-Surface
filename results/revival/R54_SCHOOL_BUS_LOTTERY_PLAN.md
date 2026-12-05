@@ -83,3 +83,26 @@ for winners and for losers, and through which funds did losers obtain theirs?
   estimate keeps every selectee.
 * Also reported: share of selectees with no bus from the round, by district enrolment tercile, locale type and
   poverty tercile (the "who fails to convert an award" table; descriptive within winners).
+
+## R54b result (2026-12-05; `results/revival/r54b_school_bus_itt.json`): exact intention to treat
+* Sample: 368 prioritised selectees (matched by exact name within state; withdrawn ones included) and 917
+  prioritised losers. Balance not rejected but borderline on the clustered test (p = 0.09; randomisation p = 0.52).
+  The old winner definition reproduces R54 exactly.
+
+| Delivered or operating by end-2025, any source | Selected (368) | Not selected (917) |
+|---|---|---|
+| Share of districts with an electric bus | 84.0% | 8.0% |
+| Buses per district | 5.36 | 0.47 |
+
+* Difference: 76 percentage points (SE 3.3) and 4.82 buses per district (SE 0.52). Excluding or including the six
+  unmatched selectees moves it between 4.72 and 4.81.
+* Buses not funded by the 2022 round: −0.09 (SE 0.09). No crowding out, and no catching up by losers.
+* Losers with a bus in service: 5.2% from strictly non-federal money, 1.3% from later rounds of the programme, 1.3%
+  from other federal programmes. A further 17% hold a commitment from a later round, not yet delivered.
+* Conversion: 13.0% of selectees with electric awards have no bus from the round. By enrolment tercile, small to
+  large: 17.1%, 13.8%, 6.9%. Rural 14.9%, town 10.0%, city 11.8%, suburb 0%. Median 12 months from selection to
+  first delivery (quartiles 9 and 15).
+* Federal money per additional bus in service: about USD 462,000 (382,000 to 586,000 from the standard error of the
+  difference); award amounts at selection, withdrawals counted in full, non-electric awards included.
+* Caveats unchanged: the adoption dataset is compiled from announcements and may miss non-federal buses; buses in
+  service are a delivery measure.
