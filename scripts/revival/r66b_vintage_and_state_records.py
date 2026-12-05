@@ -99,11 +99,11 @@ def prep_fleet(b):
     b["key"] = b["LEAID"].map(nid)                                   # federal district ID: 7-digit NCES LEAID (6-digit zero-padded); anything else None
     def my_exact(v):
         if isinstance(v, str):
-            v = v.strip()
-            return float(v) if re.fullmatch(r"(19|20)\d\d", v) else np.nan
+            m = re.fullmatch(r"((?:19|20)\d\d)(?:\s*\(ran VIN.*\))?", v.strip())   # a single year; '2022 (ran VIN)' (31 buses) is read as 2022
+            return float(m.group(1)) if m else np.nan
         return float(v) if v == v else np.nan
     b["my"] = b["Model year"].map(my_exact)                           # primary: field 'Model year', single four-digit year only
-    b["my_range_string"] = b["Model year"].map(lambda v: isinstance(v, str) and not re.fullmatch(r"\s*(19|20)\d\d\s*", v))
+    b["my_range_string"] = b["Model year"].map(lambda v: isinstance(v, str)) & b["my"].isna()
     b["ys"] = pd.to_numeric(b["Year for summary sheets"], errors="coerce")   # alternative: WRI's combined year variable
     f = b["Fuel type"].astype("string").str.strip().str.lower()
     b["fuel"] = f
@@ -147,7 +147,7 @@ def describe_fleet(b, d, src):
     out["states_with_model_year_field_blank"] = sorted(st.index[st.buses_with_model_year_field == 0])
     out["states_without_fuel_type"] = sorted(st.index[st.buses_with_fuel_type == 0])
     out["table5_data_availability_source_and_date_by_state"] = table5(src)
-    out["district_level_sheet"] = {"rows": int(len(d)), "states": sorted(d["State"].unique().tolist()),
+    out["district_level_sheet"] = {"rows": int(len(d)), "states": sorted(d["State"].dropna().unique().tolist()),
                                    "note": "'Compiled district-level data': the states whose agency file was district-level (no bus rows); model year only in age bins (e.g. 2005-2009), which cannot separate 2006 from 2007; not used for the vintage shares."}
     return out, st
 
@@ -195,7 +195,7 @@ def vintage_block(b, main_, ycol):
             r["award_buses_all_selected_districts_in_sample"] = int(g.award_buses.sum())
             r["share_year_le_2006_award_weighted"] = rnd(float((awd * c.le2006 / c.tot).sum() / W)) if len(c) else None
             r["distribution_award_weighted"] = {k: {"share": rnd(float((awd * c[k] / c.tot).sum() / W))} for k in ["le2000", "y2001_2006", "y2007_2010"]} if len(c) else None
-            r["note_award_weighted"] = "each contributing selected district counts in proportion to its buses awarded (crosswalk 'buses'); its share = its diesel buses of the class / its diesel buses year <= 2010"
+            r["note_award_weighted"] = "each contributing selected district counts in proportion to its buses awarded (crosswalk 'buses'); its share = its diesel buses of year <= 2006 / its diesel buses of year <= 2010 (shares by vintage class likewise)"
         else:
             r["share_year_le_2006_award_weighted"] = None
             r["note_award_weighted"] = "not applicable: non-selected districts were awarded no buses"
@@ -214,7 +214,7 @@ def vintage_block(b, main_, ycol):
            "selected_with_year": res["selected"]["linked_with_model_year_for_at_least_one_bus"], "of": 368, "share": rnd(cov_sel), "rule": "at least half of selected districts",
            "rule_met": bool(cov_sel >= 0.5),
            "stricter_counts": {"selected_with_year_and_fuel": res["selected"]["linked_with_model_year_and_fuel_type_for_at_least_one_bus"], "selected_contributing_to_the_shares": res["selected"]["contributing_districts_with_at_least_one_diesel_bus_year_le_2010"]}}
-    return {"year_field": cov["year_field"], "arms": res, "coverage_rule": cov, "coverage_by_state_sample_districts": bystate}, cnt
+    return {"year_field": cov["year_field"], "arms": res, "coverage_rule": cov, "coverage_by_state_sample_districts": bystate}, (cnt, with_year)
 
 
 def health_values():
@@ -226,8 +226,9 @@ def health_values():
     return out
 
 
-def benefit_block(main_, cnt, matched):
+def benefit_block(main_, cnt_wy, matched):
     """Published benefit per additional bus with the model-year mix; county classes and additional-bus weights exactly as r65."""
+    cnt, with_year = cnt_wy
     m = r65.attach_county_class(main_.copy())
     s = m[m.has_class].copy(); s["class_code"] = s.class_code.astype(int)
     cls = {c: r65.cell_stats(s[s.class_code == c]) for c in r65.CLASSES}
@@ -238,14 +239,17 @@ def benefit_block(main_, cnt, matched):
         return stored[case]["groups"][grp]["total"]["benefit_usd_per_additional_bus"]
     sel = m[m.win == 1]
     out = {}
-    for lab in ("bus_pooled_share", "award_weighted_share"):
+    for lab, basis in [("bus_pooled_share", "contributing"), ("award_weighted_share", "contributing"),
+                       ("bus_pooled_share|threshold_counts_linked_selected_districts_with_a_year", "with_year"),
+                       ("award_weighted_share|threshold_counts_linked_selected_districts_with_a_year", "with_year")]:
+        lab0 = lab.split("|")[0]
         # class and overall shares among linked selected districts that contribute (>= 1 diesel bus year <= 2010)
         def share(ids):
             ids = [i for i in ids if i in cnt.index]
             c = cnt.loc[ids]
             if c.tot.sum() == 0:
                 return None, 0
-            if lab == "bus_pooled_share":
+            if lab0 == "bus_pooled_share":
                 return float(c.le2006.sum() / c.tot.sum()), len(c)
             w = sel.set_index("id").award_buses.reindex(c.index).astype(float)
             return float((w * c.le2006 / c.tot).sum() / w.sum()), len(c)
@@ -255,12 +259,12 @@ def benefit_block(main_, cnt, matched):
             nm = r65.class_name(c)
             ids = sel[sel.class_code == c].id.tolist()
             s_c, n_c = share(ids)
-            n_linked_my = int(sum(i in set(cnt.index) for i in ids))
-            used_overall = (n_c < MIN_CLASS_N) or s_c is None
+            n_thr = n_c if basis == "contributing" else int(sum(i in with_year for i in ids))
+            used_overall = (n_thr < MIN_CLASS_N) or s_c is None
             sh = s_all if used_overall else s_c
             h = sh * H[("2005", nm)] + (1 - sh) * H[("2010", nm)]
             tot[c] = h + CLIMATE
-            rows[nm] = {"selected_districts_in_class": int(len(ids)), "linked_selected_districts_contributing_to_share": n_c,
+            rows[nm] = {"selected_districts_in_class": int(len(ids)), "linked_selected_districts_contributing_to_share": n_c, "linked_selected_districts_with_a_year": int(sum(i in with_year for i in ids)),
                         "class_share_year_le_2006": rnd(s_c), "overall_share_used_because_fewer_than_10": bool(used_overall), "share_used": rnd(sh),
                         "health_2005_value": H[("2005", nm)], "health_2010_value": H[("2010", nm)], "health_mix": rnd(h, 2), "total_with_climate_40400": rnd(tot[c], 2),
                         "stored_2010_bracket_total": rnd(stored_val("MY2010", nm), 2), "stored_2005_bracket_total": rnd(stored_val("MY2005", nm), 2),
@@ -274,10 +278,11 @@ def benefit_block(main_, cnt, matched):
     for case, sh in (("MY2010", 0.0), ("MY2005", 1.0)):
         tt = {c: sh * H[("2005", r65.class_name(c))] + (1 - sh) * H[("2010", r65.class_name(c))] + CLIMATE for c in r65.CLASSES}
         ov = sum(adds[c] * tt[c] for c in r65.CLASSES) / sum(adds[c] for c in r65.CLASSES)
-        assert abs(ov - stored_val(case, "Overall (weighted by additional buses)")) < 1e-6, (case, ov)
+        assert abs(ov - stored_val(case, "Overall (weighted by additional buses)")) < 0.01, (case, ov)   # csv values are rounded to 2 decimals
         for c in r65.CLASSES:
-            assert abs(tt[c] - stored_val(case, r65.class_name(c))) < 1e-6
-    out["check"] = "formula with share 0 and 1 reproduces stored r65 overall and class totals for model year 2010 and 2005 (asserted)"
+            assert abs(tt[c] - stored_val(case, r65.class_name(c))) < 0.01
+    out["threshold_basis_note"] = "the plan says 'fewer than 10 linked selected districts'; default basis counts the districts that contribute to the class share (at least one diesel bus of year <= 2010); the variants with '|threshold_counts_linked_selected_districts_with_a_year' count every linked selected district in the class with a usable year"
+    out["check"] = "formula with share 0 and 1 reproduces stored r65 overall and class totals for model year 2010 and 2005 to within 0.01 USD (the csv values are rounded to 2 decimals; asserted)"
     out["definitions"] = ("per-bus health value of a county class = share x (model-year-2005 value) + (1 - share) x (model-year-2010 value), values from results/revival/r65_parameters.csv "
                           "('health, base', derived per-mile x 156,214); climate 40,400 in every class; overall = classes weighted by r65's raw additional buses; "
                           "share = diesel buses of year <= 2006 over diesel buses of year <= 2010 among linked selected districts of the class (bus-pooled), or the award-weighted mean of district shares; "
@@ -363,7 +368,7 @@ def item7(buses_adopt):
     ok = fl[fl.cands.map(len) == 1].copy(); ok["leaid"] = ok.cands.str[0]
     out_fl["name_matching"] = {"fldoe_names": 67, "matched_to_exactly_one_CCD_FL_LEA": int(len(ok)),
                                "ambiguous_NOT_ASSIGNED": amb[["name", "cands"]].to_dict("records"), "unmatched_NOT_ASSIGNED": unm[["name"]].to_dict("records"),
-                               "check_matched_leaid_equals_12_plus_30_x_district_number": bool(all(r.leaid == "12" + str(int(r.num) * 30).zfill(5) for r in ok.itertuples()))}
+                               "names_where_matched_leaid_differs_from_12_plus_30_x_FLDOE_district_number_(diagnostic_only;_matching_is_by_name)": [r.name for r in ok.itertuples() if r.leaid != "12" + str(int(r.num) * 30).zfill(5)]}
     assert ok.leaid.is_unique
     el = ok.set_index("leaid").electric; in_record = set(ok.leaid); el_ids = set(el[el > 0].index)
 

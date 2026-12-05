@@ -460,3 +460,22 @@ Baseline reproduced exactly before each repair.
 **Reading.** Two independent worst cases, the any-stage reading and the neither-list bound, each put the effect near
 63 points; they are different problems and could compound, so "at least 63" is not claimed. The defensible statement
 is 76 points as recorded, with each threat's size shown.
+
+## R66 result, items 6–7 (`results/revival/r66b_vintage_and_state_records.json`; 2026-12-05)
+6. **Vintage: the coverage rule is not met, so the 2005/2010 bracket stays.** The national fleet file (389,463
+   buses, mostly inspected 2021–22) carries a model year for the buses of 162 of 368 selected districts (44%;
+   blank in 11 states including California and Florida). The rule required half.
+   * Coverage-only description, not used in any value: among diesel buses of model year 2010 or older in selected
+     districts with data, 49.8% are 2006 or older (41.9% when districts are weighted by buses awarded); in
+     non-selected districts 60.4%.
+   * The executor also tried a broader year field I had not named (226 of 368 districts; partly chassis year, build
+     date or a year decoded from the vehicle number). On it the mixed benefit would be USD 78,000–82,000 per
+     additional bus. **That is recorded as exploratory and is not adopted**: the rule failed on the field the plan
+     named, and switching fields after seeing the answer is the move the rule exists to stop. It may be specified
+     as a new numbered design later.
+7. **State records: only Florida supports a comparison, and it is uninformative.** The Florida inventory is dated
+   June 2024, eighteen months before the adoption data's last quarter, and counts 80 electric buses in 67 districts.
+   Among 26 applicant districts the inventory shows an electric bus in 3, all of which the adoption data also show;
+   the adoption data show a delivered bus in 4 districts where the inventory shows none, which the date gap alone
+   can explain. Massachusetts gives a state total only; the California files on disk are totals or not present.
+   **New York remains the only validation of the non-selected group's buses.**

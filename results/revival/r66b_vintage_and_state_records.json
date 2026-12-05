@@ -1,0 +1,3235 @@
+{
+ "plan": "results/revival/R64_LOTTERY_PAPER_PLAN.md, section R66 items 6 and 7",
+ "run_date": "2026-12-05",
+ "label": "counts and arithmetic only; no inference",
+ "item6_fleet_file": {
+  "file": "dataset_us_school_bus_fleets_v3_may_2024/Dataset of U.S. School Bus Fleets_FULL_v3_2024-05-10.xlsx, sheet 'Compiled bus-level data' (from raw/fleets_v3_may2024.zip, extracted to wri_fleets/x_r66/)",
+  "publisher_version": "WRI, Dataset of U.S. School Bus Fleets v3, May 2024; built from state agency records requested Mar-Nov 2022",
+  "unit_of_observation": "one row per bus (WRI Bus ID unique: True)",
+  "fields": {
+   "district_or_operator_identity": [
+    "LEAID (federal district ID)",
+    "WRI Entity ID",
+    "State District ID",
+    "Name of school district or primary user",
+    "Public school district (with LEAID) or other?"
+   ],
+   "state": "State",
+   "fuel_type": "Fuel type",
+   "model_year": "Model year (also Chassis year, Build date, Bus age, VIN)",
+   "year_variable_used_by_WRI_for_summary_sheets": "Year for summary sheets",
+   "data_year": [
+    "Date updated or last inspected (per-bus record date)",
+    "Table 5 of the 'Data cleaning and sources' sheet: date the source collected or updated the data, per state"
+   ]
+  },
+  "buses": 389463,
+  "states_in_bus_level_sheet": 41,
+  "buses_with_valid_federal_district_id": 270958,
+  "buses_with_nonblank_non_federal_LEAID_string": 12070,
+  "buses_without_LEAID": 106431,
+  "distinct_federal_district_ids": 7530,
+  "distinct_WRI_entity_ids": 9162,
+  "buses_public_school_district_flag": {
+   "Public school district": 273804,
+   "NaN": 108798,
+   "Other": 6861
+  },
+  "fuel_type_values_raw": {
+   "Diesel": 228094,
+   "NaN": 77558,
+   "Gasoline": 56351,
+   "DIESEL": 8612,
+   "Propane": 8260,
+   "CNG": 3995,
+   "Flexible Fuel": 2576,
+   "Natural gas": 1709,
+   "Alternative Fuel (not otherwise specified)": 829,
+   "Electric": 670,
+   "Natural Gas": 248,
+   "Flexible fuel": 247,
+   "Alternative fuel (not otherwise specified)": 185,
+   "Hybrid (not otherwise specified)": 112,
+   "Hybrid (Diesel)": 12,
+   "Hybrid (Gasoline)": 5
+  },
+  "buses_diesel_case_insensitive_exact": 236706,
+  "buses_fuel_blank": 77558,
+  "model_year_field": {
+   "buses_with_single_year": 293150,
+   "buses_with_range_or_bin_string_not_usable": 17949,
+   "buses_blank": 78364,
+   "min": 1960.0,
+   "max": 2023.0,
+   "range_string_values_examples": {
+    "2010-2019": 8649,
+    "2000-2009": 7227,
+    "2020 and newer": 1674,
+    "1999 and earlier": 399
+   }
+  },
+  "year_for_summary_sheets_field": {
+   "buses_populated": 389306,
+   "buses_populated_where_model_year_blank": 96156,
+   "agrees_with_model_year_where_both": [
+    293149,
+    293150
+   ],
+   "year_variable_by_state_table3": {
+    "AK": "Chassis Year",
+    "AL": "Chassis Year",
+    "AR": "Not available",
+    "AZ": "VIN",
+    "CA": "Build Date",
+    "CT": "Model Year",
+    "DC": "Model Year",
+    "DE": "Model Year",
+    "FL": "Build Date",
+    "GA": "Model Year",
+    "IA": "Model Year",
+    "ID": "Model Year",
+    "IL": "Model Year",
+    "IN": "Chassis Year",
+    "KS": "Model Year",
+    "KY": "Build Date",
+    "MA": "Model Year",
+    "MD": "Not available",
+    "ME": "Bus age",
+    "MI": "Not available",
+    "MN": "Chassis Year",
+    "MO": "Model Year",
+    "MS": null,
+    "NC": "Model Year",
+    "NE": "Year",
+    "ND": "Build Date",
+    "NJ": "Model Year",
+    "NM": "Model Year",
+    "NV": null,
+    "NY": "Model Year",
+    "OH": "Model Year",
+    "OR": "Model Year",
+    "PA": "Model Year",
+    "RI": "Model Year",
+    "SC": "Model Year",
+    "SD": "Age",
+    "TN": "No Data",
+    "UT": "Model Year",
+    "VA": "Model Year",
+    "VT": "Model Year",
+    "WA": "Model Year",
+    "WI": "Model Year",
+    "WV": "Model Year",
+    "WY": "Model Year"
+   }
+  },
+  "data_year_field_date_updated_or_last_inspected": {
+   "buses_with_a_date_2010_or_later": 238566,
+   "year_counts": {
+    "2010": 557,
+    "2011": 592,
+    "2012": 628,
+    "2013": 511,
+    "2014": 728,
+    "2015": 1001,
+    "2016": 1092,
+    "2017": 1503,
+    "2018": 5072,
+    "2019": 3294,
+    "2020": 3654,
+    "2021": 56161,
+    "2022": 163773
+   }
+  },
+  "by_state": {
+   "Alabama": {
+    "buses": 10482,
+    "buses_with_model_year_field": 0,
+    "buses_with_year_for_summary_sheets": 10482,
+    "buses_with_fuel_type": 10482,
+    "buses_with_valid_federal_id": 10482,
+    "districts_with_federal_id": 141,
+    "most_common_update_year": 2021
+   },
+   "Alaska": {
+    "buses": 954,
+    "buses_with_model_year_field": 0,
+    "buses_with_year_for_summary_sheets": 954,
+    "buses_with_fuel_type": 954,
+    "buses_with_valid_federal_id": 954,
+    "districts_with_federal_id": 37,
+    "most_common_update_year": 2022
+   },
+   "Arizona": {
+    "buses": 6641,
+    "buses_with_model_year_field": 0,
+    "buses_with_year_for_summary_sheets": 6533,
+    "buses_with_fuel_type": 6641,
+    "buses_with_valid_federal_id": 6641,
+    "districts_with_federal_id": 199,
+    "most_common_update_year": 2021
+   },
+   "California": {
+    "buses": 24324,
+    "buses_with_model_year_field": 0,
+    "buses_with_year_for_summary_sheets": 24319,
+    "buses_with_fuel_type": 24320,
+    "buses_with_valid_federal_id": 16941,
+    "districts_with_federal_id": 659,
+    "most_common_update_year": 2021
+   },
+   "Connecticut": {
+    "buses": 8784,
+    "buses_with_model_year_field": 8784,
+    "buses_with_year_for_summary_sheets": 8784,
+    "buses_with_fuel_type": 8775,
+    "buses_with_valid_federal_id": 523,
+    "districts_with_federal_id": 26,
+    "most_common_update_year": 2021
+   },
+   "Delaware": {
+    "buses": 1551,
+    "buses_with_model_year_field": 1551,
+    "buses_with_year_for_summary_sheets": 1551,
+    "buses_with_fuel_type": 1551,
+    "buses_with_valid_federal_id": 1551,
+    "districts_with_federal_id": 19,
+    "most_common_update_year": null
+   },
+   "Florida": {
+    "buses": 17949,
+    "buses_with_model_year_field": 0,
+    "buses_with_year_for_summary_sheets": 17949,
+    "buses_with_fuel_type": 17949,
+    "buses_with_valid_federal_id": 17936,
+    "districts_with_federal_id": 68,
+    "most_common_update_year": null
+   },
+   "Georgia": {
+    "buses": 20125,
+    "buses_with_model_year_field": 20125,
+    "buses_with_year_for_summary_sheets": 20125,
+    "buses_with_fuel_type": 20125,
+    "buses_with_valid_federal_id": 20125,
+    "districts_with_federal_id": 181,
+    "most_common_update_year": 2022
+   },
+   "Idaho": {
+    "buses": 3058,
+    "buses_with_model_year_field": 3058,
+    "buses_with_year_for_summary_sheets": 3058,
+    "buses_with_fuel_type": 3058,
+    "buses_with_valid_federal_id": 2725,
+    "districts_with_federal_id": 138,
+    "most_common_update_year": 2022
+   },
+   "Illinois": {
+    "buses": 21820,
+    "buses_with_model_year_field": 21820,
+    "buses_with_year_for_summary_sheets": 21820,
+    "buses_with_fuel_type": 0,
+    "buses_with_valid_federal_id": 9958,
+    "districts_with_federal_id": 505,
+    "most_common_update_year": 2022
+   },
+   "Indiana": {
+    "buses": 15664,
+    "buses_with_model_year_field": 25,
+    "buses_with_year_for_summary_sheets": 15664,
+    "buses_with_fuel_type": 0,
+    "buses_with_valid_federal_id": 13984,
+    "districts_with_federal_id": 328,
+    "most_common_update_year": null
+   },
+   "Iowa": {
+    "buses": 6840,
+    "buses_with_model_year_field": 6840,
+    "buses_with_year_for_summary_sheets": 6840,
+    "buses_with_fuel_type": 6840,
+    "buses_with_valid_federal_id": 5130,
+    "districts_with_federal_id": 320,
+    "most_common_update_year": 2021
+   },
+   "Kansas": {
+    "buses": 4115,
+    "buses_with_model_year_field": 4114,
+    "buses_with_year_for_summary_sheets": 4114,
+    "buses_with_fuel_type": 4111,
+    "buses_with_valid_federal_id": 4115,
+    "districts_with_federal_id": 264,
+    "most_common_update_year": 2022
+   },
+   "Kentucky": {
+    "buses": 9528,
+    "buses_with_model_year_field": 0,
+    "buses_with_year_for_summary_sheets": 9528,
+    "buses_with_fuel_type": 9512,
+    "buses_with_valid_federal_id": 9526,
+    "districts_with_federal_id": 169,
+    "most_common_update_year": null
+   },
+   "Maine": {
+    "buses": 2849,
+    "buses_with_model_year_field": 0,
+    "buses_with_year_for_summary_sheets": 2846,
+    "buses_with_fuel_type": 2706,
+    "buses_with_valid_federal_id": 2843,
+    "districts_with_federal_id": 216,
+    "most_common_update_year": null
+   },
+   "Maryland": {
+    "buses": 8903,
+    "buses_with_model_year_field": 8903,
+    "buses_with_year_for_summary_sheets": 8903,
+    "buses_with_fuel_type": 8868,
+    "buses_with_valid_federal_id": 8392,
+    "districts_with_federal_id": 25,
+    "most_common_update_year": null
+   },
+   "Massachusetts": {
+    "buses": 8179,
+    "buses_with_model_year_field": 8179,
+    "buses_with_year_for_summary_sheets": 8179,
+    "buses_with_fuel_type": 8179,
+    "buses_with_valid_federal_id": 1244,
+    "districts_with_federal_id": 64,
+    "most_common_update_year": 2022
+   },
+   "Minnesota": {
+    "buses": 2190,
+    "buses_with_model_year_field": 0,
+    "buses_with_year_for_summary_sheets": 2183,
+    "buses_with_fuel_type": 2189,
+    "buses_with_valid_federal_id": 2190,
+    "districts_with_federal_id": 231,
+    "most_common_update_year": null
+   },
+   "Missouri": {
+    "buses": 12226,
+    "buses_with_model_year_field": 12226,
+    "buses_with_year_for_summary_sheets": 12226,
+    "buses_with_fuel_type": 11985,
+    "buses_with_valid_federal_id": 11977,
+    "districts_with_federal_id": 538,
+    "most_common_update_year": 2022
+   },
+   "Montana": {
+    "buses": 2464,
+    "buses_with_model_year_field": 2464,
+    "buses_with_year_for_summary_sheets": 2464,
+    "buses_with_fuel_type": 2457,
+    "buses_with_valid_federal_id": 2449,
+    "districts_with_federal_id": 240,
+    "most_common_update_year": 2022
+   },
+   "Nebraska": {
+    "buses": 3429,
+    "buses_with_model_year_field": 3429,
+    "buses_with_year_for_summary_sheets": 3429,
+    "buses_with_fuel_type": 3429,
+    "buses_with_valid_federal_id": 615,
+    "districts_with_federal_id": 17,
+    "most_common_update_year": 2022
+   },
+   "New Jersey": {
+    "buses": 17866,
+    "buses_with_model_year_field": 17866,
+    "buses_with_year_for_summary_sheets": 17866,
+    "buses_with_fuel_type": 17866,
+    "buses_with_valid_federal_id": 7620,
+    "districts_with_federal_id": 350,
+    "most_common_update_year": 2021
+   },
+   "New Mexico": {
+    "buses": 1963,
+    "buses_with_model_year_field": 1959,
+    "buses_with_year_for_summary_sheets": 1963,
+    "buses_with_fuel_type": 1963,
+    "buses_with_valid_federal_id": 1948,
+    "districts_with_federal_id": 99,
+    "most_common_update_year": 2022
+   },
+   "New York": {
+    "buses": 46593,
+    "buses_with_model_year_field": 46593,
+    "buses_with_year_for_summary_sheets": 46593,
+    "buses_with_fuel_type": 46593,
+    "buses_with_valid_federal_id": 17246,
+    "districts_with_federal_id": 541,
+    "most_common_update_year": 2022
+   },
+   "North Carolina": {
+    "buses": 12707,
+    "buses_with_model_year_field": 12686,
+    "buses_with_year_for_summary_sheets": 12686,
+    "buses_with_fuel_type": 12686,
+    "buses_with_valid_federal_id": 12707,
+    "districts_with_federal_id": 115,
+    "most_common_update_year": null
+   },
+   "North Dakota": {
+    "buses": 2067,
+    "buses_with_model_year_field": 0,
+    "buses_with_year_for_summary_sheets": 2067,
+    "buses_with_fuel_type": 2062,
+    "buses_with_valid_federal_id": 2066,
+    "districts_with_federal_id": 165,
+    "most_common_update_year": null
+   },
+   "Ohio": {
+    "buses": 19572,
+    "buses_with_model_year_field": 19572,
+    "buses_with_year_for_summary_sheets": 19572,
+    "buses_with_fuel_type": 19524,
+    "buses_with_valid_federal_id": 18606,
+    "districts_with_federal_id": 604,
+    "most_common_update_year": 2022
+   },
+   "Oklahoma": {
+    "buses": 13545,
+    "buses_with_model_year_field": 13545,
+    "buses_with_year_for_summary_sheets": 13545,
+    "buses_with_fuel_type": 0,
+    "buses_with_valid_federal_id": 0,
+    "districts_with_federal_id": 0,
+    "most_common_update_year": 2022
+   },
+   "Oregon": {
+    "buses": 7477,
+    "buses_with_model_year_field": 7444,
+    "buses_with_year_for_summary_sheets": 7477,
+    "buses_with_fuel_type": 0,
+    "buses_with_valid_federal_id": 6839,
+    "districts_with_federal_id": 197,
+    "most_common_update_year": 2022
+   },
+   "Pennsylvania": {
+    "buses": 15426,
+    "buses_with_model_year_field": 15426,
+    "buses_with_year_for_summary_sheets": 15426,
+    "buses_with_fuel_type": 15411,
+    "buses_with_valid_federal_id": 0,
+    "districts_with_federal_id": 0,
+    "most_common_update_year": 2022
+   },
+   "Rhode Island": {
+    "buses": 862,
+    "buses_with_model_year_field": 862,
+    "buses_with_year_for_summary_sheets": 862,
+    "buses_with_fuel_type": 858,
+    "buses_with_valid_federal_id": 0,
+    "districts_with_federal_id": 0,
+    "most_common_update_year": 2022
+   },
+   "South Carolina": {
+    "buses": 5686,
+    "buses_with_model_year_field": 5686,
+    "buses_with_year_for_summary_sheets": 5686,
+    "buses_with_fuel_type": 0,
+    "buses_with_valid_federal_id": 5686,
+    "districts_with_federal_id": 79,
+    "most_common_update_year": null
+   },
+   "South Dakota": {
+    "buses": 3619,
+    "buses_with_model_year_field": 0,
+    "buses_with_year_for_summary_sheets": 3619,
+    "buses_with_fuel_type": 3616,
+    "buses_with_valid_federal_id": 0,
+    "districts_with_federal_id": 0,
+    "most_common_update_year": 2018
+   },
+   "Utah": {
+    "buses": 3288,
+    "buses_with_model_year_field": 3284,
+    "buses_with_year_for_summary_sheets": 3284,
+    "buses_with_fuel_type": 3284,
+    "buses_with_valid_federal_id": 3288,
+    "districts_with_federal_id": 40,
+    "most_common_update_year": 2022
+   },
+   "Vermont": {
+    "buses": 1770,
+    "buses_with_model_year_field": 1770,
+    "buses_with_year_for_summary_sheets": 1770,
+    "buses_with_fuel_type": 1770,
+    "buses_with_valid_federal_id": 516,
+    "districts_with_federal_id": 63,
+    "most_common_update_year": 2018
+   },
+   "Virginia": {
+    "buses": 16843,
+    "buses_with_model_year_field": 16843,
+    "buses_with_year_for_summary_sheets": 16843,
+    "buses_with_fuel_type": 16778,
+    "buses_with_valid_federal_id": 16843,
+    "districts_with_federal_id": 131,
+    "most_common_update_year": null
+   },
+   "Washington": {
+    "buses": 10762,
+    "buses_with_model_year_field": 10762,
+    "buses_with_year_for_summary_sheets": 10762,
+    "buses_with_fuel_type": 10762,
+    "buses_with_valid_federal_id": 10761,
+    "districts_with_federal_id": 301,
+    "most_common_update_year": null
+   },
+   "Washington DC": {
+    "buses": 683,
+    "buses_with_model_year_field": 683,
+    "buses_with_year_for_summary_sheets": 683,
+    "buses_with_fuel_type": 683,
+    "buses_with_valid_federal_id": 683,
+    "districts_with_federal_id": 1,
+    "most_common_update_year": null
+   },
+   "West Virginia": {
+    "buses": 3918,
+    "buses_with_model_year_field": 3918,
+    "buses_with_year_for_summary_sheets": 3918,
+    "buses_with_fuel_type": 3918,
+    "buses_with_valid_federal_id": 3918,
+    "districts_with_federal_id": 55,
+    "most_common_update_year": null
+   },
+   "Wisconsin": {
+    "buses": 10913,
+    "buses_with_model_year_field": 10905,
+    "buses_with_year_for_summary_sheets": 10905,
+    "buses_with_fuel_type": 0,
+    "buses_with_valid_federal_id": 10102,
+    "districts_with_federal_id": 356,
+    "most_common_update_year": 2021
+   },
+   "Wyoming": {
+    "buses": 1828,
+    "buses_with_model_year_field": 1828,
+    "buses_with_year_for_summary_sheets": 1828,
+    "buses_with_fuel_type": 0,
+    "buses_with_valid_federal_id": 1828,
+    "districts_with_federal_id": 48,
+    "most_common_update_year": null
+   }
+  },
+  "states_with_model_year_field_populated_for_all_buses": [
+   "Connecticut",
+   "Delaware",
+   "Georgia",
+   "Idaho",
+   "Illinois",
+   "Iowa",
+   "Maryland",
+   "Massachusetts",
+   "Missouri",
+   "Montana",
+   "Nebraska",
+   "New Jersey",
+   "New York",
+   "Ohio",
+   "Oklahoma",
+   "Pennsylvania",
+   "Rhode Island",
+   "South Carolina",
+   "Vermont",
+   "Virginia",
+   "Washington",
+   "Washington DC",
+   "West Virginia",
+   "Wyoming"
+  ],
+  "states_with_model_year_field_populated_for_some_not_all": [
+   "Indiana",
+   "Kansas",
+   "New Mexico",
+   "North Carolina",
+   "Oregon",
+   "Utah",
+   "Wisconsin"
+  ],
+  "states_with_model_year_field_blank": [
+   "Alabama",
+   "Alaska",
+   "Arizona",
+   "California",
+   "Florida",
+   "Kentucky",
+   "Maine",
+   "Minnesota",
+   "North Dakota",
+   "South Dakota"
+  ],
+  "states_without_fuel_type": [
+   "Illinois",
+   "Indiana",
+   "Oklahoma",
+   "Oregon",
+   "South Carolina",
+   "Wisconsin",
+   "Wyoming"
+  ],
+  "table5_data_availability_source_and_date_by_state": [
+   {
+    "state": "Alabama",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Alabama State Department of Education",
+    "date_source_collected_or_updated": "18 October 2021"
+   },
+   {
+    "state": "Alaska",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Alaska Department of Education and Early Development",
+    "date_source_collected_or_updated": "30 June 2022"
+   },
+   {
+    "state": "American Samoa",
+    "included": "No",
+    "method": null,
+    "source": null,
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "Arizona",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Arizona Department of Education",
+    "date_source_collected_or_updated": "September 2021 - May 2022 (varies by district)"
+   },
+   {
+    "state": "Arkansas",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Arkansas Department of Education",
+    "date_source_collected_or_updated": "February 2022"
+   },
+   {
+    "state": "California",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "California Highway Patrol",
+    "date_source_collected_or_updated": "February 2022"
+   },
+   {
+    "state": "Colorado",
+    "included": "No",
+    "method": null,
+    "source": null,
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "Connecticut",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Connecticut Department of Motor Vehicles",
+    "date_source_collected_or_updated": "July 2022"
+   },
+   {
+    "state": "Delaware",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Delaware Department of Education",
+    "date_source_collected_or_updated": "2019-2020"
+   },
+   {
+    "state": "District Of Columbia",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "District of Columbia Office of the State Superintendent of Education",
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "Florida",
+    "included": "Yes",
+    "method": "Downloaded published data",
+    "source": "Florida Department of Education. 2022. \u201cFlorida School District 2020-21 Transportation Profiles.\u201d https://www.fldoe.org/core/fileparse.php/7585/urlt/schtrandist2021.pdf.",
+    "date_source_collected_or_updated": "2021"
+   },
+   {
+    "state": "Georgia",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Georgia Department of Education",
+    "date_source_collected_or_updated": "March 2022"
+   },
+   {
+    "state": "Guam",
+    "included": "No",
+    "method": null,
+    "source": null,
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "Hawaii",
+    "included": "No",
+    "method": null,
+    "source": null,
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "Idaho",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Idaho State Department of Education ",
+    "date_source_collected_or_updated": "March 2022"
+   },
+   {
+    "state": "Illinois",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Illinois Secretary of State",
+    "date_source_collected_or_updated": "2 June 2022"
+   },
+   {
+    "state": "Indiana",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Indiana State Police",
+    "date_source_collected_or_updated": "July 2022"
+   },
+   {
+    "state": "Iowa",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Iowa Department of Education",
+    "date_source_collected_or_updated": "17 March 2022"
+   },
+   {
+    "state": "Kansas",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Kansas State Department of Education",
+    "date_source_collected_or_updated": "6 April 2022"
+   },
+   {
+    "state": "Kentucky",
+    "included": "Yes",
+    "method": "Downloaded published data",
+    "source": "Kentucky Department of Education. 2022. \u201cPupil Transportation - Buses.\u201d https://education.ky.gov/districts/trans/Pages/Buses.aspx.",
+    "date_source_collected_or_updated": "2020-2021"
+   },
+   {
+    "state": "Louisiana",
+    "included": "No",
+    "method": null,
+    "source": null,
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "Maine",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Maine Department of Education",
+    "date_source_collected_or_updated": "2021-2022"
+   },
+   {
+    "state": "Maryland",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Maryland State Department of Education, Maryland Motor Vehicle Administration",
+    "date_source_collected_or_updated": "21 January 2022"
+   },
+   {
+    "state": "Massachusetts",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Massachusetts Department of Transportation",
+    "date_source_collected_or_updated": "May 2022 "
+   },
+   {
+    "state": "Michigan",
+    "included": "Yes",
+    "method": "Downloaded published data",
+    "source": "Michigan State Police. 2021. \u201cSchool Bus Inspection Report for School Year 2020/2021.\u201d . https://www.michigan.gov/-/media/Project/Websites/msp/cved/bus/school_bus_inspection_results_2021.pdf?rev=cfcc5dd69e7246c0bc2782a6dc13122a.",
+    "date_source_collected_or_updated": "31 August 2022"
+   },
+   {
+    "state": "Minnesota",
+    "included": "Yes",
+    "method": "Downloaded published data",
+    "source": "Minnesota Department of Education. n.d. \u201cData Reports and Analytics.\u201d https://public.education.mn.gov/MDEAnalytics/DataTopic.jsp?TOPICID=47.",
+    "date_source_collected_or_updated": "2021"
+   },
+   {
+    "state": "Mississippi",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Mississippi Department of Education",
+    "date_source_collected_or_updated": "2021"
+   },
+   {
+    "state": "Missouri",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Driver & Vehicle Safety Division, Missouri State Highway Patrol",
+    "date_source_collected_or_updated": "2021"
+   },
+   {
+    "state": "Montana",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Montana Office of Public Instruction",
+    "date_source_collected_or_updated": "30 June 2022"
+   },
+   {
+    "state": "Nebraska",
+    "included": "No",
+    "method": null,
+    "source": null,
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "Nevada",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Nevada Department of Education",
+    "date_source_collected_or_updated": "May 2022 "
+   },
+   {
+    "state": "New Hampshire",
+    "included": "No",
+    "method": null,
+    "source": null,
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "New Jersey",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "New Jersey Department of Environmental Protection",
+    "date_source_collected_or_updated": "December 2021"
+   },
+   {
+    "state": "New Mexico",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "New Mexico Public Education Department",
+    "date_source_collected_or_updated": "23 March 2022"
+   },
+   {
+    "state": "New York",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "New York Department of Transportation, New York City Department of Education",
+    "date_source_collected_or_updated": "2022, 2023"
+   },
+   {
+    "state": "North Carolina",
+    "included": "Yes",
+    "method": "Downloaded published data",
+    "source": "North Carolina Department of Public Instruction. 2018. \u201cNorth Carolina School Bus Safety Web.\u201d 2019 2018. http://www.ncbussafety.org/resources.html.",
+    "date_source_collected_or_updated": "2018-2019"
+   },
+   {
+    "state": "North Dakota",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "North Dakota Department of Public Instruction",
+    "date_source_collected_or_updated": "2020-2021"
+   },
+   {
+    "state": "Northern Mariana Islands",
+    "included": "No",
+    "method": null,
+    "source": null,
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "Ohio",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Ohio Department of Education",
+    "date_source_collected_or_updated": "21 March 2022"
+   },
+   {
+    "state": "Oklahoma",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Oklahoma Tax Commission",
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "Oregon",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Oregon Department of Education",
+    "date_source_collected_or_updated": "2021"
+   },
+   {
+    "state": "Pennsylvania",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Pennsylvania Department of Transportation",
+    "date_source_collected_or_updated": "June 2022"
+   },
+   {
+    "state": "Puerto Rico",
+    "included": "No",
+    "method": null,
+    "source": null,
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "Rhode Island",
+    "included": "Yes",
+    "method": "Requested records from private fleet operator",
+    "source": "First Student, Inc. ",
+    "date_source_collected_or_updated": "26 June 2022"
+   },
+   {
+    "state": "South Carolina",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "South Carolina Department of Education",
+    "date_source_collected_or_updated": "2022"
+   },
+   {
+    "state": "South Dakota",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "South Dakota Department of Revenue",
+    "date_source_collected_or_updated": "September 2022"
+   },
+   {
+    "state": "Tennessee",
+    "included": "Yes",
+    "method": "Downloaded published data",
+    "source": "\u201cState of Tennessee Annual Statistical Report of the Department of Education for the Scholastic Year Ending June 30, 2020.\u201d 2020. Tennessee Department of Education. Tennessee Department of Education. https://eric.ed.gov/?id=ED612382.",
+    "date_source_collected_or_updated": "2019-2020"
+   },
+   {
+    "state": "Texas",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Texas Education Agency",
+    "date_source_collected_or_updated": "2021"
+   },
+   {
+    "state": "U.S. Virgin Islands",
+    "included": "No",
+    "method": null,
+    "source": null,
+    "date_source_collected_or_updated": null
+   },
+   {
+    "state": "Utah",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Utah State Board of Education",
+    "date_source_collected_or_updated": "2021"
+   },
+   {
+    "state": "Vermont",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Vermont Department of Motor Vehicles",
+    "date_source_collected_or_updated": "31 December 2021"
+   },
+   {
+    "state": "Virginia",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Virginia Department of Education",
+    "date_source_collected_or_updated": "2022"
+   },
+   {
+    "state": "Washington",
+    "included": "Yes",
+    "method": "Downloaded published data",
+    "source": "Washington State Office of Superintendent of Public Instruction. n.d. \u201cSchool Bus Inventory Report.\u201d Accessed November 15, 2022. https://eds.ospi.k12.wa.us/BusDepreciation/default.aspx?pageName=busSearch.",
+    "date_source_collected_or_updated": "2022"
+   },
+   {
+    "state": "West Virginia",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "West Virginia Department of Education",
+    "date_source_collected_or_updated": "31 May 2021"
+   },
+   {
+    "state": "Wisconsin",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Division of State Patrol, Office of the Superintendent, Wisconsin Department of Transportation",
+    "date_source_collected_or_updated": "2021"
+   },
+   {
+    "state": "Wyoming",
+    "included": "Yes",
+    "method": "Public records request",
+    "source": "Wyoming Department of Education",
+    "date_source_collected_or_updated": "29 March 2022"
+   }
+  ],
+  "district_level_sheet": {
+   "rows": 82925,
+   "states": [
+    "Arkansas",
+    "Maryland",
+    "Michigan",
+    "Mississippi",
+    "Nevada",
+    "Tennessee",
+    "Texas"
+   ],
+   "note": "'Compiled district-level data': the states whose agency file was district-level (no bus rows); model year only in age bins (e.g. 2005-2009), which cannot separate 2006 from 2007; not used for the vintage shares."
+  }
+ },
+ "item6_sample": {
+  "selected": 368,
+  "non_selected": 917,
+  "construction": "scripts/revival/r65_published_benefit.py build_sample() (copy of r54b main()); both counts asserted",
+  "award_buses_selected_total": 2237
+ },
+ "item6_vintage_primary_model_year_field": {
+  "year_field": "'Model year' (single four-digit year; range or bin strings are not usable)",
+  "arms": {
+   "selected": {
+    "districts_in_sample": 368,
+    "linked_by_federal_id": 226,
+    "linked_with_model_year_for_at_least_one_bus": 162,
+    "linked_with_model_year_and_fuel_type_for_at_least_one_bus": 118,
+    "linked_with_year_for_every_bus": 162,
+    "contributing_districts_with_at_least_one_diesel_bus_year_le_2010": 100,
+    "diesel_buses_year_le_2010": 2144,
+    "of_which_year_le_2006": 1067,
+    "share_year_le_2006_unweighted_bus": 0.4977,
+    "distribution_unweighted_bus": {
+     "le2000": {
+      "buses": 180,
+      "share": 0.084
+     },
+     "y2001_2006": {
+      "buses": 887,
+      "share": 0.4137
+     },
+     "y2007_2010": {
+      "buses": 1077,
+      "share": 0.5023
+     }
+    },
+    "award_buses_of_contributing_districts": 551,
+    "award_buses_all_selected_districts_in_sample": 2237,
+    "share_year_le_2006_award_weighted": 0.4192,
+    "distribution_award_weighted": {
+     "le2000": {
+      "share": 0.0701
+     },
+     "y2001_2006": {
+      "share": 0.3491
+     },
+     "y2007_2010": {
+      "share": 0.5808
+     }
+    },
+    "note_award_weighted": "each contributing selected district counts in proportion to its buses awarded (crosswalk 'buses'); its share = its diesel buses of year <= 2006 / its diesel buses of year <= 2010 (shares by vintage class likewise)"
+   },
+   "non_selected": {
+    "districts_in_sample": 917,
+    "linked_by_federal_id": 569,
+    "linked_with_model_year_for_at_least_one_bus": 398,
+    "linked_with_model_year_and_fuel_type_for_at_least_one_bus": 292,
+    "linked_with_year_for_every_bus": 395,
+    "contributing_districts_with_at_least_one_diesel_bus_year_le_2010": 248,
+    "diesel_buses_year_le_2010": 4726,
+    "of_which_year_le_2006": 2852,
+    "share_year_le_2006_unweighted_bus": 0.6035,
+    "distribution_unweighted_bus": {
+     "le2000": {
+      "buses": 755,
+      "share": 0.1598
+     },
+     "y2001_2006": {
+      "buses": 2097,
+      "share": 0.4437
+     },
+     "y2007_2010": {
+      "buses": 1874,
+      "share": 0.3965
+     }
+    },
+    "share_year_le_2006_award_weighted": null,
+    "note_award_weighted": "not applicable: non-selected districts were awarded no buses"
+   }
+  },
+  "coverage_rule": {
+   "definition": "selected sample districts linked by federal ID with a usable year for at least one bus, over the 368 selected districts",
+   "year_field": "'Model year' (single four-digit year; range or bin strings are not usable)",
+   "selected_with_year": 162,
+   "of": 368,
+   "share": 0.4402,
+   "rule": "at least half of selected districts",
+   "rule_met": false,
+   "stricter_counts": {
+    "selected_with_year_and_fuel": 118,
+    "selected_contributing_to_the_shares": 100
+   }
+  },
+  "coverage_by_state_sample_districts": {
+   "AK": {
+    "selected": {
+     "n": 1,
+     "linked": 1,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 1,
+     "linked": 1,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "AL": {
+    "selected": {
+     "n": 4,
+     "linked": 4,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 13,
+     "linked": 13,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "AR": {
+    "selected": {
+     "n": 4,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 23,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "AS": {
+    "selected": {
+     "n": 1,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 0,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "AZ": {
+    "selected": {
+     "n": 8,
+     "linked": 7,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 40,
+     "linked": 34,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "CA": {
+    "selected": {
+     "n": 17,
+     "linked": 14,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 41,
+     "linked": 34,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "CO": {
+    "selected": {
+     "n": 4,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 9,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "CT": {
+    "selected": {
+     "n": 3,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 7,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "DC": {
+    "selected": {
+     "n": 1,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    },
+    "non_selected": {
+     "n": 0,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "FL": {
+    "selected": {
+     "n": 4,
+     "linked": 4,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 13,
+     "linked": 12,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "GA": {
+    "selected": {
+     "n": 15,
+     "linked": 14,
+     "with_model_year": 14,
+     "contributing": 14
+    },
+    "non_selected": {
+     "n": 36,
+     "linked": 36,
+     "with_model_year": 36,
+     "contributing": 36
+    }
+   },
+   "IA": {
+    "selected": {
+     "n": 13,
+     "linked": 13,
+     "with_model_year": 13,
+     "contributing": 12
+    },
+    "non_selected": {
+     "n": 21,
+     "linked": 21,
+     "with_model_year": 21,
+     "contributing": 20
+    }
+   },
+   "ID": {
+    "selected": {
+     "n": 2,
+     "linked": 2,
+     "with_model_year": 2,
+     "contributing": 2
+    },
+    "non_selected": {
+     "n": 6,
+     "linked": 6,
+     "with_model_year": 6,
+     "contributing": 6
+    }
+   },
+   "IL": {
+    "selected": {
+     "n": 15,
+     "linked": 11,
+     "with_model_year": 11,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 44,
+     "linked": 34,
+     "with_model_year": 34,
+     "contributing": 0
+    }
+   },
+   "IN": {
+    "selected": {
+     "n": 6,
+     "linked": 6,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 20,
+     "linked": 20,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "KS": {
+    "selected": {
+     "n": 6,
+     "linked": 6,
+     "with_model_year": 6,
+     "contributing": 6
+    },
+    "non_selected": {
+     "n": 11,
+     "linked": 10,
+     "with_model_year": 10,
+     "contributing": 10
+    }
+   },
+   "KY": {
+    "selected": {
+     "n": 10,
+     "linked": 10,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 16,
+     "linked": 16,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "LA": {
+    "selected": {
+     "n": 6,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 9,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "MA": {
+    "selected": {
+     "n": 3,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 12,
+     "linked": 2,
+     "with_model_year": 2,
+     "contributing": 2
+    }
+   },
+   "MD": {
+    "selected": {
+     "n": 1,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    },
+    "non_selected": {
+     "n": 1,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    }
+   },
+   "ME": {
+    "selected": {
+     "n": 12,
+     "linked": 12,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 30,
+     "linked": 27,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "MI": {
+    "selected": {
+     "n": 25,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 29,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "MN": {
+    "selected": {
+     "n": 4,
+     "linked": 3,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 12,
+     "linked": 11,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "MO": {
+    "selected": {
+     "n": 26,
+     "linked": 26,
+     "with_model_year": 26,
+     "contributing": 26
+    },
+    "non_selected": {
+     "n": 47,
+     "linked": 47,
+     "with_model_year": 47,
+     "contributing": 47
+    }
+   },
+   "MS": {
+    "selected": {
+     "n": 8,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 17,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "MT": {
+    "selected": {
+     "n": 3,
+     "linked": 3,
+     "with_model_year": 3,
+     "contributing": 2
+    },
+    "non_selected": {
+     "n": 7,
+     "linked": 6,
+     "with_model_year": 6,
+     "contributing": 4
+    }
+   },
+   "NC": {
+    "selected": {
+     "n": 3,
+     "linked": 3,
+     "with_model_year": 3,
+     "contributing": 3
+    },
+    "non_selected": {
+     "n": 10,
+     "linked": 4,
+     "with_model_year": 4,
+     "contributing": 4
+    }
+   },
+   "ND": {
+    "selected": {
+     "n": 3,
+     "linked": 3,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 3,
+     "linked": 3,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "NE": {
+    "selected": {
+     "n": 6,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 19,
+     "linked": 4,
+     "with_model_year": 4,
+     "contributing": 4
+    }
+   },
+   "NH": {
+    "selected": {
+     "n": 1,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 10,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "NJ": {
+    "selected": {
+     "n": 2,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    },
+    "non_selected": {
+     "n": 13,
+     "linked": 10,
+     "with_model_year": 10,
+     "contributing": 7
+    }
+   },
+   "NM": {
+    "selected": {
+     "n": 5,
+     "linked": 5,
+     "with_model_year": 5,
+     "contributing": 1
+    },
+    "non_selected": {
+     "n": 11,
+     "linked": 8,
+     "with_model_year": 8,
+     "contributing": 4
+    }
+   },
+   "NV": {
+    "selected": {
+     "n": 1,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 2,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "NY": {
+    "selected": {
+     "n": 20,
+     "linked": 17,
+     "with_model_year": 17,
+     "contributing": 6
+    },
+    "non_selected": {
+     "n": 48,
+     "linked": 40,
+     "with_model_year": 40,
+     "contributing": 12
+    }
+   },
+   "OH": {
+    "selected": {
+     "n": 4,
+     "linked": 4,
+     "with_model_year": 4,
+     "contributing": 4
+    },
+    "non_selected": {
+     "n": 37,
+     "linked": 34,
+     "with_model_year": 34,
+     "contributing": 30
+    }
+   },
+   "OK": {
+    "selected": {
+     "n": 17,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 52,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "OR": {
+    "selected": {
+     "n": 2,
+     "linked": 2,
+     "with_model_year": 2,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 11,
+     "linked": 11,
+     "with_model_year": 11,
+     "contributing": 0
+    }
+   },
+   "PA": {
+    "selected": {
+     "n": 11,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 28,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "PR": {
+    "selected": {
+     "n": 1,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 0,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "RI": {
+    "selected": {
+     "n": 1,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 3,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "SC": {
+    "selected": {
+     "n": 15,
+     "linked": 15,
+     "with_model_year": 15,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 24,
+     "linked": 23,
+     "with_model_year": 23,
+     "contributing": 0
+    }
+   },
+   "SD": {
+    "selected": {
+     "n": 6,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 7,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "TN": {
+    "selected": {
+     "n": 11,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 25,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "TX": {
+    "selected": {
+     "n": 13,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 40,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "UT": {
+    "selected": {
+     "n": 2,
+     "linked": 2,
+     "with_model_year": 2,
+     "contributing": 2
+    },
+    "non_selected": {
+     "n": 2,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    }
+   },
+   "VA": {
+    "selected": {
+     "n": 12,
+     "linked": 12,
+     "with_model_year": 12,
+     "contributing": 12
+    },
+    "non_selected": {
+     "n": 29,
+     "linked": 29,
+     "with_model_year": 29,
+     "contributing": 28
+    }
+   },
+   "VT": {
+    "selected": {
+     "n": 4,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 6,
+     "linked": 3,
+     "with_model_year": 3,
+     "contributing": 3
+    }
+   },
+   "WA": {
+    "selected": {
+     "n": 4,
+     "linked": 4,
+     "with_model_year": 4,
+     "contributing": 4
+    },
+    "non_selected": {
+     "n": 18,
+     "linked": 18,
+     "with_model_year": 18,
+     "contributing": 17
+    }
+   },
+   "WI": {
+    "selected": {
+     "n": 19,
+     "linked": 16,
+     "with_model_year": 16,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 42,
+     "linked": 38,
+     "with_model_year": 38,
+     "contributing": 0
+    }
+   },
+   "WV": {
+    "selected": {
+     "n": 3,
+     "linked": 3,
+     "with_model_year": 3,
+     "contributing": 3
+    },
+    "non_selected": {
+     "n": 12,
+     "linked": 12,
+     "with_model_year": 12,
+     "contributing": 12
+    }
+   }
+  },
+  "role": "PRIMARY: model year taken from the file's 'Model year' field"
+ },
+ "item6_vintage_alternative_year_for_summary_sheets": {
+  "year_field": "'Year for summary sheets' (WRI's combined year variable: model year or the state's equivalent, Table 3)",
+  "arms": {
+   "selected": {
+    "districts_in_sample": 368,
+    "linked_by_federal_id": 226,
+    "linked_with_model_year_for_at_least_one_bus": 226,
+    "linked_with_model_year_and_fuel_type_for_at_least_one_bus": 176,
+    "linked_with_year_for_every_bus": 226,
+    "contributing_districts_with_at_least_one_diesel_bus_year_le_2010": 151,
+    "diesel_buses_year_le_2010": 2974,
+    "of_which_year_le_2006": 1430,
+    "share_year_le_2006_unweighted_bus": 0.4808,
+    "distribution_unweighted_bus": {
+     "le2000": {
+      "buses": 284,
+      "share": 0.0955
+     },
+     "y2001_2006": {
+      "buses": 1146,
+      "share": 0.3853
+     },
+     "y2007_2010": {
+      "buses": 1544,
+      "share": 0.5192
+     }
+    },
+    "award_buses_of_contributing_districts": 877,
+    "award_buses_all_selected_districts_in_sample": 2237,
+    "share_year_le_2006_award_weighted": 0.4756,
+    "distribution_award_weighted": {
+     "le2000": {
+      "share": 0.1202
+     },
+     "y2001_2006": {
+      "share": 0.3554
+     },
+     "y2007_2010": {
+      "share": 0.5244
+     }
+    },
+    "note_award_weighted": "each contributing selected district counts in proportion to its buses awarded (crosswalk 'buses'); its share = its diesel buses of year <= 2006 / its diesel buses of year <= 2010 (shares by vintage class likewise)"
+   },
+   "non_selected": {
+    "districts_in_sample": 917,
+    "linked_by_federal_id": 569,
+    "linked_with_model_year_for_at_least_one_bus": 569,
+    "linked_with_model_year_and_fuel_type_for_at_least_one_bus": 443,
+    "linked_with_year_for_every_bus": 562,
+    "contributing_districts_with_at_least_one_diesel_bus_year_le_2010": 378,
+    "diesel_buses_year_le_2010": 7032,
+    "of_which_year_le_2006": 4113,
+    "share_year_le_2006_unweighted_bus": 0.5849,
+    "distribution_unweighted_bus": {
+     "le2000": {
+      "buses": 1090,
+      "share": 0.155
+     },
+     "y2001_2006": {
+      "buses": 3023,
+      "share": 0.4299
+     },
+     "y2007_2010": {
+      "buses": 2919,
+      "share": 0.4151
+     }
+    },
+    "share_year_le_2006_award_weighted": null,
+    "note_award_weighted": "not applicable: non-selected districts were awarded no buses"
+   }
+  },
+  "coverage_rule": {
+   "definition": "selected sample districts linked by federal ID with a usable year for at least one bus, over the 368 selected districts",
+   "year_field": "'Year for summary sheets' (WRI's combined year variable: model year or the state's equivalent, Table 3)",
+   "selected_with_year": 226,
+   "of": 368,
+   "share": 0.6141,
+   "rule": "at least half of selected districts",
+   "rule_met": true,
+   "stricter_counts": {
+    "selected_with_year_and_fuel": 176,
+    "selected_contributing_to_the_shares": 151
+   }
+  },
+  "coverage_by_state_sample_districts": {
+   "AK": {
+    "selected": {
+     "n": 1,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    },
+    "non_selected": {
+     "n": 1,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    }
+   },
+   "AL": {
+    "selected": {
+     "n": 4,
+     "linked": 4,
+     "with_model_year": 4,
+     "contributing": 4
+    },
+    "non_selected": {
+     "n": 13,
+     "linked": 13,
+     "with_model_year": 13,
+     "contributing": 13
+    }
+   },
+   "AR": {
+    "selected": {
+     "n": 4,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 23,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "AS": {
+    "selected": {
+     "n": 1,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 0,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "AZ": {
+    "selected": {
+     "n": 8,
+     "linked": 7,
+     "with_model_year": 7,
+     "contributing": 7
+    },
+    "non_selected": {
+     "n": 40,
+     "linked": 34,
+     "with_model_year": 34,
+     "contributing": 25
+    }
+   },
+   "CA": {
+    "selected": {
+     "n": 17,
+     "linked": 14,
+     "with_model_year": 14,
+     "contributing": 14
+    },
+    "non_selected": {
+     "n": 41,
+     "linked": 34,
+     "with_model_year": 34,
+     "contributing": 32
+    }
+   },
+   "CO": {
+    "selected": {
+     "n": 4,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 9,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "CT": {
+    "selected": {
+     "n": 3,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 7,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "DC": {
+    "selected": {
+     "n": 1,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    },
+    "non_selected": {
+     "n": 0,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "FL": {
+    "selected": {
+     "n": 4,
+     "linked": 4,
+     "with_model_year": 4,
+     "contributing": 4
+    },
+    "non_selected": {
+     "n": 13,
+     "linked": 12,
+     "with_model_year": 12,
+     "contributing": 12
+    }
+   },
+   "GA": {
+    "selected": {
+     "n": 15,
+     "linked": 14,
+     "with_model_year": 14,
+     "contributing": 14
+    },
+    "non_selected": {
+     "n": 36,
+     "linked": 36,
+     "with_model_year": 36,
+     "contributing": 36
+    }
+   },
+   "IA": {
+    "selected": {
+     "n": 13,
+     "linked": 13,
+     "with_model_year": 13,
+     "contributing": 12
+    },
+    "non_selected": {
+     "n": 21,
+     "linked": 21,
+     "with_model_year": 21,
+     "contributing": 20
+    }
+   },
+   "ID": {
+    "selected": {
+     "n": 2,
+     "linked": 2,
+     "with_model_year": 2,
+     "contributing": 2
+    },
+    "non_selected": {
+     "n": 6,
+     "linked": 6,
+     "with_model_year": 6,
+     "contributing": 6
+    }
+   },
+   "IL": {
+    "selected": {
+     "n": 15,
+     "linked": 11,
+     "with_model_year": 11,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 44,
+     "linked": 34,
+     "with_model_year": 34,
+     "contributing": 0
+    }
+   },
+   "IN": {
+    "selected": {
+     "n": 6,
+     "linked": 6,
+     "with_model_year": 6,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 20,
+     "linked": 20,
+     "with_model_year": 20,
+     "contributing": 0
+    }
+   },
+   "KS": {
+    "selected": {
+     "n": 6,
+     "linked": 6,
+     "with_model_year": 6,
+     "contributing": 6
+    },
+    "non_selected": {
+     "n": 11,
+     "linked": 10,
+     "with_model_year": 10,
+     "contributing": 10
+    }
+   },
+   "KY": {
+    "selected": {
+     "n": 10,
+     "linked": 10,
+     "with_model_year": 10,
+     "contributing": 10
+    },
+    "non_selected": {
+     "n": 16,
+     "linked": 16,
+     "with_model_year": 16,
+     "contributing": 16
+    }
+   },
+   "LA": {
+    "selected": {
+     "n": 6,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 9,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "MA": {
+    "selected": {
+     "n": 3,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 12,
+     "linked": 2,
+     "with_model_year": 2,
+     "contributing": 2
+    }
+   },
+   "MD": {
+    "selected": {
+     "n": 1,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    },
+    "non_selected": {
+     "n": 1,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    }
+   },
+   "ME": {
+    "selected": {
+     "n": 12,
+     "linked": 12,
+     "with_model_year": 12,
+     "contributing": 6
+    },
+    "non_selected": {
+     "n": 30,
+     "linked": 27,
+     "with_model_year": 27,
+     "contributing": 24
+    }
+   },
+   "MI": {
+    "selected": {
+     "n": 25,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 29,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "MN": {
+    "selected": {
+     "n": 4,
+     "linked": 3,
+     "with_model_year": 3,
+     "contributing": 2
+    },
+    "non_selected": {
+     "n": 12,
+     "linked": 11,
+     "with_model_year": 11,
+     "contributing": 4
+    }
+   },
+   "MO": {
+    "selected": {
+     "n": 26,
+     "linked": 26,
+     "with_model_year": 26,
+     "contributing": 26
+    },
+    "non_selected": {
+     "n": 47,
+     "linked": 47,
+     "with_model_year": 47,
+     "contributing": 47
+    }
+   },
+   "MS": {
+    "selected": {
+     "n": 8,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 17,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "MT": {
+    "selected": {
+     "n": 3,
+     "linked": 3,
+     "with_model_year": 3,
+     "contributing": 2
+    },
+    "non_selected": {
+     "n": 7,
+     "linked": 6,
+     "with_model_year": 6,
+     "contributing": 4
+    }
+   },
+   "NC": {
+    "selected": {
+     "n": 3,
+     "linked": 3,
+     "with_model_year": 3,
+     "contributing": 3
+    },
+    "non_selected": {
+     "n": 10,
+     "linked": 4,
+     "with_model_year": 4,
+     "contributing": 4
+    }
+   },
+   "ND": {
+    "selected": {
+     "n": 3,
+     "linked": 3,
+     "with_model_year": 3,
+     "contributing": 3
+    },
+    "non_selected": {
+     "n": 3,
+     "linked": 3,
+     "with_model_year": 3,
+     "contributing": 3
+    }
+   },
+   "NE": {
+    "selected": {
+     "n": 6,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 19,
+     "linked": 4,
+     "with_model_year": 4,
+     "contributing": 4
+    }
+   },
+   "NH": {
+    "selected": {
+     "n": 1,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 10,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "NJ": {
+    "selected": {
+     "n": 2,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    },
+    "non_selected": {
+     "n": 13,
+     "linked": 10,
+     "with_model_year": 10,
+     "contributing": 7
+    }
+   },
+   "NM": {
+    "selected": {
+     "n": 5,
+     "linked": 5,
+     "with_model_year": 5,
+     "contributing": 1
+    },
+    "non_selected": {
+     "n": 11,
+     "linked": 8,
+     "with_model_year": 8,
+     "contributing": 4
+    }
+   },
+   "NV": {
+    "selected": {
+     "n": 1,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 2,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "NY": {
+    "selected": {
+     "n": 20,
+     "linked": 17,
+     "with_model_year": 17,
+     "contributing": 6
+    },
+    "non_selected": {
+     "n": 48,
+     "linked": 40,
+     "with_model_year": 40,
+     "contributing": 12
+    }
+   },
+   "OH": {
+    "selected": {
+     "n": 4,
+     "linked": 4,
+     "with_model_year": 4,
+     "contributing": 4
+    },
+    "non_selected": {
+     "n": 37,
+     "linked": 34,
+     "with_model_year": 34,
+     "contributing": 30
+    }
+   },
+   "OK": {
+    "selected": {
+     "n": 17,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 52,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "OR": {
+    "selected": {
+     "n": 2,
+     "linked": 2,
+     "with_model_year": 2,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 11,
+     "linked": 11,
+     "with_model_year": 11,
+     "contributing": 0
+    }
+   },
+   "PA": {
+    "selected": {
+     "n": 11,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 28,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "PR": {
+    "selected": {
+     "n": 1,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 0,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "RI": {
+    "selected": {
+     "n": 1,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 3,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "SC": {
+    "selected": {
+     "n": 15,
+     "linked": 15,
+     "with_model_year": 15,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 24,
+     "linked": 23,
+     "with_model_year": 23,
+     "contributing": 0
+    }
+   },
+   "SD": {
+    "selected": {
+     "n": 6,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 7,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "TN": {
+    "selected": {
+     "n": 11,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 25,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "TX": {
+    "selected": {
+     "n": 13,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 40,
+     "linked": 0,
+     "with_model_year": 0,
+     "contributing": 0
+    }
+   },
+   "UT": {
+    "selected": {
+     "n": 2,
+     "linked": 2,
+     "with_model_year": 2,
+     "contributing": 2
+    },
+    "non_selected": {
+     "n": 2,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 1
+    }
+   },
+   "VA": {
+    "selected": {
+     "n": 12,
+     "linked": 12,
+     "with_model_year": 12,
+     "contributing": 12
+    },
+    "non_selected": {
+     "n": 29,
+     "linked": 29,
+     "with_model_year": 29,
+     "contributing": 28
+    }
+   },
+   "VT": {
+    "selected": {
+     "n": 4,
+     "linked": 1,
+     "with_model_year": 1,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 6,
+     "linked": 3,
+     "with_model_year": 3,
+     "contributing": 3
+    }
+   },
+   "WA": {
+    "selected": {
+     "n": 4,
+     "linked": 4,
+     "with_model_year": 4,
+     "contributing": 4
+    },
+    "non_selected": {
+     "n": 18,
+     "linked": 18,
+     "with_model_year": 18,
+     "contributing": 17
+    }
+   },
+   "WI": {
+    "selected": {
+     "n": 19,
+     "linked": 16,
+     "with_model_year": 16,
+     "contributing": 0
+    },
+    "non_selected": {
+     "n": 42,
+     "linked": 38,
+     "with_model_year": 38,
+     "contributing": 0
+    }
+   },
+   "WV": {
+    "selected": {
+     "n": 3,
+     "linked": 3,
+     "with_model_year": 3,
+     "contributing": 3
+    },
+    "non_selected": {
+     "n": 12,
+     "linked": 12,
+     "with_model_year": 12,
+     "contributing": 12
+    }
+   }
+  },
+  "role": "ALTERNATIVE, not in the plan text: WRI's 'Year for summary sheets', which equals Model year where that is populated and elsewhere is the state's equivalent year (chassis year, build date, VIN-decoded year, age-derived year; Table 3)"
+ },
+ "item6_benefit": {
+  "primary": {
+   "computed": false,
+   "reason": "coverage rule not met (selected districts with a year: 162 of 368, 44.0%; rule: at least half); coverage only, the 2005/2010 bracket stays"
+  },
+  "alternative": {
+   "bus_pooled_share": {
+    "overall_share_year_le_2006_among_contributing_linked_selected": 0.4808,
+    "contributing_linked_selected_districts": 151,
+    "overall_benefit_usd_per_additional_bus": 78177.09,
+    "stored_2010_bracket_overall": 51248.75,
+    "stored_2005_bracket_overall": 115871.12,
+    "by_class": {
+     "Large central metro": {
+      "selected_districts_in_class": 19,
+      "linked_selected_districts_contributing_to_share": 11,
+      "linked_selected_districts_with_a_year": 11,
+      "class_share_year_le_2006": 0.3363,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.3363,
+      "health_2005_value": 206202.48,
+      "health_2010_value": 28118.52,
+      "health_mix": 88009.85,
+      "total_with_climate_40400": 128409.85,
+      "stored_2010_bracket_total": 68518.52,
+      "stored_2005_bracket_total": 246602.48,
+      "additional_buses_raw_weight": 270.3896
+     },
+     "Large fringe metro": {
+      "selected_districts_in_class": 27,
+      "linked_selected_districts_contributing_to_share": 8,
+      "linked_selected_districts_with_a_year": 13,
+      "class_share_year_le_2006": 0.6904,
+      "overall_share_used_because_fewer_than_10": true,
+      "share_used": 0.4808,
+      "health_2005_value": 98414.82,
+      "health_2010_value": 13746.83,
+      "health_mix": 54458.07,
+      "total_with_climate_40400": 94858.07,
+      "stored_2010_bracket_total": 54146.83,
+      "stored_2005_bracket_total": 138814.82,
+      "additional_buses_raw_weight": 219.1299
+     },
+     "Medium metro": {
+      "selected_districts_in_class": 52,
+      "linked_selected_districts_contributing_to_share": 16,
+      "linked_selected_districts_with_a_year": 30,
+      "class_share_year_le_2006": 0.45,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.45,
+      "health_2005_value": 70296.3,
+      "health_2010_value": 10466.34,
+      "health_mix": 37389.82,
+      "total_with_climate_40400": 77789.82,
+      "stored_2010_bracket_total": 50866.34,
+      "stored_2005_bracket_total": 110696.3,
+      "additional_buses_raw_weight": 366.8759
+     },
+     "Small metro": {
+      "selected_districts_in_class": 51,
+      "linked_selected_districts_contributing_to_share": 24,
+      "linked_selected_districts_with_a_year": 37,
+      "class_share_year_le_2006": 0.4205,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4205,
+      "health_2005_value": 46864.2,
+      "health_2010_value": 7029.63,
+      "health_mix": 23778.26,
+      "total_with_climate_40400": 64178.26,
+      "stored_2010_bracket_total": 47429.63,
+      "stored_2005_bracket_total": 87264.2,
+      "additional_buses_raw_weight": 244.0
+     },
+     "Micropolitan": {
+      "selected_districts_in_class": 91,
+      "linked_selected_districts_contributing_to_share": 30,
+      "linked_selected_districts_with_a_year": 50,
+      "class_share_year_le_2006": 0.5111,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.5111,
+      "health_2005_value": 34367.08,
+      "health_2010_value": 5467.49,
+      "health_mix": 20238.39,
+      "total_with_climate_40400": 60638.39,
+      "stored_2010_bracket_total": 45867.49,
+      "stored_2005_bracket_total": 74767.08,
+      "additional_buses_raw_weight": 310.9677
+     },
+     "Non-core": {
+      "selected_districts_in_class": 126,
+      "linked_selected_districts_contributing_to_share": 62,
+      "linked_selected_districts_with_a_year": 85,
+      "class_share_year_le_2006": 0.5302,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.5302,
+      "health_2005_value": 28118.52,
+      "health_2010_value": 4373.99,
+      "health_mix": 16964.27,
+      "total_with_climate_40400": 57364.27,
+      "stored_2010_bracket_total": 44773.99,
+      "stored_2005_bracket_total": 68518.52,
+      "additional_buses_raw_weight": 395.2353
+     }
+    }
+   },
+   "award_weighted_share": {
+    "overall_share_year_le_2006_among_contributing_linked_selected": 0.4756,
+    "contributing_linked_selected_districts": 151,
+    "overall_benefit_usd_per_additional_bus": 80484.16,
+    "stored_2010_bracket_overall": 51248.75,
+    "stored_2005_bracket_overall": 115871.12,
+    "by_class": {
+     "Large central metro": {
+      "selected_districts_in_class": 19,
+      "linked_selected_districts_contributing_to_share": 11,
+      "linked_selected_districts_with_a_year": 11,
+      "class_share_year_le_2006": 0.4158,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4158,
+      "health_2005_value": 206202.48,
+      "health_2010_value": 28118.52,
+      "health_mix": 102171.95,
+      "total_with_climate_40400": 142571.95,
+      "stored_2010_bracket_total": 68518.52,
+      "stored_2005_bracket_total": 246602.48,
+      "additional_buses_raw_weight": 270.3896
+     },
+     "Large fringe metro": {
+      "selected_districts_in_class": 27,
+      "linked_selected_districts_contributing_to_share": 8,
+      "linked_selected_districts_with_a_year": 13,
+      "class_share_year_le_2006": 0.6166,
+      "overall_share_used_because_fewer_than_10": true,
+      "share_used": 0.4756,
+      "health_2005_value": 98414.82,
+      "health_2010_value": 13746.83,
+      "health_mix": 54011.02,
+      "total_with_climate_40400": 94411.02,
+      "stored_2010_bracket_total": 54146.83,
+      "stored_2005_bracket_total": 138814.82,
+      "additional_buses_raw_weight": 219.1299
+     },
+     "Medium metro": {
+      "selected_districts_in_class": 52,
+      "linked_selected_districts_contributing_to_share": 16,
+      "linked_selected_districts_with_a_year": 30,
+      "class_share_year_le_2006": 0.4827,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4827,
+      "health_2005_value": 70296.3,
+      "health_2010_value": 10466.34,
+      "health_mix": 39348.89,
+      "total_with_climate_40400": 79748.89,
+      "stored_2010_bracket_total": 50866.34,
+      "stored_2005_bracket_total": 110696.3,
+      "additional_buses_raw_weight": 366.8759
+     },
+     "Small metro": {
+      "selected_districts_in_class": 51,
+      "linked_selected_districts_contributing_to_share": 24,
+      "linked_selected_districts_with_a_year": 37,
+      "class_share_year_le_2006": 0.4762,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4762,
+      "health_2005_value": 46864.2,
+      "health_2010_value": 7029.63,
+      "health_mix": 26000.32,
+      "total_with_climate_40400": 66400.32,
+      "stored_2010_bracket_total": 47429.63,
+      "stored_2005_bracket_total": 87264.2,
+      "additional_buses_raw_weight": 244.0
+     },
+     "Micropolitan": {
+      "selected_districts_in_class": 91,
+      "linked_selected_districts_contributing_to_share": 30,
+      "linked_selected_districts_with_a_year": 50,
+      "class_share_year_le_2006": 0.4686,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4686,
+      "health_2005_value": 34367.08,
+      "health_2010_value": 5467.49,
+      "health_mix": 19010.33,
+      "total_with_climate_40400": 59410.33,
+      "stored_2010_bracket_total": 45867.49,
+      "stored_2005_bracket_total": 74767.08,
+      "additional_buses_raw_weight": 310.9677
+     },
+     "Non-core": {
+      "selected_districts_in_class": 126,
+      "linked_selected_districts_contributing_to_share": 62,
+      "linked_selected_districts_with_a_year": 85,
+      "class_share_year_le_2006": 0.4831,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4831,
+      "health_2005_value": 28118.52,
+      "health_2010_value": 4373.99,
+      "health_mix": 15844.95,
+      "total_with_climate_40400": 56244.95,
+      "stored_2010_bracket_total": 44773.99,
+      "stored_2005_bracket_total": 68518.52,
+      "additional_buses_raw_weight": 395.2353
+     }
+    }
+   },
+   "bus_pooled_share|threshold_counts_linked_selected_districts_with_a_year": {
+    "overall_share_year_le_2006_among_contributing_linked_selected": 0.4808,
+    "contributing_linked_selected_districts": 151,
+    "overall_benefit_usd_per_additional_bus": 80328.93,
+    "stored_2010_bracket_overall": 51248.75,
+    "stored_2005_bracket_overall": 115871.12,
+    "by_class": {
+     "Large central metro": {
+      "selected_districts_in_class": 19,
+      "linked_selected_districts_contributing_to_share": 11,
+      "linked_selected_districts_with_a_year": 11,
+      "class_share_year_le_2006": 0.3363,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.3363,
+      "health_2005_value": 206202.48,
+      "health_2010_value": 28118.52,
+      "health_mix": 88009.85,
+      "total_with_climate_40400": 128409.85,
+      "stored_2010_bracket_total": 68518.52,
+      "stored_2005_bracket_total": 246602.48,
+      "additional_buses_raw_weight": 270.3896
+     },
+     "Large fringe metro": {
+      "selected_districts_in_class": 27,
+      "linked_selected_districts_contributing_to_share": 8,
+      "linked_selected_districts_with_a_year": 13,
+      "class_share_year_le_2006": 0.6904,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.6904,
+      "health_2005_value": 98414.82,
+      "health_2010_value": 13746.83,
+      "health_mix": 72198.81,
+      "total_with_climate_40400": 112598.81,
+      "stored_2010_bracket_total": 54146.83,
+      "stored_2005_bracket_total": 138814.82,
+      "additional_buses_raw_weight": 219.1299
+     },
+     "Medium metro": {
+      "selected_districts_in_class": 52,
+      "linked_selected_districts_contributing_to_share": 16,
+      "linked_selected_districts_with_a_year": 30,
+      "class_share_year_le_2006": 0.45,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.45,
+      "health_2005_value": 70296.3,
+      "health_2010_value": 10466.34,
+      "health_mix": 37389.82,
+      "total_with_climate_40400": 77789.82,
+      "stored_2010_bracket_total": 50866.34,
+      "stored_2005_bracket_total": 110696.3,
+      "additional_buses_raw_weight": 366.8759
+     },
+     "Small metro": {
+      "selected_districts_in_class": 51,
+      "linked_selected_districts_contributing_to_share": 24,
+      "linked_selected_districts_with_a_year": 37,
+      "class_share_year_le_2006": 0.4205,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4205,
+      "health_2005_value": 46864.2,
+      "health_2010_value": 7029.63,
+      "health_mix": 23778.26,
+      "total_with_climate_40400": 64178.26,
+      "stored_2010_bracket_total": 47429.63,
+      "stored_2005_bracket_total": 87264.2,
+      "additional_buses_raw_weight": 244.0
+     },
+     "Micropolitan": {
+      "selected_districts_in_class": 91,
+      "linked_selected_districts_contributing_to_share": 30,
+      "linked_selected_districts_with_a_year": 50,
+      "class_share_year_le_2006": 0.5111,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.5111,
+      "health_2005_value": 34367.08,
+      "health_2010_value": 5467.49,
+      "health_mix": 20238.39,
+      "total_with_climate_40400": 60638.39,
+      "stored_2010_bracket_total": 45867.49,
+      "stored_2005_bracket_total": 74767.08,
+      "additional_buses_raw_weight": 310.9677
+     },
+     "Non-core": {
+      "selected_districts_in_class": 126,
+      "linked_selected_districts_contributing_to_share": 62,
+      "linked_selected_districts_with_a_year": 85,
+      "class_share_year_le_2006": 0.5302,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.5302,
+      "health_2005_value": 28118.52,
+      "health_2010_value": 4373.99,
+      "health_mix": 16964.27,
+      "total_with_climate_40400": 57364.27,
+      "stored_2010_bracket_total": 44773.99,
+      "stored_2005_bracket_total": 68518.52,
+      "additional_buses_raw_weight": 395.2353
+     }
+    }
+   },
+   "award_weighted_share|threshold_counts_linked_selected_districts_with_a_year": {
+    "overall_share_year_le_2006_among_contributing_linked_selected": 0.4756,
+    "contributing_linked_selected_districts": 151,
+    "overall_benefit_usd_per_additional_bus": 81932.82,
+    "stored_2010_bracket_overall": 51248.75,
+    "stored_2005_bracket_overall": 115871.12,
+    "by_class": {
+     "Large central metro": {
+      "selected_districts_in_class": 19,
+      "linked_selected_districts_contributing_to_share": 11,
+      "linked_selected_districts_with_a_year": 11,
+      "class_share_year_le_2006": 0.4158,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4158,
+      "health_2005_value": 206202.48,
+      "health_2010_value": 28118.52,
+      "health_mix": 102171.95,
+      "total_with_climate_40400": 142571.95,
+      "stored_2010_bracket_total": 68518.52,
+      "stored_2005_bracket_total": 246602.48,
+      "additional_buses_raw_weight": 270.3896
+     },
+     "Large fringe metro": {
+      "selected_districts_in_class": 27,
+      "linked_selected_districts_contributing_to_share": 8,
+      "linked_selected_districts_with_a_year": 13,
+      "class_share_year_le_2006": 0.6166,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.6166,
+      "health_2005_value": 98414.82,
+      "health_2010_value": 13746.83,
+      "health_mix": 65954.39,
+      "total_with_climate_40400": 106354.39,
+      "stored_2010_bracket_total": 54146.83,
+      "stored_2005_bracket_total": 138814.82,
+      "additional_buses_raw_weight": 219.1299
+     },
+     "Medium metro": {
+      "selected_districts_in_class": 52,
+      "linked_selected_districts_contributing_to_share": 16,
+      "linked_selected_districts_with_a_year": 30,
+      "class_share_year_le_2006": 0.4827,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4827,
+      "health_2005_value": 70296.3,
+      "health_2010_value": 10466.34,
+      "health_mix": 39348.89,
+      "total_with_climate_40400": 79748.89,
+      "stored_2010_bracket_total": 50866.34,
+      "stored_2005_bracket_total": 110696.3,
+      "additional_buses_raw_weight": 366.8759
+     },
+     "Small metro": {
+      "selected_districts_in_class": 51,
+      "linked_selected_districts_contributing_to_share": 24,
+      "linked_selected_districts_with_a_year": 37,
+      "class_share_year_le_2006": 0.4762,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4762,
+      "health_2005_value": 46864.2,
+      "health_2010_value": 7029.63,
+      "health_mix": 26000.32,
+      "total_with_climate_40400": 66400.32,
+      "stored_2010_bracket_total": 47429.63,
+      "stored_2005_bracket_total": 87264.2,
+      "additional_buses_raw_weight": 244.0
+     },
+     "Micropolitan": {
+      "selected_districts_in_class": 91,
+      "linked_selected_districts_contributing_to_share": 30,
+      "linked_selected_districts_with_a_year": 50,
+      "class_share_year_le_2006": 0.4686,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4686,
+      "health_2005_value": 34367.08,
+      "health_2010_value": 5467.49,
+      "health_mix": 19010.33,
+      "total_with_climate_40400": 59410.33,
+      "stored_2010_bracket_total": 45867.49,
+      "stored_2005_bracket_total": 74767.08,
+      "additional_buses_raw_weight": 310.9677
+     },
+     "Non-core": {
+      "selected_districts_in_class": 126,
+      "linked_selected_districts_contributing_to_share": 62,
+      "linked_selected_districts_with_a_year": 85,
+      "class_share_year_le_2006": 0.4831,
+      "overall_share_used_because_fewer_than_10": false,
+      "share_used": 0.4831,
+      "health_2005_value": 28118.52,
+      "health_2010_value": 4373.99,
+      "health_mix": 15844.95,
+      "total_with_climate_40400": 56244.95,
+      "stored_2010_bracket_total": 44773.99,
+      "stored_2005_bracket_total": 68518.52,
+      "additional_buses_raw_weight": 395.2353
+     }
+    }
+   },
+   "threshold_basis_note": "the plan says 'fewer than 10 linked selected districts'; default basis counts the districts that contribute to the class share (at least one diesel bus of year <= 2010); the variants with '|threshold_counts_linked_selected_districts_with_a_year' count every linked selected district in the class with a usable year",
+   "check": "formula with share 0 and 1 reproduces stored r65 overall and class totals for model year 2010 and 2005 to within 0.01 USD (the csv values are rounded to 2 decimals; asserted)",
+   "definitions": "per-bus health value of a county class = share x (model-year-2005 value) + (1 - share) x (model-year-2010 value), values from results/revival/r65_parameters.csv ('health, base', derived per-mile x 156,214); climate 40,400 in every class; overall = classes weighted by r65's raw additional buses; share = diesel buses of year <= 2006 over diesel buses of year <= 2010 among linked selected districts of the class (bus-pooled), or the award-weighted mean of district shares; a class with fewer than 10 contributing linked selected districts uses the overall share (all counties)"
+  }
+ },
+ "item7": {
+  "state_records_reviewed": {
+   "ma_massdot": {
+    "record": "MassDOT Zero-Emission School Bus Transition Report (final draft 2024-01-12), raw/zesb_report.pdf. Registry of Motor Vehicles registrations as of 2023-04-05, use type school bus: 9,446 buses, 18 electric. Statewide count only; the report states the RMV data 'does not allow MassDOT to identify which school buses serve which districts'.",
+    "names_districts": "no for the registration count. Tables 20 and 21 of the report name districts but are (a) a copy of EPA's 2022 Clean School Bus rebate award list (the programme under study: number of electric buses awarded, dollars) and (b) MassCEC ACT School Bus fleet-deployment awards in dollars with no bus count. Neither counts delivered, registered or funded buses independently of the lottery.",
+    "comparison_supported": false,
+    "table": null,
+    "no_table_reason": "record cannot support the district-level comparison (no district-level electric-bus counts on disk)"
+   },
+   "fl_fldoe": {
+    "record": "FLDOE Florida School District Transportation Profiles 2023-24 (Vol. 31, March 2025): School Bus Inventory System data, June 2024; per district total buses and buses by fuel incl. Electric (inventory of all school buses of the district, all funding sources). Does not distinguish delivered from approved.",
+    "names_districts": "yes (67 county districts, with district number)",
+    "comparison_supported": true
+   },
+   "ca_hvip": {
+    "record": "CARB/CALSTART HVIP voucher dataset (Excel, vouchers since 2010, category PSB, purchaser entity, county, redemption status). Only the legend PDF and the site's HTML are on disk; the data file was not retrieved.",
+    "names_districts": "the dataset would; no data file on disk",
+    "comparison_supported": false,
+    "table": null,
+    "no_table_reason": "record cannot support the district-level comparison (no district-level electric-bus counts on disk)"
+   },
+   "ca_cec": {
+    "record": "CEC School Bus Replacement Program (SB 110) dashboard, 'Data as of March 31, 2025', recipients Projected/Delivered. Only the two page HTML files are on disk (embedded Tableau view); no recipient data retrieved.",
+    "names_districts": "the dashboard would; no data on disk",
+    "comparison_supported": false,
+    "table": null,
+    "no_table_reason": "record cannot support the district-level comparison (no district-level electric-bus counts on disk)"
+   },
+   "ca_carb": {
+    "record": "CARB FY2025-26 SB 1403 report (Appendix E), 2024 CHP inspection data: about 22,300 school buses, 'hybrid and battery electric about 7%'. Statewide totals only; no district table (searched the text for district names and tables).",
+    "names_districts": "no",
+    "comparison_supported": false,
+    "table": null,
+    "no_table_reason": "record cannot support the district-level comparison (no district-level electric-bus counts on disk)"
+   },
+   "new_york_reference": "existing check: scripts/revival/r64d_ny_check.py, results/revival/r64d_ny_check.json (not rerun)"
+  },
+  "florida": {
+   "record_description": "FLDOE Florida School District Transportation Profiles 2023-24 (Vol. 31, March 2025): School Bus Inventory System data, June 2024; per district total buses and buses by fuel incl. Electric (inventory of all school buses of the district, all funding sources). Does not distinguish delivered from approved.",
+   "parsed_districts": 67,
+   "total_buses_sum": 16928,
+   "electric_sum": 80,
+   "state_page_total_buses_and_electric": [
+    16928,
+    80
+   ],
+   "sums_equal_state_page": true,
+   "districts_with_electric": [
+    {
+     "num": 6,
+     "name": "Broward",
+     "electric": 48,
+     "total": 1276
+    },
+    {
+     "num": 13,
+     "name": "Miami-Dade",
+     "electric": 20,
+     "total": 1063
+    },
+    {
+     "num": 34,
+     "name": "Lafayette",
+     "electric": 3,
+     "total": 17
+    },
+    {
+     "num": 48,
+     "name": "Orange",
+     "electric": 6,
+     "total": 923
+    },
+    {
+     "num": 58,
+     "name": "Sarasota",
+     "electric": 3,
+     "total": 342
+    }
+   ],
+   "name_normalisation_rules": [
+    "1. Unicode NFKD, drop non-ASCII, lower case.",
+    "2. '&' -> 'and'; delete '.' and apostrophes without leaving a space; every other non-alphanumeric character (hyphen, slash, comma) -> one space; collapse whitespace.",
+    "3. Compare strings for exact equality. No other stripping, no fuzzy or containment matching. FLDOE names are county names ('Miami-Dade', 'St. Johns'); the name universe is the CCD 2021-22 Florida LEA directory (LEA_NAME).",
+    "4. A FLDOE name matching more than one CCD LEA, or none, is listed and not assigned."
+   ],
+   "name_matching": {
+    "fldoe_names": 67,
+    "matched_to_exactly_one_CCD_FL_LEA": 67,
+    "ambiguous_NOT_ASSIGNED": [],
+    "unmatched_NOT_ASSIGNED": [],
+    "names_where_matched_leaid_differs_from_12_plus_30_x_FLDOE_district_number_(diagnostic_only;_matching_is_by_name)": [
+     "St. Johns",
+     "St. Lucie",
+     "Santa Rosa",
+     "Sarasota",
+     "Seminole"
+    ]
+   },
+   "applicants_florida": {
+    "waitlisted_not_selected": 23,
+    "selected_matched_exact": 4,
+    "selected_rows_not_assigned_to_an_id": 0,
+    "selected_rows_not_assigned_detail": [],
+    "note": "Waitlisted districts later pulled from the waitlist stay 'not selected' (lottery-time status, as in r54b)."
+   },
+   "applicants_by_ccd_agency_type": {
+    "in_FLDOE_67_name_matched_districts": 26,
+    "not_among_the_67": [
+     {
+      "leaid": "1202013",
+      "ccd_name": "FSU LAB SCH",
+      "ccd_type": "Other education agency",
+      "arm": "not_selected, prioritised"
+     }
+    ]
+   },
+   "adoption_dataset": {
+    "version": "WRI Electric School Bus Adoption Dataset v10 (June 2026)",
+    "join": "federal district ID of the bus row",
+    "any_bus_any_stage": "at least one bus row for the ID (status Awarded, Ordered, Delivered or Operating)",
+    "delivered_or_operating": "at least one bus row with status Delivered or Operating (any date up to the dataset's latest quarter)",
+    "strictly_non_federal": "at least one bus row of r54b category strict_nonfederal, any stage (as in r64d)"
+   },
+   "table_by_arm": {
+    "selected|prioritised": {
+     "applicant_districts": 4,
+     "among_the_67_FLDOE_districts": 4,
+     "state_record_shows_at_least_one_electric_bus": {
+      "districts": 1,
+      "adoption_of_which": {
+       "any_bus_any_stage": 1,
+       "delivered_or_operating": 1,
+       "strictly_non_federal_any_stage": 0
+      }
+     },
+     "reverse_adoption_delivered_or_operating_but_state_record_shows_none": {
+      "districts": 1,
+      "of_which_FLDOE_district_with_zero_electric": 1,
+      "of_which_not_among_the_67_FLDOE_districts": 0
+     }
+    },
+    "selected|not_prioritised": {
+     "applicant_districts": 0,
+     "among_the_67_FLDOE_districts": 0,
+     "state_record_shows_at_least_one_electric_bus": {
+      "districts": 0,
+      "adoption_of_which": {
+       "any_bus_any_stage": 0,
+       "delivered_or_operating": 0,
+       "strictly_non_federal_any_stage": 0
+      }
+     },
+     "reverse_adoption_delivered_or_operating_but_state_record_shows_none": {
+      "districts": 0,
+      "of_which_FLDOE_district_with_zero_electric": 0,
+      "of_which_not_among_the_67_FLDOE_districts": 0
+     }
+    },
+    "not_selected|prioritised": {
+     "applicant_districts": 13,
+     "among_the_67_FLDOE_districts": 12,
+     "state_record_shows_at_least_one_electric_bus": {
+      "districts": 0,
+      "adoption_of_which": {
+       "any_bus_any_stage": 0,
+       "delivered_or_operating": 0,
+       "strictly_non_federal_any_stage": 0
+      }
+     },
+     "reverse_adoption_delivered_or_operating_but_state_record_shows_none": {
+      "districts": 1,
+      "of_which_FLDOE_district_with_zero_electric": 1,
+      "of_which_not_among_the_67_FLDOE_districts": 0
+     }
+    },
+    "not_selected|not_prioritised": {
+     "applicant_districts": 10,
+     "among_the_67_FLDOE_districts": 10,
+     "state_record_shows_at_least_one_electric_bus": {
+      "districts": 2,
+      "adoption_of_which": {
+       "any_bus_any_stage": 2,
+       "delivered_or_operating": 2,
+       "strictly_non_federal_any_stage": 2
+      }
+     },
+     "reverse_adoption_delivered_or_operating_but_state_record_shows_none": {
+      "districts": 2,
+      "of_which_FLDOE_district_with_zero_electric": 2,
+      "of_which_not_among_the_67_FLDOE_districts": 0
+     }
+    },
+    "selected|all": {
+     "applicant_districts": 4,
+     "among_the_67_FLDOE_districts": 4,
+     "state_record_shows_at_least_one_electric_bus": {
+      "districts": 1,
+      "adoption_of_which": {
+       "any_bus_any_stage": 1,
+       "delivered_or_operating": 1,
+       "strictly_non_federal_any_stage": 0
+      }
+     },
+     "reverse_adoption_delivered_or_operating_but_state_record_shows_none": {
+      "districts": 1,
+      "of_which_FLDOE_district_with_zero_electric": 1,
+      "of_which_not_among_the_67_FLDOE_districts": 0
+     }
+    },
+    "not_selected|all": {
+     "applicant_districts": 23,
+     "among_the_67_FLDOE_districts": 22,
+     "state_record_shows_at_least_one_electric_bus": {
+      "districts": 2,
+      "adoption_of_which": {
+       "any_bus_any_stage": 2,
+       "delivered_or_operating": 2,
+       "strictly_non_federal_any_stage": 2
+      }
+     },
+     "reverse_adoption_delivered_or_operating_but_state_record_shows_none": {
+      "districts": 3,
+      "of_which_FLDOE_district_with_zero_electric": 3,
+      "of_which_not_among_the_67_FLDOE_districts": 0
+     }
+    },
+    "all_applicants|all": {
+     "applicant_districts": 27,
+     "among_the_67_FLDOE_districts": 26,
+     "state_record_shows_at_least_one_electric_bus": {
+      "districts": 3,
+      "adoption_of_which": {
+       "any_bus_any_stage": 3,
+       "delivered_or_operating": 3,
+       "strictly_non_federal_any_stage": 2
+      }
+     },
+     "reverse_adoption_delivered_or_operating_but_state_record_shows_none": {
+      "districts": 4,
+      "of_which_FLDOE_district_with_zero_electric": 4,
+      "of_which_not_among_the_67_FLDOE_districts": 0
+     }
+    }
+   },
+   "context_not_applicants": {
+    "FLDOE_districts_with_electric_not_2022_applicants": [
+     {
+      "name": "Broward",
+      "electric": 48
+     },
+     {
+      "name": "Sarasota",
+      "electric": 3
+     }
+    ],
+    "adoption_delivered_or_operating_among_all_67_FLDOE_districts_with_zero_electric_count": 5,
+    "adoption_delivered_or_operating_among_the_5_FLDOE_electric_districts": 5
+   }
+  }
+ },
+ "not_computed_as_specified_or_caveats": [
+  "Which year field counts as 'model year' decides whether the coverage rule is met; the plan text does not say. Primary = the field named 'Model year'; the alternative (WRI 'Year for summary sheets') is reported alongside and labelled as not in the plan.",
+  "Diesel = Fuel type equal to 'diesel' ignoring case; hybrids and buses with blank fuel are not diesel. Seven states (IL, IN, OR, SC, WI, WY, OK; see states_without_fuel_type) have no fuel type, so their districts have no identifiable diesel buses and do not contribute to the shares, although they count as linked with a model year.",
+  "The fleet records are dated 2019-2022 (state agency extracts, see Table 5 and the update-year counts), before or around the 2022 selection; buses with no year are left out of the shares.",
+  "Item 7 Florida: the FLDOE record is a June 2024 inventory of buses held; the adoption dataset's 'delivered or operating' includes buses delivered after June 2024 up to its latest quarter; no date alignment was done (not in the specification).",
+  "Item 7: Massachusetts, California (HVIP, CEC, CARB) give no table: see state_records_reviewed.",
+  "Name matching for Florida is by exact equality of normalised names; unmatched or ambiguous names (none expected) are listed in name_matching."
+ ]
+}
