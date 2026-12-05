@@ -1,0 +1,16 @@
+tool_id,groups,region,tier,status,monitored,period,source,note
+european-union#1,vehicles,,,unmonitored,,,,Member State reports were due 18 Apr 2026; the Commission compilation is due 18 Apr 2027
+european-union#1,vehicles,DE,central,met,"federal administration meets the quotas overall; 35,673 vehicles",2021-25,Bundestag Drucksache 21/6828 (government report),no shares per vehicle class given
+european-union#1,vehicles,DE,subnational,part-met,"Baden-Wuerttemberg: light 42.8% (target 38.5), heavy 28.6% (10), buses 44.7% (45)",2021-25,Regierungspraesidium Karlsruhe (government report),one Land; bus target missed by 0.3 points
+european-union#2,buildings_ops,,,too recent,,,,transposition deadline 11 Oct 2025
+european-union#2,equipment,,,too recent,,,,transposition deadline 11 Oct 2025
+italy#2,vehicles,,,part-met,77.5% of cases applied CAM at least in part (all categories pooled),2023,ISTAT Ambiente urbano (official statistics),looser measure than the rule
+italy#2,food,,,part-met,77.5% of cases applied CAM at least in part (all categories pooled),2023,ISTAT Ambiente urbano (official statistics),looser measure than the rule
+italy#2,equipment,,,part-met,printers: 50 of 61 capitals; office furniture: 62 of 77,2023,ISTAT Ambiente urbano 2023 release (official statistics),at least one CAM applied
+japan#1,buildings_ops;construction,,,part-met,18 of 24 classifiable new buildings at ZEB Oriented or better; 62 more not classifiable,FY2024,MOE/MLIT government report,61% of buildings could not be classified
+united-kingdom-of-great-britain-and-northern-ireland#2,other,,,part-met,90-100% recycled office paper in 8 departments (self-reported),2013-14,Greening Government Commitments report (government report),paper only; old; self-reported
+denmark#2,vehicles,,,unmonitored,,,,"no national report found (Miljoestyrelsen, Energistyrelsen, Danmarks Statistik)"
+denmark#3,equipment,,,too recent,,,,in force 11 Oct 2025
+france#2,equipment,,,too recent,,,,in force 16 Oct 2025
+italy#3,equipment,,,unmonitored,,,,"no monitoring found (ENEA, MASE, Consip)"
+china#3,equipment,,,not moved,85.7% certified,2020,MOF annual government-procurement statistics (official statistics),90.1% in 2018; scope break in 2019

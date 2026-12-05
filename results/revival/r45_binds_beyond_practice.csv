@@ -1,19 +1,16 @@
-tool_id,groups,verdict,source,note
-european-union#1,vehicles,binds,baselines.csv (CVD buses; CVD light-duty),EU-wide: 2019 ZE city buses ~12% vs 22.5% ZE sub-target; clean LDV 38.5% vs ~3% plug-in market (proxy). Exception: Denmark buses already 78% ZE (baselines2) - EU-level verdict not region-specific
-european-union#2,buildings_ops,binds,baselines.csv (EED Art. 6),3%/yr renovation of all public bodies' buildings to nZEB vs ~0.2%/yr deep renovation
-european-union#2,equipment,partly,baselines.csv (EED Art. 7/Annex IV),top label classes track the market
-denmark#2,vehicles,partly,baselines2.csv (DK CVD),"cars 37.4% target ~ market by 2021, below market from 2023; buses slack (78% ZE in 2019); trucks unknown"
-denmark#3,equipment;buildings_ops,partly,baselines2.csv (DK BEK 1193/2025),EED transposition; in force from 2025-10-11
-japan#2,vehicles;equipment;food;other,partly,baselines.csv (Green Purchasing Act),"binds at introduction (FY2001), near-saturated since"
-japan#1,buildings_ops,binds,baselines2.csv (JP govt buildings energy),"only 16.2% of 55,445 non-residential designs FY2018-21 met <=0.6x standard; previous government rule 0.9"
-italy#2,vehicles;equipment;food,binds,baselines2.csv (IT CAM),2015 ISTAT: 41-59% applied full CAM set vs 100% required; 77.5% 'at least in part' in 2023; construction: no pre-rule practice (unknown)
-italy#3,equipment;buildings_ops,partly,baselines2.csv (IT D.Lgs. 102/2014 art. 6),product rule tracks market; building rule above stock but with cost-effectiveness exemptions
-germany#2,equipment;other,partly,baselines2.csv (DE AVV Klima),sustainability criteria in 4-10% of federal contracts 2021-22; CO2 price floor = low BEHG price; no evaluation yet
-france#2,equipment;buildings_ops,partly,baselines.csv/baselines2.csv (EED Art. 7 logic),Energy Code L. 234-1 transposes EED art. 7 - same verdict as EU EED Art. 7
-united-kingdom-of-great-britain-and-northern-ireland#2,other,partly,baselines2.csv (UK GBS paper),paper binds (~10% recycled pre-rule vs 75-100% standard) but paper is a small part of the 'other' group; other categories unknown
-canada#1,construction,partly,baselines2.csv (CA embodied carbon),10% cut vs regional industry average; one project reported
-canada#3,construction,partly,baselines2.csv (CA embodied carbon),same instrument as canada#1
-colombia#5,vehicles,binds,baselines2.csv (CO Law 1964/2019),"30% EV purchases vs ~0.35% EV market share 2019, 7.8% 2025 (market proxy)"
-united-states-of-america#1,equipment,binds,baselines2.csv (US ENERGY STAR/FEMP),"top-quartile spec; solicitation compliance 12% (2008), 46% (2010), 39% effective (2015, LBNL)"
-united-states-of-america#4,equipment,binds,baselines2.csv (US ENERGY STAR/FEMP),same product requirement (42 USC 8259b)
-india#1,equipment,binds,baselines2.csv (IN BEE star),"GeM purchases 2018-20 below threshold: fans ~49%, refrigerators ~75%, water heaters ~36%"
+tool_id,groups,tier,verdict,verdict_thr05,verdict_thr09,r,required,baseline,baseline_year,baseline_kind,source,note
+european-union#1,vehicles,,binds,binds,binds,0.01-0.27,17.6-38.5% clean light-duty; 6-10% trucks; 24-45% buses,"4.7% cars, 0.4% vans, 0.07% trucks, 1.7% buses",2009-15,public purchases,Commission impact assessment of the directive (government report),"baseline 'clean' definition is wider than the directive's, so r is overstated"
+european-union#2,buildings_ops,subnational,binds,binds,binds,0.07,3% of floor area per year to nZEB,0.2% of the stock per year deep-renovated,c.2020,market proxy,COM(2020) 662 (government report),"all buildings, not public ones; regional and local bodies were not covered before the recast"
+european-union#2,buildings_ops,central,partly,partly,partly,0.27-1.49,3% per year,"27-149% of the predecessor obligation met, by Member State",2014-20,public purchases,COM(2022) 641 Table 3 (government report),predecessor Art. 5 already bound central government; lower standard than nZEB
+european-union#2,equipment,,partly,partly,partly,,highest two populated label classes,,,none,,threshold follows the market by definition
+italy#2,vehicles,,binds,partly,binds,0.56,CAM in 100% of tenders,19 of 34 provincial capitals buying vehicles applied all CAM,2015,public purchases,ISTAT Ambiente urbano 2015 (official statistics),"cities, not purchase value; capitals only"
+italy#2,food,,binds,partly,binds,0.59,CAM in 100% of tenders,50 of 85 capitals buying catering applied all CAM,2015,public purchases,ISTAT Ambiente urbano 2015 (official statistics),"cities, not purchase value; capitals only"
+italy#2,equipment,,partly,partly,binds,0.76,CAM in 100% of tenders,83 of 109 capitals buying electronic equipment applied at least one CAM,2015,public purchases,ISTAT Ambiente urbano 2015 Table 3.1 (official statistics),'at least one CAM' is a looser measure than the rule; 2015 equipment data flagged as estimated by ISTAT
+japan#1,buildings_ops;construction,,binds,binds,binds,0.16,design energy at most 0.6 of the standard (BEI),"16.2% of 55,445 non-residential designs",FY2018-21,market proxy,NILIM technical note 1254 (government report),"whole non-residential market, not government buildings"
+united-kingdom-of-great-britain-and-northern-ireland#2,other,,partly,partly,partly,0.10,100% recycled copy paper,about 10% recycled,c.2007-09,public purchases,Defra impact assessment 2010 (government report),"binds for paper only, a small part of the group; an earlier standard (Quick Wins) already existed"
+denmark#2,vehicles,,partly,partly,partly,0.44,37.4% clean light-duty,16.3% of new cars (BEV 7.1% + PHEV 9.2%),2020,market proxy,Danmarks Statistik (official statistics),light-duty only; no accepted baseline for trucks or buses
+denmark#3,equipment,,partly,partly,partly,,two most efficient label classes,,,none,,threshold follows the market by definition
+france#2,equipment,,partly,partly,partly,,highest label class,,,none,,threshold follows the market by definition
+italy#3,equipment,,partly,partly,partly,,highest label class,,,none,,threshold follows the market by definition
+china#3,equipment,,partly,partly,partly,0.90,100% certified for star items,90.1% of same-category purchases were energy-saving certified,2018,public purchases,MOF annual government-procurement statistics (official statistics),figure is under the earlier mandatory list in force since 2007
+china#5,vehicles,,slack,slack,slack,1.05,30% new-energy vehicles,31.6% of national new-vehicle sales,2023,market proxy,CAAM via MIIT (official statistics),"whole market, not official vehicles"
