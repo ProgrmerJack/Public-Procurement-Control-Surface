@@ -309,3 +309,44 @@ The stop rule's condition is met for the 2017 fleet average (per bus, by class, 
     that 15-point rise shows as delivered six quarters later, where the 2022 winners had reached 79% in the same
     time. Either the later rounds are converting far more slowly, or the status field is behind, or both; the New
     York check shows at least some of the second. The bracket of 63–76 points stands, and this series is why.
+
+## R65 result (MODELLED; `results/revival/r65_published_benefit.json`, `r65_parameters.csv`; 2026-12-05; not yet independently re-created)
+* County joined for all but 3 districts (one each in Alaska, American Samoa and Puerto Rico, not in the 2013
+  scheme): 366 selected and 916 non-selected.
+* **Where the lottery's additional buses went:**
+
+  | County class | Selected / non-selected districts | Additional buses per selected district | Additional buses | Share |
+  |---|---|---|---|---|
+  | Large central metro | 19 / 77 | 14.2 | 270 | 15.0% |
+  | Large fringe metro | 27 / 77 | 8.1 | 219 | 12.1% |
+  | Medium metro | 52 / 137 | 7.1 | 367 | 20.3% |
+  | Small metro | 51 / 102 | 4.8 | 244 | 13.5% |
+  | Micropolitan | 91 / 217 | 3.4 | 311 | 17.2% |
+  | Non-core (most rural) | 126 / 306 | 3.1 | 395 | 21.9% |
+
+  Raw class differences sum to 1,807 against the state-adjusted 1,758 (factor 0.973). By contrast 46% of the
+  non-selected group's own buses are in large central metro counties.
+* **Published health-plus-climate benefit per additional bus, weighted by where the buses went (2022 dollars):**
+
+  | Replaced bus | Overall | Large central metro | Non-core | Per federal dollar (462,369 per bus) | Overall minus the published extra cost of 156,000 |
+  |---|---|---|---|---|---|
+  | Model year 2010 (derived) | 51,249 | 68,519 | 44,774 | 0.11 | −104,751 |
+  | Model year 2005 (derived) | 115,871 | 246,602 | 68,519 | 0.25 | −40,129 |
+  | Average 2017 bus (published) | 77,276 | 126,200 | 57,200 | 0.17 | −78,724 |
+
+  * Health alone, overall: 10,849; 75,471; 36,876. The climate term (40,400 per bus) is most of the benefit outside
+    the model-year-2005 case.
+  * Only model year 2005 in large central metro exceeds the published extra cost (ratio 1.58); it returns 0.53 per
+    federal dollar.
+  * The paper's higher-toxicity sensitivity, overall: 62,759; 256,302; 133,260. Scaling to the programme's 10,000
+    miles a year: 36,388; 82,271; 54,868.
+  * The derived value for model year 2005 in large central metro is 206,202 against the printed 207,200.
+* **What it shows (my reading; one study's valuation applied to lottery quantities).** On the published base-case
+  values, each additional bus returns 11 to 25 cents of health and climate benefit per federal dollar, and less
+  than the published extra cost of an electric bus in every county class except old buses in the largest cities.
+  Three-fifths of the additional buses went to small-metro, micropolitan and rural counties, where the published
+  health benefit per bus is a fifth to a third of the large-city value. The valuation covers ambient fine particles
+  only and leaves out children's exposure on the bus, so it is a floor on health benefit in that respect; the
+  replaced buses' true vintage (2010 or older) lies between the two derived cases or older.
+* The federal figure is an outlay for the whole bus and charger, most of which is a transfer to districts; the
+  comparison with the extra cost of 156,000 is the one that bears on whether the buses are worth their resources.

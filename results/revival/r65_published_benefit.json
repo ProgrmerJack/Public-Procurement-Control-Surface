@@ -1,0 +1,4562 @@
+{
+ "label": "MODELLED: published valuation (Choma, Robinson and Nadeau, PNAS 2024) applied to R54b lottery quantities; not an estimate of health effects of this programme",
+ "plan": "results/revival/R64_LOTTERY_PAPER_PLAN.md, Step 6 (R65) and R65 amendment 2026-12-05",
+ "run_date": "2026-12-05",
+ "notes": [
+  "Sample for the class table is the 368 selected and 917 non-selected prioritised districts (raw means, not state-adjusted); three districts (ids in county_join.left_out_ids) (AK non-selected, AS selected, PR selected) have a county in the federal directory that is not in the NCHS 2013 file and are left out. The 4.8157 x 365 total uses the 365 selected districts in states with both arms; the 3 selected districts in states with no within-state contrast (AS, DC, PR) are not in that 365, but DC is in the class cells (AS and PR are left out).",
+  "Federal dollars per additional bus is the same number for every class; class-specific federal dollars are not computed.",
+  "2017-fleet per-bus health values are published (Fig. 1A); model-year 2005 and 2010 per-bus values are per-mile values x 156,214 (derived), including MY 2005 large central metro (derived 206,202 against the published 207,200). The higher-toxicity 2017-fleet per-bus values are likewise derived.",
+  "Benefit per additional bus does not use time value beyond the paper's own discounting; the paper's 3% discounting of future miles sits in the per-bus lifetime values and is not changed.",
+  "The per-bus values describe a bus replacing the diesel bus of the stated vintage over 13.5 years; the programme's replaced buses are not observed here, which is why a bracket of model years 2005 and 2010 and the 2017 fleet are shown."
+ ],
+ "lottery_inputs": {
+  "selected_prioritised": 368,
+  "non_selected_prioritised": 917,
+  "selected_in_states_with_both_arms": 365,
+  "state_adjusted_difference_buses_delivered_or_operating": 4.8157,
+  "se": 0.5177,
+  "state_adjusted_difference_any_stage": 4.232,
+  "total_award_usd_365": 812720000,
+  "total_additional_buses_state_adjusted_4.8157x365": 1757.7305,
+  "federal_usd_per_additional_bus": {
+   "main_462369": 462369.0,
+   "low_381901": 381901.0,
+   "high_585800": 585800.0,
+   "any_stage": 526141.0
+  },
+  "source": "scripts/revival/r54b_school_bus_itt.py sample logic (copied); results/revival/r54b_school_bus_itt.json cost_arithmetic; recomputed and asserted equal"
+ },
+ "county_join": {
+  "county_source": "NCES EDGE public LEA geocodes 2021-22, field CNTY (5-digit county FIPS), joined on LEAID",
+  "class_source": "NCHSURCodes2013.xlsx column '2013 code'",
+  "by_arm": {
+   "selected": {
+    "districts": 368,
+    "with_county_fips_in_federal_directory": 368,
+    "with_nchs_class": 366,
+    "left_out_no_county": 0,
+    "left_out_county_not_in_nchs_file": 2
+   },
+   "non_selected": {
+    "districts": 917,
+    "with_county_fips_in_federal_directory": 917,
+    "with_nchs_class": 916,
+    "left_out_no_county": 0,
+    "left_out_county_not_in_nchs_file": 1
+   }
+  },
+  "left_out_ids": [
+   "0200780",
+   "6000030",
+   "7200030"
+  ],
+  "left_out_detail": [
+   {
+    "id": "0200780",
+    "state": "AK",
+    "win": 0,
+    "county_fips": "02063"
+   },
+   {
+    "id": "6000030",
+    "state": "AS",
+    "win": 1,
+    "county_fips": "60010"
+   },
+   {
+    "id": "7200030",
+    "state": "PR",
+    "win": 1,
+    "county_fips": "72127"
+   }
+  ]
+ },
+ "class_table": {
+  "sample": "districts with a county class (selected and non-selected prioritised districts in the WRI district sheet); raw means, not state-adjusted",
+  "outcome": "buses delivered or operating, any funding source (R54b headline)",
+  "classes": {
+   "Large central metro": {
+    "n_selected": 19,
+    "n_non_selected": 77,
+    "mean_selected": 16.789473684210527,
+    "mean_non_selected": 2.5584415584415585,
+    "raw_difference": 14.23103212576897,
+    "additional_buses_raw": 270.3896103896104,
+    "non_selected_total_buses": 197.0,
+    "any_stage_mean_selected": 25.36842105263158,
+    "any_stage_mean_non_selected": 14.337662337662337,
+    "any_stage_raw_difference": 11.030758714969242,
+    "name": "Large central metro",
+    "additional_buses_rescaled": 263.07565502141597,
+    "share_of_additional_buses": 0.14966779891537182,
+    "share_of_non_selected_buses": 0.4613583138173302
+   },
+   "Large fringe metro": {
+    "n_selected": 27,
+    "n_non_selected": 77,
+    "mean_selected": 8.518518518518519,
+    "mean_non_selected": 0.4025974025974026,
+    "raw_difference": 8.115921115921116,
+    "additional_buses_raw": 219.12987012987014,
+    "non_selected_total_buses": 31.0,
+    "any_stage_mean_selected": 12.407407407407407,
+    "any_stage_mean_non_selected": 2.4415584415584415,
+    "any_stage_raw_difference": 9.965848965848965,
+    "name": "Large fringe metro",
+    "additional_buses_rescaled": 213.20247488839345,
+    "share_of_additional_buses": 0.12129417728621848,
+    "share_of_non_selected_buses": 0.07259953161592506
+   },
+   "Medium metro": {
+    "n_selected": 52,
+    "n_non_selected": 137,
+    "mean_selected": 7.653846153846154,
+    "mean_non_selected": 0.5985401459854015,
+    "raw_difference": 7.055306007860753,
+    "additional_buses_raw": 366.8759124087591,
+    "non_selected_total_buses": 82.0,
+    "any_stage_mean_selected": 11.0,
+    "any_stage_mean_non_selected": 3.934306569343066,
+    "any_stage_raw_difference": 7.065693430656934,
+    "name": "Medium metro",
+    "additional_buses_rescaled": 356.95203240036375,
+    "share_of_additional_buses": 0.20307551834616497,
+    "share_of_non_selected_buses": 0.1920374707259953
+   },
+   "Small metro": {
+    "n_selected": 51,
+    "n_non_selected": 102,
+    "mean_selected": 5.03921568627451,
+    "mean_non_selected": 0.2549019607843137,
+    "raw_difference": 4.784313725490196,
+    "additional_buses_raw": 244.0,
+    "non_selected_total_buses": 26.0,
+    "any_stage_mean_selected": 5.392156862745098,
+    "any_stage_mean_non_selected": 1.3137254901960784,
+    "any_stage_raw_difference": 4.07843137254902,
+    "name": "Small metro",
+    "additional_buses_rescaled": 237.39987543431138,
+    "share_of_additional_buses": 0.1350604517781943,
+    "share_of_non_selected_buses": 0.06088992974238876
+   },
+   "Micropolitan": {
+    "n_selected": 91,
+    "n_non_selected": 217,
+    "mean_selected": 3.6153846153846154,
+    "mean_non_selected": 0.19815668202764977,
+    "raw_difference": 3.4172279333569655,
+    "additional_buses_raw": 310.96774193548384,
+    "non_selected_total_buses": 43.0,
+    "any_stage_mean_selected": 3.956043956043956,
+    "any_stage_mean_non_selected": 0.631336405529954,
+    "any_stage_raw_difference": 3.3247075505140025,
+    "name": "Micropolitan",
+    "additional_buses_rescaled": 302.5561606539875,
+    "share_of_additional_buses": 0.17212886768135816,
+    "share_of_non_selected_buses": 0.10070257611241218
+   },
+   "Non-core": {
+    "n_selected": 126,
+    "n_non_selected": 306,
+    "mean_selected": 3.2936507936507935,
+    "mean_non_selected": 0.1568627450980392,
+    "raw_difference": 3.1367880485527544,
+    "additional_buses_raw": 395.2352941176471,
+    "non_selected_total_buses": 48.0,
+    "any_stage_mean_selected": 3.6666666666666665,
+    "any_stage_mean_non_selected": 0.6176470588235294,
+    "any_stage_raw_difference": 3.049019607843137,
+    "name": "Non-core",
+    "additional_buses_rescaled": 384.54430160152805,
+    "share_of_additional_buses": 0.2187731859926923,
+    "share_of_non_selected_buses": 0.11241217798594848
+   }
+  },
+  "pooled_groups": {
+   "Large metro (1+2)": {
+    "n_selected": 46,
+    "n_non_selected": 154,
+    "mean_selected": 11.934782608695652,
+    "mean_non_selected": 1.4805194805194806,
+    "raw_difference": 10.454263128176171,
+    "additional_buses_raw": 480.89610389610385,
+    "non_selected_total_buses": 228.0,
+    "any_stage_mean_selected": 17.76086956521739,
+    "any_stage_mean_non_selected": 8.38961038961039,
+    "any_stage_raw_difference": 9.371259175607001,
+    "classes": [
+     1,
+     2
+    ],
+    "share_of_non_selected_buses": 0.5339578454332553,
+    "additional_buses_rescaled_sum_of_classes": 476.2781299098094,
+    "share_of_additional_buses_sum_of_classes": 0.2709619762015903
+   },
+   "Medium and small metro (3+4)": {
+    "n_selected": 103,
+    "n_non_selected": 239,
+    "mean_selected": 6.359223300970874,
+    "mean_non_selected": 0.45188284518828453,
+    "raw_difference": 5.90734045578259,
+    "additional_buses_raw": 608.4560669456067,
+    "non_selected_total_buses": 108.0,
+    "any_stage_mean_selected": 8.223300970873787,
+    "any_stage_mean_non_selected": 2.8158995815899583,
+    "any_stage_raw_difference": 5.407401389283828,
+    "classes": [
+     3,
+     4
+    ],
+    "share_of_non_selected_buses": 0.2529274004683841,
+    "additional_buses_rescaled_sum_of_classes": 594.3519078346751,
+    "share_of_additional_buses_sum_of_classes": 0.33813597012435925
+   },
+   "Micropolitan (5)": {
+    "n_selected": 91,
+    "n_non_selected": 217,
+    "mean_selected": 3.6153846153846154,
+    "mean_non_selected": 0.19815668202764977,
+    "raw_difference": 3.4172279333569655,
+    "additional_buses_raw": 310.96774193548384,
+    "non_selected_total_buses": 43.0,
+    "any_stage_mean_selected": 3.956043956043956,
+    "any_stage_mean_non_selected": 0.631336405529954,
+    "any_stage_raw_difference": 3.3247075505140025,
+    "classes": [
+     5
+    ],
+    "share_of_non_selected_buses": 0.10070257611241218,
+    "additional_buses_rescaled_sum_of_classes": 302.5561606539875,
+    "share_of_additional_buses_sum_of_classes": 0.17212886768135816
+   },
+   "Non-core (6)": {
+    "n_selected": 126,
+    "n_non_selected": 306,
+    "mean_selected": 3.2936507936507935,
+    "mean_non_selected": 0.1568627450980392,
+    "raw_difference": 3.1367880485527544,
+    "additional_buses_raw": 395.2352941176471,
+    "non_selected_total_buses": 48.0,
+    "any_stage_mean_selected": 3.6666666666666665,
+    "any_stage_mean_non_selected": 0.6176470588235294,
+    "any_stage_raw_difference": 3.049019607843137,
+    "classes": [
+     6
+    ],
+    "share_of_non_selected_buses": 0.11241217798594848,
+    "additional_buses_rescaled_sum_of_classes": 384.54430160152805,
+    "share_of_additional_buses_sum_of_classes": 0.2187731859926923
+   }
+  },
+  "totals": {
+   "n_selected": 366,
+   "n_non_selected": 916,
+   "sum_additional_buses_raw": 1806.5984289813705,
+   "target_total_state_adjusted": 1757.7305,
+   "rescale_factor": 0.9729503091570139,
+   "raw_overall_difference_in_joined_sample": 4.856247166344525,
+   "non_selected_total_buses": 427.0
+  }
+ },
+ "ratios_per_bus_over_per_mile": {
+  "ratios": [
+   {
+    "label": "2017 fleet, Large central metro",
+    "per_bus": 85800,
+    "per_mile": 0.55,
+    "ratio": 156000.0
+   },
+   {
+    "label": "2017 fleet, Large fringe metro",
+    "per_bus": 43200,
+    "per_mile": 0.28,
+    "ratio": 154285.71428571426
+   },
+   {
+    "label": "2017 fleet, Medium metro",
+    "per_bus": 39600,
+    "per_mile": 0.25,
+    "ratio": 158400.0
+   },
+   {
+    "label": "2017 fleet, Small metro",
+    "per_bus": 26400,
+    "per_mile": 0.17,
+    "ratio": 155294.11764705883
+   },
+   {
+    "label": "2017 fleet, Micropolitan",
+    "per_bus": 20400,
+    "per_mile": 0.13,
+    "ratio": 156923.0769230769
+   },
+   {
+    "label": "2017 fleet, Non-core",
+    "per_bus": 16800,
+    "per_mile": 0.11,
+    "ratio": 152727.27272727274
+   },
+   {
+    "label": "2017 fleet, U.S. average",
+    "per_bus": 43800,
+    "per_mile": 0.28,
+    "ratio": 156428.57142857142
+   },
+   {
+    "label": "MY 2005, Large central metro",
+    "per_bus": 207200,
+    "per_mile": 1.32,
+    "ratio": 156969.69696969696
+   }
+  ],
+  "median_unrounded": 156214.2857142857,
+  "median_used_rounded_to_integer": 156214,
+  "expected": 156214,
+  "min": 152727.27272727274,
+  "max": 158400.0,
+  "n": 8
+ },
+ "parameters_csv_rows": 92,
+ "benefits": {
+  "label": "MODELLED. 2022 USD per additional bus. Health = ambient PM2.5 only; climate = 40,400 in every class; federal dollars per additional bus are the same for every class (class-specific cost not computed).",
+  "federal_dollars_per_additional_bus": {
+   "main_462369": 462369.0,
+   "low_381901": 381901.0,
+   "high_585800": 585800.0,
+   "any_stage": 526141.0
+  },
+  "incremental_cost_published": 156000,
+  "weights": "additional buses by class (raw); rescaling to 4.8157 x 365 multiplies every class by one factor, so the weighted values are identical",
+  "mileage_sensitivity_scale": 0.7100255609201931,
+  "mileage_sensitivity_applies_to": "base case, health and climate both scaled (both lifetime per-bus values rest on 14,084 miles a year)",
+  "results": {
+   "base": {
+    "MY2010": {
+     "case": "model year 2010 diesel bus replaced",
+     "groups": {
+      "Large central metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 28118.52,
+        "per_federal_dollar": {
+         "at_462369": 0.060814025161721484,
+         "interval_low_at_585800": 0.048000204848071014,
+         "interval_high_at_381901": 0.07362777264264822,
+         "any_stage_at_526000": 0.053442936399178166
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127881.48,
+         "benefit_over_cost": 0.18024692307692308
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 68518.52,
+        "per_federal_dollar": {
+         "at_462369": 0.1481901252030305,
+         "interval_low_at_585800": 0.11696572208945033,
+         "interval_high_at_381901": 0.17941435083961552,
+         "any_stage_at_526000": 0.1302284368638825
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -87481.48,
+         "benefit_over_cost": 0.4392212820512821
+        }
+       }
+      },
+      "Large fringe metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 13746.831999999999,
+        "per_federal_dollar": {
+         "at_462369": 0.029731301190174943,
+         "interval_low_at_585800": 0.023466766814612492,
+         "interval_high_at_381901": 0.03599579995862802,
+         "any_stage_at_526000": 0.026127657795153768
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -142253.168,
+         "benefit_over_cost": 0.08812071794871794
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 54146.831999999995,
+        "per_federal_dollar": {
+         "at_462369": 0.11710740123148393,
+         "interval_low_at_585800": 0.0924322840559918,
+         "interval_high_at_381901": 0.14178237815559527,
+         "any_stage_at_526000": 0.10291315825985808
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -101853.168,
+         "benefit_over_cost": 0.3470950769230769
+        }
+       }
+      },
+      "Medium metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 10466.338,
+        "per_federal_dollar": {
+         "at_462369": 0.022636331587974106,
+         "interval_low_at_585800": 0.017866742915670877,
+         "interval_high_at_381901": 0.02740589315031906,
+         "any_stage_at_526000": 0.019892648548582983
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -145533.662,
+         "benefit_over_cost": 0.06709191025641026
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 50866.338,
+        "per_federal_dollar": {
+         "at_462369": 0.1100124316292831,
+         "interval_low_at_585800": 0.08683226015705019,
+         "interval_high_at_381901": 0.13319247134728635,
+         "any_stage_at_526000": 0.09667814901328732
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -105133.662,
+         "benefit_over_cost": 0.32606626923076926
+        }
+       }
+      },
+      "Small metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 7029.63,
+        "per_federal_dollar": {
+         "at_462369": 0.015203506290430371,
+         "interval_low_at_585800": 0.012000051212017753,
+         "interval_high_at_381901": 0.018406943160662055,
+         "any_stage_at_526000": 0.013360734099794542
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -148970.37,
+         "benefit_over_cost": 0.04506173076923077
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 47429.63,
+        "per_federal_dollar": {
+         "at_462369": 0.10257960633173936,
+         "interval_low_at_585800": 0.08096556845339706,
+         "interval_high_at_381901": 0.12419352135762933,
+         "any_stage_at_526000": 0.09014623456449887
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -108570.37,
+         "benefit_over_cost": 0.3040360897435897
+        }
+       }
+      },
+      "Micropolitan": {
+       "health": {
+        "benefit_usd_per_additional_bus": 5467.490000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.0118249493370014,
+         "interval_low_at_585800": 0.009333373164902698,
+         "interval_high_at_381901": 0.014316511347181602,
+         "any_stage_at_526000": 0.010391682077617979
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -150532.51,
+         "benefit_over_cost": 0.03504801282051283
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 45867.49,
+        "per_federal_dollar": {
+         "at_462369": 0.0992010493783104,
+         "interval_low_at_585800": 0.078298890406282,
+         "interval_high_at_381901": 0.12010308954414887,
+         "any_stage_at_526000": 0.0871771825423223
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -110132.51000000001,
+         "benefit_over_cost": 0.2940223717948718
+        }
+       }
+      },
+      "Non-core": {
+       "health": {
+        "benefit_usd_per_additional_bus": 4373.992,
+        "per_federal_dollar": {
+         "at_462369": 0.00945995946960112,
+         "interval_low_at_585800": 0.007466698531922158,
+         "interval_high_at_381901": 0.01145320907774528,
+         "any_stage_at_526000": 0.008313345662094383
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -151626.008,
+         "benefit_over_cost": 0.028038410256410257
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 44773.992,
+        "per_federal_dollar": {
+         "at_462369": 0.09683605951091011,
+         "interval_low_at_585800": 0.07643221577330146,
+         "interval_high_at_381901": 0.11723978727471256,
+         "any_stage_at_526000": 0.0850988461267987
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -111226.008,
+         "benefit_over_cost": 0.28701276923076924
+        }
+       }
+      },
+      "Large metro (1+2)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 21685.13736598307,
+        "per_federal_dollar": {
+         "at_462369": 0.04690006762127883,
+         "interval_low_at_585800": 0.037017987992460005,
+         "interval_high_at_381901": 0.056782091081152106,
+         "any_stage_at_526000": 0.04121544864586313
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -134314.86263401693,
+         "benefit_over_cost": 0.13900729080758378
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.00000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130901,
+         "interval_low_at_585800": 0.06896551724137932,
+         "interval_high_at_381901": 0.1057865781969673,
+         "any_stage_at_526000": 0.07678550046470434
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 62085.13736598307,
+        "per_federal_dollar": {
+         "at_462369": 0.13427616766258782,
+         "interval_low_at_585800": 0.10598350523383931,
+         "interval_high_at_381901": 0.1625686692781194,
+         "any_stage_at_526000": 0.11800094911056745
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -93914.86263401693,
+         "benefit_over_cost": 0.3979816497819428
+        }
+       }
+      },
+      "Medium and small metro (3+4)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 9093.625907468037,
+        "per_federal_dollar": {
+         "at_462369": 0.01966746453042491,
+         "interval_low_at_585800": 0.015523431047231199,
+         "interval_high_at_381901": 0.02381147445926572,
+         "any_stage_at_526000": 0.017283629117419163
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -146906.37409253197,
+         "benefit_over_cost": 0.058292473765820745
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40399.99999999999,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130898,
+         "interval_low_at_585800": 0.0689655172413793,
+         "interval_high_at_381901": 0.10578657819696725,
+         "any_stage_at_526000": 0.07678550046470431
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.25897435897435894
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 49493.625907468035,
+        "per_federal_dollar": {
+         "at_462369": 0.1070435645717339,
+         "interval_low_at_585800": 0.0844889482886105,
+         "interval_high_at_381901": 0.12959805265623298,
+         "any_stage_at_526000": 0.09406912958212349
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -106506.37409253197,
+         "benefit_over_cost": 0.3172668327401797
+        }
+       }
+      },
+      "Micropolitan (5)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 5467.490000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.0118249493370014,
+         "interval_low_at_585800": 0.009333373164902698,
+         "interval_high_at_381901": 0.014316511347181602,
+         "any_stage_at_526000": 0.010391682077617979
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -150532.51,
+         "benefit_over_cost": 0.03504801282051283
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 45867.49,
+        "per_federal_dollar": {
+         "at_462369": 0.0992010493783104,
+         "interval_low_at_585800": 0.078298890406282,
+         "interval_high_at_381901": 0.12010308954414887,
+         "any_stage_at_526000": 0.0871771825423223
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -110132.51000000001,
+         "benefit_over_cost": 0.2940223717948718
+        }
+       }
+      },
+      "Non-core (6)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 4373.992,
+        "per_federal_dollar": {
+         "at_462369": 0.00945995946960112,
+         "interval_low_at_585800": 0.007466698531922158,
+         "interval_high_at_381901": 0.01145320907774528,
+         "any_stage_at_526000": 0.008313345662094383
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -151626.008,
+         "benefit_over_cost": 0.028038410256410257
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 44773.992,
+        "per_federal_dollar": {
+         "at_462369": 0.09683605951091011,
+         "interval_low_at_585800": 0.07643221577330146,
+         "interval_high_at_381901": 0.11723978727471256,
+         "any_stage_at_526000": 0.0850988461267987
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -111226.008,
+         "benefit_over_cost": 0.28701276923076924
+        }
+       }
+      },
+      "Overall (weighted by additional buses)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 10848.75472116513,
+        "per_federal_dollar": {
+         "at_462369": 0.02346341281782544,
+         "interval_low_at_585800": 0.01851955397945567,
+         "interval_high_at_381901": 0.028407243555699332,
+         "any_stage_at_526000": 0.02061948170008635
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -145151.24527883486,
+         "benefit_over_cost": 0.06954329949464827
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 51248.75472116513,
+        "per_federal_dollar": {
+         "at_462369": 0.11083951285913445,
+         "interval_low_at_585800": 0.08748507122083499,
+         "interval_high_at_381901": 0.13419382175266661,
+         "any_stage_at_526000": 0.09740498216479068
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -104751.24527883486,
+         "benefit_over_cost": 0.32851765846900727
+        }
+       }
+      }
+     }
+    },
+    "MY2005": {
+     "case": "model year 2005 diesel bus replaced",
+     "groups": {
+      "Large central metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 206202.48,
+        "per_federal_dollar": {
+         "at_462369": 0.44596951785262423,
+         "interval_low_at_585800": 0.35200150221918747,
+         "interval_high_at_381901": 0.5399369993794203,
+         "any_stage_at_526000": 0.3919148669273066
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 50202.48000000001,
+         "benefit_over_cost": 1.3218107692307692
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 246602.48,
+        "per_federal_dollar": {
+         "at_462369": 0.5333456178939332,
+         "interval_low_at_585800": 0.42096701946056675,
+         "interval_high_at_381901": 0.6457235775763877,
+         "any_stage_at_526000": 0.46870036739201093
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 90602.48000000001,
+         "benefit_over_cost": 1.5807851282051282
+        }
+       }
+      },
+      "Large fringe metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 98414.82,
+        "per_federal_dollar": {
+         "at_462369": 0.2128490880660252,
+         "interval_low_at_585800": 0.16800071696824856,
+         "interval_high_at_381901": 0.2576972042492688,
+         "any_stage_at_526000": 0.1870502773971236
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -57585.17999999999,
+         "benefit_over_cost": 0.6308642307692308
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 138814.82,
+        "per_federal_dollar": {
+         "at_462369": 0.3002251881073342,
+         "interval_low_at_585800": 0.23696623420962787,
+         "interval_high_at_381901": 0.3634837824462361,
+         "any_stage_at_526000": 0.26383577786182794
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -17185.179999999993,
+         "benefit_over_cost": 0.8898385897435898
+        }
+       }
+      },
+      "Medium metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 70296.3,
+        "per_federal_dollar": {
+         "at_462369": 0.1520350629043037,
+         "interval_low_at_585800": 0.12000051212017754,
+         "interval_high_at_381901": 0.18406943160662056,
+         "any_stage_at_526000": 0.1336073409979454
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -85703.7,
+         "benefit_over_cost": 0.45061730769230773
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 110696.3,
+        "per_federal_dollar": {
+         "at_462369": 0.2394111629456127,
+         "interval_low_at_585800": 0.18896602936155685,
+         "interval_high_at_381901": 0.28985600980358783,
+         "any_stage_at_526000": 0.21039284146264975
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -45303.7,
+         "benefit_over_cost": 0.7095916666666667
+        }
+       }
+      },
+      "Small metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 46864.2,
+        "per_federal_dollar": {
+         "at_462369": 0.10135670860286913,
+         "interval_low_at_585800": 0.08000034141345168,
+         "interval_high_at_381901": 0.1227129544044137,
+         "any_stage_at_526000": 0.08907156066529694
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -109135.8,
+         "benefit_over_cost": 0.30041153846153845
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 87264.2,
+        "per_federal_dollar": {
+         "at_462369": 0.18873280864417813,
+         "interval_low_at_585800": 0.148965858654831,
+         "interval_high_at_381901": 0.22849953260138098,
+         "any_stage_at_526000": 0.16585706113000126
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -68735.8,
+         "benefit_over_cost": 0.5593858974358974
+        }
+       }
+      },
+      "Micropolitan": {
+       "health": {
+        "benefit_usd_per_additional_bus": 34367.08,
+        "per_federal_dollar": {
+         "at_462369": 0.07432825297543737,
+         "interval_low_at_585800": 0.05866691703653124,
+         "interval_high_at_381901": 0.08998949989657005,
+         "any_stage_at_526000": 0.06531914448788442
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -121632.92,
+         "benefit_over_cost": 0.22030179487179488
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 74767.08,
+        "per_federal_dollar": {
+         "at_462369": 0.16170435301674638,
+         "interval_low_at_585800": 0.12763243427791054,
+         "interval_high_at_381901": 0.19577607809353734,
+         "any_stage_at_526000": 0.14210464495258876
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -81232.92,
+         "benefit_over_cost": 0.47927615384615385
+        }
+       }
+      },
+      "Non-core": {
+       "health": {
+        "benefit_usd_per_additional_bus": 28118.52,
+        "per_federal_dollar": {
+         "at_462369": 0.060814025161721484,
+         "interval_low_at_585800": 0.048000204848071014,
+         "interval_high_at_381901": 0.07362777264264822,
+         "any_stage_at_526000": 0.053442936399178166
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127881.48,
+         "benefit_over_cost": 0.18024692307692308
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 68518.52,
+        "per_federal_dollar": {
+         "at_462369": 0.1481901252030305,
+         "interval_low_at_585800": 0.11696572208945033,
+         "interval_high_at_381901": 0.17941435083961552,
+         "any_stage_at_526000": 0.1302284368638825
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -87481.48,
+         "benefit_over_cost": 0.4392212820512821
+        }
+       }
+      },
+      "Large metro (1+2)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 157952.11024487307,
+        "per_federal_dollar": {
+         "at_462369": 0.3416148362993044,
+         "interval_low_at_585800": 0.26963487580210493,
+         "interval_high_at_381901": 0.4135943876681995,
+         "any_stage_at_526000": 0.3002087087774438
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 1952.1102448730671,
+         "benefit_over_cost": 1.0125135272107249
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.00000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130901,
+         "interval_low_at_585800": 0.06896551724137932,
+         "interval_high_at_381901": 0.1057865781969673,
+         "any_stage_at_526000": 0.07678550046470434
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 198352.11024487307,
+        "per_federal_dollar": {
+         "at_462369": 0.42899093634061336,
+         "interval_low_at_585800": 0.3386003930434842,
+         "interval_high_at_381901": 0.5193809658651668,
+         "any_stage_at_526000": 0.37699420924214816
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 42352.11024487307,
+         "benefit_over_cost": 1.2714878861850838
+        }
+       }
+      },
+      "Medium and small metro (3+4)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 60936.89936910024,
+        "per_federal_dollar": {
+         "at_462369": 0.1317927875119228,
+         "interval_low_at_585800": 0.10402338574445244,
+         "interval_high_at_381901": 0.15956203144034772,
+         "any_stage_at_526000": 0.11581857214910117
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -95063.10063089976,
+         "benefit_over_cost": 0.39062114980192464
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40399.99999999999,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130898,
+         "interval_low_at_585800": 0.0689655172413793,
+         "interval_high_at_381901": 0.10578657819696725,
+         "any_stage_at_526000": 0.07678550046470431
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.25897435897435894
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 101336.89936910025,
+        "per_federal_dollar": {
+         "at_462369": 0.21916888755323186,
+         "interval_low_at_585800": 0.17298890298583178,
+         "interval_high_at_381901": 0.26534860963731505,
+         "any_stage_at_526000": 0.19260407261380552
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -54663.100630899746,
+         "benefit_over_cost": 0.6495955087762837
+        }
+       }
+      },
+      "Micropolitan (5)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 34367.08,
+        "per_federal_dollar": {
+         "at_462369": 0.07432825297543737,
+         "interval_low_at_585800": 0.05866691703653124,
+         "interval_high_at_381901": 0.08998949989657005,
+         "any_stage_at_526000": 0.06531914448788442
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -121632.92,
+         "benefit_over_cost": 0.22030179487179488
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 74767.08,
+        "per_federal_dollar": {
+         "at_462369": 0.16170435301674638,
+         "interval_low_at_585800": 0.12763243427791054,
+         "interval_high_at_381901": 0.19577607809353734,
+         "any_stage_at_526000": 0.14210464495258876
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -81232.92,
+         "benefit_over_cost": 0.47927615384615385
+        }
+       }
+      },
+      "Non-core (6)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 28118.52,
+        "per_federal_dollar": {
+         "at_462369": 0.060814025161721484,
+         "interval_low_at_585800": 0.048000204848071014,
+         "interval_high_at_381901": 0.07362777264264822,
+         "any_stage_at_526000": 0.053442936399178166
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127881.48,
+         "benefit_over_cost": 0.18024692307692308
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 68518.52,
+        "per_federal_dollar": {
+         "at_462369": 0.1481901252030305,
+         "interval_low_at_585800": 0.11696572208945033,
+         "interval_high_at_381901": 0.17941435083961552,
+         "any_stage_at_526000": 0.1302284368638825
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -87481.48,
+         "benefit_over_cost": 0.4392212820512821
+        }
+       }
+      },
+      "Overall (weighted by additional buses)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 75471.11829341731,
+        "per_federal_dollar": {
+         "at_462369": 0.16322702926324498,
+         "interval_low_at_585800": 0.12883427499729824,
+         "interval_high_at_381901": 0.19761958804354351,
+         "any_stage_at_526000": 0.1434427620987859
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -80528.88170658269,
+         "benefit_over_cost": 0.48378921982959816
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 115871.11829341734,
+        "per_federal_dollar": {
+         "at_462369": 0.25060312930455403,
+         "interval_low_at_585800": 0.1977997922386776,
+         "interval_high_at_381901": 0.30340616624051087,
+         "any_stage_at_526000": 0.2202282625634903
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -40128.88170658266,
+         "benefit_over_cost": 0.7427635788039573
+        }
+       }
+      }
+     }
+    },
+    "fleet2017": {
+     "case": "average 2017 diesel fleet replaced",
+     "groups": {
+      "Large central metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 85800.0,
+        "per_federal_dollar": {
+         "at_462369": 0.18556607385010673,
+         "interval_low_at_585800": 0.14646637077500854,
+         "interval_high_at_381901": 0.22466555468563842,
+         "any_stage_at_526000": 0.16307415692751562
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -70200.0,
+         "benefit_over_cost": 0.55
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 126200.0,
+        "per_federal_dollar": {
+         "at_462369": 0.27294217389141573,
+         "interval_low_at_585800": 0.21543188801638785,
+         "interval_high_at_381901": 0.3304521328826057,
+         "any_stage_at_526000": 0.23985965739221995
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -29800.0,
+         "benefit_over_cost": 0.808974358974359
+        }
+       }
+      },
+      "Large fringe metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 43200.0,
+        "per_federal_dollar": {
+         "at_462369": 0.09343186935110269,
+         "interval_low_at_585800": 0.07374530556503926,
+         "interval_high_at_381901": 0.11311832124032145,
+         "any_stage_at_526000": 0.08210726782364423
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -112800.0,
+         "benefit_over_cost": 0.27692307692307694
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 83600.0,
+        "per_federal_dollar": {
+         "at_462369": 0.1808079693924117,
+         "interval_low_at_585800": 0.14271082280641859,
+         "interval_high_at_381901": 0.21890489943728872,
+         "any_stage_at_526000": 0.15889276828834856
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -72400.0,
+         "benefit_over_cost": 0.5358974358974359
+        }
+       }
+      },
+      "Medium metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 39600.0,
+        "per_federal_dollar": {
+         "at_462369": 0.0856458802385108,
+         "interval_low_at_585800": 0.06759986343461932,
+         "interval_high_at_381901": 0.10369179447029465,
+         "any_stage_at_526000": 0.07526499550500722
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -116400.0,
+         "benefit_over_cost": 0.25384615384615383
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 80000.0,
+        "per_federal_dollar": {
+         "at_462369": 0.1730219802798198,
+         "interval_low_at_585800": 0.13656538067599863,
+         "interval_high_at_381901": 0.20947837266726194,
+         "any_stage_at_526000": 0.15205049596971154
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -76000.0,
+         "benefit_over_cost": 0.5128205128205128
+        }
+       }
+      },
+      "Small metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 26400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.05709725349234053,
+         "interval_low_at_585800": 0.04506657562307955,
+         "interval_high_at_381901": 0.06912786298019644,
+         "any_stage_at_526000": 0.05017666367000481
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -129600.0,
+         "benefit_over_cost": 0.16923076923076924
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 66800.0,
+        "per_federal_dollar": {
+         "at_462369": 0.14447335353364954,
+         "interval_low_at_585800": 0.11403209286445885,
+         "interval_high_at_381901": 0.1749144411771637,
+         "any_stage_at_526000": 0.12696216413470915
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -89200.0,
+         "benefit_over_cost": 0.4282051282051282
+        }
+       }
+      },
+      "Micropolitan": {
+       "health": {
+        "benefit_usd_per_additional_bus": 20400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.04412060497135405,
+         "interval_low_at_585800": 0.03482417207237965,
+         "interval_high_at_381901": 0.05341698503015179,
+         "any_stage_at_526000": 0.038772876472276445
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -135600.0,
+         "benefit_over_cost": 0.13076923076923078
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 60800.0,
+        "per_federal_dollar": {
+         "at_462369": 0.13149670501266306,
+         "interval_low_at_585800": 0.10378968931375897,
+         "interval_high_at_381901": 0.15920356322711907,
+         "any_stage_at_526000": 0.11555837693698078
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -95200.0,
+         "benefit_over_cost": 0.38974358974358975
+        }
+       }
+      },
+      "Non-core": {
+       "health": {
+        "benefit_usd_per_additional_bus": 16800.0,
+        "per_federal_dollar": {
+         "at_462369": 0.03633461585876216,
+         "interval_low_at_585800": 0.02867872994195971,
+         "interval_high_at_381901": 0.04399045826012501,
+         "any_stage_at_526000": 0.03193060415363942
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -139200.0,
+         "benefit_over_cost": 0.1076923076923077
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 57200.0,
+        "per_federal_dollar": {
+         "at_462369": 0.12371071590007116,
+         "interval_low_at_585800": 0.09764424718333903,
+         "interval_high_at_381901": 0.14977703645709228,
+         "any_stage_at_526000": 0.10871610461834375
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -98800.0,
+         "benefit_over_cost": 0.36666666666666664
+        }
+       }
+      },
+      "Large metro (1+2)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 66730.41678826307,
+        "per_federal_dollar": {
+         "at_462369": 0.1443228607200376,
+         "interval_low_at_585800": 0.11391330964196496,
+         "interval_high_at_381901": 0.17473223895266854,
+         "any_stage_at_526000": 0.12682991211151207
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -89269.58321173693,
+         "benefit_over_cost": 0.42775908197604534
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.00000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130901,
+         "interval_low_at_585800": 0.06896551724137932,
+         "interval_high_at_381901": 0.1057865781969673,
+         "any_stage_at_526000": 0.07678550046470434
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 107130.41678826307,
+        "per_federal_dollar": {
+         "at_462369": 0.2316989607613466,
+         "interval_low_at_585800": 0.18287882688334428,
+         "interval_high_at_381901": 0.28051881714963584,
+         "any_stage_at_526000": 0.2036154125762164
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -48869.58321173693,
+         "benefit_over_cost": 0.6867334409504043
+        }
+       }
+      },
+      "Medium and small metro (3+4)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 34327.57079698888,
+        "per_federal_dollar": {
+         "at_462369": 0.0742428034686341,
+         "interval_low_at_585800": 0.058599472169663505,
+         "interval_high_at_381901": 0.08988604585216818,
+         "any_stage_at_526000": 0.06524405206396933
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -121672.42920301112,
+         "benefit_over_cost": 0.22004853074992872
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40399.99999999999,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130898,
+         "interval_low_at_585800": 0.0689655172413793,
+         "interval_high_at_381901": 0.10578657819696725,
+         "any_stage_at_526000": 0.07678550046470431
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.25897435897435894
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 74727.57079698888,
+        "per_federal_dollar": {
+         "at_462369": 0.1616189035099431,
+         "interval_low_at_585800": 0.1275649894110428,
+         "interval_high_at_381901": 0.19567262404913544,
+         "any_stage_at_526000": 0.14202955252867364
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -81272.42920301112,
+         "benefit_over_cost": 0.47902288972428764
+        }
+       }
+      },
+      "Micropolitan (5)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 20400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.04412060497135405,
+         "interval_low_at_585800": 0.03482417207237965,
+         "interval_high_at_381901": 0.05341698503015179,
+         "any_stage_at_526000": 0.038772876472276445
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -135600.0,
+         "benefit_over_cost": 0.13076923076923078
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 60800.0,
+        "per_federal_dollar": {
+         "at_462369": 0.13149670501266306,
+         "interval_low_at_585800": 0.10378968931375897,
+         "interval_high_at_381901": 0.15920356322711907,
+         "any_stage_at_526000": 0.11555837693698078
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -95200.0,
+         "benefit_over_cost": 0.38974358974358975
+        }
+       }
+      },
+      "Non-core (6)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 16800.0,
+        "per_federal_dollar": {
+         "at_462369": 0.03633461585876216,
+         "interval_low_at_585800": 0.02867872994195971,
+         "interval_high_at_381901": 0.04399045826012501,
+         "any_stage_at_526000": 0.03193060415363942
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -139200.0,
+         "benefit_over_cost": 0.1076923076923077
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 57200.0,
+        "per_federal_dollar": {
+         "at_462369": 0.12371071590007116,
+         "interval_low_at_585800": 0.09764424718333903,
+         "interval_high_at_381901": 0.14977703645709228,
+         "any_stage_at_526000": 0.10871610461834375
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -98800.0,
+         "benefit_over_cost": 0.36666666666666664
+        }
+       }
+      },
+      "Overall (weighted by additional buses)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 36875.61048453294,
+        "per_federal_dollar": {
+         "at_462369": 0.07975363937576468,
+         "interval_low_at_585800": 0.0629491472935011,
+         "interval_high_at_381901": 0.09655803594264728,
+         "any_stage_at_526000": 0.0700869357919891
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -119124.38951546706,
+         "benefit_over_cost": 0.23638211849059576
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 77275.61048453294,
+        "per_federal_dollar": {
+         "at_462369": 0.16712973941707368,
+         "interval_low_at_585800": 0.1319146645348804,
+         "interval_high_at_381901": 0.20234461413961455,
+         "any_stage_at_526000": 0.14687243625669344
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -78724.38951546706,
+         "benefit_over_cost": 0.49535647746495476
+        }
+       }
+      }
+     }
+    }
+   },
+   "higher_toxicity_sensitivity": {
+    "MY2010": {
+     "case": "model year 2010 diesel bus replaced",
+     "groups": {
+      "Large central metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 68734.16,
+        "per_federal_dollar": {
+         "at_462369": 0.14865650595087473,
+         "interval_low_at_585800": 0.11733383407306248,
+         "interval_high_at_381901": 0.1799789997931401,
+         "any_stage_at_526000": 0.13063828897576885
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -87265.84,
+         "benefit_over_cost": 0.44060358974358976
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 109134.16,
+        "per_federal_dollar": {
+         "at_462369": 0.23603260599218373,
+         "interval_low_at_585800": 0.1862993513144418,
+         "interval_high_at_381901": 0.2857655779901074,
+         "any_stage_at_526000": 0.20742378944047318
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -46865.84,
+         "benefit_over_cost": 0.6995779487179488
+        }
+       }
+      },
+      "Large fringe metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 29680.66,
+        "per_federal_dollar": {
+         "at_462369": 0.06419258211515046,
+         "interval_low_at_585800": 0.05066688289518607,
+         "interval_high_at_381901": 0.07771820445612868,
+         "any_stage_at_526000": 0.05641198842135473
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -126319.34,
+         "benefit_over_cost": 0.19026064102564103
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 70080.66,
+        "per_federal_dollar": {
+         "at_462369": 0.15156868215645947,
+         "interval_low_at_585800": 0.11963240013656538,
+         "interval_high_at_381901": 0.18350478265309597,
+         "any_stage_at_526000": 0.13319748888605906
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -85919.34,
+         "benefit_over_cost": 0.449235
+        }
+       }
+      },
+      "Medium metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 20307.82,
+        "per_federal_dollar": {
+         "at_462369": 0.04392124039457663,
+         "interval_low_at_585800": 0.03466681461249573,
+         "interval_high_at_381901": 0.05317561357524594,
+         "any_stage_at_526000": 0.03859767628829534
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -135692.18,
+         "benefit_over_cost": 0.13017833333333334
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 60707.82,
+        "per_federal_dollar": {
+         "at_462369": 0.13129734043588562,
+         "interval_low_at_585800": 0.10363233185387505,
+         "interval_high_at_381901": 0.1589621917722132,
+         "any_stage_at_526000": 0.11538317675299967
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -95292.18,
+         "benefit_over_cost": 0.3891526923076923
+        }
+       }
+      },
+      "Small metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 11716.05,
+        "per_federal_dollar": {
+         "at_462369": 0.025339177150717283,
+         "interval_low_at_585800": 0.02000008535336292,
+         "interval_high_at_381901": 0.030678238601103424,
+         "any_stage_at_526000": 0.022267890166324234
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -144283.95,
+         "benefit_over_cost": 0.07510288461538461
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 52116.05,
+        "per_federal_dollar": {
+         "at_462369": 0.11271527719202629,
+         "interval_low_at_585800": 0.08896560259474223,
+         "interval_high_at_381901": 0.1364648167980707,
+         "any_stage_at_526000": 0.09905339063102857
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -103883.95,
+         "benefit_over_cost": 0.3340772435897436
+        }
+       }
+      },
+      "Micropolitan": {
+       "health": {
+        "benefit_usd_per_additional_bus": 8123.128,
+        "per_federal_dollar": {
+         "at_462369": 0.01756849615783065,
+         "interval_low_at_585800": 0.013866725844998292,
+         "interval_high_at_381901": 0.021270245430098377,
+         "any_stage_at_526000": 0.015439070515318136
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -147876.872,
+         "benefit_over_cost": 0.05207133333333333
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 48523.128,
+        "per_federal_dollar": {
+         "at_462369": 0.10494459619913964,
+         "interval_low_at_585800": 0.0828322430863776,
+         "interval_high_at_381901": 0.12705682362706563,
+         "any_stage_at_526000": 0.09222457098002246
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -107476.872,
+         "benefit_over_cost": 0.3110456923076923
+        }
+       }
+      },
+      "Non-core": {
+       "health": {
+        "benefit_usd_per_additional_bus": 6248.56,
+        "per_federal_dollar": {
+         "at_462369": 0.013514227813715887,
+         "interval_low_at_585800": 0.010666712188460227,
+         "interval_high_at_381901": 0.016361727253921828,
+         "any_stage_at_526000": 0.01187620808870626
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -149751.44,
+         "benefit_over_cost": 0.0400548717948718
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 46648.56,
+        "per_federal_dollar": {
+         "at_462369": 0.10089032785502487,
+         "interval_low_at_585800": 0.07963222942983954,
+         "interval_high_at_381901": 0.1221483054508891,
+         "any_stage_at_526000": 0.08866170855341059
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -109351.44,
+         "benefit_over_cost": 0.29902923076923077
+        }
+       }
+      },
+      "Large metro (1+2)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 51252.1419727801,
+        "per_federal_dollar": {
+         "at_462369": 0.11084683872141103,
+         "interval_low_at_585800": 0.08749085348716303,
+         "interval_high_at_381901": 0.13420269120211809,
+         "any_stage_at_526000": 0.09741142008089104
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -104747.8580272199,
+         "benefit_over_cost": 0.3285393716203852
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.00000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130901,
+         "interval_low_at_585800": 0.06896551724137932,
+         "interval_high_at_381901": 0.1057865781969673,
+         "any_stage_at_526000": 0.07678550046470434
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 91652.1419727801,
+        "per_federal_dollar": {
+         "at_462369": 0.19822293876272004,
+         "interval_low_at_585800": 0.15645637072854232,
+         "interval_high_at_381901": 0.23998926939908535,
+         "any_stage_at_526000": 0.17419692054559538
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -64347.8580272199,
+         "benefit_over_cost": 0.5875137305947442
+        }
+       }
+      },
+      "Medium and small metro (3+4)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 16876.03976867009,
+        "per_federal_dollar": {
+         "at_462369": 0.03649907275070363,
+         "interval_low_at_585800": 0.028808534941396534,
+         "interval_high_at_381901": 0.04418956684761257,
+         "any_stage_at_526000": 0.03207512771038579
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -139123.9602313299,
+         "benefit_over_cost": 0.10817974210685954
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40399.99999999999,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130898,
+         "interval_low_at_585800": 0.0689655172413793,
+         "interval_high_at_381901": 0.10578657819696725,
+         "any_stage_at_526000": 0.07678550046470431
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.25897435897435894
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 57276.03976867009,
+        "per_federal_dollar": {
+         "at_462369": 0.12387517279201263,
+         "interval_low_at_585800": 0.09777405218277584,
+         "interval_high_at_381901": 0.14997614504457984,
+         "any_stage_at_526000": 0.10886062817509011
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -98723.96023132991,
+         "benefit_over_cost": 0.36715410108121854
+        }
+       }
+      },
+      "Micropolitan (5)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 8123.128000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.01756849615783065,
+         "interval_low_at_585800": 0.013866725844998293,
+         "interval_high_at_381901": 0.021270245430098377,
+         "any_stage_at_526000": 0.015439070515318138
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -147876.872,
+         "benefit_over_cost": 0.05207133333333334
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 48523.128,
+        "per_federal_dollar": {
+         "at_462369": 0.10494459619913964,
+         "interval_low_at_585800": 0.0828322430863776,
+         "interval_high_at_381901": 0.12705682362706563,
+         "any_stage_at_526000": 0.09222457098002246
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -107476.872,
+         "benefit_over_cost": 0.3110456923076923
+        }
+       }
+      },
+      "Non-core (6)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 6248.5599999999995,
+        "per_federal_dollar": {
+         "at_462369": 0.013514227813715883,
+         "interval_low_at_585800": 0.010666712188460225,
+         "interval_high_at_381901": 0.016361727253921828,
+         "any_stage_at_526000": 0.011876208088706259
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -149751.44,
+         "benefit_over_cost": 0.04005487179487179
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 46648.56,
+        "per_federal_dollar": {
+         "at_462369": 0.10089032785502487,
+         "interval_low_at_585800": 0.07963222942983954,
+         "interval_high_at_381901": 0.1221483054508891,
+         "any_stage_at_526000": 0.08866170855341059
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -109351.44,
+         "benefit_over_cost": 0.29902923076923077
+        }
+       }
+      },
+      "Overall (weighted by additional buses)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 22359.01995628273,
+        "per_federal_dollar": {
+         "at_462369": 0.04835752387440059,
+         "interval_low_at_585800": 0.03816835089840002,
+         "interval_high_at_381901": 0.05854663893596175,
+         "any_stage_at_526000": 0.04249625092186834
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -133640.98004371728,
+         "benefit_over_cost": 0.14332705100181237
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 62759.01995628273,
+        "per_federal_dollar": {
+         "at_462369": 0.1357336239157096,
+         "interval_low_at_585800": 0.10713386813977933,
+         "interval_high_at_381901": 0.16433321713292903,
+         "any_stage_at_526000": 0.11928175138657267
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -93240.98004371727,
+         "benefit_over_cost": 0.40230140997617136
+        }
+       }
+      }
+     }
+    },
+    "MY2005": {
+     "case": "model year 2005 diesel bus replaced",
+     "groups": {
+      "Large central metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 706087.2799999999,
+        "per_federal_dollar": {
+         "at_462369": 1.5271077429498947,
+         "interval_low_at_585800": 1.2053384772960054,
+         "interval_high_at_381901": 1.8488751796931664,
+         "any_stage_at_526000": 1.3420115140238071
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 550087.2799999999,
+         "benefit_over_cost": 4.5262005128205125
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 746487.2799999999,
+        "per_federal_dollar": {
+         "at_462369": 1.6144838429912038,
+         "interval_low_at_585800": 1.2743039945373846,
+         "interval_high_at_381901": 1.9546617578901335,
+         "any_stage_at_526000": 1.4187970144885114
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 590487.2799999999,
+         "benefit_over_cost": 4.785174871794871
+        }
+       }
+      },
+      "Large fringe metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 296806.6,
+        "per_federal_dollar": {
+         "at_462369": 0.6419258211515045,
+         "interval_low_at_585800": 0.5066688289518607,
+         "interval_high_at_381901": 0.7771820445612868,
+         "any_stage_at_526000": 0.5641198842135473
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 140806.59999999998,
+         "benefit_over_cost": 1.9026064102564102
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 337206.6,
+        "per_federal_dollar": {
+         "at_462369": 0.7293019211928135,
+         "interval_low_at_585800": 0.5756343461932399,
+         "interval_high_at_381901": 0.882968622758254,
+         "any_stage_at_526000": 0.6409053846782516
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 181206.59999999998,
+         "benefit_over_cost": 2.161580769230769
+        }
+       }
+      },
+      "Medium metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 182770.37999999998,
+        "per_federal_dollar": {
+         "at_462369": 0.3952911635511896,
+         "interval_low_at_585800": 0.31200133151246157,
+         "interval_high_at_381901": 0.4785805221772134,
+         "any_stage_at_526000": 0.34737908659465805
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 26770.379999999976,
+         "benefit_over_cost": 1.1716049999999998
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 223170.37999999998,
+        "per_federal_dollar": {
+         "at_462369": 0.48266726359249856,
+         "interval_low_at_585800": 0.38096684875384085,
+         "interval_high_at_381901": 0.5843671003741807,
+         "any_stage_at_526000": 0.4241645870593624
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 67170.37999999998,
+         "benefit_over_cost": 1.4305793589743587
+        }
+       }
+      },
+      "Small metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 103101.24,
+        "per_federal_dollar": {
+         "at_462369": 0.22298475892631212,
+         "interval_low_at_585800": 0.17600075110959373,
+         "interval_high_at_381901": 0.26996849968971015,
+         "any_stage_at_526000": 0.1959574334636533
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -52898.759999999995,
+         "benefit_over_cost": 0.6609053846153846
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 143501.24,
+        "per_federal_dollar": {
+         "at_462369": 0.31036085896762106,
+         "interval_low_at_585800": 0.24496626835097302,
+         "interval_high_at_381901": 0.3757550778866774,
+         "any_stage_at_526000": 0.2727429339283576
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -12498.76000000001,
+         "benefit_over_cost": 0.9198797435897436
+        }
+       }
+      },
+      "Micropolitan": {
+       "health": {
+        "benefit_usd_per_additional_bus": 67172.02,
+        "per_federal_dollar": {
+         "at_462369": 0.14527794899744578,
+         "interval_low_at_585800": 0.11466715602594743,
+         "interval_high_at_381901": 0.17588856797965965,
+         "any_stage_at_526000": 0.1276692369535923
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -88827.98,
+         "benefit_over_cost": 0.43058987179487185
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 107572.02,
+        "per_federal_dollar": {
+         "at_462369": 0.23265404903875478,
+         "interval_low_at_585800": 0.18363267326732674,
+         "interval_high_at_381901": 0.2816751461766269,
+         "any_stage_at_526000": 0.20445473741829662
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -48427.979999999996,
+         "benefit_over_cost": 0.6895642307692308
+        }
+       }
+      },
+      "Non-core": {
+       "health": {
+        "benefit_usd_per_additional_bus": 53112.76,
+        "per_federal_dollar": {
+         "at_462369": 0.11487093641658502,
+         "interval_low_at_585800": 0.09066705360191192,
+         "interval_high_at_381901": 0.13907468165833553,
+         "any_stage_at_526000": 0.10094776875400321
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -102887.23999999999,
+         "benefit_over_cost": 0.3404664102564103
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 93512.76000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.20224703645789405,
+         "interval_low_at_585800": 0.15963257084329124,
+         "interval_high_at_381901": 0.24486125985530283,
+         "any_stage_at_526000": 0.17773326921870755
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -62487.23999999999,
+         "benefit_over_cost": 0.5994407692307693
+        }
+       }
+      },
+      "Large metro (1+2)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 522875.73107473535,
+        "per_federal_dollar": {
+         "at_462369": 1.1308624303851151,
+         "interval_low_at_585800": 0.892584040755779,
+         "interval_high_at_381901": 1.3691394656592555,
+         "any_stage_at_526000": 0.9937939280054878
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 366875.73107473535,
+         "benefit_over_cost": 3.3517675068893293
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.00000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130901,
+         "interval_low_at_585800": 0.06896551724137932,
+         "interval_high_at_381901": 0.1057865781969673,
+         "any_stage_at_526000": 0.07678550046470434
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 563275.7310747353,
+        "per_federal_dollar": {
+         "at_462369": 1.218238530426424,
+         "interval_low_at_585800": 0.9615495579971582,
+         "interval_high_at_381901": 1.4749260438562226,
+         "any_stage_at_526000": 1.070579428470192
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 407275.7310747353,
+         "benefit_over_cost": 3.610741865863688
+        }
+       }
+      },
+      "Medium and small metro (3+4)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 150948.41785494084,
+        "per_federal_dollar": {
+         "at_462369": 0.32646742721709465,
+         "interval_low_at_585800": 0.2576791018349963,
+         "interval_high_at_381901": 0.3952553616118859,
+         "any_stage_at_526000": 0.2868972725085877
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -5051.582145059161,
+         "benefit_over_cost": 0.9676180631726977
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40399.99999999999,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130898,
+         "interval_low_at_585800": 0.0689655172413793,
+         "interval_high_at_381901": 0.10578657819696725,
+         "any_stage_at_526000": 0.07678550046470431
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.25897435897435894
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 191348.41785494078,
+        "per_federal_dollar": {
+         "at_462369": 0.4138435272584035,
+         "interval_low_at_585800": 0.32664461907637554,
+         "interval_high_at_381901": 0.501041939808853,
+         "any_stage_at_526000": 0.36368277297329193
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 35348.41785494078,
+         "benefit_over_cost": 1.2265924221470563
+        }
+       }
+      },
+      "Micropolitan (5)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 67172.02,
+        "per_federal_dollar": {
+         "at_462369": 0.14527794899744578,
+         "interval_low_at_585800": 0.11466715602594743,
+         "interval_high_at_381901": 0.17588856797965965,
+         "any_stage_at_526000": 0.1276692369535923
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -88827.98,
+         "benefit_over_cost": 0.43058987179487185
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 107572.02,
+        "per_federal_dollar": {
+         "at_462369": 0.23265404903875478,
+         "interval_low_at_585800": 0.18363267326732674,
+         "interval_high_at_381901": 0.2816751461766269,
+         "any_stage_at_526000": 0.20445473741829662
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -48427.979999999996,
+         "benefit_over_cost": 0.6895642307692308
+        }
+       }
+      },
+      "Non-core (6)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 53112.76,
+        "per_federal_dollar": {
+         "at_462369": 0.11487093641658502,
+         "interval_low_at_585800": 0.09066705360191192,
+         "interval_high_at_381901": 0.13907468165833553,
+         "any_stage_at_526000": 0.10094776875400321
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -102887.23999999999,
+         "benefit_over_cost": 0.3404664102564103
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 93512.76000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.20224703645789405,
+         "interval_low_at_585800": 0.15963257084329124,
+         "interval_high_at_381901": 0.24486125985530283,
+         "any_stage_at_526000": 0.17773326921870755
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -62487.23999999999,
+         "benefit_over_cost": 0.5994407692307693
+        }
+       }
+      },
+      "Overall (weighted by additional buses)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 215902.42257451394,
+        "per_federal_dollar": {
+         "at_462369": 0.4669483087631609,
+         "interval_low_at_585800": 0.3685599565969852,
+         "interval_high_at_381901": 0.5653361016978588,
+         "any_stage_at_526000": 0.4103508804189636
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 59902.42257451394,
+         "benefit_over_cost": 1.3839898882981663
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 256302.42257451394,
+        "per_federal_dollar": {
+         "at_462369": 0.5543244088044699,
+         "interval_low_at_585800": 0.43752547383836454,
+         "interval_high_at_381901": 0.671122679894826,
+         "any_stage_at_526000": 0.48713638088366795
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 100302.42257451394,
+         "benefit_over_cost": 1.6429642472725252
+        }
+       }
+      }
+     }
+    },
+    "fleet2017": {
+     "case": "average 2017 diesel fleet replaced",
+     "groups": {
+      "Large central metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 270250.22,
+        "per_federal_dollar": {
+         "at_462369": 0.5844903529432119,
+         "interval_low_at_585800": 0.4613353021509047,
+         "interval_high_at_381901": 0.707644703732119,
+         "any_stage_at_526000": 0.5136459998365457
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 114250.21999999997,
+         "benefit_over_cost": 1.732373205128205
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 310650.22,
+        "per_federal_dollar": {
+         "at_462369": 0.671866452984521,
+         "interval_low_at_585800": 0.530300819392284,
+         "interval_high_at_381901": 0.8134312819290863,
+         "any_stage_at_526000": 0.59043150030125
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 154650.21999999997,
+         "benefit_over_cost": 1.991347564102564
+        }
+       }
+      },
+      "Large fringe metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 117160.5,
+        "per_federal_dollar": {
+         "at_462369": 0.25339177150717285,
+         "interval_low_at_585800": 0.20000085353362923,
+         "interval_high_at_381901": 0.30678238601103425,
+         "any_stage_at_526000": 0.22267890166324236
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -38839.5,
+         "benefit_over_cost": 0.7510288461538461
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 157560.5,
+        "per_federal_dollar": {
+         "at_462369": 0.3407678715484818,
+         "interval_low_at_585800": 0.2689663707750085,
+         "interval_high_at_381901": 0.41256896420800154,
+         "any_stage_at_526000": 0.29946440212794667
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 1560.5,
+         "benefit_over_cost": 1.010003205128205
+        }
+       }
+      },
+      "Medium metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 93728.4,
+        "per_federal_dollar": {
+         "at_462369": 0.20271341720573827,
+         "interval_low_at_585800": 0.16000068282690336,
+         "interval_high_at_381901": 0.2454259088088274,
+         "any_stage_at_526000": 0.17814312133059387
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -62271.600000000006,
+         "benefit_over_cost": 0.6008230769230769
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 134128.4,
+        "per_federal_dollar": {
+         "at_462369": 0.29008951724704723,
+         "interval_low_at_585800": 0.2289662000682827,
+         "interval_high_at_381901": 0.35121248700579466,
+         "any_stage_at_526000": 0.2549286217952982
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -21871.600000000006,
+         "benefit_over_cost": 0.8597974358974358
+        }
+       }
+      },
+      "Small metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 53112.76,
+        "per_federal_dollar": {
+         "at_462369": 0.11487093641658502,
+         "interval_low_at_585800": 0.09066705360191192,
+         "interval_high_at_381901": 0.13907468165833553,
+         "any_stage_at_526000": 0.10094776875400321
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -102887.23999999999,
+         "benefit_over_cost": 0.3404664102564103
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 93512.76000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.20224703645789405,
+         "interval_low_at_585800": 0.15963257084329124,
+         "interval_high_at_381901": 0.24486125985530283,
+         "any_stage_at_526000": 0.17773326921870755
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -62487.23999999999,
+         "benefit_over_cost": 0.5994407692307693
+        }
+       }
+      },
+      "Micropolitan": {
+       "health": {
+        "benefit_usd_per_additional_bus": 35929.22,
+        "per_federal_dollar": {
+         "at_462369": 0.07770680992886635,
+         "interval_low_at_585800": 0.061333595083646296,
+         "interval_high_at_381901": 0.09407993171005051,
+         "any_stage_at_526000": 0.06828819651006099
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -120070.78,
+         "benefit_over_cost": 0.23031551282051282
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 76329.22,
+        "per_federal_dollar": {
+         "at_462369": 0.16508290997017533,
+         "interval_low_at_585800": 0.1302991123250256,
+         "interval_high_at_381901": 0.1998665099070178,
+         "any_stage_at_526000": 0.14507369697476533
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -79670.78,
+         "benefit_over_cost": 0.4892898717948718
+        }
+       }
+      },
+      "Non-core": {
+       "health": {
+        "benefit_usd_per_additional_bus": 26556.38,
+        "per_federal_dollar": {
+         "at_462369": 0.05743546820829251,
+         "interval_low_at_585800": 0.04533352680095596,
+         "interval_high_at_381901": 0.06953734082916777,
+         "any_stage_at_526000": 0.05047388437700161
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -129443.62,
+         "benefit_over_cost": 0.17023320512820514
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 66956.38,
+        "per_federal_dollar": {
+         "at_462369": 0.1448115682496015,
+         "interval_low_at_585800": 0.11429904404233528,
+         "interval_high_at_381901": 0.17532391902613506,
+         "any_stage_at_526000": 0.12725938484170593
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -89043.62,
+         "benefit_over_cost": 0.4292075641025641
+        }
+       }
+      },
+      "Large metro (1+2)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 201720.70933329797,
+        "per_federal_dollar": {
+         "at_462369": 0.4362764574037143,
+         "interval_low_at_585800": 0.34435081825417885,
+         "interval_high_at_381901": 0.5282015740553127,
+         "any_stage_at_526000": 0.3833966737686247
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 45720.70933329797,
+         "benefit_over_cost": 1.2930814700852433
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.00000000001,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130901,
+         "interval_low_at_585800": 0.06896551724137932,
+         "interval_high_at_381901": 0.1057865781969673,
+         "any_stage_at_526000": 0.07678550046470434
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 242120.70933329797,
+        "per_federal_dollar": {
+         "at_462369": 0.5236525574450233,
+         "interval_low_at_585800": 0.4133163354955582,
+         "interval_high_at_381901": 0.63398815225228,
+         "any_stage_at_526000": 0.460182174233329
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 86120.70933329797,
+         "benefit_over_cost": 1.5520558290596025
+        }
+       }
+      },
+      "Medium and small metro (3+4)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 77505.43890644044,
+        "per_federal_dollar": {
+         "at_462369": 0.16762680652561143,
+         "interval_low_at_585800": 0.13230699710897992,
+         "interval_high_at_381901": 0.2029464151872879,
+         "any_stage_at_526000": 0.1473092553259306
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -78494.56109355956,
+         "benefit_over_cost": 0.4968297365797464
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40399.99999999999,
+        "per_federal_dollar": {
+         "at_462369": 0.08737610004130898,
+         "interval_low_at_585800": 0.0689655172413793,
+         "interval_high_at_381901": 0.10578657819696725,
+         "any_stage_at_526000": 0.07678550046470431
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.25897435897435894
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 117905.43890644042,
+        "per_federal_dollar": {
+         "at_462369": 0.25500290656692043,
+         "interval_low_at_585800": 0.2012725143503592,
+         "interval_high_at_381901": 0.30873299338425514,
+         "any_stage_at_526000": 0.22409475579063487
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -38094.561093559576,
+         "benefit_over_cost": 0.7558040955541053
+        }
+       }
+      },
+      "Micropolitan (5)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 35929.22,
+        "per_federal_dollar": {
+         "at_462369": 0.07770680992886635,
+         "interval_low_at_585800": 0.061333595083646296,
+         "interval_high_at_381901": 0.09407993171005051,
+         "any_stage_at_526000": 0.06828819651006099
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -120070.78,
+         "benefit_over_cost": 0.23031551282051282
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 76329.22,
+        "per_federal_dollar": {
+         "at_462369": 0.16508290997017533,
+         "interval_low_at_585800": 0.1302991123250256,
+         "interval_high_at_381901": 0.1998665099070178,
+         "any_stage_at_526000": 0.14507369697476533
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -79670.78,
+         "benefit_over_cost": 0.4892898717948718
+        }
+       }
+      },
+      "Non-core (6)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 26556.38,
+        "per_federal_dollar": {
+         "at_462369": 0.05743546820829251,
+         "interval_low_at_585800": 0.04533352680095596,
+         "interval_high_at_381901": 0.06953734082916777,
+         "any_stage_at_526000": 0.05047388437700161
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -129443.62,
+         "benefit_over_cost": 0.17023320512820514
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 66956.38,
+        "per_federal_dollar": {
+         "at_462369": 0.1448115682496015,
+         "interval_low_at_585800": 0.11429904404233528,
+         "interval_high_at_381901": 0.17532391902613506,
+         "any_stage_at_526000": 0.12725938484170593
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -89043.62,
+         "benefit_over_cost": 0.4292075641025641
+        }
+       }
+      },
+      "Overall (weighted by additional buses)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 92860.29863258751,
+        "per_federal_dollar": {
+         "at_462369": 0.20083590948482166,
+         "interval_low_at_585800": 0.15851877540557785,
+         "interval_high_at_381901": 0.24315280303688,
+         "any_stage_at_526000": 0.1764931807872557
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -63139.70136741249,
+         "benefit_over_cost": 0.5952583245678686
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 40400.0,
+        "per_federal_dollar": {
+         "at_462369": 0.087376100041309,
+         "interval_low_at_585800": 0.06896551724137931,
+         "interval_high_at_381901": 0.10578657819696728,
+         "any_stage_at_526000": 0.07678550046470432
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115600.0,
+         "benefit_over_cost": 0.258974358974359
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 133260.2986325875,
+        "per_federal_dollar": {
+         "at_462369": 0.2882120095261307,
+         "interval_low_at_585800": 0.22748429264695716,
+         "interval_high_at_381901": 0.34893938123384727,
+         "any_stage_at_526000": 0.25327868125196007
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -22739.70136741249,
+         "benefit_over_cost": 0.8542326835422276
+        }
+       }
+      }
+     }
+    }
+   },
+   "mileage_10000_over_14084_sensitivity": {
+    "MY2010": {
+     "case": "model year 2010 diesel bus replaced",
+     "groups": {
+      "Large central metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 19964.867935245667,
+        "per_federal_dollar": {
+         "at_462369": 0.04317951232726603,
+         "interval_low_at_585800": 0.034081372371535794,
+         "interval_high_at_381901": 0.05227760056990075,
+         "any_stage_at_526000": 0.03794585089404868
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -136035.13206475432,
+         "benefit_over_cost": 0.1279799226618312
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 48649.90059642147,
+        "per_federal_dollar": {
+         "at_462369": 0.10521877677011536,
+         "interval_low_at_585800": 0.08304865243499739,
+         "interval_high_at_381901": 0.1273887750920303,
+         "any_stage_at_526000": 0.09246551893203811
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -107350.09940357853,
+         "benefit_over_cost": 0.31185833715654787
+        }
+       }
+      },
+      "Large fringe metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 9760.602101675659,
+        "per_federal_dollar": {
+         "at_462369": 0.02110998380444117,
+         "interval_low_at_585800": 0.016662004270528608,
+         "interval_high_at_381901": 0.02555793805639592,
+         "any_stage_at_526000": 0.01855130488153491
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -146239.39789832433,
+         "benefit_over_cost": 0.06256796219022857
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 38445.634762851456,
+        "per_federal_dollar": {
+         "at_462369": 0.08314924824729049,
+         "interval_low_at_585800": 0.06562928433399019,
+         "interval_high_at_381901": 0.10066911257852547,
+         "any_stage_at_526000": 0.07307097291952434
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -117554.36523714854,
+         "benefit_over_cost": 0.24644637668494523
+        }
+       }
+      },
+      "Medium metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 7431.367509230332,
+        "per_federal_dollar": {
+         "at_462369": 0.0160723740329268,
+         "interval_low_at_585800": 0.0126858441605161,
+         "interval_high_at_381901": 0.01945888465657417,
+         "any_stage_at_526000": 0.0141242889438959
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -148568.63249076967,
+         "benefit_over_cost": 0.047636971213014946
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 36116.40017040613,
+        "per_federal_dollar": {
+         "at_462369": 0.07811163847577612,
+         "interval_low_at_585800": 0.06165312422397769,
+         "interval_high_at_381901": 0.09457005917870372,
+         "any_stage_at_526000": 0.06864395698188533
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -119883.59982959388,
+         "benefit_over_cost": 0.2315153857077316
+        }
+       }
+      },
+      "Small metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 4991.216983811417,
+        "per_federal_dollar": {
+         "at_462369": 0.010794878081816508,
+         "interval_low_at_585800": 0.008520343092883948,
+         "interval_high_at_381901": 0.013069400142475188,
+         "any_stage_at_526000": 0.00948646272351217
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -151008.7830161886,
+         "benefit_over_cost": 0.0319949806654578
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 33676.24964498721,
+        "per_federal_dollar": {
+         "at_462369": 0.07283414252466583,
+         "interval_low_at_585800": 0.05748762315634553,
+         "interval_high_at_381901": 0.08818057466460473,
+         "any_stage_at_526000": 0.06400613076150159
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -122323.75035501279,
+         "benefit_over_cost": 0.21587339516017442
+        }
+       }
+      },
+      "Micropolitan": {
+       "health": {
+        "benefit_usd_per_additional_bus": 3882.057654075547,
+        "per_federal_dollar": {
+         "at_462369": 0.008396016285857285,
+         "interval_low_at_585800": 0.006626933516687516,
+         "interval_high_at_381901": 0.010165088999702926,
+         "any_stage_at_526000": 0.007378359896065023
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -152117.94234592444,
+         "benefit_over_cost": 0.024884984962022738
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 32567.090315251346,
+        "per_federal_dollar": {
+         "at_462369": 0.07043528072870661,
+         "interval_low_at_585800": 0.055594213580149106,
+         "interval_high_at_381901": 0.08527626352183248,
+         "any_stage_at_526000": 0.06189802793405445
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -123432.90968474865,
+         "benefit_over_cost": 0.20876339945673938
+        }
+       }
+      },
+      "Non-core": {
+       "health": {
+        "benefit_usd_per_additional_bus": 3105.6461232604374,
+        "per_federal_dollar": {
+         "at_462369": 0.0067168130286858274,
+         "interval_low_at_585800": 0.005301546813350013,
+         "interval_high_at_381901": 0.00813207119976234,
+         "any_stage_at_526000": 0.005902687916852017
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -152894.35387673957,
+         "benefit_over_cost": 0.01990798796961819
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 31790.678784436237,
+        "per_federal_dollar": {
+         "at_462369": 0.06875607747153516,
+         "interval_low_at_585800": 0.0542688268768116,
+         "interval_high_at_381901": 0.0832432457218919,
+         "any_stage_at_526000": 0.06042235595484145
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -124209.32121556376,
+         "benefit_over_cost": 0.20378640246433485
+        }
+       }
+      },
+      "Large metro (1+2)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 15397.00182191357,
+        "per_federal_dollar": {
+         "at_462369": 0.033300246819993495,
+         "interval_low_at_585800": 0.026283717688483393,
+         "interval_high_at_381901": 0.04031673607011652,
+         "any_stage_at_526000": 0.02926402204335638
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -140602.99817808642,
+         "benefit_over_cost": 0.0986987296276511
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 44082.03448308937,
+        "per_federal_dollar": {
+         "at_462369": 0.0953395112628428,
+         "interval_low_at_585800": 0.07525099775194498,
+         "interval_high_at_381901": 0.11542791059224607,
+         "any_stage_at_526000": 0.08378369008134581
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -111917.96551691063,
+         "benefit_over_cost": 0.28257714412236773
+        }
+       }
+      },
+      "Medium and small metro (3+4)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 6456.706835748392,
+        "per_federal_dollar": {
+         "at_462369": 0.01396440253509295,
+         "interval_low_at_585800": 0.011022032836716272,
+         "interval_high_at_381901": 0.01690675550927699,
+         "any_stage_at_526000": 0.012271818458832124
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -149543.2931642516,
+         "benefit_over_cost": 0.04138914638300251
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.032661175796,
+        "per_federal_dollar": {
+         "at_462369": 0.062039264442849316,
+         "interval_low_at_585800": 0.048967280063461585,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.054519668037989424
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471665
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 35141.73949692419,
+        "per_federal_dollar": {
+         "at_462369": 0.07600366697794227,
+         "interval_low_at_585800": 0.05998931290017785,
+         "interval_high_at_381901": 0.09201793003140653,
+         "any_stage_at_526000": 0.06679148649682155
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -120858.26050307581,
+         "benefit_over_cost": 0.22526756087771915
+        }
+       }
+      },
+      "Micropolitan (5)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 3882.0576540755465,
+        "per_federal_dollar": {
+         "at_462369": 0.008396016285857283,
+         "interval_low_at_585800": 0.0066269335166875155,
+         "interval_high_at_381901": 0.010165088999702924,
+         "any_stage_at_526000": 0.007378359896065022
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -152117.94234592444,
+         "benefit_over_cost": 0.024884984962022735
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.032661175803,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284933,
+         "interval_low_at_585800": 0.0489672800634616,
+         "interval_high_at_381901": 0.07511117452212956,
+         "any_stage_at_526000": 0.05451966803798944
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.9673388242,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 32567.090315251346,
+        "per_federal_dollar": {
+         "at_462369": 0.07043528072870661,
+         "interval_low_at_585800": 0.055594213580149106,
+         "interval_high_at_381901": 0.08527626352183248,
+         "any_stage_at_526000": 0.06189802793405445
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -123432.90968474865,
+         "benefit_over_cost": 0.20876339945673938
+        }
+       }
+      },
+      "Non-core (6)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 3105.6461232604374,
+        "per_federal_dollar": {
+         "at_462369": 0.0067168130286858274,
+         "interval_low_at_585800": 0.005301546813350013,
+         "interval_high_at_381901": 0.00813207119976234,
+         "any_stage_at_526000": 0.005902687916852017
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -152894.35387673957,
+         "benefit_over_cost": 0.01990798796961819
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 31790.678784436237,
+        "per_federal_dollar": {
+         "at_462369": 0.06875607747153516,
+         "interval_low_at_585800": 0.0542688268768116,
+         "interval_high_at_381901": 0.0832432457218919,
+         "any_stage_at_526000": 0.06042235595484145
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -124209.32121556376,
+         "benefit_over_cost": 0.20378640246433485
+        }
+       }
+      },
+      "Overall (weighted by additional buses)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 7702.893156180865,
+        "per_federal_dollar": {
+         "at_462369": 0.016659622847078556,
+         "interval_low_at_585800": 0.013149356702254806,
+         "interval_high_at_381901": 0.020169869039831957,
+         "any_stage_at_526000": 0.014640359059987465
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -148297.10684381914,
+         "benefit_over_cost": 0.04937752023192862
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.032661175803,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284933,
+         "interval_low_at_585800": 0.0489672800634616,
+         "interval_high_at_381901": 0.07511117452212956,
+         "any_stage_at_526000": 0.05451966803798944
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.9673388242,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 36387.92581735666,
+        "per_federal_dollar": {
+         "at_462369": 0.07869888728992788,
+         "interval_low_at_585800": 0.062116636765716396,
+         "interval_high_at_381901": 0.09528104356196151,
+         "any_stage_at_526000": 0.0691600270979769
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -119612.07418264334,
+         "benefit_over_cost": 0.23325593472664527
+        }
+       }
+      }
+     }
+    },
+    "MY2005": {
+     "case": "model year 2005 diesel bus replaced",
+     "groups": {
+      "Large central metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 146409.0315251349,
+        "per_federal_dollar": {
+         "at_462369": 0.3166497570666176,
+         "interval_low_at_585800": 0.24993006405792914,
+         "interval_high_at_381901": 0.38336907084593885,
+         "any_stage_at_526000": 0.27826957322302365
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -9590.968474865105,
+         "benefit_over_cost": 0.9385194328534288
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 175094.0641863107,
+        "per_federal_dollar": {
+         "at_462369": 0.37868902150946687,
+         "interval_low_at_585800": 0.29889734412139074,
+         "interval_high_at_381901": 0.4584802453680684,
+         "any_stage_at_526000": 0.3327892412610131
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": 19094.064186310687,
+         "benefit_over_cost": 1.1223978473481455
+        }
+       }
+      },
+      "Large fringe metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 69877.03777335984,
+        "per_federal_dollar": {
+         "at_462369": 0.15112829314543114,
+         "interval_low_at_585800": 0.11928480330037529,
+         "interval_high_at_381901": 0.18297160199465265,
+         "any_stage_at_526000": 0.1328104781291704
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -86122.96222664016,
+         "benefit_over_cost": 0.44792972931640923
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 98562.07043453565,
+        "per_federal_dollar": {
+         "at_462369": 0.21316755758828046,
+         "interval_low_at_585800": 0.1682520833638369,
+         "interval_high_at_381901": 0.25808277651678224,
+         "any_stage_at_526000": 0.18733014616715984
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -57437.92956546435,
+         "benefit_over_cost": 0.6318081438111259
+        }
+       }
+      },
+      "Medium metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 49912.16983811417,
+        "per_federal_dollar": {
+         "at_462369": 0.10794878081816507,
+         "interval_low_at_585800": 0.08520343092883949,
+         "interval_high_at_381901": 0.13069400142475188,
+         "any_stage_at_526000": 0.0948646272351217
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -106087.83016188582,
+         "benefit_over_cost": 0.319949806654578
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 78597.20249928997,
+        "per_federal_dollar": {
+         "at_462369": 0.1699880452610144,
+         "interval_low_at_585800": 0.13417071099230107,
+         "interval_high_at_381901": 0.20580517594688144,
+         "any_stage_at_526000": 0.14938429527311115
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -77402.79750071003,
+         "benefit_over_cost": 0.5038282211492947
+        }
+       }
+      },
+      "Small metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 33274.77989207611,
+        "per_federal_dollar": {
+         "at_462369": 0.07196585387877671,
+         "interval_low_at_585800": 0.05680228728589299,
+         "interval_high_at_381901": 0.08712933428316792,
+         "any_stage_at_526000": 0.06324308482341447
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -122725.22010792389,
+         "benefit_over_cost": 0.213299871103052
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 61959.81255325191,
+        "per_federal_dollar": {
+         "at_462369": 0.13400511832162604,
+         "interval_low_at_585800": 0.10576956734935458,
+         "interval_high_at_381901": 0.16224050880529747,
+         "any_stage_at_526000": 0.1177627528614039
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -94040.18744674808,
+         "benefit_over_cost": 0.3971782855977687
+        }
+       }
+      },
+      "Micropolitan": {
+       "health": {
+        "benefit_usd_per_additional_bus": 24401.50525418915,
+        "per_federal_dollar": {
+         "at_462369": 0.05277495951110293,
+         "interval_low_at_585800": 0.041655010676321526,
+         "interval_high_at_381901": 0.06389484514098981,
+         "any_stage_at_526000": 0.04637826220383728
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -131598.49474581087,
+         "benefit_over_cost": 0.15641990547557147
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 53086.53791536495,
+        "per_federal_dollar": {
+         "at_462369": 0.11481422395395226,
+         "interval_low_at_585800": 0.09062229073978312,
+         "interval_high_at_381901": 0.13900601966311937,
+         "any_stage_at_526000": 0.10089793024182671
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -102913.46208463504,
+         "benefit_over_cost": 0.34029831997028814
+        }
+       }
+      },
+      "Non-core": {
+       "health": {
+        "benefit_usd_per_additional_bus": 19964.867935245667,
+        "per_federal_dollar": {
+         "at_462369": 0.04317951232726603,
+         "interval_low_at_585800": 0.034081372371535794,
+         "interval_high_at_381901": 0.05227760056990075,
+         "any_stage_at_526000": 0.03794585089404868
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -136035.13206475432,
+         "benefit_over_cost": 0.1279799226618312
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 48649.90059642147,
+        "per_federal_dollar": {
+         "at_462369": 0.10521877677011536,
+         "interval_low_at_585800": 0.08304865243499739,
+         "interval_high_at_381901": 0.1273887750920303,
+         "any_stage_at_526000": 0.09246551893203811
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -107350.09940357853,
+         "benefit_over_cost": 0.31185833715654787
+        }
+       }
+      },
+      "Large metro (1+2)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 112150.03567514416,
+        "per_federal_dollar": {
+         "at_462369": 0.24255526576207348,
+         "interval_low_at_585800": 0.19144765393503613,
+         "interval_high_at_381901": 0.2936625870975571,
+         "any_stage_at_526000": 0.2131558568428314
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -43849.96432485584,
+         "benefit_over_cost": 0.7189104850970779
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 140835.06833631996,
+        "per_federal_dollar": {
+         "at_462369": 0.30459453020492283,
+         "interval_low_at_585800": 0.24041493399849773,
+         "interval_high_at_381901": 0.36877376161968667,
+         "any_stage_at_526000": 0.26767552488082086
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -15164.931663680036,
+         "benefit_over_cost": 0.9027888995917946
+        }
+       }
+      },
+      "Medium and small metro (3+4)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 43266.75615528276,
+        "per_federal_dollar": {
+         "at_462369": 0.09357624787838882,
+         "interval_low_at_585800": 0.07385926281202247,
+         "interval_high_at_381901": 0.11329312087499839,
+         "any_stage_at_526000": 0.08223414665514142
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -112733.24384471725,
+         "benefit_over_cost": 0.27735100099540233
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.032661175796,
+        "per_federal_dollar": {
+         "at_462369": 0.062039264442849316,
+         "interval_low_at_585800": 0.048967280063461585,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.054519668037989424
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471665
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 71951.78881645856,
+        "per_federal_dollar": {
+         "at_462369": 0.15561551232123816,
+         "interval_low_at_585800": 0.12282654287548406,
+         "interval_high_at_381901": 0.18840429539712794,
+         "any_stage_at_526000": 0.13675381469313086
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -84048.21118354144,
+         "benefit_over_cost": 0.461229415490119
+        }
+       }
+      },
+      "Micropolitan (5)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 24401.50525418915,
+        "per_federal_dollar": {
+         "at_462369": 0.05277495951110293,
+         "interval_low_at_585800": 0.041655010676321526,
+         "interval_high_at_381901": 0.06389484514098981,
+         "any_stage_at_526000": 0.04637826220383728
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -131598.49474581087,
+         "benefit_over_cost": 0.15641990547557147
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.032661175803,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284933,
+         "interval_low_at_585800": 0.0489672800634616,
+         "interval_high_at_381901": 0.07511117452212956,
+         "any_stage_at_526000": 0.05451966803798944
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.9673388242,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 53086.53791536495,
+        "per_federal_dollar": {
+         "at_462369": 0.11481422395395226,
+         "interval_low_at_585800": 0.09062229073978312,
+         "interval_high_at_381901": 0.13900601966311937,
+         "any_stage_at_526000": 0.10089793024182671
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -102913.46208463504,
+         "benefit_over_cost": 0.34029831997028814
+        }
+       }
+      },
+      "Non-core (6)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 19964.867935245667,
+        "per_federal_dollar": {
+         "at_462369": 0.04317951232726603,
+         "interval_low_at_585800": 0.034081372371535794,
+         "interval_high_at_381901": 0.05227760056990075,
+         "any_stage_at_526000": 0.03794585089404868
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -136035.13206475432,
+         "benefit_over_cost": 0.1279799226618312
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 48649.90059642146,
+        "per_federal_dollar": {
+         "at_462369": 0.10521877677011533,
+         "interval_low_at_585800": 0.08304865243499737,
+         "interval_high_at_381901": 0.12738877509203028,
+         "any_stage_at_526000": 0.0924655189320381
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -107350.09940357854,
+         "benefit_over_cost": 0.3118583371565478
+        }
+       }
+      },
+      "Overall (weighted by additional buses)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 53586.42309955788,
+        "per_federal_dollar": {
+         "at_462369": 0.11589536300997229,
+         "interval_low_at_585800": 0.0914756283707031,
+         "interval_high_at_381901": 0.14031495884943448,
+         "any_stage_at_526000": 0.10184802761913228
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -102413.57690044213,
+         "benefit_over_cost": 0.34350271217665307
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.032661175803,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284933,
+         "interval_low_at_585800": 0.0489672800634616,
+         "interval_high_at_381901": 0.07511117452212956,
+         "any_stage_at_526000": 0.05451966803798944
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.9673388242,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 82271.45576073368,
+        "per_federal_dollar": {
+         "at_462369": 0.1779346274528216,
+         "interval_low_at_585800": 0.14044290843416468,
+         "interval_high_at_381901": 0.21542613337156402,
+         "any_stage_at_526000": 0.15636769565712172
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -73728.54423926632,
+         "benefit_over_cost": 0.5273811266713697
+        }
+       }
+      }
+     }
+    },
+    "fleet2017": {
+     "case": "average 2017 diesel fleet replaced",
+     "groups": {
+      "Large central metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 60920.19312695257,
+        "per_federal_dollar": {
+         "at_462369": 0.13175665567318,
+         "interval_low_at_585800": 0.10399486706547041,
+         "interval_high_at_381901": 0.15951828648511673,
+         "any_stage_at_526000": 0.11578681974404688
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -95079.80687304743,
+         "benefit_over_cost": 0.3905140585061062
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 89605.22578812836,
+        "per_federal_dollar": {
+         "at_462369": 0.1937959201160293,
+         "interval_low_at_585800": 0.152962147128932,
+         "interval_high_at_381901": 0.23462946100724627,
+         "any_stage_at_526000": 0.1703064877820363
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -66394.77421187164,
+         "benefit_over_cost": 0.5743924730008229
+        }
+       }
+      },
+      "Large fringe metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 30673.104231752342,
+        "per_federal_dollar": {
+         "at_462369": 0.06633901544383888,
+         "interval_low_at_585800": 0.05236105194904804,
+         "interval_high_at_381901": 0.08031689948900983,
+         "any_stage_at_526000": 0.05829825889210752
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -125326.89576824766,
+         "benefit_over_cost": 0.19662246302405348
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 59358.136892928145,
+        "per_federal_dollar": {
+         "at_462369": 0.1283782798866882,
+         "interval_low_at_585800": 0.10132833201250964,
+         "interval_high_at_381901": 0.1554280740111394,
+         "any_stage_at_526000": 0.11281792693009696
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -96641.86310707185,
+         "benefit_over_cost": 0.38050087751877015
+        }
+       }
+      },
+      "Medium metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 28117.012212439648,
+        "per_federal_dollar": {
+         "at_462369": 0.06081076415685231,
+         "interval_low_at_585800": 0.04799763095329404,
+         "interval_high_at_381901": 0.07362382453159234,
+         "any_stage_at_526000": 0.05344007065109856
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127882.98778756036,
+         "benefit_over_cost": 0.18023725777204902
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 56802.04487361545,
+        "per_federal_dollar": {
+         "at_462369": 0.12285002859970165,
+         "interval_low_at_585800": 0.09696491101675564,
+         "interval_high_at_381901": 0.1487349990537219,
+         "any_stage_at_526000": 0.10795973868908801
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -99197.95512638455,
+         "benefit_over_cost": 0.3641156722667657
+        }
+       }
+      },
+      "Small metro": {
+       "health": {
+        "benefit_usd_per_additional_bus": 18744.674808293097,
+        "per_federal_dollar": {
+         "at_462369": 0.04054050943790154,
+         "interval_low_at_585800": 0.03199842063552936,
+         "interval_high_at_381901": 0.049082549687728225,
+         "any_stage_at_526000": 0.03562671376739904
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -137255.3251917069,
+         "benefit_over_cost": 0.12015817184803268
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 47429.70746946889,
+        "per_federal_dollar": {
+         "at_462369": 0.10257977388075086,
+         "interval_low_at_585800": 0.08096570069899094,
+         "interval_high_at_381901": 0.12419372420985778,
+         "any_stage_at_526000": 0.09014638180538846
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -108570.29253053111,
+         "benefit_over_cost": 0.3040365863427493
+        }
+       }
+      },
+      "Micropolitan": {
+       "health": {
+        "benefit_usd_per_additional_bus": 14484.521442771938,
+        "per_federal_dollar": {
+         "at_462369": 0.03132675729292392,
+         "interval_low_at_585800": 0.024726052309272686,
+         "interval_high_at_381901": 0.037927424758699084,
+         "any_stage_at_526000": 0.027529733365717436
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -141515.47855722805,
+         "benefit_over_cost": 0.09284949642802524
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 43169.55410394774,
+        "per_federal_dollar": {
+         "at_462369": 0.09336602173577324,
+         "interval_low_at_585800": 0.07369333237273427,
+         "interval_high_at_381901": 0.11303859928082864,
+         "any_stage_at_526000": 0.08204940140370688
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -112830.44589605226,
+         "benefit_over_cost": 0.2767279109227419
+        }
+       }
+      },
+      "Non-core": {
+       "health": {
+        "benefit_usd_per_additional_bus": 11928.429423459243,
+        "per_federal_dollar": {
+         "at_462369": 0.025798506005937343,
+         "interval_low_at_585800": 0.020362631313518682,
+         "interval_high_at_381901": 0.031234349801281598,
+         "any_stage_at_526000": 0.022671545124708477
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -144071.57057654075,
+         "benefit_over_cost": 0.07646429117602078
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 40613.462084635044,
+        "per_federal_dollar": {
+         "at_462369": 0.08783777044878667,
+         "interval_low_at_585800": 0.06932991137698027,
+         "interval_high_at_381901": 0.10634552432341116,
+         "any_stage_at_526000": 0.07719121316269792
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115386.53791536496,
+         "benefit_over_cost": 0.2603427056707375
+        }
+       }
+      },
+      "Large metro (1+2)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 47380.301610524766,
+        "per_federal_dollar": {
+         "at_462369": 0.10247292013635163,
+         "interval_low_at_585800": 0.08088136157481182,
+         "interval_high_at_381901": 0.12406435597320972,
+         "any_stage_at_526000": 0.09005247948843516
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -108619.69838947523,
+         "benefit_over_cost": 0.3037198821187485
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 76065.33427170056,
+        "per_federal_dollar": {
+         "at_462369": 0.16451218457920094,
+         "interval_low_at_585800": 0.1298486416382734,
+         "interval_high_at_381901": 0.19917553049533926,
+         "any_stage_at_526000": 0.14457214752642458
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -79934.66572829944,
+         "benefit_over_cost": 0.4875982966134651
+        }
+       }
+      },
+      "Medium and small metro (3+4)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 24373.452710159672,
+        "per_federal_dollar": {
+         "at_462369": 0.05271428817710459,
+         "interval_low_at_585800": 0.04160712309689258,
+         "interval_high_at_381901": 0.06382139012508392,
+         "any_stage_at_526000": 0.0463249446634261
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -131626.54728984032,
+         "benefit_over_cost": 0.15624008147538251
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.032661175796,
+        "per_federal_dollar": {
+         "at_462369": 0.062039264442849316,
+         "interval_low_at_585800": 0.048967280063461585,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.054519668037989424
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471665
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 53058.48537133547,
+        "per_federal_dollar": {
+         "at_462369": 0.1147535526199539,
+         "interval_low_at_585800": 0.09057440316035416,
+         "interval_high_at_381901": 0.13893256464721346,
+         "any_stage_at_526000": 0.10084461270141552
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -102941.51462866453,
+         "benefit_over_cost": 0.34011849597009913
+        }
+       }
+      },
+      "Micropolitan (5)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 14484.52144277194,
+        "per_federal_dollar": {
+         "at_462369": 0.03132675729292392,
+         "interval_low_at_585800": 0.024726052309272686,
+         "interval_high_at_381901": 0.03792742475869909,
+         "any_stage_at_526000": 0.02752973336571744
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -141515.47855722805,
+         "benefit_over_cost": 0.09284949642802526
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.032661175803,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284933,
+         "interval_low_at_585800": 0.0489672800634616,
+         "interval_high_at_381901": 0.07511117452212956,
+         "any_stage_at_526000": 0.05451966803798944
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.9673388242,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 43169.55410394774,
+        "per_federal_dollar": {
+         "at_462369": 0.09336602173577324,
+         "interval_low_at_585800": 0.07369333237273427,
+         "interval_high_at_381901": 0.11303859928082864,
+         "any_stage_at_526000": 0.08204940140370688
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -112830.44589605226,
+         "benefit_over_cost": 0.2767279109227419
+        }
+       }
+      },
+      "Non-core (6)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 11928.429423459243,
+        "per_federal_dollar": {
+         "at_462369": 0.025798506005937343,
+         "interval_low_at_585800": 0.020362631313518682,
+         "interval_high_at_381901": 0.031234349801281598,
+         "any_stage_at_526000": 0.022671545124708477
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -144071.57057654075,
+         "benefit_over_cost": 0.07646429117602078
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.0326611758,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284932,
+         "interval_low_at_585800": 0.04896728006346159,
+         "interval_high_at_381901": 0.07511117452212955,
+         "any_stage_at_526000": 0.05451966803798943
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.96733882421,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 40613.462084635044,
+        "per_federal_dollar": {
+         "at_462369": 0.08783777044878667,
+         "interval_low_at_585800": 0.06932991137698027,
+         "interval_high_at_381901": 0.10634552432341116,
+         "any_stage_at_526000": 0.07719121316269792
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -115386.53791536496,
+         "benefit_over_cost": 0.2603427056707375
+        }
+       }
+      },
+      "Overall (weighted by additional buses)": {
+       "health": {
+        "benefit_usd_per_additional_bus": 26182.626018555056,
+        "per_federal_dollar": {
+         "at_462369": 0.05662712253320412,
+         "interval_low_at_585800": 0.044695503616515975,
+         "interval_high_at_381901": 0.06855867363153031,
+         "any_stage_at_526000": 0.04976351589888463
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -129817.37398144495,
+         "benefit_over_cost": 0.16783734627278882
+        }
+       },
+       "climate": {
+        "benefit_usd_per_additional_bus": 28685.032661175803,
+        "per_federal_dollar": {
+         "at_462369": 0.06203926444284933,
+         "interval_low_at_585800": 0.0489672800634616,
+         "interval_high_at_381901": 0.07511117452212956,
+         "any_stage_at_526000": 0.05451966803798944
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -127314.9673388242,
+         "benefit_over_cost": 0.18387841449471667
+        }
+       },
+       "total": {
+        "benefit_usd_per_additional_bus": 54867.658679730856,
+        "per_federal_dollar": {
+         "at_462369": 0.11866638697605345,
+         "interval_low_at_585800": 0.09366278367997756,
+         "interval_high_at_381901": 0.14366984815365985,
+         "any_stage_at_526000": 0.10428318393687407
+        },
+        "against_published_incremental_cost_156000": {
+         "benefit_minus_cost": -101132.34132026914,
+         "benefit_over_cost": 0.3517157607675055
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "hand_check": {
+  "class": "Large central metro, model year 2010, health + climate",
+  "class_value": {
+   "health": "0.18 x 156,214 = 28,118.52",
+   "total": "28,118.52 + 40,400 = 68,518.52",
+   "per_federal_dollar_at_462369": 0.1481901252030305,
+   "minus_156000": -87481.48
+  },
+  "overall_value": {
+   "definition": "sum over classes of (additional buses x total benefit per bus) / sum of additional buses",
+   "terms": [
+    {
+     "class": "Large central metro",
+     "additional_buses_raw": 270.3896103896104,
+     "health_per_bus": 28118.52,
+     "total_per_bus": 68518.52,
+     "product": 18526695.92727273
+    },
+    {
+     "class": "Large fringe metro",
+     "additional_buses_raw": 219.12987012987014,
+     "health_per_bus": 13746.831999999999,
+     "total_per_bus": 54146.831999999995,
+     "product": 11865188.264103895
+    },
+    {
+     "class": "Medium metro",
+     "additional_buses_raw": 366.8759124087591,
+     "health_per_bus": 10466.338,
+     "total_per_bus": 50866.338,
+     "product": 18661634.164642338
+    },
+    {
+     "class": "Small metro",
+     "additional_buses_raw": 244.0,
+     "health_per_bus": 7029.63,
+     "total_per_bus": 47429.63,
+     "product": 11572829.719999999
+    },
+    {
+     "class": "Micropolitan",
+     "additional_buses_raw": 310.96774193548384,
+     "health_per_bus": 5467.490000000001,
+     "total_per_bus": 45867.49,
+     "product": 14263309.793548385
+    },
+    {
+     "class": "Non-core",
+     "additional_buses_raw": 395.2352941176471,
+     "health_per_bus": 4373.992,
+     "total_per_bus": 44773.992,
+     "product": 17696261.896941178
+    }
+   ],
+   "numerator": 92585919.76650852,
+   "denominator": 1806.5984289813707,
+   "result": 51248.754721165125
+  },
+  "large_central_additional_buses": "(16.789474 - 2.558442) x 19 = 270.3896"
+ },
+ "verification": {
+  "class_counts_sum_to_sample": {
+   "selected": [
+    366,
+    366
+   ],
+   "non_selected": [
+    916,
+    916
+   ],
+   "with_left_out_equal_1285": 1285
+  },
+  "share_of_additional_buses_sums_to": 1.0,
+  "share_of_non_selected_buses_sums_to": 1.0,
+  "rescaled_additional_buses_sum": 1757.7305000000001,
+  "wrong_class_code_7_raises": true,
+  "nan_class_code_raises": true,
+  "hand_overall_equals_script_overall": true,
+  "r54b_inputs_recomputed_and_equal": true
+ },
+ "any_stage_by_class_levels_only": {
+  "Large central metro": {
+   "mean_selected": 25.36842105263158,
+   "mean_non_selected": 14.337662337662337,
+   "raw_difference": 11.030758714969242
+  },
+  "Large fringe metro": {
+   "mean_selected": 12.407407407407407,
+   "mean_non_selected": 2.4415584415584415,
+   "raw_difference": 9.965848965848965
+  },
+  "Medium metro": {
+   "mean_selected": 11.0,
+   "mean_non_selected": 3.934306569343066,
+   "raw_difference": 7.065693430656934
+  },
+  "Small metro": {
+   "mean_selected": 5.392156862745098,
+   "mean_non_selected": 1.3137254901960784,
+   "raw_difference": 4.07843137254902
+  },
+  "Micropolitan": {
+   "mean_selected": 3.956043956043956,
+   "mean_non_selected": 0.631336405529954,
+   "raw_difference": 3.3247075505140025
+  },
+  "Non-core": {
+   "mean_selected": 3.6666666666666665,
+   "mean_non_selected": 0.6176470588235294,
+   "raw_difference": 3.049019607843137
+  },
+  "All joined districts": {
+   "mean_selected": 6.7923497267759565,
+   "mean_non_selected": 2.5010917030567685,
+   "raw_difference": 4.2912580237191875
+  }
+ }
+}
