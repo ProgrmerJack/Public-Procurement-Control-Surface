@@ -117,3 +117,15 @@ priority status. R54b conditions on state and priority only.
   winner status within state and pool; report beside the R54b figures. Report the selection share by pool.
 * No other change. Whatever it shows is reported; if the headline difference moves by more than its standard
   error, R54b's figure is replaced by this one.
+
+## R54c result (2026-12-05; `results/revival/r54c_school_bus_pool.json`)
+* The agency's documents show two funding pools, with zero-emission-only applications eligible for both and any
+  application including propane or gas buses eligible for the clean pool only. The split used here is therefore by
+  application type, which is what determines a district's chances.
+* Selection share among prioritised applicants: 29.0% for electric-only applications (345 of 1,190), 19.1% for the
+  others (17 of 89).
+* With state-by-application-type effects: share of districts with a bus +77.0 points (SE 3.4; was 76.2); buses per
+  district +4.70 (SE 0.52; was 4.82); buses not funded by the round −0.13 (SE 0.09). Balance p = 0.13
+  (randomisation p = 0.54). Nothing moves by more than a quarter of a standard error in the headline. R54b stands.
+* Among the few non-electric-only applicants (14 winners), the difference is small and imprecise: +1.3 buses
+  (SE 1.4).
