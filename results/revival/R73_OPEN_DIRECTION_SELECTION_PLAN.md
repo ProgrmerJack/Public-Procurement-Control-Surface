@@ -84,3 +84,16 @@ Verdict of the search: partly taken; what is left is broad.
   revised targets; land use and offsets; self-reported outcomes; 2020 distorted by the pandemic.
 * Search limits: about 28 searches and 35 index queries; some indexes not queried; low confidence that nothing
   exists on coal, vehicle, flaring or methane targets.
+
+### Ship-fuel sulphur limits: moved from lead to reserve (2026-12-05)
+Verdict of the search: partly taken.
+* Done: a 2025 paper on coastal cities worldwide using satellite sulphur dioxide (port cities down 10–28%; the
+  Mediterranean down 6.4% after the 2020 limit; the older North European control areas not significant); a 2025
+  economics paper on the North American control area with ground monitors (fine particles down about 4%, about 55%
+  of what was forecast); the 2015 North European step (sulphur dioxide down 22%); several single ports.
+* Left: any measured result for the May 2025 Mediterranean step; a ground-monitor panel across countries for 2020.
+* Why it is not a lead under the rule fixed above: the worldwide claim is largely filled by the satellite paper; the
+  part that is new is one sea basin with under twenty months of data, and at least three groups are positioned on
+  it. The already-controlled ports, which were to be the comparison group, are reported as poor controls.
+* Kept in reserve: the Mediterranean step is clean and dated, and would suit a shorter paper if the leads fail.
+* Search limits: about 60 index queries; most items read at abstract level; several publishers blocked.
