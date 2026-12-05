@@ -903,6 +903,12 @@
   },
   "gate_bar_1_definition": "ammonium; station-years with >=1 analysis (presence files); >=3 in Y-5..Y-1 and >=3 in Y+1..Y+5 (Y excluded), downstream station within 20 km along HydroRIVERS; after-years never read as values"
  },
+ "network": {
+  "event_snapped_share": 0.7703346028291621,
+  "n_events": 14704,
+  "stations_snapped_share": 0.9481737609792934,
+  "n_stations": 25161
+ },
  "water_quality": {
   "ammonium": {
    "load": {
@@ -1187,6 +1193,334 @@
       "rand_half_width": 0.04916259761855756,
       "rand_mean": 0.0010912347077572631,
       "rand_sd": 0.025368794214535712,
+      "estimate_inside_interval": false,
+      "fe_iterations_max": 18
+     }
+    },
+    "info_plants_under_2000_PE": {
+     "load": {
+      "rows_loaded": 234437,
+      "rows_without_cutoff": 0,
+      "rows_dropped_at_or_after_cutoff": 31521,
+      "rows_dropped_support_fraction_unit_or_missing": 1043,
+      "rows_nonpositive_dropped": 110,
+      "rows_remark_below_but_value_above_recorded_LQ_treated_as_quantified": 13647,
+      "station_years": 24990,
+      "stations": 6094,
+      "analyses": 201763,
+      "analyses_below_limit_share": 0.2872875601572142,
+      "limit_used_quantiles_mg_per_L_(0,10,50,90,100)": [
+       0.001,
+       0.02,
+       0.05,
+       0.1,
+       2.09
+      ]
+     },
+     "stack_build": {
+      "events_considered": 8949,
+      "events_in_design_a": 87,
+      "events_in_design_b": 529
+     },
+     "bar3_downstream_of_under2000_events": {
+      "downstream_station_years_before_events": 14492,
+      "stations": 3510,
+      "station_years_more_than_half_below_limit": 4195,
+      "share_station_years_more_than_half_below_limit": 0.289470052442727,
+      "share_of_all_analyses_below_limit_(info)": 0.2959879446854212,
+      "station_years_all_analyses_below_limit_(info)": 0.11847916091636765,
+      "limit_median_mg_per_L_(station_years_with_any_below)": 0.05
+     },
+     "a_upstream_controls": {
+      "label": "u2000/a",
+      "n_rows": 1507,
+      "n_stacks_events": 87,
+      "n_station_stack_pairs": 225,
+      "n_distinct_stations": 194,
+      "n_treated_station_stack_pairs": 105,
+      "n_control_station_stack_pairs": 120,
+      "clusters_with_variation": 87,
+      "estimate": -0.05041662860167398,
+      "se_cluster_plant": 0.047065267170188996,
+      "ci95_normal": [
+       -0.1426645522552444,
+       0.04183129505189645
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.10631755013455739,
+      "rand_p97.5": 0.11115624597652532,
+      "rand_centre": 0.002419347920983965,
+      "rand_half_width": 0.10873689805554135,
+      "rand_mean": -0.0005313372188047196,
+      "rand_sd": 0.05471653143933748,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 18
+     },
+     "b_later_downstream_controls": {
+      "label": "u2000/b",
+      "n_rows": 511621,
+      "n_stacks_events": 529,
+      "n_station_stack_pairs": 79590,
+      "n_distinct_stations": 735,
+      "n_treated_station_stack_pairs": 628,
+      "n_control_station_stack_pairs": 78962,
+      "clusters_with_variation": 523,
+      "estimate": -0.04654113362880362,
+      "se_cluster_plant": 0.02014420478066611,
+      "ci95_normal": [
+       -0.0860237749989092,
+       -0.007058492258698042
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.040978721238285394,
+      "rand_p97.5": 0.037315235652869726,
+      "rand_centre": -0.0018317427927078342,
+      "rand_half_width": 0.03914697844557756,
+      "rand_mean": -0.00019601165111156105,
+      "rand_sd": 0.019961932043070143,
+      "estimate_inside_interval": false,
+      "fe_iterations_max": 16
+     }
+    }
+   }
+  },
+  "bod5": {
+   "load": {
+    "rows_loaded": 133830,
+    "rows_without_cutoff": 0,
+    "rows_dropped_at_or_after_cutoff": 0,
+    "rows_dropped_support_fraction_unit_or_missing": 1133,
+    "rows_nonpositive_dropped": 25,
+    "rows_remark_below_but_value_above_recorded_LQ_treated_as_quantified": 10014,
+    "station_years": 16516,
+    "stations": 3616,
+    "analyses": 132672,
+    "analyses_below_limit_share": 0.22257145441389292,
+    "limit_used_quantiles_mg_per_L_(0,10,50,90,100)": [
+     0.05,
+     0.5,
+     2.0,
+     3.0,
+     34.0
+    ]
+   },
+   "bar3_primary_downstream_station_years": null,
+   "placebo": {
+    "main": {
+     "stack_build": {
+      "events_considered": 2050,
+      "events_in_design_a": 136,
+      "events_in_design_b": 357
+     },
+     "a_upstream_controls": {
+      "label": "bod5/main/a",
+      "n_rows": 3177,
+      "n_stacks_events": 136,
+      "n_station_stack_pairs": 441,
+      "n_distinct_stations": 409,
+      "n_treated_station_stack_pairs": 181,
+      "n_control_station_stack_pairs": 260,
+      "clusters_with_variation": 136,
+      "estimate": -0.003862282846637006,
+      "se_cluster_plant": 0.02756999004398812,
+      "ci95_normal": [
+       -0.05789946333285372,
+       0.05017489763957971
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.04656685173971265,
+      "rand_p97.5": 0.05081314149527292,
+      "rand_centre": 0.0021231448777801337,
+      "rand_half_width": 0.048689996617492785,
+      "rand_mean": 0.0009824123447929466,
+      "rand_sd": 0.02579106631799039,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 17
+     },
+     "b_later_downstream_controls": {
+      "label": "bod5/main/b",
+      "n_rows": 206015,
+      "n_stacks_events": 357,
+      "n_station_stack_pairs": 29588,
+      "n_distinct_stations": 506,
+      "n_treated_station_stack_pairs": 439,
+      "n_control_station_stack_pairs": 29149,
+      "clusters_with_variation": 352,
+      "estimate": -0.02412469207135794,
+      "se_cluster_plant": 0.015106607046174897,
+      "ci95_normal": [
+       -0.053733641881860736,
+       0.005484257739144856
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.03405820879827304,
+      "rand_p97.5": 0.029650832511209126,
+      "rand_centre": -0.002203688143531956,
+      "rand_half_width": 0.03185452065474108,
+      "rand_mean": 0.00018038195082953085,
+      "rand_sd": 0.016151685782155395,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 19
+     }
+    }
+   }
+  },
+  "orthophosphate": {
+   "load": {
+    "rows_loaded": 137799,
+    "rows_without_cutoff": 0,
+    "rows_dropped_at_or_after_cutoff": 0,
+    "rows_dropped_support_fraction_unit_or_missing": 741,
+    "rows_nonpositive_dropped": 0,
+    "rows_remark_below_but_value_above_recorded_LQ_treated_as_quantified": 11092,
+    "station_years": 16801,
+    "stations": 3701,
+    "analyses": 137058,
+    "analyses_below_limit_share": 0.18281311561528696,
+    "limit_used_quantiles_mg_per_L_(0,10,50,90,100)": [
+     0.005,
+     0.015,
+     0.05,
+     0.1,
+     1.25
+    ]
+   },
+   "bar3_primary_downstream_station_years": null,
+   "placebo": {
+    "main": {
+     "stack_build": {
+      "events_considered": 2050,
+      "events_in_design_a": 139,
+      "events_in_design_b": 359
+     },
+     "a_upstream_controls": {
+      "label": "orthophosphate/main/a",
+      "n_rows": 3259,
+      "n_stacks_events": 139,
+      "n_station_stack_pairs": 453,
+      "n_distinct_stations": 421,
+      "n_treated_station_stack_pairs": 185,
+      "n_control_station_stack_pairs": 268,
+      "clusters_with_variation": 139,
+      "estimate": 0.03494440671929262,
+      "se_cluster_plant": 0.02891675141935595,
+      "ci95_normal": [
+       -0.02173242606264504,
+       0.09162123950123029
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.06403915519268721,
+      "rand_p97.5": 0.06342220864050095,
+      "rand_centre": -0.0003084732760931311,
+      "rand_half_width": 0.06373068191659409,
+      "rand_mean": 0.0014145622681197478,
+      "rand_sd": 0.03322891516205831,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 17
+     },
+     "b_later_downstream_controls": {
+      "label": "orthophosphate/main/b",
+      "n_rows": 208120,
+      "n_stacks_events": 359,
+      "n_station_stack_pairs": 29903,
+      "n_distinct_stations": 514,
+      "n_treated_station_stack_pairs": 446,
+      "n_control_station_stack_pairs": 29457,
+      "clusters_with_variation": 354,
+      "estimate": 0.03573864833320935,
+      "se_cluster_plant": 0.023532366647710252,
+      "ci95_normal": [
+       -0.010384790296302744,
+       0.08186208696272143
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.06115800514344684,
+      "rand_p97.5": 0.05791046979420432,
+      "rand_centre": -0.0016237676746212598,
+      "rand_half_width": 0.05953423746882558,
+      "rand_mean": -0.000775947023443579,
+      "rand_sd": 0.02919074913856433,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 18
+     }
+    }
+   }
+  },
+  "total_phosphorus": {
+   "load": {
+    "rows_loaded": 133590,
+    "rows_without_cutoff": 0,
+    "rows_dropped_at_or_after_cutoff": 0,
+    "rows_dropped_support_fraction_unit_or_missing": 2754,
+    "rows_nonpositive_dropped": 0,
+    "rows_remark_below_but_value_above_recorded_LQ_treated_as_quantified": 9746,
+    "station_years": 15604,
+    "stations": 3165,
+    "analyses": 130836,
+    "analyses_below_limit_share": 0.16211134550123818,
+    "limit_used_quantiles_mg_per_L_(0,10,50,90,100)": [
+     0.005,
+     0.02,
+     0.05,
+     0.1,
+     1.0
+    ]
+   },
+   "bar3_primary_downstream_station_years": null,
+   "placebo": {
+    "main": {
+     "stack_build": {
+      "events_considered": 2050,
+      "events_in_design_a": 137,
+      "events_in_design_b": 354
+     },
+     "a_upstream_controls": {
+      "label": "total_phosphorus/main/a",
+      "n_rows": 3191,
+      "n_stacks_events": 137,
+      "n_station_stack_pairs": 443,
+      "n_distinct_stations": 411,
+      "n_treated_station_stack_pairs": 182,
+      "n_control_station_stack_pairs": 261,
+      "clusters_with_variation": 137,
+      "estimate": 0.032789000042782686,
+      "se_cluster_plant": 0.0280473254133601,
+      "ci95_normal": [
+       -0.02218375776740311,
+       0.08776175785296848
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.05317716235548967,
+      "rand_p97.5": 0.05148514182710844,
+      "rand_centre": -0.000846010264190615,
+      "rand_half_width": 0.05233115209129906,
+      "rand_mean": -0.0003558992600860778,
+      "rand_sd": 0.0274434946247919,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 17
+     },
+     "b_later_downstream_controls": {
+      "label": "total_phosphorus/main/b",
+      "n_rows": 199941,
+      "n_stacks_events": 354,
+      "n_station_stack_pairs": 28658,
+      "n_distinct_stations": 502,
+      "n_treated_station_stack_pairs": 438,
+      "n_control_station_stack_pairs": 28220,
+      "clusters_with_variation": 349,
+      "estimate": 0.06846067408765895,
+      "se_cluster_plant": 0.018148250564961835,
+      "ci95_normal": [
+       0.03289010298033375,
+       0.10403124519498415
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.03870391201482041,
+      "rand_p97.5": 0.03865463238949372,
+      "rand_centre": -2.463981266334278e-05,
+      "rand_half_width": 0.03867927220215707,
+      "rand_mean": -0.0006689532940785257,
+      "rand_sd": 0.019912274826034835,
       "estimate_inside_interval": false,
       "fe_iterations_max": 18
      }
