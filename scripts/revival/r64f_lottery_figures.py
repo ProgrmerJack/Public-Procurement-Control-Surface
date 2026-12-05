@@ -75,9 +75,9 @@ def figure1():
     x = list(range(len(q)))
     pct = lambda col: (d[col] * 100).tolist()
     series = [  # (column, colour, dashed, label stem)
-        ("a_share_selected", BLUE, False, "Selected: in service"),
+        ("a_share_selected", BLUE, False, "Selected: delivered"),
         ("b_share_selected", BLUE, True, "Selected: any stage"),
-        ("a_share_non_selected", ORANGE, False, "Not selected: in service"),
+        ("a_share_non_selected", ORANGE, False, "Not selected: delivered"),
         ("b_share_non_selected", ORANGE, True, "Not selected: any stage"),
     ]
 
@@ -179,7 +179,7 @@ def figure2():
     axR.set_xlabel("Published benefit per bus (thousand 2022 US$)")
 
     for xv, text, ha, dx, yt in [(cost, "Extra lifetime cost of an\nelectric bus, $156,000", "left", 6, 4.5),
-                             (fed, "Federal outlay per\nadditional bus, $462,000", "right", -6, 2.0)]:
+                             (fed, "Federal award per\nadditional bus, $462,000", "right", -6, 2.0)]:
         axR.axvline(xv, color=INK2, linewidth=0.8, zorder=2)
         axR.text(xv + dx, yt, text, fontsize=7, color=INK, ha=ha, va="center", linespacing=1.25)
 
