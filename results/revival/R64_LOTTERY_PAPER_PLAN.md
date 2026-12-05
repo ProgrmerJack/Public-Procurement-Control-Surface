@@ -246,3 +246,38 @@ standard error, as in R54b. A bus is dated by the dataset's own stage dates; a b
 reached is counted from the last recorded quarter only, and the number of such buses is reported by arm. No test
 beyond the R54b difference each quarter; no new sample. If stage dates are missing for more than a quarter of the
 buses in either arm, the series is reported as unusable and no figure is drawn.
+
+## R65 amendment, 2026-12-05, after reading the published values and before any lottery quantity by county class
+What could be read (`research_notes/School bus lottery inputs/benefit_values.md`; the supplement and datasets were
+behind a browser check and were not opened):
+* per bus, average 2017 fleet, health benefit by county class: 85,800 (large central metro), 43,200 (large fringe),
+  39,600 (medium), 26,400 (small), 20,400 (micropolitan), 16,800 (non-core); climate 40,400 in every class; 2022
+  dollars; health discounted at 3%, climate at 2% with the agency's social cost of CO2 (about USD 228–282 per tonne);
+* per mile, by replaced-bus model year (2005, 2010, 2020, 2017 fleet) and the same six classes, base case and the
+  paper's higher-toxicity sensitivity;
+* per bus for model year 2005 in large central metro: 207,200;
+* the paper's incremental lifetime cost of an electric over a diesel bus: USD 156,000;
+* the health benefit covers ambient fine particles only, not children riding the bus;
+* the classification is the national health-statistics urban–rural scheme, 2013 edition (file on disk).
+
+The stop rule's condition is met for the 2017 fleet average (per bus, by class, quoted). For model years 2005 and
+2010 the per-bus values by class are not printed, only the per-mile values. **Amendment, fixed now:**
+1. Per-bus health benefit for model years 2005 and 2010 = published per-mile value × 156,214 miles, the median of
+   the eight ratios of published per-bus to published per-mile values (seven for the 2017 fleet, one for model
+   year 2005; range 152,727–158,400). Labelled "derived from published values". Climate 40,400 per bus throughout.
+2. Vintage cases: model year 2010 and model year 2005 as the bracket for the programme's rule (replaced buses of
+   2010 or older), and the 2017 fleet average. The paper's higher-toxicity values as a labelled sensitivity. No
+   other case.
+3. District to class: the district's county in the federal directory, joined to the 2013 scheme. Districts whose
+   county cannot be joined are counted and left out.
+4. Additional buses by class: within each of the six classes, mean buses delivered or operating among selected
+   districts minus the mean among non-selected, times the number of selected districts (raw, not state-adjusted,
+   because cells are small); the six are also shown rescaled to sum to the state-adjusted total (4.8157 × 365). The
+   count of selected and non-selected districts per class is reported, and a four-group pooling (large metro;
+   medium and small metro; micropolitan; non-core) as a check.
+5. Outputs: published benefit per additional bus, overall (weighted by additional buses) and by class, for each
+   vintage case; set against (a) federal dollars per additional bus (462,369; interval; and 526,000 on the
+   any-stage reading) and (b) the paper's incremental cost of 156,000; share of additional buses and of the
+   non-selected group's buses by class.
+6. One stated mismatch, not adjusted: the paper assumes 14,084 miles a year where the programme's own figure is
+   10,000; a single sensitivity scales the benefit by 10,000 / 14,084.
