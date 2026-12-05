@@ -114,5 +114,99 @@
  },
  "n_disagreements": 11,
  "n_unadjudicated": 0,
- "n_adjudicated": 16
+ "n_adjudicated": 16,
+ "china": {
+  "n_tools_frame": 9,
+  "coded_A": 9,
+  "coded_B": 9,
+  "agreement": {
+   "text_found": {
+    "n": 9,
+    "pct_agree": 100.0,
+    "kappa": NaN
+   },
+   "in_force_ref": {
+    "n": 9,
+    "pct_agree": 88.9,
+    "kappa": 0.0
+   },
+   "binding_on_buyers": {
+    "n": 9,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "env_requirement": {
+    "n": 8,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "numeric": {
+    "n": 8,
+    "pct_agree": 100.0,
+    "kappa": 1.0
+   },
+   "scope_env": {
+    "vehicles": {
+     "n": 3,
+     "pct_agree": 100.0,
+     "kappa": 1.0
+    },
+    "construction": {
+     "n": 3,
+     "pct_agree": 100.0,
+     "kappa": 1.0
+    },
+    "equipment": {
+     "n": 3,
+     "pct_agree": 66.7,
+     "kappa": 0.4
+    }
+   },
+   "scope_numeric": {
+    "vehicles": {
+     "n": 3,
+     "pct_agree": 100.0,
+     "kappa": 1.0
+    },
+    "construction": {
+     "n": 3,
+     "pct_agree": 100.0,
+     "kappa": 1.0
+    },
+    "equipment": {
+     "n": 3,
+     "pct_agree": 66.7,
+     "kappa": 0.4
+    }
+   },
+   "tiers": {
+    "n": 9,
+    "pct_agree": 100.0
+   }
+  },
+  "n_disagreements": 3,
+  "n_unadjudicated": 0,
+  "n_adjudicated_rows": 3,
+  "disagreements": [
+   [
+    "china#9",
+    "in_force_ref",
+    "0",
+    "1"
+   ],
+   [
+    "china#4",
+    "scope_env",
+    "construction;equipment",
+    "construction"
+   ],
+   [
+    "china#4",
+    "scope_numeric",
+    "construction;equipment",
+    "construction"
+   ]
+  ]
+ },
+ "n_unadjudicated_all": 0
 }

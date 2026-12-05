@@ -180,9 +180,9 @@ The "numeric threshold above pre-rule practice" layer is reported as three neste
 "binds" verdict; plus "partly"; plus rules with no baseline found ("unknown"). Rules judged slack are outside
 all three.
 
-### The 13 tools with no text found
-Bounded, not imputed: the funnel is recomputed with all 13 coded 0 at every layer (the reported case) and with
-all 13 coded as the law-firm majority coded them in the surveys.
+### The 14 tools with no text found (count corrected from 13 on 2026-12-05; the frame has 14)
+Bounded, not imputed: the funnel is recomputed with all 14 coded 0 at every layer (the reported case) and with
+all 14 coded as the law-firm majority coded them in the surveys.
 
 ### Verdict rule for "above pre-rule practice" (added 2026-12-05, before the baselines are re-sourced)
 Written after the first baselines were seen, so it is post hoc; it is fixed here before any figure is re-sourced.
