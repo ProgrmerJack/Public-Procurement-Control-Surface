@@ -39,3 +39,15 @@ did not. Renewal dates were set by earlier contract lengths, before anyone knew 
   1.5 times those notified in 2020-01..2021-06, with a first-stage F above 20 using buyer-clustered errors.
 * No cohort difference in pre-2022 covariates larger than 0.2 standard deviations after region fixed effects.
 * Fixed-price share of the "locked" cohort at least two thirds (an indexed contract does not shield).
+
+## Design-phase result (2026-12-05; outcome never loaded; `results/revival/r50_design_phase.json`): all four stop rules fail
+* Contracts: 6,509 French electricity-supply awards 2018–2025 from 1,973 buyers.
+* Cohorts: 237 communes renewed during the spike and 36 locked (bar 1,000 each). Only 2.9% of communes have a usable
+  contract date; 0.3% of communes with 6–9 employees. None of the 15 largest syndicates publishes a member list.
+* Price: a unit price can be computed for 20 awards (0.3%); no first stage.
+* Balance: differences up to 0.49 standard deviations. Price form unknown for 99.7% of awards.
+* Diagnosis: public notices cannot show which contract covers a small commune or at what price. The question (did
+  price exposure drive switch-off?) is not answered either way. This design is closed.
+* What the phase found that opens another route: grid operators publish metered annual electricity use by commune
+  and activity code. With the commune accounts this could give each commune's realised price per kWh, which is the
+  exposure itself. That is taken up as a separate design (R51).

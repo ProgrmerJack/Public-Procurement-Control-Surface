@@ -229,3 +229,8 @@ Rule: a size-band contrast is not an eligibility test; require a local discontin
 Tried: R48 gate on pre-2016 data; sales register by product class, Hub'Eau glyphosate at 2,631 stations, urban-vs-rural placebo.
 Failed: professional non-farm use was 268 t of 66,000 t in 2015 and had already fallen 68% since 2008 with no relative decline in urban streams (placebo +0.05 log, SE 0.04); expected effect ≈ 0.1–0.35 log vs detectable 0.11; no national list of early-adopter communes.
 Rule: not dead; needs purchase data by buyer postcode (official files blocked here) and regional early-adopter lists; as it stands it can only show full compliance on a tiny base.
+
+## 2026-12-05 — Lighting × contract-renewal timing from public notices: closed in the outcome-blind design phase
+Tried: R50; 6,509 French electricity-supply awards (TED, eForms, DECP) to date each commune's contract renewal; outcome masked.
+Failed: usable contract date for 2.9% of communes (0.3% of small ones), 36 communes in the "locked" cohort, unit price for 0.3% of awards; syndicates publish no member lists.
+Rule: notices cannot assign a contract or price to small communes; measure realised price (spending ÷ metered kWh) or obtain syndicate member lists and price schedules from the syndicates.
