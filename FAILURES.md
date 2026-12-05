@@ -224,3 +224,8 @@ Rule: municipal waste designs need the national contract register (ANAC, not rea
 Tried: R49, pre-specified; 7,819 classifiable communes, 6–9 vs 10–19 employees (tariff line), Cerema satellite switch-off dates; gate passed on pre-2022 data.
 Failed: fake line at 20 employees gives the same contrast (+7.1 vs +6.8 points), no jump near the line (+0.4, SE 2.5), first stage negative; switch-off simply rises with commune size.
 Rule: a size-band contrast is not an eligibility test; require a local discontinuity and a placebo line before reading it, and never use post-response spending as a first stage.
+
+## 2026-12-05 — France's 2017 pesticide ban for public bodies → stream concentrations: parked at the gate (question open)
+Tried: R48 gate on pre-2016 data; sales register by product class, Hub'Eau glyphosate at 2,631 stations, urban-vs-rural placebo.
+Failed: professional non-farm use was 268 t of 66,000 t in 2015 and had already fallen 68% since 2008 with no relative decline in urban streams (placebo +0.05 log, SE 0.04); expected effect ≈ 0.1–0.35 log vs detectable 0.11; no national list of early-adopter communes.
+Rule: not dead; needs purchase data by buyer postcode (official files blocked here) and regional early-adopter lists; as it stands it can only show full compliance on a tiny base.

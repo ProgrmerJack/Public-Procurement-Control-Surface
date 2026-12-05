@@ -1,0 +1,1528 @@
+{
+ "run_date": "2026-12-05",
+ "plan": "results/revival/R50_LIGHTING_CONTRACT_TIMING_DESIGN_PHASE.md",
+ "outcome_data_loaded": "none (no night-light, radiance, switch-off or class-code file is read by this script)",
+ "pre_stated_interpretations": {
+  "notification_date": "DECP dateNotification; TED CAN contract award date (DT_AWARD) else dispatch date; eForms contract conclusion date else dispatch date",
+  "supply_start": "given start date when present and within [-12, +36] months of notification, else computed = notification date",
+  "end_date": "given end date, else start + duration in months - 1 day",
+  "cohort_R": "commune with an award whose start is in 2022-07-01..2023-06-30",
+  "cohort_L": "commune with an award notified before 2021-09-01 whose end is on/after 2023-12-01",
+  "both": "a commune in both is 'conflict' and belongs to neither cohort",
+  "independent_buyer": "a commune buying alone = itself; a group (notice co-buyers, syndicate list) = the lead/coordinator once",
+  "stop_rule_2_population": "awards of the three buyer types commune, intercommunal body, energy syndicate",
+  "stop_rule_3_primary": "region-FE standardised difference on log variables (raw units reported); judged on max |diff| across the six covariates",
+  "stop_rule_4": "judged on the text rule: PASS needs fixed/(fixed+indexed) >= 2/3 among locked-cohort awards AND at least 30 classified awards; with fewer, 'not decidable' counts as FAIL. The DECP structured price-type field is reported next to it"
+ },
+ "build_log": {
+  "ted_can_counts_by_file_year": {
+   "2017": {
+    "fr_rows_any_0931": 592,
+    "main": 311
+   },
+   "2018": {
+    "fr_rows_any_0931": 741,
+    "main": 390
+   },
+   "2019": {
+    "fr_rows_any_0931": 988,
+    "main": 527
+   },
+   "2020": {
+    "fr_rows_any_0931": 807,
+    "main": 491
+   },
+   "2021": {
+    "fr_rows_any_0931": 895,
+    "main": 572
+   },
+   "2022": {
+    "fr_rows_any_0931": 737,
+    "main": 462
+   },
+   "2023": {
+    "fr_rows_any_0931": 677,
+    "main": 428
+   }
+  },
+  "ted_excluded_works_or_equipment_text": 117,
+  "ted_rows_before_filter": 2481,
+  "ted_excluded_non_supply_type_main_cpv0931": 159,
+  "ted_excluded_additional_cpv_only_without_elec_text": 94,
+  "eforms_api": {
+   "api_notices": 462,
+   "legacy_format_notices_skipped": 17
+  },
+  "eforms_rows_before_filter": 2211,
+  "eforms_excluded_works_or_equipment_text": 90,
+  "eforms_excluded_other": 1720,
+  "decp_dedup": {
+   "decp_cpv0931_records": 8642,
+   "after_buyer_id_dedup": 8126,
+   "after_content_dedup": 6714
+  },
+  "decp_excluded_cpv0931_but_object_not_electricity": 955,
+  "decp_excluded_works_or_equipment_text": 1194,
+  "decp_excluded_examples": [
+   "OP21477D_LOUIS ARMAND BRECH (56)_R\u00e9novation salles externat_LCLOR2026-132 : Compl\u00e9ment \u00e9lectricit\u00e9 et appareillage",
+   "Engagement de contribution \u2013 Branchement individuel.",
+   "OP20H4IG - JEAN MAC\u00c9 LANESTER (56) \u2013 R\u00e9fection Digue et bassin EP/D\u00e9voiement et r\u00e9fection r\u00e9seaux - Lettre de commande n\u00b0LCLOR/2025/095 - D\u00e9pannage alimentation du lave-vaisselle",
+   "Travaux d'entretien, de grosses r\u00e9parations et de mise en conformit\u00e9 des b\u00e2timents de la Ville de Vannes et du CCAS de Vannes - Electricit\u00e9",
+   "Engagement de contribution \u2013 Extension individuelle.",
+   "R\u00e9habilitation du groupe scolaire Jules Ferry \u00e0 Liffr\u00e9 - Lots 2 \u00e0 14 - Electricit\u00e9 - Courants forts - courants faibles",
+   "R\u00e9habilitation de l\u2019Ancienne Tr\u00e9sorerie de Lannion en Office de Tourisme\nLe programme de restauration et d\u2019am\u00e9nagement comprend les grandes lignes suivantes : \n- D\u00e9molition des annexes au RDC (b\u00e2timents D, E, F) \n- R\u00e9novation du b\u00e2timent historique (B\u00e2timents A et B) \n- Construction d\u2019une extension - ELECTRICITE CFO/CFA",
+   "23-CT-SEMBZH-096 | OP21NPXU \u2013 CT_Lyc\u00e9e Le Gros Ch\u00eane \u2013 Pontivy \u2013 (56) \u2013 Remplacement du SSI du b\u00e2timent B Lot unique Electricit\u00e9 ",
+   "R\u00e9alisation des travaux d\u2019enfouissement des r\u00e9seaux de distribution publique d\u2019\u00e9lectricit\u00e9, de communications \u00e9lectroniques et d\u2019\u00e9clairage public sur le territoire du SIPPEREC - Avenue de la R\u00e9publique, rue du 11 novembre 1918, quai Fernand Saguet, rue Fernet, rue Gabriel P\u00e9ri, rue Jean Jaur\u00e8s - TSMAISO251\n",
+   "R\u00e9alisation des travaux d\u2019enfouissement des r\u00e9seaux de distribution publique d\u2019\u00e9lectricit\u00e9, de communications \u00e9lectroniques et d\u2019\u00e9clairage public sur le territoire du SIPPEREC - Rues du Parc et Hoche \u00e0 Noisy-le-Sec (93) - Op\u00e9ration G93TR12001-Lot 4",
+   "Travaux de r\u00e9habilitation de l\u2019\u00e9cole du Maine Gagnaud pour l\u2019implantation de l\u2019\u00e9cole de la Deuxi\u00e8me chance \u00e0 Ruelle sur Touvre \u2013 15 lots - Lot 12 : Electricit\u00e9 \u2013 Courants forts et faibles \u2013 SSI",
+   "D\u00e9pose d'un branchement \u00e9lectrique de l'immeuble sis \u00e0 LEMBEYE (64350), 5 rue de la Gare",
+   "R\u00e9alisation des travaux d\u2019enfouissement des r\u00e9seaux de distribution publique d\u2019\u00e9lectricit\u00e9, de communications \u00e9lectroniques et d\u2019\u00e9clairage public sur le territoire du SIPPEREC - Route de Marolles \u00e0 Santeny (94) - Op\u00e9ration TSSANTE251",
+   "Suppression branchement \u00e9lectrique du CENTRAKOR sis \u00e0 NAY (64800), Place du Marcadieu",
+   "Les stipulations de la consultation fixent les modalit\u00e9s de passation du march\u00e9 public concernant les travaux de : \nR\u00e9novation et extension de l\u2019\u00e9cole Charles-Perrault - ELECTRICITE"
+  ],
+  "rows_all_sources_before_date_filter": {
+   "DECP": 4565,
+   "TED_CAN": 2111,
+   "EFORMS": 491
+  },
+  "rows_after_date_filter_2018_2025": {
+   "DECP": 4332,
+   "TED_CAN": 1918,
+   "EFORMS": 491
+  },
+  "sirene_category_lookup": {
+   "sirens_requested_from_cache_or_api": 514,
+   "not_found": 1
+  },
+  "volume_text_rejections": {
+   "rejected_threshold_context": 24,
+   "rejected_per_year_no_duration": 21,
+   "rejected_several_figures": 20,
+   "rejected_period_unspecified": 11,
+   "rejected_36kwh_is_36kva": 10
+  },
+  "cross_source_duplicates": {
+   "EFORMS|date30_value_missing": 37,
+   "EFORMS|value3pct_date90": 39,
+   "TED_CAN|value3pct_date90": 138,
+   "TED_CAN|date30_value_missing": 18
+  },
+  "rows_before_cross_dedup": 6741,
+  "rows_after_cross_dedup": 6509
+ },
+ "structural_siren_insee_check": {
+  "communes_checked": 34408,
+  "agree": 29590,
+  "share_agree": 0.8599744245524297,
+  "siren_starts_21_share_of_ofgl": 0.9744121521257813
+ },
+ "table": {
+  "rows": 6509,
+  "distinct_buyer_sirens": 1973,
+  "by_primary_source": {
+   "DECP": 4332,
+   "TED_CAN": 1762,
+   "EFORMS": 415
+  },
+  "by_source_membership": {
+   "DECP": 4100,
+   "TED_CAN": 1762,
+   "EFORMS": 415,
+   "DECP+TED_CAN": 156,
+   "DECP+EFORMS": 76
+  },
+  "by_year": {
+   "2018": 320,
+   "2019": 544,
+   "2020": 676,
+   "2021": 740,
+   "2022": 797,
+   "2023": 960,
+   "2024": 1331,
+   "2025": 1141
+  },
+  "by_buyer_type": {
+   "commune": 2724,
+   "other": 1867,
+   "intercommunal": 1057,
+   "energy_syndicate": 568,
+   "other_syndicate": 293
+  },
+  "by_year_x_buyer_type": {
+   "2018": {
+    "other": 150,
+    "commune": 103,
+    "intercommunal": 35,
+    "energy_syndicate": 22,
+    "other_syndicate": 10
+   },
+   "2019": {
+    "other": 190,
+    "commune": 167,
+    "energy_syndicate": 102,
+    "intercommunal": 62,
+    "other_syndicate": 23
+   },
+   "2020": {
+    "other": 280,
+    "commune": 230,
+    "intercommunal": 91,
+    "energy_syndicate": 55,
+    "other_syndicate": 20
+   },
+   "2021": {
+    "commune": 291,
+    "other": 231,
+    "intercommunal": 118,
+    "energy_syndicate": 75,
+    "other_syndicate": 25
+   },
+   "2022": {
+    "commune": 333,
+    "other": 246,
+    "intercommunal": 144,
+    "energy_syndicate": 49,
+    "other_syndicate": 25
+   },
+   "2023": {
+    "commune": 423,
+    "other": 245,
+    "intercommunal": 165,
+    "energy_syndicate": 69,
+    "other_syndicate": 58
+   },
+   "2024": {
+    "commune": 648,
+    "other": 271,
+    "intercommunal": 230,
+    "energy_syndicate": 121,
+    "other_syndicate": 61
+   },
+   "2025": {
+    "commune": 529,
+    "other": 254,
+    "intercommunal": 212,
+    "energy_syndicate": 75,
+    "other_syndicate": 71
+   }
+  },
+  "by_source_x_buyer_type": {
+   "DECP": {
+    "commune": 2225,
+    "other": 847,
+    "intercommunal": 743,
+    "energy_syndicate": 299,
+    "other_syndicate": 218
+   },
+   "EFORMS": {
+    "other": 178,
+    "intercommunal": 87,
+    "commune": 80,
+    "energy_syndicate": 48,
+    "other_syndicate": 22
+   },
+   "TED_CAN": {
+    "other": 842,
+    "commune": 419,
+    "intercommunal": 227,
+    "energy_syndicate": 221,
+    "other_syndicate": 53
+   }
+  },
+  "buyer_type_method": {
+   "siren_commune_list": 2436,
+   "siren_banatic": 1570,
+   "siren_sirene_category": 1274,
+   "name_regex": 1202,
+   "siren_sirene_category+legal_name_energy": 22,
+   "siren_sirene_category_NOTFOUND": 5
+  },
+  "nature": {
+   "March\u00e9": 4344,
+   "Accord-cadre": 1752,
+   "March\u00e9 subs\u00e9quent": 399,
+   "March\u00e9 de partenariat": 14
+  },
+  "lot_structure": {
+   "single_lot_or_na": 5084,
+   "multi_lot": 1425
+  },
+  "multi_buyer_rows": 400,
+  "id_status_by_source": {
+   "DECP": {
+    "ok": 4332
+   },
+   "EFORMS": {
+    "ok": 263,
+    "no_valid_id": 152
+   },
+   "TED_CAN": {
+    "missing": 938,
+    "ok": 712,
+    "bad_length": 112
+   }
+  },
+  "field_coverage": {
+   "buyer_name": {
+    "all": 2410,
+    "share_all": 0.3702565678291596,
+    "commune": 588,
+    "intercommunal": 354,
+    "energy_syndicate": 273,
+    "plan_population_share": 0.27937456886640605
+   },
+   "buyer_siren_valid": {
+    "all": 5307,
+    "share_all": 0.8153326163773237,
+    "commune": 2436,
+    "intercommunal": 912,
+    "energy_syndicate": 443,
+    "plan_population_share": 0.8716946424465394
+   },
+   "buyer_siret_14": {
+    "all": 5275,
+    "share_all": 0.8104163465970196,
+    "commune": 2431,
+    "intercommunal": 911,
+    "energy_syndicate": 442,
+    "plan_population_share": 0.8700850770292021
+   },
+   "notification_date": {
+    "all": 6509,
+    "share_all": 1.0,
+    "commune": 2724,
+    "intercommunal": 1057,
+    "energy_syndicate": 568,
+    "plan_population_share": 1.0
+   },
+   "duration_given_or_derived": {
+    "all": 4560,
+    "share_all": 0.7005684436933477,
+    "commune": 2270,
+    "intercommunal": 779,
+    "energy_syndicate": 328,
+    "plan_population_share": 0.7765003449068751
+   },
+   "duration_given_in_source": {
+    "all": 4481,
+    "share_all": 0.6884314026732217,
+    "commune": 2254,
+    "intercommunal": 765,
+    "energy_syndicate": 322,
+    "plan_population_share": 0.7682225799034261
+   },
+   "start_given": {
+    "all": 170,
+    "share_all": 0.026117683207866033,
+    "commune": 36,
+    "intercommunal": 35,
+    "energy_syndicate": 19,
+    "plan_population_share": 0.02069441250862267
+   },
+   "end_given": {
+    "all": 101,
+    "share_all": 0.015516976494085113,
+    "commune": 24,
+    "intercommunal": 19,
+    "energy_syndicate": 14,
+    "plan_population_share": 0.013106461255461025
+   },
+   "end_computable": {
+    "all": 4560,
+    "share_all": 0.7005684436933477,
+    "commune": 2270,
+    "intercommunal": 779,
+    "energy_syndicate": 328,
+    "plan_population_share": 0.7765003449068751
+   },
+   "value_eur": {
+    "all": 6117,
+    "share_all": 0.9397756951912736,
+    "commune": 2666,
+    "intercommunal": 988,
+    "energy_syndicate": 529,
+    "plan_population_share": 0.9618303058174293
+   },
+   "value_not_ceiling_not_implausible": {
+    "all": 5633,
+    "share_all": 0.8654171147641727,
+    "commune": 2466,
+    "intercommunal": 910,
+    "energy_syndicate": 445,
+    "plan_population_share": 0.8785927799494136
+   },
+   "volume_mwh": {
+    "all": 28,
+    "share_all": 0.00430173605776617,
+    "commune": 5,
+    "intercommunal": 3,
+    "energy_syndicate": 4,
+    "plan_population_share": 0.0027592550011496897
+   },
+   "price_form_text_fixed_or_indexed": {
+    "all": 20,
+    "share_all": 0.0030726686126901215,
+    "commune": 6,
+    "intercommunal": 4,
+    "energy_syndicate": 0,
+    "plan_population_share": 0.002299379167624741
+   },
+   "price_form_decp_structured": {
+    "all": 4296,
+    "share_all": 0.6600092180058381,
+    "commune": 2220,
+    "intercommunal": 742,
+    "energy_syndicate": 272,
+    "plan_population_share": 0.7436192228098414
+   }
+  },
+  "duration_months_quartiles_given": {
+   "0.1": 11.0,
+   "0.25": 12.0,
+   "0.5": 24.0,
+   "0.75": 36.0,
+   "0.9": 48.0
+  },
+  "duration_raw_gt_120_or_le_0_set_missing_decp": 10,
+  "price_form_text": {
+   "unclear": 6489,
+   "indexed": 17,
+   "fixed": 3
+  },
+  "price_form_text_rule_detail": {
+   "text_no_price_word": 6235,
+   "no_text": 249,
+   "text_indexed": 17,
+   "text_both": 5,
+   "text_fixed": 3
+  },
+  "price_form_struct_decp": {
+   "nan": 2213,
+   "fixed": 2180,
+   "indexed": 1581,
+   "updatable": 500,
+   "mixed": 35
+  },
+  "price_form_text_x_struct": {
+   "fixed": {
+    "fixed": 2,
+    "indexed": 0,
+    "mixed": 0,
+    "none": 1,
+    "updatable": 0
+   },
+   "indexed": {
+    "fixed": 6,
+    "indexed": 1,
+    "mixed": 0,
+    "none": 10,
+    "updatable": 0
+   },
+   "unclear": {
+    "fixed": 2172,
+    "indexed": 1580,
+    "mixed": 35,
+    "none": 2202,
+    "updatable": 500
+   }
+  }
+ },
+ "price_form_rules": {
+  "FIXED_PAT": "prix (?:ferme|fixe|fige|bloque|garanti|verrouille)s?\\b|tarif(?:s)? (?:ferme|fixe)s?\\b|offre (?:a )?prix (?:ferme|fixe)|(?:ferme|fixe) et definitif|prix definitif ferme|fixe sur la duree|\\bprix ferme\\b|\\bferme non revisable",
+  "INDEX_PAT": "\\bindex|\\brevisables?\\b|\\brevision|prix de marche|prix spot|\\bspot\\b|cotation|\\bepex\\b|prix variable|formule (?:de prix|d actualisation|de revision)|prix evolutif|prix mobile|prix indexe|evolution des prix|tarif reglemente indexe|base sur les prix de marche|marche de gros|\\bcal\\s?\\d{2}\\b|cours de bourse",
+  "NEG_INDEX_(counts as fixed marker)": "non revisable|sans revision|non indexe|sans indexation|ni revisable|non actualisable|non revisables|prix non variable",
+  "logic": "text normalised (lower case, accents removed); negated-index phrases count as fixed and are removed; fixed only -> fixed; index only -> indexed; both or neither -> unclear; DECP structured field: ferme -> fixed, revisable -> indexed, actualisable alone -> updatable"
+ },
+ "hand_check_price_form": {
+  "sample_file": "/home/user/zdata/fr_lighting/contracts/hand_check_price_form_sample.csv",
+  "rows_with_text_ge_20_chars": 5689,
+  "rows_without_usable_text": 820,
+  "n_A": 40,
+  "n_B": 20,
+  "B_pool_size": 20,
+  "A_labelled": 40,
+  "A_errors": 0,
+  "A_error_rate": 0.0,
+  "A_confusion": {
+   "rule=unclear|hand=unclear": 40
+  },
+  "B_labelled": 20,
+  "B_errors": 1,
+  "B_error_rate": 0.05,
+  "B_confusion": {
+   "rule=indexed|hand=indexed": 16,
+   "rule=fixed|hand=fixed": 3,
+   "rule=indexed|hand=unclear": 1
+  },
+  "A_hand_labelled_fixed_or_indexed": 0,
+  "A_of_which_rule_found_correctly": 0
+ },
+ "links": {
+  "stats": {
+   "set_a_rows": 2404,
+   "multi_buyer_rows": 400,
+   "cobuyer_commune_like_names": 1108,
+   "cobuyer_resolved_name_dept_unique": 313,
+   "cobuyer_unresolved_no_unique_match": 139,
+   "cobuyer_unresolved_no_dept": 656
+  },
+  "by_via": {
+   "territory_flag": 134889,
+   "direct": 2404,
+   "notice_cobuyer": 340
+  },
+  "by_via_method": {
+   "direct|siren": 2404,
+   "notice_cobuyer|name_dept_unique": 307,
+   "notice_cobuyer|siren_in_notice": 33,
+   "territory_flag|banatic_member": 134889
+  }
+ },
+ "syndicate_scout": {
+  "energy_syndicates_with_siren_in_table": 52,
+  "top15_sirens_by_value": [
+   "257500041",
+   "253303473",
+   "251301545",
+   "200050425",
+   "255601106",
+   "200082477",
+   "200026789",
+   "250100211",
+   "254901309",
+   "253804025",
+   "252601026",
+   "250300233",
+   "253401699",
+   "255801185",
+   "252901145"
+  ],
+  "scouted_sirens": [
+   "257500041",
+   "253303473",
+   "251301545",
+   "200050425",
+   "255601106",
+   "200082477",
+   "200026789",
+   "250100211",
+   "254901309",
+   "253804025",
+   "252601026",
+   "250300233",
+   "253401699",
+   "255801185",
+   "252901145"
+  ],
+  "scouted_equals_top15": true,
+  "member_lists_found": 0,
+  "results": [
+   {
+    "siren": "257500041",
+    "name": "SIPPEREC",
+    "result": "no member list in page text (members map is interactive; constitutive act and model deliberation PDFs linked but not opened)",
+    "opened": [
+     "https://www.sipperec.fr",
+     "https://www.sipperec.fr/le-groupement-de-commande-electricite/",
+     "https://www.sipperec.fr/portail-sig/carte-des-adherents/"
+    ]
+   },
+   {
+    "siren": "253303473",
+    "name": "SDEEG (Gironde)",
+    "result": "site unavailable (503); search found no list",
+    "opened": [
+     "https://www.sdeeg33.fr (HTTP 503)",
+     "web search only: no published list found"
+    ]
+   },
+   {
+    "siren": "251301545",
+    "name": "Territoire d'energie Bouches-du-Rhone (SMED13)",
+    "result": "page gives only a count (240 members, 2025); no names; map page not opened",
+    "opened": [
+     "https://www.te13.fr/",
+     "https://www.te13.fr/le-groupement-de-commandes-dachat-denergie/"
+    ]
+   },
+   {
+    "siren": "200050425",
+    "name": "SDE35 (Ille-et-Vilaine)",
+    "result": "count only (362 members, open to all public bodies); no list",
+    "opened": [
+     "https://www.sde35.fr",
+     "https://www.sde35.fr/groupement-dachats",
+     "https://www.sde35.fr/groupement-dachat-energies"
+    ]
+   },
+   {
+    "siren": "255601106",
+    "name": "SDEM (Morbihan)",
+    "result": "host not reachable from session network; not pursued",
+    "opened": [
+     "https://www.sdem56.fr (host did not resolve in this session)"
+    ]
+   },
+   {
+    "siren": "200082477",
+    "name": "Territoire d'energie Mayenne",
+    "result": "site unavailable (503)",
+    "opened": [
+     "https://www.te53.fr (HTTP 503)"
+    ]
+   },
+   {
+    "siren": "200026789",
+    "name": "SYADEN (Aude)",
+    "result": "no member list; membership form only",
+    "opened": [
+     "https://www.syaden.fr -> https://www.syaden.net/",
+     "https://www.syaden.net/metiers/transition-energetique/achats-mutualises/"
+    ]
+   },
+   {
+    "siren": "250100211",
+    "name": "SIEA (Ain)",
+    "result": "no member list on opened page; documentation page linked, not opened",
+    "opened": [
+     "https://www.siea.fr"
+    ]
+   },
+   {
+    "siren": "254901309",
+    "name": "SIEML (Maine-et-Loire)",
+    "result": "counts only (233 electricity members); no names",
+    "opened": [
+     "https://www.sieml.fr",
+     "https://www.sieml.fr/groupement-achat-energie/"
+    ]
+   },
+   {
+    "siren": "253804025",
+    "name": "Territoire d'energie Isere (TE38)",
+    "result": "no member list",
+    "opened": [
+     "https://www.te38.fr",
+     "https://www.te38.fr/achat-denergies/"
+    ]
+   },
+   {
+    "siren": "252601026",
+    "name": "SDED (Drome)",
+    "result": "site unavailable (503)",
+    "opened": [
+     "https://www.sded.fr (HTTP 503)"
+    ]
+   },
+   {
+    "siren": "250300233",
+    "name": "SDE03 (Allier)",
+    "result": "no member list",
+    "opened": [
+     "https://www.sde03.fr",
+     "https://www.sde03.fr/transition-energetique-2/achat-denergie/"
+    ]
+   },
+   {
+    "siren": "253401699",
+    "name": "Herault energies",
+    "result": "no member list (historic groupings and lots pages linked, not opened)",
+    "opened": [
+     "https://www.herault-energies.fr",
+     "https://www.herault-energies.fr/achats-denergies"
+    ]
+   },
+   {
+    "siren": "255801185",
+    "name": "SIEEEN (Nievre)",
+    "result": "login wall; not followed",
+    "opened": [
+     "https://www.sieeen.fr -> redirected to a login (CAS) page; not followed"
+    ]
+   },
+   {
+    "siren": "252901145",
+    "name": "SDEF (Finistere)",
+    "result": "page text truncated to the title; no list",
+    "opened": [
+     "https://www.sdef.fr"
+    ]
+   }
+  ],
+  "protocol": "15 energy syndicates with the largest sum of capped award values in the contract table (ranking recomputed in the script); official sites opened with WebFetch on 2026-12-05 and, for SIPPEREC and SDEEG, one web search each. No login, no WAF bypass; redirects to a login page not followed. A page was counted as 'member list' only if it named member communes."
+ },
+ "cohorts": {
+  "set_a_direct_buyers": {
+   "label": "set_a_direct_buyers",
+   "communes_with_any_link": 1029,
+   "communes_with_computable_end": 998,
+   "cohort_R": {
+    "communes": 228,
+    "independent_buyers": 228
+   },
+   "cohort_L": {
+    "communes": 36,
+    "independent_buyers": 36
+   },
+   "conflict_communes": 14,
+   "none_communes": 751
+  },
+  "set_b_verified_notice_cobuyers": {
+   "label": "set_b_verified_notice_cobuyers",
+   "communes_with_any_link": 75,
+   "communes_with_computable_end": 7,
+   "cohort_R": {
+    "communes": 10,
+    "independent_buyers": 4
+   },
+   "cohort_L": {
+    "communes": 0,
+    "independent_buyers": 0
+   },
+   "conflict_communes": 0,
+   "none_communes": 65
+  },
+  "set_b_verified_syndicate_site_lists": {
+   "label": "set_b_verified_syndicate_site_lists",
+   "communes_with_any_link": 0,
+   "communes_with_computable_end": 0,
+   "cohort_R": {
+    "communes": 0,
+    "independent_buyers": 0
+   },
+   "cohort_L": {
+    "communes": 0,
+    "independent_buyers": 0
+   },
+   "conflict_communes": 0,
+   "none_communes": 0
+  },
+  "set_b_verified_all": {
+   "label": "set_b_verified_all",
+   "communes_with_any_link": 75,
+   "communes_with_computable_end": 7,
+   "cohort_R": {
+    "communes": 10,
+    "independent_buyers": 4
+   },
+   "cohort_L": {
+    "communes": 0,
+    "independent_buyers": 0
+   },
+   "conflict_communes": 0,
+   "none_communes": 65
+  },
+  "union_a_plus_verified_b": {
+   "label": "union_a_plus_verified_b",
+   "communes_with_any_link": 1085,
+   "communes_with_computable_end": 1004,
+   "cohort_R": {
+    "communes": 237,
+    "independent_buyers": 231
+   },
+   "cohort_L": {
+    "communes": 36,
+    "independent_buyers": 36
+   },
+   "conflict_communes": 14,
+   "none_communes": 798
+  },
+  "flagged_territory_only": {
+   "label": "flagged_territory_only",
+   "communes_with_any_link": 14968,
+   "communes_with_computable_end": 13914,
+   "cohort_R": {
+    "communes": 4314,
+    "independent_buyers": 14
+   },
+   "cohort_L": {
+    "communes": 0,
+    "independent_buyers": 0
+   },
+   "conflict_communes": 618,
+   "none_communes": 10036
+  }
+ },
+ "cohorts_sensitivity_union": {
+  "supply_start_plus_2_months": {
+   "label": "supply_start_plus_2_months",
+   "communes_with_any_link": 1085,
+   "communes_with_computable_end": 1004,
+   "cohort_R": {
+    "communes": 208,
+    "independent_buyers": 202
+   },
+   "cohort_L": {
+    "communes": 42,
+    "independent_buyers": 42
+   },
+   "conflict_communes": 16,
+   "none_communes": 819
+  },
+  "excluding_subsequent_contracts": {
+   "label": "excluding_subsequent_contracts",
+   "communes_with_any_link": 1071,
+   "communes_with_computable_end": 989,
+   "cohort_R": {
+    "communes": 222,
+    "independent_buyers": 216
+   },
+   "cohort_L": {
+    "communes": 35,
+    "independent_buyers": 35
+   },
+   "conflict_communes": 10,
+   "none_communes": 804
+  },
+  "start_plus_6_months": {
+   "label": "start_plus_6_months",
+   "communes_with_any_link": 1085,
+   "communes_with_computable_end": 1004,
+   "cohort_R": {
+    "communes": 180,
+    "independent_buyers": 174
+   },
+   "cohort_L": {
+    "communes": 56,
+    "independent_buyers": 56
+   },
+   "conflict_communes": 15,
+   "none_communes": 834
+  }
+ },
+ "cohorts_sensitivity_a_excl_subsequent": {
+  "label": "a_excl_subsequent",
+  "communes_with_any_link": 1015,
+  "communes_with_computable_end": 983,
+  "cohort_R": {
+   "communes": 213,
+   "independent_buyers": 213
+  },
+  "cohort_L": {
+   "communes": 35,
+   "independent_buyers": 35
+  },
+  "conflict_communes": 10,
+  "none_communes": 757
+ },
+ "union_awards_source_split": {
+  "R": {
+   "DECP": 310,
+   "TED_CAN": 24
+  },
+  "L": {
+   "DECP": 89
+  }
+ },
+ "first_stage": {
+  "awards_total": 6509,
+  "awards_plan_population_3_buyer_types": 4349,
+  "with_value": 6117,
+  "with_volume": 28,
+  "with_value_and_volume_any": 24,
+  "unit_price_computable_eligible_all": 20,
+  "unit_price_computable_share_all": 0.0030726686126901215,
+  "unit_price_computable_eligible_plan_pop": 7,
+  "unit_price_computable_share_plan_pop": 0.0016095654173373189,
+  "volume_basis_counts": {
+   "none": 6469,
+   "unit_unrecognised": 12,
+   "text_total": 11,
+   "text_per_year_x_duration": 9,
+   "given_field": 8
+  },
+  "unit_price_outside_10_2000_eur_mwh": 2,
+  "by_half_year": [
+   {
+    "half_year": "2018H1",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2018H2",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2019H1",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2019H2",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2020H1",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2020H2",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2021H1",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2021H2",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2022H1",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2022H2",
+    "N": 4,
+    "median": 72.09221975,
+    "q25": 58.43250011111111,
+    "q75": 81.22594479166666,
+    "n_buyers": 1
+   },
+   {
+    "half_year": "2023H1",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2023H2",
+    "N": 2,
+    "median": 63.090743055555556,
+    "q25": 60.80527708333334,
+    "q75": 65.37620902777778,
+    "n_buyers": 1
+   },
+   {
+    "half_year": "2024H1",
+    "N": 1,
+    "median": 315.40360833333335,
+    "q25": 315.40360833333335,
+    "q75": 315.40360833333335,
+    "n_buyers": 1
+   },
+   {
+    "half_year": "2024H2",
+    "N": 5,
+    "median": 118.11023622047244,
+    "q25": 98.77085162423178,
+    "q75": 162.23908918406073,
+    "n_buyers": 4
+   },
+   {
+    "half_year": "2025H1",
+    "N": 5,
+    "median": 100.0,
+    "q25": 68.45161712727273,
+    "q75": 100.0,
+    "n_buyers": 4
+   },
+   {
+    "half_year": "2025H2",
+    "N": 1,
+    "median": 116.235,
+    "q25": 116.235,
+    "q75": 116.235,
+    "n_buyers": 1
+   }
+  ],
+  "window_spike_2022_03_2022_12": {
+   "N": 4,
+   "buyers": 1,
+   "median": 72.09221975
+  },
+  "window_base_2020_01_2021_06": {
+   "N": 0,
+   "buyers": 0,
+   "median": null
+  },
+  "median_ratio_spike_over_base": null,
+  "first_stage_regression": {
+   "F": null,
+   "note": "not computable: fewer than 2 awards in one window or fewer than 3 buyers",
+   "n_spike": 4,
+   "n_base": 0
+  },
+  "unit_price_N_by_year": {
+   "2022": 4,
+   "2023": 2,
+   "2024": 6,
+   "2025": 6
+  }
+ },
+ "first_stage_sensitivity_lenient_text_volume": {
+  "awards_total": 6509,
+  "awards_plan_population_3_buyer_types": 4349,
+  "with_value": 6117,
+  "with_volume": 105,
+  "with_value_and_volume_any": 80,
+  "unit_price_computable_eligible_all": 69,
+  "unit_price_computable_share_all": 0.01060070671378092,
+  "unit_price_computable_eligible_plan_pop": 32,
+  "unit_price_computable_share_plan_pop": 0.0073580133363991725,
+  "unit_price_outside_10_2000_eur_mwh": 19,
+  "window_spike_2022_03_2022_12": {
+   "N": 8,
+   "buyers": 3,
+   "median": 161.31891699701998
+  },
+  "window_base_2020_01_2021_06": {
+   "N": 2,
+   "buyers": 1,
+   "median": 551.2948598657979
+  },
+  "median_ratio_spike_over_base": 0.292618213484323,
+  "first_stage_regression": {
+   "beta_log_price": -1.2076534261664618,
+   "se_clustered": 0.7315635679466072,
+   "F": 2.725087784045429,
+   "n": 10,
+   "clusters": 4
+  },
+  "unit_price_N_by_year": {
+   "2018": 4,
+   "2019": 4,
+   "2020": 2,
+   "2022": 8,
+   "2023": 8,
+   "2024": 11,
+   "2025": 13
+  },
+  "by_half_year": [
+   {
+    "half_year": "2018H1",
+    "N": 2,
+    "median": 51.056386933920294,
+    "q25": 50.57474070622395,
+    "q75": 51.53803316161663,
+    "n_buyers": 1
+   },
+   {
+    "half_year": "2018H2",
+    "N": 2,
+    "median": 184.0025507242671,
+    "q25": 118.08130272191468,
+    "q75": 249.92379872661954,
+    "n_buyers": 1
+   },
+   {
+    "half_year": "2019H1",
+    "N": 2,
+    "median": 51.27257310253336,
+    "q25": 43.6494361504741,
+    "q75": 58.89571005459262,
+    "n_buyers": 1
+   },
+   {
+    "half_year": "2019H2",
+    "N": 2,
+    "median": 828.5714285714286,
+    "q25": 828.5714285714286,
+    "q75": 828.5714285714286,
+    "n_buyers": 1
+   },
+   {
+    "half_year": "2020H1",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2020H2",
+    "N": 2,
+    "median": 551.2948598657979,
+    "q25": 509.39235300982205,
+    "q75": 593.1973667217738,
+    "n_buyers": 1
+   },
+   {
+    "half_year": "2021H1",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2021H2",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2022H1",
+    "N": 4,
+    "median": 359.8354341511274,
+    "q25": 305.6974658951379,
+    "q75": 536.8068721001953,
+    "n_buyers": 2
+   },
+   {
+    "half_year": "2022H2",
+    "N": 4,
+    "median": 72.09221975,
+    "q25": 58.43250011111111,
+    "q75": 81.22594479166666,
+    "n_buyers": 1
+   },
+   {
+    "half_year": "2023H1",
+    "N": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "n_buyers": 0
+   },
+   {
+    "half_year": "2023H2",
+    "N": 8,
+    "median": 875.0,
+    "q25": 65.37620902777778,
+    "q75": 1604.7619047619048,
+    "n_buyers": 3
+   },
+   {
+    "half_year": "2024H1",
+    "N": 2,
+    "median": 799.9846613095239,
+    "q25": 557.6941348214286,
+    "q75": 1042.275187797619,
+    "n_buyers": 1
+   },
+   {
+    "half_year": "2024H2",
+    "N": 9,
+    "median": 162.23908918406073,
+    "q25": 98.77085162423178,
+    "q75": 218.1369,
+    "n_buyers": 6
+   },
+   {
+    "half_year": "2025H1",
+    "N": 9,
+    "median": 347.25733844986536,
+    "q25": 173.1529817630701,
+    "q75": 408.16326530612247,
+    "n_buyers": 7
+   },
+   {
+    "half_year": "2025H2",
+    "N": 4,
+    "median": 126.33919547200324,
+    "q25": 126.33919547200324,
+    "q75": 126.33919547200324,
+    "n_buyers": 1
+   }
+  ]
+ },
+ "metered_scout": {
+  "folder": "/home/user/zdata/fr_lighting/metered_scout/",
+  "source_log": "SOURCES.md in that folder",
+  "reached": [
+   "opendata.agenceore.fr (Agence ORE) dataset consommation-annuelle-d-electricite-et-gaz-par-commune, 3,787,334 rows, 2011-2025, MWh by commune x year x operator x sector (x NAF2), 2018 onward finer",
+   "opendata.enedis.fr (data.enedis.fr redirects there) dataset consommation-electrique-par-secteur-dactivite-commune, same structure, 3,763,258 rows"
+  ],
+  "public_lighting_separate_category": false,
+  "note": "sectors are residential, tertiary, industry, agriculture, unknown; NAF2 84 (public administration) is the closest category (13,853 commune-operator rows in 2021, 2018-2021 counts in coverage_counts_2018_2021.json); whether street lighting sits in NAF 84 is NOT VERIFIED",
+  "sample_downloaded": "sample_ore_elec_naf84_dept14_2019_2021.json (Calvados, 2019 and 2021, 100 rows per year)",
+  "analysis_after_2021_by_cohort": "none"
+ },
+ "balance": {
+  "set_a_direct_buyers": {
+   "label": "set_a_direct_buyers",
+   "n_R": 228,
+   "n_L": 36,
+   "vars": {
+    "log_pop": {
+     "n": 263,
+     "std_diff_region_fe": -0.41101274416571626,
+     "std_diff_unadjusted": -0.5774841319595868,
+     "mean_R": 8.892365301695708,
+     "mean_L": 9.6315853898064
+    },
+    "log_pop__raw_units": {
+     "n": 263,
+     "std_diff_region_fe": -0.15065518781112802,
+     "std_diff_unadjusted": -0.199575611788484,
+     "mean_R": 18097.383259911894,
+     "mean_L": 26455.722222222223
+    },
+    "log_receipts": {
+     "n": 263,
+     "std_diff_region_fe": -0.5289409477507807,
+     "std_diff_unadjusted": -0.6907747118027334,
+     "mean_R": 16.012530130177257,
+     "mean_L": 16.98232274992951
+    },
+    "log_receipts__raw_units": {
+     "n": 263,
+     "std_diff_region_fe": -0.23435217803793684,
+     "std_diff_unadjusted": -0.29682822643334084,
+     "mean_R": 25319287.82374449,
+     "mean_L": 42872509.09222223
+    },
+    "log_personnel": {
+     "n": 263,
+     "std_diff_region_fe": -0.5139994033850306,
+     "std_diff_unadjusted": -0.6891339330668779,
+     "mean_R": 15.178430312949986,
+     "mean_L": 16.27489281281164
+    },
+    "log_personnel__raw_units": {
+     "n": 263,
+     "std_diff_region_fe": -0.2307867183881088,
+     "std_diff_unadjusted": -0.3022510491796432,
+     "mean_R": 13095643.44321586,
+     "mean_L": 22504011.890277773
+    },
+    "log1p_elec_pc": {
+     "n": 262,
+     "std_diff_region_fe": -0.27278979342003434,
+     "std_diff_unadjusted": -0.16669193454550182,
+     "mean_R": 3.5129553028852873,
+     "mean_L": 3.5955405346875815
+    },
+    "log1p_elec_pc__raw_units": {
+     "n": 262,
+     "std_diff_region_fe": -0.3123217734105962,
+     "std_diff_unadjusted": -0.23380043168337372,
+     "mean_R": 37.456032777827346,
+     "mean_L": 45.835717505663055
+    },
+    "lighting_comp": {
+     "n": 263,
+     "std_diff_region_fe": -0.05314302280128861,
+     "std_diff_unadjusted": 0.17133928976949517,
+     "mean_R": 0.7929515418502202,
+     "mean_L": 0.7222222222222222
+    },
+    "lighting_comp__raw_units": {
+     "n": 263,
+     "std_diff_region_fe": -0.05314302280128861,
+     "std_diff_unadjusted": 0.17133928976949517,
+     "mean_R": 0.7929515418502202,
+     "mean_L": 0.7222222222222222
+    },
+    "log_headcount_mid": {
+     "n": 263,
+     "std_diff_region_fe": -0.5255484490490674,
+     "std_diff_unadjusted": -0.7012304815001824,
+     "mean_R": 5.1930295157456685,
+     "mean_L": 6.212043675000991
+    },
+    "log_headcount_mid__raw_units": {
+     "n": 263,
+     "std_diff_region_fe": -0.3883966235648059,
+     "std_diff_unadjusted": -0.4707349419170555,
+     "mean_R": 497.7973568281938,
+     "mean_L": 980.1944444444445
+    }
+   },
+   "max_abs_std_diff_primary_logs": 0.5289409477507807,
+   "max_abs_std_diff_raw_units": 0.3883966235648059
+  },
+  "set_b_verified_all": {
+   "label": "set_b_verified_all",
+   "n_R": 10,
+   "n_L": 0,
+   "vars": {},
+   "note": "fewer than 2 communes in a cohort"
+  },
+  "union_a_plus_verified_b": {
+   "label": "union_a_plus_verified_b",
+   "n_R": 237,
+   "n_L": 36,
+   "vars": {
+    "log_pop": {
+     "n": 272,
+     "std_diff_region_fe": -0.36295887286628825,
+     "std_diff_unadjusted": -0.5138205070844563,
+     "mean_R": 8.95615821677614,
+     "mean_L": 9.6315853898064
+    },
+    "log_pop__raw_units": {
+     "n": 272,
+     "std_diff_region_fe": -0.0701102909640631,
+     "std_diff_unadjusted": -0.1229469083507309,
+     "mean_R": 20701.572033898305,
+     "mean_L": 26455.722222222223
+    },
+    "log_receipts": {
+     "n": 272,
+     "std_diff_region_fe": -0.481171250957444,
+     "std_diff_unadjusted": -0.6278763381826683,
+     "mean_R": 16.08446760527139,
+     "mean_L": 16.98232274992951
+    },
+    "log_receipts__raw_units": {
+     "n": 272,
+     "std_diff_region_fe": -0.14608641630417987,
+     "std_diff_unadjusted": -0.21330155854748165,
+     "mean_R": 28820947.754915252,
+     "mean_L": 42872509.09222223
+    },
+    "log_personnel": {
+     "n": 272,
+     "std_diff_region_fe": -0.47182914269716136,
+     "std_diff_unadjusted": -0.6343870796308414,
+     "mean_R": 15.253176881109676,
+     "mean_L": 16.27489281281164
+    },
+    "log_personnel__raw_units": {
+     "n": 272,
+     "std_diff_region_fe": -0.15374068308530991,
+     "std_diff_unadjusted": -0.2330355123096054,
+     "mean_R": 14660129.98411017,
+     "mean_L": 22504011.890277773
+    },
+    "log1p_elec_pc": {
+     "n": 271,
+     "std_diff_region_fe": -0.2690451146458341,
+     "std_diff_unadjusted": -0.15093750428036776,
+     "mean_R": 3.518587444652804,
+     "mean_L": 3.5955405346875815
+    },
+    "log1p_elec_pc__raw_units": {
+     "n": 271,
+     "std_diff_region_fe": -0.26761830950173165,
+     "std_diff_unadjusted": -0.183759039148387,
+     "mean_R": 38.50027669656802,
+     "mean_L": 45.835717505663055
+    },
+    "lighting_comp": {
+     "n": 272,
+     "std_diff_region_fe": -0.037558856484532936,
+     "std_diff_unadjusted": 0.1928299099314982,
+     "mean_R": 0.8008474576271186,
+     "mean_L": 0.7222222222222222
+    },
+    "lighting_comp__raw_units": {
+     "n": 272,
+     "std_diff_region_fe": -0.037558856484532936,
+     "std_diff_unadjusted": 0.1928299099314982,
+     "mean_R": 0.8008474576271186,
+     "mean_L": 0.7222222222222222
+    },
+    "log_headcount_mid": {
+     "n": 272,
+     "std_diff_region_fe": -0.4912199401359329,
+     "std_diff_unadjusted": -0.6491125559802079,
+     "mean_R": 5.260120149398356,
+     "mean_L": 6.212043675000991
+    },
+    "log_headcount_mid__raw_units": {
+     "n": 272,
+     "std_diff_region_fe": -0.33762556025272744,
+     "std_diff_unadjusted": -0.399393788586458,
+     "mean_R": 542.353813559322,
+     "mean_L": 980.1944444444445
+    }
+   },
+   "max_abs_std_diff_primary_logs": 0.4912199401359329,
+   "max_abs_std_diff_raw_units": 0.33762556025272744
+  }
+ },
+ "attrition": {
+  "universe": "communes present in the OFGL 2021 file (one row per SIREN)",
+  "headcount_band_reference_year": "2024 (Sirene band; not 2021)",
+  "usable_means": "commune linked to an award (set a or verified b) with a computable end date",
+  "by_band": [
+   {
+    "band": "0-2",
+    "communes": 4780,
+    "usable_contract_date": 2,
+    "share_usable": 0.00041841004184100416,
+    "assigned_to_R_or_L": 0,
+    "share_assigned": 0.0
+   },
+   {
+    "band": "3-5",
+    "communes": 9967,
+    "usable_contract_date": 18,
+    "share_usable": 0.0018059596669007724,
+    "assigned_to_R_or_L": 2,
+    "share_assigned": 0.00020066218521119696
+   },
+   {
+    "band": "6-9",
+    "communes": 5155,
+    "usable_contract_date": 17,
+    "share_usable": 0.003297769156159069,
+    "assigned_to_R_or_L": 3,
+    "share_assigned": 0.0005819592628516004
+   },
+   {
+    "band": "10-19",
+    "communes": 5661,
+    "usable_contract_date": 38,
+    "share_usable": 0.0067125949478890655,
+    "assigned_to_R_or_L": 6,
+    "share_assigned": 0.0010598834128245894
+   },
+   {
+    "band": "20-49",
+    "communes": 4858,
+    "usable_contract_date": 144,
+    "share_usable": 0.029641827912721283,
+    "assigned_to_R_or_L": 37,
+    "share_assigned": 0.007616303005351997
+   },
+   {
+    "band": "50-99",
+    "communes": 1881,
+    "usable_contract_date": 165,
+    "share_usable": 0.08771929824561403,
+    "assigned_to_R_or_L": 39,
+    "share_assigned": 0.02073365231259968
+   },
+   {
+    "band": "100+",
+    "communes": 2371,
+    "usable_contract_date": 616,
+    "share_usable": 0.2598059890341628,
+    "assigned_to_R_or_L": 185,
+    "share_assigned": 0.0780261493040911
+   },
+   {
+    "band": "non-employer/unknown",
+    "communes": 292,
+    "usable_contract_date": 1,
+    "share_usable": 0.003424657534246575,
+    "assigned_to_R_or_L": 0,
+    "share_assigned": 0.0
+   },
+   {
+    "band": "all",
+    "communes": 34965,
+    "usable_contract_date": 1001,
+    "share_usable": 0.028628628628628628,
+    "assigned_to_R_or_L": 272,
+    "share_assigned": 0.007779207779207779
+   }
+  ],
+  "band_missing_or_nonemployer_share_of_communes": 0.008351208351208351
+ },
+ "stop_rules": {
+  "rule_1_buyers_and_communes": {
+   "judged_on": "union of set (a) and verified part of set (b); both cohorts need >= 30 independent buyers and >= 1000 communes",
+   "cohort_R_renewed_2022-07..2023-06": {
+    "communes": 237,
+    "independent_buyers": 231
+   },
+   "cohort_L_locked_to_2023-12": {
+    "communes": 36,
+    "independent_buyers": 36
+   },
+   "set_a_alone": {
+    "R": {
+     "communes": 228,
+     "independent_buyers": 228
+    },
+    "L": {
+     "communes": 36,
+     "independent_buyers": 36
+    }
+   },
+   "flagged_territory_set_not_counted": {
+    "label": "flagged_territory_only",
+    "communes_with_any_link": 14968,
+    "communes_with_computable_end": 13914,
+    "cohort_R": {
+     "communes": 4314,
+     "independent_buyers": 14
+    },
+    "cohort_L": {
+     "communes": 0,
+     "independent_buyers": 0
+    },
+    "conflict_communes": 618,
+    "none_communes": 10036
+   },
+   "PASS": false
+  },
+  "rule_2_price_first_stage": {
+   "judged_on": "share of plan-population awards with unit price; ratio of median unit price notified 2022-03..2022-12 over 2020-01..2021-06; buyer-clustered F",
+   "share_unit_price_computable_plan_population": 0.0016095654173373189,
+   "median_ratio": null,
+   "F": null,
+   "first_stage_regression": {
+    "F": null,
+    "note": "not computable: fewer than 2 awards in one window or fewer than 3 buyers",
+    "n_spike": 4,
+    "n_base": 0
+   },
+   "PASS": false
+  },
+  "rule_3_balance": {
+   "judged_on": "max |standardised difference| after region FE, log variables, union set; raw-unit version and set (a) alone reported",
+   "max_abs_union": 0.4912199401359329,
+   "max_abs_union_raw_units": 0.33762556025272744,
+   "max_abs_set_a": 0.5289409477507807,
+   "n_R_n_L_union": [
+    237,
+    36
+   ],
+   "PASS": false
+  },
+  "rule_4_fixed_price_share": {
+   "judged_on": "text rule: fixed/(fixed+indexed) among unique awards that lock the L-cohort communes; need >= 2/3 and >= 30 classified awards",
+   "locked_awards": 58,
+   "text_fixed": 0,
+   "text_indexed": 1,
+   "text_unclear": 57,
+   "text_fixed_share_of_classified": 0.0,
+   "structured_decp": {
+    "fixed": 23,
+    "indexed": 29,
+    "updatable": 4,
+    "mixed": 1,
+    "none": 1,
+    "fixed_share_of_fixed_plus_indexed": 0.4423076923076923,
+    "fixed_plus_updatable_share_of_all_classified": 0.47368421052631576
+   },
+   "PASS": false
+  },
+  "all_pass": false
+ },
+ "runtime_seconds": 46.8
+}

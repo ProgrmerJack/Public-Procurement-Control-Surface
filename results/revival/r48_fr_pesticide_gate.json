@@ -1,0 +1,2537 @@
+{
+ "gate": "r48 France loi Labbe feasibility; pre-rule data only; no comparison across 2017",
+ "guards": {
+  "MAX_SALES_YEAR": 2015,
+  "MAX_VALUE_YEAR": 2015,
+  "seed": 45,
+  "n_permutations": 500
+ },
+ "B_sales": {
+  "tonnes_active_substance_by_class_2008_2015": {
+   "2008": {
+    "amateur": 7468.0,
+    "amm_not_in_ephy_and_not_eaj2015": 1885.1,
+    "no_usage_record": 0.0,
+    "other": 1.3,
+    "pro_ag_only": 55434.8,
+    "pro_nonag_and_ag": 23.7,
+    "pro_nonag_only": 830.5
+   },
+   "2009": {
+    "amateur": 7033.3,
+    "amm_not_in_ephy_and_not_eaj2015": 1867.7,
+    "no_usage_record": 0.0,
+    "other": 6.4,
+    "pro_ag_only": 54713.4,
+    "pro_nonag_and_ag": 25.7,
+    "pro_nonag_only": 778.0
+   },
+   "2010": {
+    "amateur": 5282.4,
+    "amm_not_in_ephy_and_not_eaj2015": 1517.7,
+    "no_usage_record": 35.4,
+    "other": 0.7,
+    "pro_ag_only": 54691.1,
+    "pro_nonag_and_ag": 26.0,
+    "pro_nonag_only": 512.5
+   },
+   "2011": {
+    "amateur": 6301.1,
+    "amm_not_in_ephy_and_not_eaj2015": 1503.4,
+    "no_usage_record": 4.5,
+    "other": 0.9,
+    "pro_ag_only": 54436.4,
+    "pro_nonag_and_ag": 40.2,
+    "pro_nonag_only": 530.1
+   },
+   "2012": {
+    "amateur": 5898.8,
+    "amm_not_in_ephy_and_not_eaj2015": 1541.6,
+    "no_usage_record": 1.7,
+    "other": 0.1,
+    "pro_ag_only": 57274.2,
+    "pro_nonag_and_ag": 49.9,
+    "pro_nonag_only": 479.6
+   },
+   "2013": {
+    "amateur": 5586.2,
+    "amm_not_in_ephy_and_not_eaj2015": 1564.4,
+    "no_usage_record": 0.0,
+    "other": 0.2,
+    "pro_ag_only": 60299.1,
+    "pro_nonag_and_ag": 124.6,
+    "pro_nonag_only": 422.5
+   },
+   "2014": {
+    "amateur": 5998.8,
+    "amm_not_in_ephy_and_not_eaj2015": 1617.3,
+    "no_usage_record": 0.0,
+    "other": 35.6,
+    "pro_ag_only": 68267.2,
+    "pro_nonag_and_ag": 156.5,
+    "pro_nonag_only": 311.2
+   },
+   "2015": {
+    "amateur": 5298.9,
+    "amm_not_in_ephy_and_not_eaj2015": 1376.4,
+    "no_usage_record": 0.0,
+    "other": 0.1,
+    "pro_ag_only": 60903.3,
+    "pro_nonag_and_ag": 185.7,
+    "pro_nonag_only": 267.5
+   }
+  },
+  "tonnes_total": {
+   "2008": 65643.5,
+   "2009": 64424.5,
+   "2010": 62065.9,
+   "2011": 62816.6,
+   "2012": 65246.1,
+   "2013": 67997.1,
+   "2014": 76386.7,
+   "2015": 68032.0
+  },
+  "n_products_by_class_ephy": {
+   "pro_ag_only": 10427,
+   "amateur": 1769,
+   "no_usage_record": 1417,
+   "pro_nonag_only": 1318,
+   "other": 279,
+   "pro_nonag_and_ag": 35
+  },
+  "amateur_tonnes_ephy_mention_only": {
+   "2008": 4649.9,
+   "2009": 4138.8,
+   "2010": 3090.2,
+   "2011": 4279.4,
+   "2012": 3843.4,
+   "2013": 3415.4,
+   "2014": 3515.1,
+   "2015": 3147.8
+  },
+  "top_substances_pro_nonag_only": {
+   "glyphosate": 216.5,
+   "amitrole": 86.1,
+   "chlorate_de_sodium": 82.8,
+   "thiocyanate_d'ammonium": 61.2,
+   "oxyfluorfene": 10.4,
+   "2,4-mcpa": 7.5,
+   "dichlorprop-p": 7.3,
+   "glufosinate": 7.1,
+   "diuron": 6.4,
+   "oxadiazon": 5.7
+  },
+  "top_substances_pro_nonag_only_mean_2013_2015": {
+   "glyphosate": 163.6,
+   "amitrole": 69.0,
+   "thiocyanate_d'ammonium": 48.1,
+   "oxyfluorfene": 13.0,
+   "2,4-mcpa": 7.2,
+   "dichlorprop-p": 7.2,
+   "2,4-d": 4.5,
+   "mecoprop_(mcpp)": 3.7,
+   "acide_pelargonique": 3.5,
+   "oxadiazon": 3.5
+  },
+  "top_substances_pro_nonag_only_plus_mixed_upper_bound": {
+   "glyphosate": 262.7,
+   "amitrole": 92.2,
+   "chlorate_de_sodium": 82.8,
+   "thiocyanate_d'ammonium": 66.7,
+   "triclopyr": 15.8,
+   "oxyfluorfene": 10.4,
+   "2,4-mcpa": 7.5,
+   "dichlorprop-p": 7.3,
+   "glufosinate": 7.1,
+   "diuron": 6.4
+  },
+  "top_substances_pro_nonag_only_plus_mixed_upper_bound_mean_2013_2015": {
+   "glyphosate": 265.1,
+   "amitrole": 70.3,
+   "thiocyanate_d'ammonium": 49.3,
+   "triclopyr": 42.1,
+   "oxyfluorfene": 13.0,
+   "2,4-mcpa": 7.2,
+   "dichlorprop-p": 7.2,
+   "2,4-d": 6.1,
+   "acide_pelargonique": 5.3,
+   "aminopyralid": 5.1
+  },
+  "sensitivity_broad_noncrop_pro_class_tonnes": {
+   "2008": 3829.1,
+   "2009": 2921.1,
+   "2010": 2956.6,
+   "2011": 3457.8,
+   "2012": 4028.5,
+   "2013": 3874.1,
+   "2014": 3967.8,
+   "2015": 3412.8
+  },
+  "sensitivity_broad_noncrop_top_mean_2013_2015": {
+   "glyphosate": 1999.3,
+   "metaldehyde": 737.8,
+   "metam-sodium": 572.5,
+   "dazomet": 140.2,
+   "amitrole": 69.0,
+   "methiocarbe": 52.2,
+   "thiocyanate_d'ammonium": 48.1,
+   "phosphate_ferrique": 39.0,
+   "phosphure_d'aluminium": 22.2,
+   "oxyfluorfene": 13.0
+  },
+  "share_tonnes_amm_not_in_ephy": {
+   "2008": 0.0287,
+   "2009": 0.029,
+   "2010": 0.0245,
+   "2011": 0.0239,
+   "2012": 0.0236,
+   "2013": 0.023,
+   "2014": 0.0212,
+   "2015": 0.0202
+  },
+  "glyphosate_tonnes_by_class": {
+   "2008": {
+    "amateur": 1055.9,
+    "amm_not_in_ephy_and_not_eaj2015": 403.7,
+    "pro_ag_only": 6245.1,
+    "pro_nonag_and_ag": 0.0,
+    "pro_nonag_only": 262.1
+   },
+   "2009": {
+    "amateur": 950.9,
+    "amm_not_in_ephy_and_not_eaj2015": 558.4,
+    "pro_ag_only": 4570.3,
+    "pro_nonag_and_ag": 0.0,
+    "pro_nonag_only": 212.2
+   },
+   "2010": {
+    "amateur": 992.8,
+    "amm_not_in_ephy_and_not_eaj2015": 278.0,
+    "pro_ag_only": 5668.1,
+    "pro_nonag_and_ag": 6.4,
+    "pro_nonag_only": 236.8
+   },
+   "2011": {
+    "amateur": 1372.2,
+    "amm_not_in_ephy_and_not_eaj2015": 285.2,
+    "pro_ag_only": 6504.1,
+    "pro_nonag_and_ag": 22.6,
+    "pro_nonag_only": 278.5
+   },
+   "2012": {
+    "amateur": 1675.8,
+    "amm_not_in_ephy_and_not_eaj2015": 258.5,
+    "pro_ag_only": 6840.0,
+    "pro_nonag_and_ag": 36.1,
+    "pro_nonag_only": 251.6
+   },
+   "2013": {
+    "amateur": 1487.7,
+    "amm_not_in_ephy_and_not_eaj2015": 146.6,
+    "pro_ag_only": 6726.2,
+    "pro_nonag_and_ag": 87.9,
+    "pro_nonag_only": 224.5
+   },
+   "2014": {
+    "amateur": 1734.4,
+    "amm_not_in_ephy_and_not_eaj2015": 111.9,
+    "pro_ag_only": 7397.2,
+    "pro_nonag_and_ag": 95.9,
+    "pro_nonag_only": 147.8
+   },
+   "2015": {
+    "amateur": 1523.5,
+    "amm_not_in_ephy_and_not_eaj2015": 93.0,
+    "pro_ag_only": 6610.0,
+    "pro_nonag_and_ag": 120.7,
+    "pro_nonag_only": 118.5
+   }
+  },
+  "eaj_crosscheck_2015": {
+   "n_amm_in_2015_file": 3032,
+   "official_eaj_yes": 609,
+   "ephy_eaj_among_official_yes": 0.7274220032840722,
+   "ephy_eaj_among_official_no": 0.0033016921172100704
+  },
+  "bnvd_geography": {
+   "fusion_file_unit": "departement of the point of sale (100 units)",
+   "n_departments": 100,
+   "n_amm": 4605,
+   "n_rows_2008_2015": 989345
+  }
+ },
+ "C_water_counts_lq": {
+  "1506": {
+   "name": "Glyphosate",
+   "by_year": {
+    "2008": {
+     "n_analyses": 7635,
+     "n_stations": 1358,
+     "lq_n_missing": 4288,
+     "lq_min": 0.05,
+     "lq_p25": 0.05,
+     "lq_median": 0.1,
+     "lq_p75": 0.1,
+     "lq_max": 100.0,
+     "lq_modal": 0.1
+    },
+    "2009": {
+     "n_analyses": 8966,
+     "n_stations": 1519,
+     "lq_n_missing": 5066,
+     "lq_min": 0.02,
+     "lq_p25": 0.05,
+     "lq_median": 0.05,
+     "lq_p75": 0.1,
+     "lq_max": 100.0,
+     "lq_modal": 0.05
+    },
+    "2010": {
+     "n_analyses": 11992,
+     "n_stations": 2112,
+     "lq_n_missing": 6688,
+     "lq_min": 0.05,
+     "lq_p25": 0.05,
+     "lq_median": 0.05,
+     "lq_p75": 0.05,
+     "lq_max": 1416.0,
+     "lq_modal": 0.05
+    },
+    "2011": {
+     "n_analyses": 14549,
+     "n_stations": 2478,
+     "lq_n_missing": 8382,
+     "lq_min": 0.05,
+     "lq_p25": 0.05,
+     "lq_median": 0.05,
+     "lq_p75": 0.1,
+     "lq_max": 268.0,
+     "lq_modal": 0.05
+    },
+    "2012": {
+     "n_analyses": 13049,
+     "n_stations": 2218,
+     "lq_n_missing": 5371,
+     "lq_min": 0.01,
+     "lq_p25": 0.02,
+     "lq_median": 0.05,
+     "lq_p75": 0.05,
+     "lq_max": 248.0,
+     "lq_modal": 0.02
+    },
+    "2013": {
+     "n_analyses": 15296,
+     "n_stations": 2558,
+     "lq_n_missing": 4824,
+     "lq_min": 0.01,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.05,
+     "lq_max": 1000.0,
+     "lq_modal": 0.02
+    },
+    "2014": {
+     "n_analyses": 17919,
+     "n_stations": 2635,
+     "lq_n_missing": 5050,
+     "lq_min": 0.01,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2015": {
+     "n_analyses": 22707,
+     "n_stations": 3192,
+     "lq_n_missing": 6304,
+     "lq_min": 0.01,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.05,
+     "lq_max": 166.0,
+     "lq_modal": 0.02
+    },
+    "2016": {
+     "n_analyses": 26103,
+     "n_stations": 4290,
+     "lq_n_missing": 4738,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2017": {
+     "n_analyses": 27676,
+     "n_stations": 4462,
+     "lq_n_missing": 3084,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.03,
+     "lq_max": 360.0,
+     "lq_modal": 0.02
+    },
+    "2018": {
+     "n_analyses": 26324,
+     "n_stations": 4563,
+     "lq_n_missing": 2953,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.03,
+     "lq_max": 10.0,
+     "lq_modal": 0.02
+    },
+    "2019": {
+     "n_analyses": 25589,
+     "n_stations": 4176,
+     "lq_n_missing": 2637,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.025,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2020": {
+     "n_analyses": 24831,
+     "n_stations": 4129,
+     "lq_n_missing": 1827,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.03,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.03
+    },
+    "2021": {
+     "n_analyses": 27032,
+     "n_stations": 4433,
+     "lq_n_missing": 2649,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.025,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.03
+    },
+    "2022": {
+     "n_analyses": 26397,
+     "n_stations": 4595,
+     "lq_n_missing": 2596,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.03,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.03
+    },
+    "2023": {
+     "n_analyses": 25161,
+     "n_stations": 4106,
+     "lq_n_missing": 2804,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.03,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.03
+    },
+    "2024": {
+     "n_analyses": 29323,
+     "n_stations": 4241,
+     "lq_n_missing": 2054,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.025,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    }
+   }
+  },
+  "1907": {
+   "name": "AMPA",
+   "by_year": {
+    "2008": {
+     "n_analyses": 7728,
+     "n_stations": 1366,
+     "lq_n_missing": 4382,
+     "lq_min": 0.05,
+     "lq_p25": 0.05,
+     "lq_median": 0.1,
+     "lq_p75": 0.1,
+     "lq_max": 100.0,
+     "lq_modal": 0.1
+    },
+    "2009": {
+     "n_analyses": 8966,
+     "n_stations": 1515,
+     "lq_n_missing": 5069,
+     "lq_min": 0.05,
+     "lq_p25": 0.05,
+     "lq_median": 0.05,
+     "lq_p75": 0.1,
+     "lq_max": 100.0,
+     "lq_modal": 0.05
+    },
+    "2010": {
+     "n_analyses": 12036,
+     "n_stations": 2137,
+     "lq_n_missing": 6687,
+     "lq_min": 0.05,
+     "lq_p25": 0.05,
+     "lq_median": 0.05,
+     "lq_p75": 0.05,
+     "lq_max": 1416.0,
+     "lq_modal": 0.05
+    },
+    "2011": {
+     "n_analyses": 14524,
+     "n_stations": 2473,
+     "lq_n_missing": 8429,
+     "lq_min": 0.005,
+     "lq_p25": 0.05,
+     "lq_median": 0.05,
+     "lq_p75": 0.1,
+     "lq_max": 268.0,
+     "lq_modal": 0.05
+    },
+    "2012": {
+     "n_analyses": 13030,
+     "n_stations": 2205,
+     "lq_n_missing": 5375,
+     "lq_min": 0.01,
+     "lq_p25": 0.02,
+     "lq_median": 0.05,
+     "lq_p75": 0.05,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2013": {
+     "n_analyses": 15297,
+     "n_stations": 2558,
+     "lq_n_missing": 4879,
+     "lq_min": 0.01,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.05,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2014": {
+     "n_analyses": 17925,
+     "n_stations": 2637,
+     "lq_n_missing": 5155,
+     "lq_min": 0.01,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2015": {
+     "n_analyses": 22705,
+     "n_stations": 3191,
+     "lq_n_missing": 6370,
+     "lq_min": 0.01,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2016": {
+     "n_analyses": 25970,
+     "n_stations": 4257,
+     "lq_n_missing": 5135,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2017": {
+     "n_analyses": 27486,
+     "n_stations": 4424,
+     "lq_n_missing": 3580,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.03,
+     "lq_max": 360.0,
+     "lq_modal": 0.02
+    },
+    "2018": {
+     "n_analyses": 26221,
+     "n_stations": 4551,
+     "lq_n_missing": 3587,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.025,
+     "lq_max": 10.0,
+     "lq_modal": 0.02
+    },
+    "2019": {
+     "n_analyses": 25543,
+     "n_stations": 4175,
+     "lq_n_missing": 3526,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.025,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2020": {
+     "n_analyses": 24775,
+     "n_stations": 4118,
+     "lq_n_missing": 2684,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.025,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2021": {
+     "n_analyses": 26961,
+     "n_stations": 4426,
+     "lq_n_missing": 3319,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.025,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2022": {
+     "n_analyses": 26436,
+     "n_stations": 4596,
+     "lq_n_missing": 3366,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.025,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2023": {
+     "n_analyses": 25376,
+     "n_stations": 4107,
+     "lq_n_missing": 3293,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.03,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2024": {
+     "n_analyses": 29290,
+     "n_stations": 4234,
+     "lq_n_missing": 2395,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.025,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    }
+   }
+  },
+  "1105": {
+   "name": "Aminotriazole (amitrole)",
+   "by_year": {
+    "2008": {
+     "n_analyses": 7207,
+     "n_stations": 1226,
+     "lq_n_missing": 4041,
+     "lq_min": 0.05,
+     "lq_p25": 0.05,
+     "lq_median": 0.05,
+     "lq_p75": 0.05,
+     "lq_max": 0.1,
+     "lq_modal": 0.05
+    },
+    "2009": {
+     "n_analyses": 8012,
+     "n_stations": 1242,
+     "lq_n_missing": 4310,
+     "lq_min": 0.05,
+     "lq_p25": 0.05,
+     "lq_median": 0.05,
+     "lq_p75": 0.05,
+     "lq_max": 0.1,
+     "lq_modal": 0.05
+    },
+    "2010": {
+     "n_analyses": 10095,
+     "n_stations": 1692,
+     "lq_n_missing": 6174,
+     "lq_min": 0.03,
+     "lq_p25": 0.05,
+     "lq_median": 0.05,
+     "lq_p75": 0.05,
+     "lq_max": 0.1,
+     "lq_modal": 0.05
+    },
+    "2011": {
+     "n_analyses": 12153,
+     "n_stations": 1894,
+     "lq_n_missing": 7616,
+     "lq_min": 0.005,
+     "lq_p25": 0.05,
+     "lq_median": 0.05,
+     "lq_p75": 0.05,
+     "lq_max": 0.1,
+     "lq_modal": 0.05
+    },
+    "2012": {
+     "n_analyses": 11027,
+     "n_stations": 1840,
+     "lq_n_missing": 4687,
+     "lq_min": 0.01,
+     "lq_p25": 0.05,
+     "lq_median": 0.05,
+     "lq_p75": 0.1,
+     "lq_max": 0.5,
+     "lq_modal": 0.05
+    },
+    "2013": {
+     "n_analyses": 13304,
+     "n_stations": 2180,
+     "lq_n_missing": 4337,
+     "lq_min": 0.01,
+     "lq_p25": 0.02,
+     "lq_median": 0.05,
+     "lq_p75": 0.1,
+     "lq_max": 0.1,
+     "lq_modal": 0.05
+    },
+    "2014": {
+     "n_analyses": 15583,
+     "n_stations": 2237,
+     "lq_n_missing": 4453,
+     "lq_min": 0.01,
+     "lq_p25": 0.02,
+     "lq_median": 0.05,
+     "lq_p75": 0.05,
+     "lq_max": 0.5,
+     "lq_modal": 0.02
+    },
+    "2015": {
+     "n_analyses": 21025,
+     "n_stations": 2976,
+     "lq_n_missing": 5762,
+     "lq_min": 0.01,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.05,
+     "lq_max": 0.25,
+     "lq_modal": 0.02
+    },
+    "2016": {
+     "n_analyses": 22683,
+     "n_stations": 3729,
+     "lq_n_missing": 3533,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.05,
+     "lq_max": 0.5,
+     "lq_modal": 0.02
+    },
+    "2017": {
+     "n_analyses": 24935,
+     "n_stations": 4073,
+     "lq_n_missing": 1446,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.05,
+     "lq_max": 0.5,
+     "lq_modal": 0.02
+    },
+    "2018": {
+     "n_analyses": 24000,
+     "n_stations": 4233,
+     "lq_n_missing": 1245,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.05,
+     "lq_max": 2.0,
+     "lq_modal": 0.02
+    },
+    "2019": {
+     "n_analyses": 23045,
+     "n_stations": 3794,
+     "lq_n_missing": 929,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.03,
+     "lq_max": 0.3,
+     "lq_modal": 0.02
+    },
+    "2020": {
+     "n_analyses": 22578,
+     "n_stations": 3782,
+     "lq_n_missing": 710,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.03,
+     "lq_p75": 0.03,
+     "lq_max": 0.5,
+     "lq_modal": 0.03
+    },
+    "2021": {
+     "n_analyses": 24016,
+     "n_stations": 4018,
+     "lq_n_missing": 1208,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.03,
+     "lq_p75": 0.03,
+     "lq_max": 0.5,
+     "lq_modal": 0.03
+    },
+    "2022": {
+     "n_analyses": 23789,
+     "n_stations": 4186,
+     "lq_n_missing": 1084,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.03,
+     "lq_p75": 0.03,
+     "lq_max": 0.5,
+     "lq_modal": 0.03
+    },
+    "2023": {
+     "n_analyses": 22025,
+     "n_stations": 3644,
+     "lq_n_missing": 1001,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.03,
+     "lq_p75": 0.03,
+     "lq_max": 0.5,
+     "lq_modal": 0.03
+    },
+    "2024": {
+     "n_analyses": 26131,
+     "n_stations": 3820,
+     "lq_n_missing": 897,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.03,
+     "lq_p75": 0.03,
+     "lq_max": 0.5,
+     "lq_modal": 0.03
+    }
+   }
+  },
+  "1141": {
+   "name": "2,4-D",
+   "by_year": {
+    "2008": {
+     "n_analyses": 10312,
+     "n_stations": 1677,
+     "lq_n_missing": 4401,
+     "lq_min": 0.005,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2009": {
+     "n_analyses": 13820,
+     "n_stations": 1854,
+     "lq_n_missing": 5826,
+     "lq_min": 0.004,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 10.0,
+     "lq_modal": 0.02
+    },
+    "2010": {
+     "n_analyses": 17664,
+     "n_stations": 2408,
+     "lq_n_missing": 6901,
+     "lq_min": 0.005,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2011": {
+     "n_analyses": 20012,
+     "n_stations": 2684,
+     "lq_n_missing": 8943,
+     "lq_min": 0.005,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2012": {
+     "n_analyses": 22495,
+     "n_stations": 2886,
+     "lq_n_missing": 10126,
+     "lq_min": 0.005,
+     "lq_p25": 0.005,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2013": {
+     "n_analyses": 23990,
+     "n_stations": 3356,
+     "lq_n_missing": 4448,
+     "lq_min": 0.005,
+     "lq_p25": 0.005,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2014": {
+     "n_analyses": 23586,
+     "n_stations": 3126,
+     "lq_n_missing": 4926,
+     "lq_min": 0.005,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2015": {
+     "n_analyses": 26320,
+     "n_stations": 3302,
+     "lq_n_missing": 6083,
+     "lq_min": 0.005,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2016": {
+     "n_analyses": 28098,
+     "n_stations": 4085,
+     "lq_n_missing": 3526,
+     "lq_min": 0.0,
+     "lq_p25": 0.002,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2017": {
+     "n_analyses": 28548,
+     "n_stations": 4255,
+     "lq_n_missing": 2346,
+     "lq_min": 0.0,
+     "lq_p25": 0.002,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2018": {
+     "n_analyses": 29191,
+     "n_stations": 4344,
+     "lq_n_missing": 2149,
+     "lq_min": 0.0,
+     "lq_p25": 0.002,
+     "lq_median": 0.01,
+     "lq_p75": 0.02,
+     "lq_max": 230.0,
+     "lq_modal": 0.02
+    },
+    "2019": {
+     "n_analyses": 26481,
+     "n_stations": 3997,
+     "lq_n_missing": 1642,
+     "lq_min": 0.0,
+     "lq_p25": 0.002,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2020": {
+     "n_analyses": 25156,
+     "n_stations": 3903,
+     "lq_n_missing": 1183,
+     "lq_min": 0.0,
+     "lq_p25": 0.002,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2021": {
+     "n_analyses": 25942,
+     "n_stations": 4021,
+     "lq_n_missing": 1874,
+     "lq_min": 0.0,
+     "lq_p25": 0.002,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 50.0,
+     "lq_modal": 0.02
+    },
+    "2022": {
+     "n_analyses": 26330,
+     "n_stations": 4372,
+     "lq_n_missing": 1891,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 10.0,
+     "lq_modal": 0.02
+    },
+    "2023": {
+     "n_analyses": 28225,
+     "n_stations": 4184,
+     "lq_n_missing": 2266,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 10.0,
+     "lq_modal": 0.02
+    },
+    "2024": {
+     "n_analyses": 31273,
+     "n_stations": 4246,
+     "lq_n_missing": 1614,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 10.0,
+     "lq_modal": 0.02
+    }
+   }
+  },
+  "1752": {
+   "name": "Chlorates",
+   "by_year": {
+    "2008": {
+     "n_analyses": 743,
+     "n_stations": 145,
+     "lq_n_missing": 0,
+     "lq_min": 0.05,
+     "lq_p25": 1000.0,
+     "lq_median": 1000.0,
+     "lq_p75": 1000.0,
+     "lq_max": 1000.0,
+     "lq_modal": 1000.0
+    },
+    "2009": {
+     "n_analyses": 1172,
+     "n_stations": 148,
+     "lq_n_missing": 0,
+     "lq_min": 1000.0,
+     "lq_p25": 1000.0,
+     "lq_median": 1000.0,
+     "lq_p75": 1000.0,
+     "lq_max": 1000.0,
+     "lq_modal": 1000.0
+    },
+    "2010": {
+     "n_analyses": 1184,
+     "n_stations": 176,
+     "lq_n_missing": 0,
+     "lq_min": 50.0,
+     "lq_p25": 1000.0,
+     "lq_median": 1000.0,
+     "lq_p75": 1000.0,
+     "lq_max": 1000.0,
+     "lq_modal": 1000.0
+    },
+    "2011": {
+     "n_analyses": 1294,
+     "n_stations": 171,
+     "lq_n_missing": 0,
+     "lq_min": 10.0,
+     "lq_p25": 1000.0,
+     "lq_median": 1000.0,
+     "lq_p75": 1000.0,
+     "lq_max": 1000.0,
+     "lq_modal": 1000.0
+    },
+    "2012": {
+     "n_analyses": 1197,
+     "n_stations": 175,
+     "lq_n_missing": 0,
+     "lq_min": 10.0,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 10.0,
+     "lq_modal": 10.0
+    },
+    "2013": {
+     "n_analyses": 1225,
+     "n_stations": 176,
+     "lq_n_missing": 0,
+     "lq_min": 10.0,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 20.0,
+     "lq_modal": 10.0
+    },
+    "2014": {
+     "n_analyses": 1200,
+     "n_stations": 167,
+     "lq_n_missing": 0,
+     "lq_min": 10.0,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 10.0,
+     "lq_modal": 10.0
+    },
+    "2015": {
+     "n_analyses": 1186,
+     "n_stations": 174,
+     "lq_n_missing": 0,
+     "lq_min": 10.0,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 10.0,
+     "lq_modal": 10.0
+    },
+    "2016": {
+     "n_analyses": 1807,
+     "n_stations": 251,
+     "lq_n_missing": 14,
+     "lq_min": 0.05,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 30.0,
+     "lq_max": 30.0,
+     "lq_modal": 30.0
+    },
+    "2017": {
+     "n_analyses": 2233,
+     "n_stations": 278,
+     "lq_n_missing": 0,
+     "lq_min": 0.0,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 50.0,
+     "lq_modal": 10.0
+    },
+    "2018": {
+     "n_analyses": 1496,
+     "n_stations": 232,
+     "lq_n_missing": 0,
+     "lq_min": 0.0,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 10.0,
+     "lq_modal": 10.0
+    },
+    "2019": {
+     "n_analyses": 1672,
+     "n_stations": 241,
+     "lq_n_missing": 0,
+     "lq_min": 0.01,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 200.0,
+     "lq_modal": 10.0
+    },
+    "2020": {
+     "n_analyses": 2790,
+     "n_stations": 309,
+     "lq_n_missing": 0,
+     "lq_min": 3.0,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 50.0,
+     "lq_modal": 10.0
+    },
+    "2021": {
+     "n_analyses": 2772,
+     "n_stations": 309,
+     "lq_n_missing": 0,
+     "lq_min": 0.01,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 100.0,
+     "lq_modal": 10.0
+    },
+    "2022": {
+     "n_analyses": 2165,
+     "n_stations": 306,
+     "lq_n_missing": 4,
+     "lq_min": 0.05,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 100.0,
+     "lq_modal": 10.0
+    },
+    "2023": {
+     "n_analyses": 2358,
+     "n_stations": 276,
+     "lq_n_missing": 57,
+     "lq_min": 0.05,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 100.0,
+     "lq_modal": 10.0
+    },
+    "2024": {
+     "n_analyses": 2585,
+     "n_stations": 285,
+     "lq_n_missing": 1,
+     "lq_min": 0.0,
+     "lq_p25": 10.0,
+     "lq_median": 10.0,
+     "lq_p75": 10.0,
+     "lq_max": 200.0,
+     "lq_modal": 10.0
+    }
+   }
+  },
+  "5551": {
+   "name": "Chlorate de sodium",
+   "by_year": {
+    "2008": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2009": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2010": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2011": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2012": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2013": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2014": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2015": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2016": {
+     "n_analyses": 1104,
+     "n_stations": 171,
+     "lq_n_missing": 0,
+     "lq_min": 14.0,
+     "lq_p25": 40.0,
+     "lq_median": 40.0,
+     "lq_p75": 40.0,
+     "lq_max": 40.0,
+     "lq_modal": 40.0
+    },
+    "2017": {
+     "n_analyses": 988,
+     "n_stations": 154,
+     "lq_n_missing": 0,
+     "lq_min": 14.0,
+     "lq_p25": 14.0,
+     "lq_median": 14.0,
+     "lq_p75": 14.0,
+     "lq_max": 14.0,
+     "lq_modal": 14.0
+    },
+    "2018": {
+     "n_analyses": 638,
+     "n_stations": 95,
+     "lq_n_missing": 0,
+     "lq_min": 14.0,
+     "lq_p25": 14.0,
+     "lq_median": 14.0,
+     "lq_p75": 14.0,
+     "lq_max": 14.0,
+     "lq_modal": 14.0
+    },
+    "2019": {
+     "n_analyses": 541,
+     "n_stations": 79,
+     "lq_n_missing": 0,
+     "lq_min": 14.0,
+     "lq_p25": 14.0,
+     "lq_median": 14.0,
+     "lq_p75": 14.0,
+     "lq_max": 14.0,
+     "lq_modal": 14.0
+    },
+    "2020": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2021": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2022": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2023": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2024": {
+     "n_analyses": 0,
+     "n_stations": 0
+    }
+   }
+  },
+  "1087": {
+   "name": "Thiocyanates",
+   "by_year": {
+    "2008": {
+     "n_analyses": 743,
+     "n_stations": 145,
+     "lq_n_missing": 0,
+     "lq_min": 1.0,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1000.0,
+     "lq_modal": 1.0
+    },
+    "2009": {
+     "n_analyses": 1172,
+     "n_stations": 148,
+     "lq_n_missing": 0,
+     "lq_min": 1.0,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2010": {
+     "n_analyses": 1246,
+     "n_stations": 174,
+     "lq_n_missing": 0,
+     "lq_min": 1.0,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2011": {
+     "n_analyses": 1304,
+     "n_stations": 182,
+     "lq_n_missing": 0,
+     "lq_min": 0.2,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2012": {
+     "n_analyses": 1283,
+     "n_stations": 200,
+     "lq_n_missing": 0,
+     "lq_min": 0.3,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2013": {
+     "n_analyses": 1358,
+     "n_stations": 225,
+     "lq_n_missing": 5,
+     "lq_min": 0.3,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2014": {
+     "n_analyses": 1271,
+     "n_stations": 184,
+     "lq_n_missing": 0,
+     "lq_min": 0.3,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2015": {
+     "n_analyses": 1279,
+     "n_stations": 196,
+     "lq_n_missing": 0,
+     "lq_min": 0.3,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2016": {
+     "n_analyses": 1,
+     "n_stations": 1,
+     "lq_n_missing": 0,
+     "lq_min": 1.0,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2017": {
+     "n_analyses": 2,
+     "n_stations": 1,
+     "lq_n_missing": 0,
+     "lq_min": 1.0,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2018": {
+     "n_analyses": 1,
+     "n_stations": 1,
+     "lq_n_missing": 0,
+     "lq_min": 1.0,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2019": {
+     "n_analyses": 2,
+     "n_stations": 1,
+     "lq_n_missing": 0,
+     "lq_min": 1.0,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2020": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2021": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2022": {
+     "n_analyses": 58,
+     "n_stations": 17,
+     "lq_n_missing": 0,
+     "lq_min": 1.0,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2023": {
+     "n_analyses": 32,
+     "n_stations": 8,
+     "lq_n_missing": 0,
+     "lq_min": 1.0,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2024": {
+     "n_analyses": 67,
+     "n_stations": 22,
+     "lq_n_missing": 0,
+     "lq_min": 1.0,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    }
+   }
+  },
+  "5672": {
+   "name": "Thiocyanate d'ammonium",
+   "by_year": {
+    "2008": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2009": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2010": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2011": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2012": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2013": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2014": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2015": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2016": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2017": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2018": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2019": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2020": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2021": {
+     "n_analyses": 173,
+     "n_stations": 39,
+     "lq_n_missing": 117,
+     "lq_min": 0.1,
+     "lq_p25": 0.1,
+     "lq_median": 0.1,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 0.1
+    },
+    "2022": {
+     "n_analyses": 141,
+     "n_stations": 35,
+     "lq_n_missing": 116,
+     "lq_min": 1.0,
+     "lq_p25": 1.0,
+     "lq_median": 1.0,
+     "lq_p75": 1.0,
+     "lq_max": 1.0,
+     "lq_modal": 1.0
+    },
+    "2023": {
+     "n_analyses": 0,
+     "n_stations": 0
+    },
+    "2024": {
+     "n_analyses": 0,
+     "n_stations": 0
+    }
+   }
+  },
+  "1288": {
+   "name": "Triclopyr",
+   "by_year": {
+    "2008": {
+     "n_analyses": 10453,
+     "n_stations": 1699,
+     "lq_n_missing": 5051,
+     "lq_min": 0.005,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 25.0,
+     "lq_modal": 0.02
+    },
+    "2009": {
+     "n_analyses": 13341,
+     "n_stations": 1751,
+     "lq_n_missing": 5744,
+     "lq_min": 0.005,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 0.02,
+     "lq_modal": 0.02
+    },
+    "2010": {
+     "n_analyses": 17074,
+     "n_stations": 2417,
+     "lq_n_missing": 6801,
+     "lq_min": 0.005,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2011": {
+     "n_analyses": 19086,
+     "n_stations": 2577,
+     "lq_n_missing": 8649,
+     "lq_min": 0.005,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2012": {
+     "n_analyses": 17026,
+     "n_stations": 2511,
+     "lq_n_missing": 4839,
+     "lq_min": 0.005,
+     "lq_p25": 0.005,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2013": {
+     "n_analyses": 23851,
+     "n_stations": 3300,
+     "lq_n_missing": 4517,
+     "lq_min": 0.005,
+     "lq_p25": 0.005,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2014": {
+     "n_analyses": 24309,
+     "n_stations": 3249,
+     "lq_n_missing": 4794,
+     "lq_min": 0.005,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2015": {
+     "n_analyses": 24827,
+     "n_stations": 3029,
+     "lq_n_missing": 5920,
+     "lq_min": 0.005,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2016": {
+     "n_analyses": 25303,
+     "n_stations": 3719,
+     "lq_n_missing": 3326,
+     "lq_min": 0.0,
+     "lq_p25": 0.005,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2017": {
+     "n_analyses": 25228,
+     "n_stations": 3915,
+     "lq_n_missing": 2083,
+     "lq_min": 0.0,
+     "lq_p25": 0.005,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2018": {
+     "n_analyses": 23725,
+     "n_stations": 4086,
+     "lq_n_missing": 1756,
+     "lq_min": 0.0,
+     "lq_p25": 0.005,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 450.0,
+     "lq_modal": 0.02
+    },
+    "2019": {
+     "n_analyses": 26212,
+     "n_stations": 3897,
+     "lq_n_missing": 1347,
+     "lq_min": 0.0,
+     "lq_p25": 0.005,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 25.0,
+     "lq_modal": 0.02
+    },
+    "2020": {
+     "n_analyses": 24938,
+     "n_stations": 3762,
+     "lq_n_missing": 1080,
+     "lq_min": 0.0,
+     "lq_p25": 0.005,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 100.0,
+     "lq_modal": 0.02
+    },
+    "2021": {
+     "n_analyses": 25971,
+     "n_stations": 3895,
+     "lq_n_missing": 1814,
+     "lq_min": 0.0,
+     "lq_p25": 0.005,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 37.0,
+     "lq_modal": 0.02
+    },
+    "2022": {
+     "n_analyses": 26420,
+     "n_stations": 4296,
+     "lq_n_missing": 1781,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 40.0,
+     "lq_modal": 0.02
+    },
+    "2023": {
+     "n_analyses": 28089,
+     "n_stations": 4097,
+     "lq_n_missing": 2268,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 25.0,
+     "lq_modal": 0.02
+    },
+    "2024": {
+     "n_analyses": 31082,
+     "n_stations": 4155,
+     "lq_n_missing": 1566,
+     "lq_min": 0.0,
+     "lq_p25": 0.02,
+     "lq_median": 0.02,
+     "lq_p75": 0.02,
+     "lq_max": 30.0,
+     "lq_modal": 0.02
+    }
+   }
+  }
+ },
+ "C_share_quantified_le2015": {
+  "1506": {
+   "2008": {
+    "n": 7635,
+    "share_quantified": 0.2597,
+    "remark_codes": {
+     "10": 5259,
+     "1": 1983,
+     "2": 375,
+     "7": 13,
+     "0": 5
+    }
+   },
+   "2009": {
+    "n": 8966,
+    "share_quantified": 0.2285,
+    "remark_codes": {
+     "10": 6642,
+     "1": 2049,
+     "2": 243,
+     "7": 19,
+     "0": 13
+    }
+   },
+   "2010": {
+    "n": 11992,
+    "share_quantified": 0.2321,
+    "remark_codes": {
+     "10": 8885,
+     "1": 2783,
+     "2": 282,
+     "7": 40,
+     "0": 2
+    }
+   },
+   "2011": {
+    "n": 14549,
+    "share_quantified": 0.3005,
+    "remark_codes": {
+     "10": 9934,
+     "1": 4372,
+     "2": 226,
+     "0": 11,
+     "7": 6
+    }
+   },
+   "2012": {
+    "n": 13049,
+    "share_quantified": 0.3473,
+    "remark_codes": {
+     "10": 8317,
+     "1": 4532,
+     "2": 182,
+     "7": 11,
+     "0": 7
+    }
+   },
+   "2013": {
+    "n": 15296,
+    "share_quantified": 0.368,
+    "remark_codes": {
+     "10": 9345,
+     "1": 5629,
+     "2": 295,
+     "7": 25,
+     "0": 2
+    }
+   },
+   "2014": {
+    "n": 17919,
+    "share_quantified": 0.3588,
+    "remark_codes": {
+     "10": 11071,
+     "1": 6430,
+     "2": 400,
+     "7": 16,
+     "0": 2
+    }
+   },
+   "2015": {
+    "n": 22707,
+    "share_quantified": 0.4054,
+    "remark_codes": {
+     "10": 13038,
+     "1": 9206,
+     "2": 444,
+     "7": 10,
+     "0": 9
+    }
+   }
+  },
+  "1907": {
+   "2008": {
+    "n": 7728,
+    "share_quantified": 0.4779,
+    "remark_codes": {
+     "1": 3693,
+     "10": 3686,
+     "2": 333,
+     "7": 11,
+     "0": 5
+    }
+   },
+   "2009": {
+    "n": 8966,
+    "share_quantified": 0.4681,
+    "remark_codes": {
+     "10": 4529,
+     "1": 4197,
+     "2": 226,
+     "0": 13,
+     "7": 1
+    }
+   },
+   "2010": {
+    "n": 12036,
+    "share_quantified": 0.4316,
+    "remark_codes": {
+     "10": 6545,
+     "1": 5195,
+     "2": 259,
+     "7": 35,
+     "0": 2
+    }
+   },
+   "2011": {
+    "n": 14524,
+    "share_quantified": 0.5925,
+    "remark_codes": {
+     "1": 8605,
+     "10": 5705,
+     "2": 202,
+     "0": 11,
+     "7": 1
+    }
+   },
+   "2012": {
+    "n": 13030,
+    "share_quantified": 0.5268,
+    "remark_codes": {
+     "1": 6864,
+     "10": 5988,
+     "2": 165,
+     "0": 7,
+     "7": 6
+    }
+   },
+   "2013": {
+    "n": 15297,
+    "share_quantified": 0.5325,
+    "remark_codes": {
+     "1": 8145,
+     "10": 6923,
+     "2": 215,
+     "7": 11,
+     "0": 3
+    }
+   },
+   "2014": {
+    "n": 17925,
+    "share_quantified": 0.4996,
+    "remark_codes": {
+     "1": 8955,
+     "10": 8663,
+     "2": 283,
+     "7": 22,
+     "0": 2
+    }
+   },
+   "2015": {
+    "n": 22705,
+    "share_quantified": 0.6693,
+    "remark_codes": {
+     "1": 15196,
+     "10": 7260,
+     "2": 237,
+     "0": 9,
+     "7": 3
+    }
+   }
+  },
+  "1105": {
+   "2008": {
+    "n": 7207,
+    "share_quantified": 0.0866,
+    "remark_codes": {
+     "10": 6277,
+     "1": 624,
+     "2": 299,
+     "0": 5,
+     "7": 2
+    }
+   },
+   "2009": {
+    "n": 8012,
+    "share_quantified": 0.1005,
+    "remark_codes": {
+     "10": 6928,
+     "1": 805,
+     "2": 259,
+     "0": 15,
+     "7": 5
+    }
+   },
+   "2010": {
+    "n": 10095,
+    "share_quantified": 0.0501,
+    "remark_codes": {
+     "10": 9258,
+     "1": 506,
+     "2": 298,
+     "7": 30,
+     "0": 3
+    }
+   },
+   "2011": {
+    "n": 12153,
+    "share_quantified": 0.0571,
+    "remark_codes": {
+     "10": 11233,
+     "1": 694,
+     "2": 220,
+     "0": 4,
+     "7": 2
+    }
+   },
+   "2012": {
+    "n": 11027,
+    "share_quantified": 0.0574,
+    "remark_codes": {
+     "10": 10189,
+     "1": 633,
+     "2": 199,
+     "0": 5,
+     "7": 1
+    }
+   },
+   "2013": {
+    "n": 13304,
+    "share_quantified": 0.0549,
+    "remark_codes": {
+     "10": 12219,
+     "1": 731,
+     "2": 339,
+     "7": 13,
+     "0": 2
+    }
+   },
+   "2014": {
+    "n": 15583,
+    "share_quantified": 0.0837,
+    "remark_codes": {
+     "10": 13864,
+     "1": 1305,
+     "2": 412,
+     "0": 1,
+     "7": 1
+    }
+   },
+   "2015": {
+    "n": 21025,
+    "share_quantified": 0.0793,
+    "remark_codes": {
+     "10": 18909,
+     "1": 1667,
+     "2": 392,
+     "7": 44,
+     "0": 13
+    }
+   }
+  },
+  "1141": {
+   "2008": {
+    "n": 10312,
+    "share_quantified": 0.2132,
+    "remark_codes": {
+     "10": 7675,
+     "1": 2199,
+     "2": 316,
+     "7": 116,
+     "0": 6
+    }
+   },
+   "2009": {
+    "n": 13820,
+    "share_quantified": 0.1876,
+    "remark_codes": {
+     "10": 10779,
+     "1": 2592,
+     "2": 235,
+     "7": 199,
+     "0": 15
+    }
+   },
+   "2010": {
+    "n": 17664,
+    "share_quantified": 0.1248,
+    "remark_codes": {
+     "10": 15058,
+     "1": 2204,
+     "2": 267,
+     "7": 120,
+     "0": 15
+    }
+   },
+   "2011": {
+    "n": 20012,
+    "share_quantified": 0.0911,
+    "remark_codes": {
+     "10": 17871,
+     "1": 1824,
+     "2": 257,
+     "7": 51,
+     "0": 9
+    }
+   },
+   "2012": {
+    "n": 22495,
+    "share_quantified": 0.1049,
+    "remark_codes": {
+     "10": 19939,
+     "1": 2360,
+     "2": 188,
+     "0": 5,
+     "7": 3
+    }
+   },
+   "2013": {
+    "n": 23990,
+    "share_quantified": 0.0774,
+    "remark_codes": {
+     "10": 21791,
+     "1": 1856,
+     "2": 327,
+     "7": 14,
+     "0": 2
+    }
+   },
+   "2014": {
+    "n": 23586,
+    "share_quantified": 0.0815,
+    "remark_codes": {
+     "10": 21216,
+     "1": 1922,
+     "2": 413,
+     "7": 26,
+     "0": 9
+    }
+   },
+   "2015": {
+    "n": 26320,
+    "share_quantified": 0.0609,
+    "remark_codes": {
+     "10": 24184,
+     "1": 1604,
+     "2": 506,
+     "7": 23,
+     "0": 3
+    }
+   }
+  },
+  "1752": {
+   "2008": {
+    "n": 743,
+    "share_quantified": 0.0,
+    "remark_codes": {
+     "10": 743
+    }
+   },
+   "2009": {
+    "n": 1172,
+    "share_quantified": 0.0,
+    "remark_codes": {
+     "10": 1172
+    }
+   },
+   "2010": {
+    "n": 1184,
+    "share_quantified": 0.0084,
+    "remark_codes": {
+     "10": 1174,
+     "1": 10
+    }
+   },
+   "2011": {
+    "n": 1294,
+    "share_quantified": 0.0015,
+    "remark_codes": {
+     "10": 1292,
+     "1": 2
+    }
+   },
+   "2012": {
+    "n": 1197,
+    "share_quantified": 0.218,
+    "remark_codes": {
+     "10": 936,
+     "1": 261
+    }
+   },
+   "2013": {
+    "n": 1225,
+    "share_quantified": 0.1437,
+    "remark_codes": {
+     "10": 1049,
+     "1": 176
+    }
+   },
+   "2014": {
+    "n": 1200,
+    "share_quantified": 0.0958,
+    "remark_codes": {
+     "10": 1085,
+     "1": 115
+    }
+   },
+   "2015": {
+    "n": 1186,
+    "share_quantified": 0.0995,
+    "remark_codes": {
+     "10": 1068,
+     "1": 118
+    }
+   }
+  },
+  "5551": {},
+  "1087": {
+   "2008": {
+    "n": 743,
+    "share_quantified": 0.0,
+    "remark_codes": {
+     "10": 743
+    }
+   },
+   "2009": {
+    "n": 1172,
+    "share_quantified": 0.0009,
+    "remark_codes": {
+     "10": 1171,
+     "1": 1
+    }
+   },
+   "2010": {
+    "n": 1246,
+    "share_quantified": 0.0,
+    "remark_codes": {
+     "10": 1246
+    }
+   },
+   "2011": {
+    "n": 1304,
+    "share_quantified": 0.0,
+    "remark_codes": {
+     "10": 1304
+    }
+   },
+   "2012": {
+    "n": 1283,
+    "share_quantified": 0.0,
+    "remark_codes": {
+     "10": 1283
+    }
+   },
+   "2013": {
+    "n": 1358,
+    "share_quantified": 0.0,
+    "remark_codes": {
+     "10": 1358
+    }
+   },
+   "2014": {
+    "n": 1271,
+    "share_quantified": 0.0,
+    "remark_codes": {
+     "10": 1271
+    }
+   },
+   "2015": {
+    "n": 1279,
+    "share_quantified": 0.0,
+    "remark_codes": {
+     "10": 1279
+    }
+   }
+  },
+  "5672": {},
+  "1288": {
+   "2008": {
+    "n": 10453,
+    "share_quantified": 0.0653,
+    "remark_codes": {
+     "10": 9276,
+     "1": 683,
+     "2": 385,
+     "7": 104,
+     "0": 5
+    }
+   },
+   "2009": {
+    "n": 13341,
+    "share_quantified": 0.0605,
+    "remark_codes": {
+     "10": 12120,
+     "1": 807,
+     "2": 253,
+     "7": 146,
+     "0": 15
+    }
+   },
+   "2010": {
+    "n": 17074,
+    "share_quantified": 0.0496,
+    "remark_codes": {
+     "10": 15800,
+     "1": 847,
+     "2": 290,
+     "7": 126,
+     "0": 11
+    }
+   },
+   "2011": {
+    "n": 19086,
+    "share_quantified": 0.0748,
+    "remark_codes": {
+     "10": 17387,
+     "1": 1428,
+     "2": 234,
+     "7": 28,
+     "0": 9
+    }
+   },
+   "2012": {
+    "n": 17026,
+    "share_quantified": 0.1104,
+    "remark_codes": {
+     "10": 14928,
+     "1": 1880,
+     "2": 198,
+     "7": 15,
+     "0": 5
+    }
+   },
+   "2013": {
+    "n": 23851,
+    "share_quantified": 0.0659,
+    "remark_codes": {
+     "10": 21922,
+     "1": 1571,
+     "2": 342,
+     "7": 14,
+     "0": 2
+    }
+   },
+   "2014": {
+    "n": 24309,
+    "share_quantified": 0.0645,
+    "remark_codes": {
+     "10": 22291,
+     "1": 1567,
+     "2": 423,
+     "7": 27,
+     "0": 1
+    }
+   },
+   "2015": {
+    "n": 24827,
+    "share_quantified": 0.0529,
+    "remark_codes": {
+     "10": 22970,
+     "1": 1314,
+     "2": 511,
+     "7": 25,
+     "0": 7
+    }
+   }
+  }
+ },
+ "C_sd_year_to_year_glyphosate_2010_2015": {
+  "min_n_4": {
+   "min_analyses_per_station_year": 4,
+   "pairs": {
+    "2010->2011": {
+     "n_stations": 731,
+     "sd_change_quantification_freq": 0.1797,
+     "sd_change_mean_log_conc": 0.4514,
+     "mean_change_freq": 0.0356,
+     "mean_change_log": 0.1888
+    },
+    "2011->2012": {
+     "n_stations": 997,
+     "sd_change_quantification_freq": 0.2657,
+     "sd_change_mean_log_conc": 0.8696,
+     "mean_change_freq": -0.0193,
+     "mean_change_log": -0.4497
+    },
+    "2012->2013": {
+     "n_stations": 1219,
+     "sd_change_quantification_freq": 0.255,
+     "sd_change_mean_log_conc": 0.5956,
+     "mean_change_freq": 0.0062,
+     "mean_change_log": -0.1367
+    },
+    "2013->2014": {
+     "n_stations": 1389,
+     "sd_change_quantification_freq": 0.246,
+     "sd_change_mean_log_conc": 0.6972,
+     "mean_change_freq": -0.0255,
+     "mean_change_log": -0.284
+    },
+    "2014->2015": {
+     "n_stations": 1357,
+     "sd_change_quantification_freq": 0.3217,
+     "sd_change_mean_log_conc": 0.6987,
+     "mean_change_freq": -0.0044,
+     "mean_change_log": 0.2552
+    }
+   },
+   "pooled": {
+    "n_station_pairs": 5693,
+    "sd_change_quantification_freq": 0.2649,
+    "sd_change_mean_log_conc": 0.7348
+   }
+  },
+  "min_n_1": {
+   "min_analyses_per_station_year": 1,
+   "pairs": {
+    "2010->2011": {
+     "n_stations": 1268,
+     "sd_change_quantification_freq": 0.1534,
+     "sd_change_mean_log_conc": 0.7524,
+     "mean_change_freq": 0.0179,
+     "mean_change_log": 0.0639
+    },
+    "2011->2012": {
+     "n_stations": 1552,
+     "sd_change_quantification_freq": 0.3026,
+     "sd_change_mean_log_conc": 1.071,
+     "mean_change_freq": -0.0714,
+     "mean_change_log": -0.5882
+    },
+    "2012->2013": {
+     "n_stations": 1680,
+     "sd_change_quantification_freq": 0.2795,
+     "sd_change_mean_log_conc": 0.7482,
+     "mean_change_freq": -0.0183,
+     "mean_change_log": -0.1771
+    },
+    "2013->2014": {
+     "n_stations": 1745,
+     "sd_change_quantification_freq": 0.2592,
+     "sd_change_mean_log_conc": 0.7755,
+     "mean_change_freq": -0.0309,
+     "mean_change_log": -0.2526
+    },
+    "2014->2015": {
+     "n_stations": 1753,
+     "sd_change_quantification_freq": 0.3057,
+     "sd_change_mean_log_conc": 0.9186,
+     "mean_change_freq": -0.0027,
+     "mean_change_log": 0.0852
+    }
+   },
+   "pooled": {
+    "n_station_pairs": 7998,
+    "sd_change_quantification_freq": 0.2717,
+    "sd_change_mean_log_conc": 0.8967
+   }
+  },
+  "n_analyses": 70013,
+  "n_stations": 4370
+ },
+ "D_exposure": {
+  "stations_total": 25607,
+  "stations_with_coordinates": 25607,
+  "stations_with_commune_code": 25607,
+  "clc2012_communes": 71512,
+  "stations_matched_to_clc2012_commune": 25159,
+  "idf_zero_pesticide_snapshot_2014": {
+   "n_communes": 1300,
+   "by_level": {
+    "Réduction engagée": 500,
+    "Non renseignée": 476,
+    "Zéro pesticide sauf espaces à contraintes": 160,
+    "Zéro pesticide total": 125,
+    "Usage habituel": 39
+   },
+   "zero_total_or_zero_except_constraints": 285
+  },
+  "idf_zero_pesticide_snapshot_2015": {
+   "n_communes": 1300,
+   "by_level": {
+    "Réduction engagée": 512,
+    "Non renseignée": 363,
+    "Zéro pesticide sauf espaces à contraintes": 202,
+    "Zéro pesticide total": 157,
+    "Usage habituel": 66
+   },
+   "zero_total_or_zero_except_constraints": 359
+  }
+ },
+ "E_placebo": {
+  "definition": "placebo contrast: (urban top quartile) minus (rural bottom half), change from 2010-12 to 2013-15; station FE (first difference), SE clustered by departement",
+  "n_stations_with_both_periods_ge4": 3531,
+  "n_with_urban_share": 3508,
+  "share_station_commune_unmatched_clc": 0.0065,
+  "urban_share_q50": 0.0591,
+  "urban_share_q75": 0.1405,
+  "n_urban": 877,
+  "n_rural": 1754,
+  "n_stations": 2631,
+  "n_departements": 90,
+  "mean_urban_share_urban_group": 0.3536,
+  "mean_urban_share_rural_group": 0.0219,
+  "quantification_frequency": {
+   "coef": 0.0229,
+   "se_clustered_dep": 0.022,
+   "ci95_clustered": [
+    -0.0207,
+    0.0666
+   ],
+   "permutation_sd": 0.0122,
+   "permutation_p_two_sided": 0.064,
+   "permutation_q025_q975": [
+    -0.024,
+    0.0232
+   ],
+   "sd_of_outcome_change_across_stations": 0.2965,
+   "mde_80pct_power_clustered": 0.0615,
+   "mde_80pct_power_permutation": 0.0342
+  },
+  "mean_log_concentration": {
+   "coef": 0.0509,
+   "se_clustered_dep": 0.0391,
+   "ci95_clustered": [
+    -0.0269,
+    0.1286
+   ],
+   "permutation_sd": 0.0252,
+   "permutation_p_two_sided": 0.042,
+   "permutation_q025_q975": [
+    -0.0505,
+    0.0478
+   ],
+   "sd_of_outcome_change_across_stations": 0.6204,
+   "mde_80pct_power_clustered": 0.1096,
+   "mde_80pct_power_permutation": 0.0704
+  },
+  "scale": {
+   "mean_quantification_freq_2010_12": 0.4659,
+   "mean_quantification_freq_2013_15": 0.4107,
+   "mean_log_conc_2010_12": -2.8717,
+   "mean_log_conc_2013_15": -3.4653
+  }
+ }
+}
