@@ -75,9 +75,9 @@ def load_groups():
     assert g.code.notna().all() and g.code.is_unique and g.code.str.len().eq(5).all()
     def grp(r):
         if r.cls == "HT":
-            assert r["first"] is None
+            assert pd.isna(r["first"])
             return "unclassifiable"
-        if r["first"] is None:
+        if pd.isna(r["first"]):
             return "never"
         if r["first"] < "2022-01":
             return "pre2022"
@@ -85,7 +85,7 @@ def load_groups():
             return "g2022_23"
         return "g2024_25"
     g["group"] = g.apply(grp, axis=1)
-    g["fmonth"] = g["first"].map(lambda s: (int(s[:4]) - T0) * 12 + int(s[5:]) - 1 if s else np.nan)  # months since 2014-01
+    g["fmonth"] = g["first"].map(lambda s: (int(s[:4]) - T0) * 12 + int(s[5:]) - 1 if isinstance(s, str) else np.nan)  # months since 2014-01
     cut = pd.to_datetime(g["first"] + "-01", errors="coerce")
     g["cutoff"] = pd.NaT
     g.loc[g.group == "pre2022", "cutoff"] = cut[g.group == "pre2022"]
@@ -240,7 +240,6 @@ def load_year_filtered(year, grp, cog):
     own = pd.to_datetime(p.fmonth.map(lambda m: f"{T0 + int(m) // 12}-{int(m) % 12 + 1:02d}-01"))
     assert (p.date < own).all(), "accident on/after own detected switch-off date"
     assert (d.date.dt.year == year).all()
-    keep = ["num_acc", "date", "hour", "band", "code", "dep_y" if False else "code", "group", "builtup", "lum", "n_kh", "dep", "fmonth"]
     out = d[["num_acc", "date", "hour", "band", "code", "group", "builtup", "lum", "n_kh", "dep", "fmonth", "cutoff"]]
     return out
 
@@ -278,10 +277,10 @@ def mapping_tests(cog):
             five_seen[k][era] = five_seen[k][era] or bool(has)
             by_name = (nm == key) | (cm == key)
             nm_codes = set(code[by_name & code.notna()])
-            five_seen[k]["name_rows_pre" if y < 2019 else "name_rows_post"] += 0   # counts are not reported
             if nm_codes:
                 ok = nm_codes == {c}
                 five_seen[k]["code_ok_pre" if y < 2019 else "code_ok_post"] &= ok
+                five_seen[k]["name_rows_pre" if y < 2019 else "name_rows_post"] += 1   # number of year-files with a name match
     for k, (codes, parent) in exp.items():
         for era in ("pre2019", "from2019"):
             s = seen[k][era]
@@ -298,11 +297,14 @@ def mapping_tests(cog):
                                            "present_from2019": v["from2019"],
                                            "name_to_code_agrees_pre2019": v["code_ok_pre"],
                                            "name_to_code_agrees_from2019": v["code_ok_post"],
+                                           "year_files_with_name_match_pre2019": v["name_rows_pre"],
+                                           "year_files_with_name_match_from2019": v["name_rows_post"],
                                            "resolves_to_self": cog.resolve(five[k])[0] == five[k]}
                                        for k, v in five_seen.items()}
     ok = all(v for k, v in res.items() if isinstance(v, bool))
     ok &= all(v["present_pre2019"] and v["present_from2019"] and v["name_to_code_agrees_pre2019"]
-              and v["name_to_code_agrees_from2019"] and v["resolves_to_self"] for v in res["five_named_small_communes"].values())
+              and v["name_to_code_agrees_from2019"] and v["resolves_to_self"]
+              and v["year_files_with_name_match_pre2019"] > 0 and v["year_files_with_name_match_from2019"] > 0 for v in res["five_named_small_communes"].values())
     res["all_pass"] = bool(ok)
     return res
 
