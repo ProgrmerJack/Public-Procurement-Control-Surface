@@ -268,7 +268,7 @@ MUNI_RX = re.compile(r"^\s*(?:comune|citt[aà]|citta'|municipio)\s+(?:di|del|del
 CUT_RX = re.compile(r"\s+[-–—]+\s*|---|\s*,\s*|\s*\(|\s*;|\s+prov(?:incia)?\b|\s+\b(?:area|settore|servizio|ufficio|ripartizione|"
                     r"dipartimento|direzione|centro di costo|unit[aà]|sede|c/o|presso|stazione|ente|ex)\b", re.I)
 SIGLA_RX = re.compile(r"\(([A-Za-z]{2})\)")
-MUNI_FLAG_RX = re.compile(r"unione|comunit[aà] montana|consorzio|centrale|\bcuc\b|stazione unica|stazione appaltante|\bsua\b|"
+MUNI_FLAG_RX = re.compile(r"c\.\s?u\.\s?c\.|comun[ei] di .+comun[ei] di|unione|comunit[aà] montana|consorzio|centrale|\bcuc\b|stazione unica|stazione appaltante|\bsua\b|"
                           r"ente delegato|\bato\b|\baro\b|\bsrr\b|bacino|associazion|\bcomuni\b|;|\be\s+comune\b|"
                           r"comune di .+ e comune", re.I)
 NONMUNI_CLASSES = [
@@ -316,6 +316,9 @@ def extract_place(name):
     return key(place), sig, place
 
 
+DIC_FOR_BARE = {}
+
+
 def classify_buyer(name, title):
     """-> (class, place info). class in {'municipality','multi_flag_<x>','nonmuni_<x>','unparsed'}"""
     n = clean_name(name)
@@ -333,6 +336,8 @@ def classify_buyer(name, title):
             return "nonmuni_" + lab, None
     if re.match(r"^\s*roma capitale", n, re.I):
         return "municipality_candidate", (key("Roma Capitale"), None, "Roma Capitale")
+    if key(n) in DIC_FOR_BARE and not re.search(r"\d", n):
+        return "municipality_candidate", (key(n), None, n)
     return "nonmuni_other_or_unparsed", None
 
 
@@ -356,10 +361,13 @@ def resolve_municipality(pl, town, dic, sig_of_ent):
     ent = next(iter(cand))
     if town is None:
         return ent, "B_name_only", "ok"
-    tk = key(SIGLA_RX.sub("", town))
+    t = SIGLA_RX.sub("", town)
+    t = re.sub(r"^\s*(?:comune|citt[aà]|citta')\s+(?:di|del|dell['’]|della|d['’])?\s*", "", t, flags=re.I)
+    t = re.split(r"\s*[–—,;(]|\s+-\s+|---|\s+prov", t, maxsplit=1, flags=re.I)[0]
+    tk = key(t)
     if not tk:
         return ent, "B_name_only", "ok"
-    if tk == k or tk in dic and ent in dic[tk]:
+    if tk == k or ent in dic.get(tk, set()):
         return ent, "A_name_and_town_agree", "ok"
     return None, None, "town_disagrees_with_name"
 
@@ -397,7 +405,10 @@ def norm_ids(x):
 
 
 def pdate(s):
-    return pd.to_datetime(s, format="%d-%b-%y", errors="coerce")
+    """TED CSV dates: 'dd-MON-yy' in 2012-2016 files, 'dd/mm/yy' from 2017 on."""
+    a = pd.to_datetime(s, format="%d-%b-%y", errors="coerce")
+    b = pd.to_datetime(s, format="%d/%m/%y", errors="coerce")
+    return a.fillna(b)
 
 
 def read_legacy():
@@ -446,6 +457,7 @@ def first_lang(v):
 
 def build_events(A, E):
     dic, sig_of_ent = build_name_dictionary(A, E)
+    DIC_FOR_BARE.update({k_: 1 for k_ in dic})
     L = read_legacy()
     # ---- legacy rows -> notice-level records
     L["awd"] = pdate(L.DT_AWARD)
@@ -557,6 +569,11 @@ def build_events(A, E):
     S["ent"] = ents
     S["tier"] = tiers
     S["why"] = reasons
+    # analysis set: name AND town agree (legacy); eForms extracts carry no town, so name + local-authority legal type
+    S["analysis_ok"] = (S.tier == "A_name_and_town_agree") | ((S.tier == "B_name_only") & (S.src == "eforms") &
+                                                              S.caetype.fillna("").str.contains(r"\b(?:la|ra)\b"))
+    fun["S2_mapped_analysis_set_name_and_town_or_eforms_name_plus_local_authority_type"] = int((S.ent.notna() & S.analysis_ok).sum())
+    fun["S2_mapped_excluded_from_analysis_set_single_field_only"] = int((S.ent.notna() & ~S.analysis_ok).sum())
     fun["S2_buyer_classes"] = dict(Counter(cls))
     fun["S2_unresolved_reasons"] = dict(Counter(r for r, c in zip(reasons, cls) if c == "municipality_candidate_unresolved"))
     fun["S2_mapped_to_exactly_one_municipality"] = int(S.ent.notna().sum())
@@ -573,7 +590,7 @@ def build_events(A, E):
 
 def operator_changes(S, min_gap_days=365):
     """Per entity: ordered mapped awards; first award; operator-change awards (winner sets disjoint from previous award's)."""
-    M = S[S.ent.notna()].copy()
+    M = S[S.ent.notna() & S.analysis_ok].copy()
     M = M.sort_values(["ent", "date", "nid"]).reset_index(drop=True)
     first_year, change_year, change_year_nogap = {}, {}, {}
     n_awards = M.groupby("ent").size()
@@ -778,13 +795,22 @@ class Placebo:
                 ntr.append(n)
         betas = np.array(betas)
         lo, hi = np.percentile(betas, [2.5, 97.5])
-        return {"n_draws_ok": int(len(betas)), "p2.5": float(lo), "p97.5": float(hi), "half_width": float((hi - lo) / 2),
+        return {"n_draws_ok": int(len(betas)), "p2.5": float(lo), "p97.5": float(hi), "half_width": float((hi - lo) / 2), "half_width_about_zero": float(max(abs(lo), abs(hi))),
                 "median": float(np.median(betas)), "sd": float(betas.std()),
                 "n_pseudo_treated_mean": float(np.mean(ntr)), "n_pseudo_treated_min": int(np.min(ntr)),
                 "n_pseudo_treated_max": int(np.max(ntr))}
 
 
 # ------------------------------------------------------------------------------------------ main
+PLS, TRUE = {}, {}
+
+
+def _worker(task):
+    oc, st, scen, nd, sd = task
+    tu, ty = TRUE[oc][st]
+    return PLS[oc].run(tu, ty, scen, sd, n_draws=nd)
+
+
 def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     panel, A, E = build_panel()
@@ -824,30 +850,33 @@ def main():
     pop_dec = pd.qcut(pop2012.rank(method="first"), 10, labels=False).to_dict()
     ev_elig = {e: y for e, y in first_year.items() if 2012 <= y <= 2023}
     chg_elig = {e: y for e, y in change_year.items() if 2013 <= y <= 2023}
+    global PLS, TRUE
+    PLS, TRUE = {}, {}
     out = {}
+    tasks = []
     for oc in ("share_harm", "share_head", "resid_kg_pc"):
         pl = Placebo(base, oc, first_year, pop_dec)
         idx = pl.idx
-        # treated units must have >= 1 valid pre-period obs
-        have = {e: y for e, y in ev_elig.items() if e in idx and pl.V[idx[e]].any()}
+        have = {e: y for e, y in ev_elig.items() if e in idx and pl.V[idx[e]].any()}  # >=1 valid pre-period obs
         have_c = {e: y for e, y in chg_elig.items() if e in idx and pl.V[idx[e]].any() and e in first_year}
         ta = np.array([idx[e] for e in have])
         tb = np.array([idx[e] for e in have_c])
-        res = {"n_true_events_a_with_valid_pre_obs": len(have), "n_true_events_b_with_valid_pre_obs": len(have_c),
-               "n_a_feasible_for_any_placebo_date_P1": int(pl.feas[ta].any(1).sum()),
-               "n_b_feasible_for_any_placebo_date_P1": int(pl.feas[tb].any(1).sum())}
-        if oc == "share_harm":
-            sub = {}
-            for nm, tu, ty, sd in (("a_all_single_municipality_first_awards", ta, list(have.values()), SEED),
-                                   ("b_operator_change_only", tb, list(have_c.values()), SEED + 1000)):
-                sub[nm] = {"P1_same_matched_units_dates_feasible_pre_period": pl.run(tu, ty, "P1", sd),
-                           "P2_size_matched_never_matched_units_true_calendar": pl.run(tu, ty, "P2", sd)}
-            res.update(sub)
-        else:
-            res["a_all_single_municipality_first_awards"] = {
-                "P1": pl.run(ta, list(have.values()), "P1", SEED, n_draws=200),
-                "P2": pl.run(ta, list(have.values()), "P2", SEED, n_draws=200)}
-        out[oc] = res
+        PLS[oc] = pl
+        TRUE[oc] = {"a": (ta, list(have.values())), "b": (tb, list(have_c.values()))}
+        out[oc] = {"n_true_events_a_with_valid_pre_obs": len(have), "n_true_events_b_with_valid_pre_obs": len(have_c),
+                   "n_a_feasible_for_any_placebo_date_P1": int(pl.feas[ta].any(1).sum()),
+                   "n_b_feasible_for_any_placebo_date_P1": int(pl.feas[tb].any(1).sum())}
+        sets = ("a", "b") if oc == "share_harm" else ("a",)
+        for st in sets:
+            for scen in ("P1", "P2"):
+                tasks.append((oc, st, scen, N_DRAWS if oc == "share_harm" else 200, SEED if st == "a" else SEED + 1000))
+    import multiprocessing as mp
+    with mp.get_context("fork").Pool(4) as pool:
+        results = pool.map(_worker, tasks)
+    names = {"a": "a_all_single_municipality_first_awards", "b": "b_operator_change_only"}
+    for (oc, st, scen, nd, sd), r in zip(tasks, results):
+        out[oc].setdefault(names[st], {})[{"P1": "P1_same_matched_units_dates_feasible_pre_period",
+                                           "P2": "P2_size_matched_never_matched_units_true_calendar"}[scen]] = r
     # sensitivity: harmonised share, 2016-2024 only (post-DM-2016 block) is not possible for the pre-period design when
     # most matched municipalities have first awards before 2018; recorded as a limitation, not run.
     RES["placebo"] = out
@@ -856,13 +885,18 @@ def main():
     pa = out["share_harm"]["a_all_single_municipality_first_awards"]
     pb = out["share_harm"]["b_operator_change_only"]
     for nm, p in (("a", pa), ("b", pb)):
-        hw = max(p["P1_same_matched_units_dates_feasible_pre_period"]["half_width"],
-                 p["P2_size_matched_never_matched_units_true_calendar"]["half_width"])
-        gate[nm] = {"half_width_P1": p["P1_same_matched_units_dates_feasible_pre_period"]["half_width"],
-                    "half_width_P2": p["P2_size_matched_never_matched_units_true_calendar"]["half_width"],
-                    "honest_half_width_used_(max)": hw, "effect_points": EFFECT, "ratio_effect_over_half_width": EFFECT / hw,
-                    "ratio_using_P1": EFFECT / p["P1_same_matched_units_dates_feasible_pre_period"]["half_width"],
-                    "ratio_using_P2": EFFECT / p["P2_size_matched_never_matched_units_true_calendar"]["half_width"]}
+        r1 = p["P1_same_matched_units_dates_feasible_pre_period"]
+        r2 = p["P2_size_matched_never_matched_units_true_calendar"]
+        hw = max(r1["half_width"], r2["half_width"])
+        hz = max(r1["half_width_about_zero"], r2["half_width_about_zero"])
+        gate[nm] = {"half_width_range_over_2_P1": r1["half_width"], "half_width_range_over_2_P2": r2["half_width"],
+                    "placebo_median_P1": r1["median"], "placebo_median_P2": r2["median"],
+                    "half_width_about_zero_P1": r1["half_width_about_zero"], "half_width_about_zero_P2": r2["half_width_about_zero"],
+                    "effect_points": EFFECT,
+                    "ratio_effect_over_half_width_max_of_P1_P2": EFFECT / hw, "ratio_P1": EFFECT / r1["half_width"],
+                    "ratio_P2": EFFECT / r2["half_width"],
+                    "ratio_effect_over_half_width_about_zero_max_of_P1_P2": EFFECT / hz,
+                    "n_pseudo_treated_P1_mean": r1["n_pseudo_treated_mean"], "n_pseudo_treated_P2_mean": r2["n_pseudo_treated_mean"]}
     RES["gate"] = gate
     RES["meta"] = {"seed": SEED, "n_draws": N_DRAWS, "estimator": "TWFE: municipality FE + region(20) x year FE, post = 1..3 years after "
                    "date, placebo year and years >3 after dropped for pseudo-treated; coefficient on post only",
