@@ -399,16 +399,76 @@
  },
  "B_stations": {
   "France_HubEau_ammonium": {
-   "status": "not_downloaded"
+   "all_years": {
+    "stations_any": 19479,
+    "stations_ge6_years": 8933,
+    "stations_ge10_years": 5687
+   },
+   "years_2008_2024": {
+    "stations_any": 17797,
+    "stations_ge6_years": 8203,
+    "stations_ge10_years": 5346
+   },
+   "years_2000_2024": {
+    "stations_any": 19479,
+    "stations_ge6_years": 8933,
+    "stations_ge10_years": 5687
+   },
+   "note": "stations = Hub'Eau 'qualite des cours d'eau' stations with >=1 analysis; year present if >=1 analysis in the year (not an annual-aggregate value)"
   },
   "France_HubEau_BOD5": {
-   "status": "not_downloaded"
+   "all_years": {
+    "stations_any": 18793,
+    "stations_ge6_years": 8781,
+    "stations_ge10_years": 5637
+   },
+   "years_2008_2024": {
+    "stations_any": 17208,
+    "stations_ge6_years": 8095,
+    "stations_ge10_years": 5264
+   },
+   "years_2000_2024": {
+    "stations_any": 18793,
+    "stations_ge6_years": 8781,
+    "stations_ge10_years": 5637
+   },
+   "note": "stations = Hub'Eau 'qualite des cours d'eau' stations with >=1 analysis; year present if >=1 analysis in the year (not an annual-aggregate value)"
   },
   "France_HubEau_orthophosphates": {
-   "status": "not_downloaded"
+   "all_years": {
+    "stations_any": 18702,
+    "stations_ge6_years": 8448,
+    "stations_ge10_years": 5716
+   },
+   "years_2008_2024": {
+    "stations_any": 17017,
+    "stations_ge6_years": 7724,
+    "stations_ge10_years": 5374
+   },
+   "years_2000_2024": {
+    "stations_any": 18702,
+    "stations_ge6_years": 8448,
+    "stations_ge10_years": 5716
+   },
+   "note": "stations = Hub'Eau 'qualite des cours d'eau' stations with >=1 analysis; year present if >=1 analysis in the year (not an annual-aggregate value)"
   },
   "France_HubEau_total_phosphorus": {
-   "status": "not_downloaded"
+   "all_years": {
+    "stations_any": 18885,
+    "stations_ge6_years": 8853,
+    "stations_ge10_years": 5637
+   },
+   "years_2008_2024": {
+    "stations_any": 17686,
+    "stations_ge6_years": 8233,
+    "stations_ge10_years": 5344
+   },
+   "years_2000_2024": {
+    "stations_any": 18885,
+    "stations_ge6_years": 8853,
+    "stations_ge10_years": 5637
+   },
+   "note": "stations = Hub'Eau 'qualite des cours d'eau' stations with >=1 analysis; year present if >=1 analysis in the year (not an annual-aggregate value)"
   },
   "France_HubEau_nitrates": {
    "status": "not_downloaded"
@@ -445,6 +505,17 @@
     },
     "sources_in_europe_box": {
      "WATERBASE": 11626
+    },
+    "sites_with_observations_in_year": {
+     "1990": 1,
+     "2000": 94,
+     "2005": 110,
+     "2010": 159,
+     "2015": 3295,
+     "2018": 3503,
+     "2020": 4180,
+     "2022": 4614,
+     "2023": 0
     },
     "ge6_years_2000_2023_total": 1391,
     "ge6_years_2000_2023_by_cc": {
@@ -510,6 +581,17 @@
      "GLORICH": 3474,
      "GEMSTAT": 1489
     },
+    "sites_with_observations_in_year": {
+     "1990": 217,
+     "2000": 747,
+     "2005": 1320,
+     "2010": 335,
+     "2015": 4342,
+     "2018": 4531,
+     "2020": 4931,
+     "2022": 4615,
+     "2023": 0
+    },
     "ge6_years_2000_2023_total": 2436,
     "ge6_years_2000_2023_by_cc": {
      "DE": 311,
@@ -562,6 +644,17 @@
     "sources_in_europe_box": {
      "WATERBASE": 10210
     },
+    "sites_with_observations_in_year": {
+     "1990": 0,
+     "2000": 50,
+     "2005": 19,
+     "2010": 79,
+     "2015": 3817,
+     "2018": 3151,
+     "2020": 3288,
+     "2022": 3800,
+     "2023": 0
+    },
     "ge6_years_2000_2023_total": 1300,
     "ge6_years_2000_2023_by_cc": {
      "IT": 582,
@@ -603,6 +696,17 @@
     },
     "sources_in_europe_box": {
      "WATERBASE": 10210
+    },
+    "sites_with_observations_in_year": {
+     "1990": 0,
+     "2000": 50,
+     "2005": 19,
+     "2010": 79,
+     "2015": 3817,
+     "2018": 3151,
+     "2020": 3288,
+     "2022": 3800,
+     "2023": 0
     },
     "ge6_years_2000_2023_total": 1300,
     "ge6_years_2000_2023_by_cc": {
@@ -652,6 +756,17 @@
     },
     "sources_in_europe_box": {
      "WATERBASE": 11905
+    },
+    "sites_with_observations_in_year": {
+     "1990": 45,
+     "2000": 23,
+     "2005": 109,
+     "2010": 157,
+     "2015": 3758,
+     "2018": 4899,
+     "2020": 5089,
+     "2022": 5875,
+     "2023": 0
     },
     "ge6_years_2000_2023_total": 2666,
     "ge6_years_2000_2023_by_cc": {
@@ -713,6 +828,17 @@
      "GLORICH": 2499,
      "GEMSTAT": 1067
     },
+    "sites_with_observations_in_year": {
+     "1990": 122,
+     "2000": 484,
+     "2005": 909,
+     "2010": 334,
+     "2015": 4407,
+     "2018": 5721,
+     "2020": 5891,
+     "2022": 5875,
+     "2023": 0
+    },
     "ge6_years_2000_2023_total": 3639,
     "ge6_years_2000_2023_by_cc": {
      "FR": 1730,
@@ -760,6 +886,17 @@
      "GLORICH": 3255,
      "GEMSTAT": 994
     },
+    "sites_with_observations_in_year": {
+     "1990": 203,
+     "2000": 475,
+     "2005": 1168,
+     "2010": 158,
+     "2015": 398,
+     "2018": 419,
+     "2020": 130,
+     "2022": 0,
+     "2023": 0
+    },
     "ge6_years_2000_2023_total": 614,
     "ge6_years_2000_2023_by_cc": {
      "DE": 289,
@@ -800,6 +937,17 @@
     },
     "sources_in_europe_box": {
      "WATERBASE": 11331
+    },
+    "sites_with_observations_in_year": {
+     "1990": 1,
+     "2000": 51,
+     "2005": 19,
+     "2010": 73,
+     "2015": 3120,
+     "2018": 3153,
+     "2020": 3783,
+     "2022": 4450,
+     "2023": 0
     },
     "ge6_years_2000_2023_total": 1005,
     "ge6_years_2000_2023_by_cc": {
@@ -859,6 +1007,17 @@
      "GLORICH": 3231,
      "GEMSTAT": 1566
     },
+    "sites_with_observations_in_year": {
+     "1990": 221,
+     "2000": 520,
+     "2005": 1221,
+     "2010": 248,
+     "2015": 4048,
+     "2018": 4168,
+     "2020": 4506,
+     "2022": 4450,
+     "2023": 0
+    },
     "ge6_years_2000_2023_total": 2007,
     "ge6_years_2000_2023_by_cc": {
      "DE": 311,
@@ -893,13 +1052,574 @@
  },
  "C_pairing_France": {
   "HubEau_ammonium": {
-   "status": "not_available"
+   "stations_used_metropolitan": 19065,
+   "min_years_each_side": 3,
+   "year_rule": "before = presence years <= Y-1, after = presence years >= Y+1 (event year Y itself excluded)",
+   "replacement_all": {
+    "events": 593,
+    "events_with_>=1_station_5km": 263,
+    "events_with_>=1_station_10km": 397,
+    "events_with_>=1_station_20km": 419,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      124,
+      120
+     ],
+     "2019-2021": [
+      216,
+      216
+     ],
+     "2022-2024": [
+      253,
+      83
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "15": 30,
+     "01": 16,
+     "65": 15,
+     "47": 15,
+     "31": 15,
+     "63": 15,
+     "11": 14,
+     "24": 12,
+     "34": 11,
+     "40": 11
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 323,
+     "plant": 270
+    }
+   },
+   "replacement_urban_ge2000EH": {
+    "events": 142,
+    "events_with_>=1_station_5km": 78,
+    "events_with_>=1_station_10km": 102,
+    "events_with_>=1_station_20km": 104,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      38,
+      36
+     ],
+     "2019-2021": [
+      45,
+      45
+     ],
+     "2022-2024": [
+      59,
+      23
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "01": 6,
+     "34": 6,
+     "31": 6,
+     "40": 6,
+     "33": 5,
+     "63": 5,
+     "59": 5,
+     "64": 4,
+     "38": 3,
+     "24": 3
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 84,
+     "plant": 58
+    }
+   },
+   "new_or_replacement_genuine_all": {
+    "events": 2328,
+    "events_with_>=1_station_5km": 849,
+    "events_with_>=1_station_10km": 1486,
+    "events_with_>=1_station_20km": 1639,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      489,
+      471
+     ],
+     "2019-2021": [
+      762,
+      751
+     ],
+     "2022-2024": [
+      1077,
+      417
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "05": 122,
+     "04": 92,
+     "53": 78,
+     "15": 68,
+     "63": 50,
+     "54": 40,
+     "26": 34,
+     "11": 30,
+     "46": 30,
+     "24": 29
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 1079,
+     "plant": 1249
+    }
+   },
+   "new_or_replacement_genuine_urban_ge2000EH": {
+    "events": 203,
+    "events_with_>=1_station_5km": 104,
+    "events_with_>=1_station_10km": 136,
+    "events_with_>=1_station_20km": 140,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      49,
+      47
+     ],
+     "2019-2021": [
+      68,
+      67
+     ],
+     "2022-2024": [
+      86,
+      26
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "31": 7,
+     "33": 6,
+     "01": 6,
+     "34": 6,
+     "40": 6,
+     "59": 6,
+     "30": 5,
+     "63": 5,
+     "64": 4,
+     "2B": 4
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 113,
+     "plant": 90
+    }
+   },
+   "capacity_extension_proxy_urban_ge2000EH": {
+    "events": 262,
+    "events_with_>=1_station_5km": 92,
+    "events_with_>=1_station_10km": 131,
+    "events_with_>=1_station_20km": 141,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      86,
+      85
+     ],
+     "2019-2021": [
+      56,
+      56
+     ],
+     "2022-2024": [
+      120,
+      0
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "34": 10,
+     "67": 9,
+     "38": 8,
+     "85": 8,
+     "44": 7,
+     "29": 6,
+     "13": 5,
+     "42": 5,
+     "77": 4,
+     "56": 4
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 257,
+     "plant": 5
+    }
+   }
   },
   "HubEau_BOD5": {
-   "status": "not_available"
+   "stations_used_metropolitan": 18416,
+   "min_years_each_side": 3,
+   "year_rule": "before = presence years <= Y-1, after = presence years >= Y+1 (event year Y itself excluded)",
+   "replacement_all": {
+    "events": 593,
+    "events_with_>=1_station_5km": 259,
+    "events_with_>=1_station_10km": 393,
+    "events_with_>=1_station_20km": 419,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      124,
+      120
+     ],
+     "2019-2021": [
+      216,
+      216
+     ],
+     "2022-2024": [
+      253,
+      83
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "15": 30,
+     "01": 16,
+     "65": 15,
+     "47": 15,
+     "31": 15,
+     "63": 15,
+     "11": 14,
+     "24": 12,
+     "34": 11,
+     "40": 11
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 323,
+     "plant": 270
+    }
+   },
+   "replacement_urban_ge2000EH": {
+    "events": 142,
+    "events_with_>=1_station_5km": 78,
+    "events_with_>=1_station_10km": 102,
+    "events_with_>=1_station_20km": 104,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      38,
+      36
+     ],
+     "2019-2021": [
+      45,
+      45
+     ],
+     "2022-2024": [
+      59,
+      23
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "01": 6,
+     "34": 6,
+     "31": 6,
+     "40": 6,
+     "33": 5,
+     "63": 5,
+     "59": 5,
+     "64": 4,
+     "38": 3,
+     "24": 3
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 84,
+     "plant": 58
+    }
+   },
+   "new_or_replacement_genuine_all": {
+    "events": 2328,
+    "events_with_>=1_station_5km": 821,
+    "events_with_>=1_station_10km": 1463,
+    "events_with_>=1_station_20km": 1639,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      489,
+      471
+     ],
+     "2019-2021": [
+      762,
+      751
+     ],
+     "2022-2024": [
+      1077,
+      417
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "05": 122,
+     "04": 92,
+     "53": 78,
+     "15": 68,
+     "63": 50,
+     "54": 40,
+     "26": 34,
+     "11": 30,
+     "46": 30,
+     "24": 29
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 1079,
+     "plant": 1249
+    }
+   },
+   "new_or_replacement_genuine_urban_ge2000EH": {
+    "events": 203,
+    "events_with_>=1_station_5km": 103,
+    "events_with_>=1_station_10km": 136,
+    "events_with_>=1_station_20km": 140,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      49,
+      47
+     ],
+     "2019-2021": [
+      68,
+      67
+     ],
+     "2022-2024": [
+      86,
+      26
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "31": 7,
+     "33": 6,
+     "01": 6,
+     "34": 6,
+     "40": 6,
+     "59": 6,
+     "30": 5,
+     "63": 5,
+     "64": 4,
+     "2B": 4
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 113,
+     "plant": 90
+    }
+   },
+   "capacity_extension_proxy_urban_ge2000EH": {
+    "events": 262,
+    "events_with_>=1_station_5km": 92,
+    "events_with_>=1_station_10km": 131,
+    "events_with_>=1_station_20km": 141,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      86,
+      85
+     ],
+     "2019-2021": [
+      56,
+      56
+     ],
+     "2022-2024": [
+      120,
+      0
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "34": 10,
+     "67": 9,
+     "38": 8,
+     "85": 8,
+     "44": 7,
+     "29": 6,
+     "13": 5,
+     "42": 5,
+     "77": 4,
+     "56": 4
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 257,
+     "plant": 5
+    }
+   }
   },
   "HubEau_total_phosphorus": {
-   "status": "not_available"
+   "stations_used_metropolitan": 18554,
+   "min_years_each_side": 3,
+   "year_rule": "before = presence years <= Y-1, after = presence years >= Y+1 (event year Y itself excluded)",
+   "replacement_all": {
+    "events": 593,
+    "events_with_>=1_station_5km": 262,
+    "events_with_>=1_station_10km": 397,
+    "events_with_>=1_station_20km": 419,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      124,
+      120
+     ],
+     "2019-2021": [
+      216,
+      216
+     ],
+     "2022-2024": [
+      253,
+      83
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "15": 30,
+     "01": 16,
+     "65": 15,
+     "47": 15,
+     "31": 15,
+     "63": 15,
+     "11": 14,
+     "24": 12,
+     "34": 11,
+     "40": 11
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 323,
+     "plant": 270
+    }
+   },
+   "replacement_urban_ge2000EH": {
+    "events": 142,
+    "events_with_>=1_station_5km": 78,
+    "events_with_>=1_station_10km": 102,
+    "events_with_>=1_station_20km": 104,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      38,
+      36
+     ],
+     "2019-2021": [
+      45,
+      45
+     ],
+     "2022-2024": [
+      59,
+      23
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "01": 6,
+     "34": 6,
+     "31": 6,
+     "40": 6,
+     "33": 5,
+     "63": 5,
+     "59": 5,
+     "64": 4,
+     "38": 3,
+     "24": 3
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 84,
+     "plant": 58
+    }
+   },
+   "new_or_replacement_genuine_all": {
+    "events": 2328,
+    "events_with_>=1_station_5km": 844,
+    "events_with_>=1_station_10km": 1484,
+    "events_with_>=1_station_20km": 1639,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      489,
+      471
+     ],
+     "2019-2021": [
+      762,
+      751
+     ],
+     "2022-2024": [
+      1077,
+      417
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "05": 122,
+     "04": 92,
+     "53": 78,
+     "15": 68,
+     "63": 50,
+     "54": 40,
+     "26": 34,
+     "11": 30,
+     "46": 30,
+     "24": 29
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 1079,
+     "plant": 1249
+    }
+   },
+   "new_or_replacement_genuine_urban_ge2000EH": {
+    "events": 203,
+    "events_with_>=1_station_5km": 104,
+    "events_with_>=1_station_10km": 136,
+    "events_with_>=1_station_20km": 140,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      49,
+      47
+     ],
+     "2019-2021": [
+      68,
+      67
+     ],
+     "2022-2024": [
+      86,
+      26
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "31": 7,
+     "33": 6,
+     "01": 6,
+     "34": 6,
+     "40": 6,
+     "59": 6,
+     "30": 5,
+     "63": 5,
+     "64": 4,
+     "2B": 4
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 113,
+     "plant": 90
+    }
+   },
+   "capacity_extension_proxy_urban_ge2000EH": {
+    "events": 262,
+    "events_with_>=1_station_5km": 95,
+    "events_with_>=1_station_10km": 130,
+    "events_with_>=1_station_20km": 141,
+    "by_period_events_with_station_20km": {
+     "2016-2018": [
+      86,
+      85
+     ],
+     "2019-2021": [
+      56,
+      56
+     ],
+     "2022-2024": [
+      120,
+      0
+     ]
+    },
+    "by_period_note": "[n_events, n_events_with_station_20km]",
+    "events_by_dep_with_station_20km_top10": {
+     "34": 10,
+     "67": 9,
+     "38": 8,
+     "85": 8,
+     "44": 7,
+     "29": 6,
+     "13": 5,
+     "42": 5,
+     "77": 4,
+     "56": 4
+    },
+    "events_by_coordinate_source": {
+     "discharge_point": 257,
+     "plant": 5
+    }
+   }
   },
   "GRQA_Waterbase_ammonium_France": {
    "stations_used_metropolitan": 1556,
@@ -1372,7 +2092,82 @@
    }
   }
  },
- "C_hydrorivers_direction_France_HubEau_ammonium": {},
+ "C_hydrorivers_direction_France_HubEau_ammonium": {
+  "replacement_all": {
+   "5km": {
+    "events_with_qualifying_station": 263,
+    "of_which_event_point_snapped_to_river": 232,
+    "events_with_>=1_qualifying_station_DOWNSTREAM": 88,
+    "events_with_>=1_downstream_AND_>=1_upstream_qualifying_station": 20,
+    "qualifying_pairs": 474,
+    "pairs_downstream": 102,
+    "pairs_upstream": 109,
+    "pairs_other_branch_or_unsnapped": 263
+   },
+   "10km": {
+    "events_with_qualifying_station": 397,
+    "of_which_event_point_snapped_to_river": 332,
+    "events_with_>=1_qualifying_station_DOWNSTREAM": 176,
+    "events_with_>=1_downstream_AND_>=1_upstream_qualifying_station": 63,
+    "qualifying_pairs": 1803,
+    "pairs_downstream": 241,
+    "pairs_upstream": 249,
+    "pairs_other_branch_or_unsnapped": 1313
+   },
+   "20km": {
+    "events_with_qualifying_station": 419,
+    "of_which_event_point_snapped_to_river": 343,
+    "events_with_>=1_qualifying_station_DOWNSTREAM": 280,
+    "events_with_>=1_downstream_AND_>=1_upstream_qualifying_station": 116,
+    "qualifying_pairs": 6875,
+    "pairs_downstream": 582,
+    "pairs_upstream": 542,
+    "pairs_other_branch_or_unsnapped": 5751
+   },
+   "snapping": {
+    "tolerance_km": 1.5,
+    "events_snapped_share": 0.8094,
+    "stations_snapped_share": 0.9509
+   }
+  },
+  "new_or_replacement_genuine_urban_ge2000EH": {
+   "5km": {
+    "events_with_qualifying_station": 104,
+    "of_which_event_point_snapped_to_river": 99,
+    "events_with_>=1_qualifying_station_DOWNSTREAM": 40,
+    "events_with_>=1_downstream_AND_>=1_upstream_qualifying_station": 14,
+    "qualifying_pairs": 195,
+    "pairs_downstream": 47,
+    "pairs_upstream": 49,
+    "pairs_other_branch_or_unsnapped": 99
+   },
+   "10km": {
+    "events_with_qualifying_station": 136,
+    "of_which_event_point_snapped_to_river": 126,
+    "events_with_>=1_qualifying_station_DOWNSTREAM": 71,
+    "events_with_>=1_downstream_AND_>=1_upstream_qualifying_station": 29,
+    "qualifying_pairs": 612,
+    "pairs_downstream": 100,
+    "pairs_upstream": 122,
+    "pairs_other_branch_or_unsnapped": 390
+   },
+   "20km": {
+    "events_with_qualifying_station": 140,
+    "of_which_event_point_snapped_to_river": 128,
+    "events_with_>=1_qualifying_station_DOWNSTREAM": 100,
+    "events_with_>=1_downstream_AND_>=1_upstream_qualifying_station": 48,
+    "qualifying_pairs": 2191,
+    "pairs_downstream": 207,
+    "pairs_upstream": 263,
+    "pairs_other_branch_or_unsnapped": 1721
+   },
+   "snapping": {
+    "tolerance_km": 1.5,
+    "events_snapped_share": 0.8768,
+    "stations_snapped_share": 0.9509
+   }
+  }
+ },
  "C_pairing_England": {
   "events": 4,
   "result": "0 by construction: event year 2022 needs >=3 station-years from 2023; GRQA has no England stations (country code GB absent) and EA archive was not downloaded"
@@ -1424,5 +2219,26 @@
  "D_ted_link_EU_other_than_France": {
   "status": "not computable",
   "reason": "the only other country with plant events (England, 2020->2022) is outside TED 2012-2023 coverage after 2020 and TED legacy CSV has no NUTS code or postcode to match the plant NUTS3 (uwwNUTS); no other multi-round plant register was obtained"
+ },
+ "EU_wide_combination": {
+  "plant_inputs": "France yearly layers 2016-2024 (no treatment level); England Article 15 rounds 2020 and 2022 (with N/P flags); HydroWASTE single snapshot (reference year 2017, 24,971 European plants, no events); NO multi-round register for any other country was obtained (EEA outage)",
+  "events_by_country": {
+   "FR_replacement_all": 606,
+   "FR_replacement_urban_ge2000EH": 145,
+   "FR_new_no_predecessor_urban_ge2000EH": 64,
+   "FR_capacity_extension_proxy_urban_ge2000EH": 262,
+   "GB_England_treatment_level_increases_2020_2022": 4,
+   "all_other_countries": 0
+  },
+  "stations_ge6_years_ammonium": {
+   "France_HubEau": 8933,
+   "GRQA_all_sources_EU27": 2213,
+   "GRQA_Waterbase_part_EU27": 1091
+  },
+  "events_with_>=1_qualifying_ammonium_station_20km": {
+   "HubEau_ammonium": 140,
+   "GRQA_Waterbase_ammonium_France": 1
+  },
+  "events_in_other_countries_with_station": 0
  }
 }

@@ -73,3 +73,13 @@ for winners and for losers, and through which funds did losers obtain theirs?
   service and about nine in ten losing districts had none; winners did not reduce purchases from other funds.
 * What cannot be said: anything about emissions, health or attendance; and the exact intention-to-treat effect
   until the selectee list is matched to district IDs exactly.
+
+## R54b: exact intention-to-treat re-run (specified 2026-12-05, before it is run)
+* Winners are now the agency's October 2022 selectees matched to district IDs by the R55 crosswalk (385 of 391;
+  the 5 ambiguous and 1 without an ID are excluded and their exclusion bounded), whether or not they later
+  withdrew. Losers are the waitlisted districts as of the same date, including the 7 later pulled from the waitlist.
+* Same sample (prioritised applicants), outcomes, fixed effects, inference and balance test as R54.
+* Reported separately: selectees whose award was for non-electric buses (14) and mixed awards (12); the primary
+  estimate keeps every selectee.
+* Also reported: share of selectees with no bus from the round, by district enrolment tercile, locale type and
+  poverty tercile (the "who fails to convert an award" table; descriptive within winners).

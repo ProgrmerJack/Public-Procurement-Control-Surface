@@ -1,7 +1,9 @@
 """R52b wastewater gate, phase 1 COUNTS from NON-EEA hosts (the EEA hosts returned HTTP 503 on 2026-12-05).
 
 Run:  python3 -I scripts/revival/r52b_wastewater_counts_alt.py <stage>
-  stages:  fetch_fr_plants | fetch_hubeau | fetch_small | counts | all_counts
+  stages:  fetch_fr_plants | fetch_hubeau [codes] [asc|desc] | assemble_hubeau | reduce_grqa | counts
+  (HydroWASTE, England ODS files and GRQA zips were fetched with curl, URLs and checksums in each SOURCES.md; `counts` is the only stage that
+   writes the JSON, takes about 1 minute, and needs all of the above on disk)
 
 Output of `counts`: results/revival/r52b_wastewater_counts_alt.json
 
