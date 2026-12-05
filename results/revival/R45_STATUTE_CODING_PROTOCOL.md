@@ -201,3 +201,20 @@ Written after the first baselines were seen, so it is post hoc; it is fixed here
 * **Sensitivity:** thresholds 0.5 and 0.9 in place of 0.75.
 * **Record per row:** the figure, its year, a verbatim quote of at most 40 words, the document and page, the URL,
   and whether it is public purchases or a market proxy.
+
+### Monitored-compliance layer (added 2026-12-05, before any compliance figure is collected)
+A sixth funnel layer, below "numeric threshold above pre-rule practice". It is descriptive: it reports what
+official monitoring says, and makes no causal claim.
+* **Rows:** every tool × product group with a "binds" or "partly" verdict.
+* **Figure sought:** the share of covered public purchases that met the rule's numeric threshold in the most
+  recent monitored period after the rule took effect, from the body the rule charges with monitoring, a national
+  audit office, an official statistical office, or a peer-reviewed study. Same source rule as the baselines.
+* **Status per row:**
+  * met: monitored share ≥ required share;
+  * part-met: monitored share above the baseline but below the requirement (the share of the gap closed is
+    reported: (monitored − baseline) ÷ (required − baseline));
+  * not moved: monitored share ≤ baseline;
+  * unmonitored: no accepted post-rule figure found after searching the monitoring body's publications.
+* **Reported:** Gt in each status (ICIO, central codes), with "unmonitored" shown as its own segment; and the
+  list of rows with their figures, years and quotes. A rule that took effect less than 12 months before the
+  reference date is "too recent" and shown separately.

@@ -194,3 +194,8 @@ Rule: a municipal aggregate needs a specificity placebo and a level check before
 Tried: R44a took jurisdiction and firm from the ZIP file name on each Oxford CPM jurisdiction page.
 Failed: multi-country firms' ZIPs appear on several pages (a French survey under Poland); one ZIP was a byte-identical copy; firm names vary across editions, so 12 surveys were silently dropped.
 Rule: take jurisdiction and firm from each survey's own answers; deduplicate by file hash; log every drop.
+
+## 2026-12-05 — Public-vs-private buyer test of the Clean Vehicles Directive: closed at the data gate
+Tried: scouted open registrations by owner sector × fuel in 17 countries (DE, FR, SE, DK, NL, NO, UK, AT, ES, CH, FI, IE, IT, PL, BE, PT, CZ).
+Failed: none has a public-sector holder category crossed with fuel before 2021 (KBA FZ 24: sector, no fuel; FZ 28: fuel, no sector; FR RSVERO: 2022+ only).
+Rule: this design needs paid custom tables from statistical offices (KBA, Trafikanalys, SSB, DST, CBS); do not re-scout open portals.
