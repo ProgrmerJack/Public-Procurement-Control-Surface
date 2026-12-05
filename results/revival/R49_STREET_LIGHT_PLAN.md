@@ -94,3 +94,17 @@ What the gate showed about exposure, and what follows:
   employees on the same post-2021 outcomes; (6) the local version around the personnel-spending level where the
   band changes. All six are reported whatever they show.
 * **Not claimed in any case:** energy saved or biodiversity effects. The outcome is satellite-detected darkness.
+
+## Result (2026-12-05; `results/revival/r49b_street_light_estimate.json`): design refuted by its own tests
+* **First stage fails as specified:** electricity spending 2021 → 2023 rose less in the exposed band (−1.93 EUR per
+  inhabitant, SE 0.61). Spending is also reduced by switching off, and account coverage differs by band and year,
+  so this outcome was a poor first stage; a post hoc version on communes with rows in both years gives +1.11. The
+  pre-stated rule applies: everything below is descriptive.
+* **The fake line shows the same contrast as the real one.** New switch-offs in 2022-07 to 2023-12: 30.0% (6–9
+  employees), 35.1% (10–19), 41.0% (20–49). Real line +6.8 points (SE 1.4); fake line +7.1 (SE 1.4). Radiance:
+  −0.094 and −0.083 log points.
+* **No jump at the line:** within ±30% of the personnel-spending level where the band changes, +0.4 points (SE 2.5).
+* Reading: in the 2022–23 wave larger communes switched off more, smoothly with size; the tariff line plays no
+  visible part. The contrast persists to 2025 (dark share +4.7 points), which describes the wave, not a price effect.
+* Closed. Not rescued with the post hoc first stage. What would lift the limit: each commune's actual tariff status
+  and supply-contract dates, which only suppliers and energy syndicates hold.

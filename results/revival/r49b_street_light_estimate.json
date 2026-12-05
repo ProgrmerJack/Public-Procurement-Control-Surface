@@ -1,0 +1,2075 @@
+{
+ "script": "scripts/revival/r49b_street_light_estimate.py",
+ "seed": 45,
+ "n_draws": 1000,
+ "plan": "results/revival/R49_STREET_LIGHT_PLAN.md (Amendment before estimation, 'Order and outputs, fixed')",
+ "conventions": {
+  "contrast": "band 10-19 (treated=1) minus band 6-9; OLS with department fixed effects; SE CR1 clustered by department (G/(G-1)); randomisation inference permutes the band label within department (1,000 draws, seed 45; p = (1 + #{|draw| >= |estimate|}) / 1001, two-sided; half-width = (97.5th - 2.5th percentile)/2 of the draws)",
+  "months": "index 0 = 2014-01 ... 143 = 2025-12",
+  "windows": "switch-off window 2022-07..2023-12 (idx 102..119); radiance post 2022-09..2023-12 (idx 104..119); half-years 2022H2, 2023H1, 2023H2",
+  "first_stage_outcome": "(P60612_t - P60612_2021) / population, P60612 = net debit of account 60612, principal budget, EUR; population = OFGL 2021 ptot; absent row = 0 (gate convention)"
+ },
+ "load_log": {
+  "cerema_n": 34875,
+  "ofgl_rows_2021": 34965,
+  "sirene_rows": 37775,
+  "sirene_band_year_counts": {
+   "2024": 34759,
+   "nan": 3016
+  },
+  "dgfip_2019_rows": 30674,
+  "dgfip_2019_principal_rows": 29058,
+  "dgfip_2020_rows": 30697,
+  "dgfip_2020_principal_rows": 29076,
+  "dgfip_2021_rows": 30635,
+  "dgfip_2021_principal_rows": 29007,
+  "banatic_commune_members": 34875
+ },
+ "dgfip_files": {
+  "2018": {
+   "rows_file": 31180,
+   "rows_principal": 29546
+  },
+  "2019": {
+   "rows_file": 30674,
+   "rows_principal": 29058
+  },
+  "2020": {
+   "rows_file": 30697,
+   "rows_principal": 29076
+  },
+  "2021": {
+   "rows_file": 30635,
+   "rows_principal": 29007
+  },
+  "2022": {
+   "rows_file": 27417,
+   "rows_principal": 25903
+  },
+  "2023": {
+   "rows_file": 34777,
+   "rows_principal": 33129
+  }
+ },
+ "frame": {
+  "definition": "Sirene band in {6-9,10-19}, OFGL 2021 consolidated operating receipts <= EUR 2,000,000, in Cerema file, Cerema class != HT (the gate's frame, unchanged)",
+  "N_frame_by_band": {
+   "10-19": 5624,
+   "6-9": 5153
+  },
+  "N_classifiable_by_band": {
+   "10-19": 4507,
+   "6-9": 3312
+  },
+  "departments_in_sample": 93
+ },
+ "step1_first_stage": {
+  "sample": "classifiable frame",
+  "treated_band": "10-19",
+  "levels_by_band_year": {
+   "10-19": {
+    "2018": {
+     "N": 4507,
+     "mean_eur_per_inh_absent_as_zero": 28.97592629955141,
+     "median_eur_per_inh_absent_as_zero": 26.027362162162163,
+     "share_with_row": 0.95606833814067,
+     "mean_eur_per_inh_rows_present_only": 30.30737986355957,
+     "N_rows_present": 4309
+    },
+    "2019": {
+     "N": 4507,
+     "mean_eur_per_inh_absent_as_zero": 28.80376607803428,
+     "median_eur_per_inh_absent_as_zero": 25.76085576923077,
+     "share_with_row": 0.9636121588639893,
+     "mean_eur_per_inh_rows_present_only": 29.89145146527757,
+     "N_rows_present": 4343
+    },
+    "2020": {
+     "N": 4507,
+     "mean_eur_per_inh_absent_as_zero": 28.481364040251282,
+     "median_eur_per_inh_absent_as_zero": 25.325644051130777,
+     "share_with_row": 0.965609052584868,
+     "mean_eur_per_inh_rows_present_only": 29.495750856942216,
+     "N_rows_present": 4352
+    },
+    "2021": {
+     "N": 4507,
+     "mean_eur_per_inh_absent_as_zero": 29.770904796282462,
+     "median_eur_per_inh_absent_as_zero": 26.780515723270437,
+     "share_with_row": 0.965609052584868,
+     "mean_eur_per_inh_rows_present_only": 30.831219650010354,
+     "N_rows_present": 4352
+    },
+    "2022": {
+     "N": 4507,
+     "mean_eur_per_inh_absent_as_zero": 28.612575179334748,
+     "median_eur_per_inh_absent_as_zero": 26.538176412289396,
+     "share_with_row": 0.8508986021743954,
+     "mean_eur_per_inh_rows_present_only": 33.626304128621044,
+     "N_rows_present": 3835
+    },
+    "2023": {
+     "N": 4507,
+     "mean_eur_per_inh_absent_as_zero": 37.64262032117642,
+     "median_eur_per_inh_absent_as_zero": 31.621761453396527,
+     "share_with_row": 0.9875748835145329,
+     "mean_eur_per_inh_rows_present_only": 38.116218779497224,
+     "N_rows_present": 4451
+    }
+   },
+   "6-9": {
+    "2018": {
+     "N": 3312,
+     "mean_eur_per_inh_absent_as_zero": 25.54987040532006,
+     "median_eur_per_inh_absent_as_zero": 23.1316998829263,
+     "share_with_row": 0.8372584541062802,
+     "mean_eur_per_inh_rows_present_only": 30.51610918947712,
+     "N_rows_present": 2773
+    },
+    "2019": {
+     "N": 3312,
+     "mean_eur_per_inh_absent_as_zero": 24.640527764758815,
+     "median_eur_per_inh_absent_as_zero": 22.40160521182204,
+     "share_with_row": 0.8354468599033816,
+     "mean_eur_per_inh_rows_present_only": 29.49383012536364,
+     "N_rows_present": 2767
+    },
+    "2020": {
+     "N": 3312,
+     "mean_eur_per_inh_absent_as_zero": 24.506937557181335,
+     "median_eur_per_inh_absent_as_zero": 22.25757955999269,
+     "share_with_row": 0.836352657004831,
+     "mean_eur_per_inh_rows_present_only": 29.302157830102736,
+     "N_rows_present": 2770
+    },
+    "2021": {
+     "N": 3312,
+     "mean_eur_per_inh_absent_as_zero": 25.48810417609923,
+     "median_eur_per_inh_absent_as_zero": 22.885989853568546,
+     "share_with_row": 0.832427536231884,
+     "mean_eur_per_inh_rows_present_only": 30.619006540167085,
+     "N_rows_present": 2757
+    },
+    "2022": {
+     "N": 3312,
+     "mean_eur_per_inh_absent_as_zero": 24.045596340441705,
+     "median_eur_per_inh_absent_as_zero": 21.788767904509285,
+     "share_with_row": 0.7294685990338164,
+     "mean_eur_per_inh_rows_present_only": 32.9631684931883,
+     "N_rows_present": 2416
+    },
+    "2023": {
+     "N": 3312,
+     "mean_eur_per_inh_absent_as_zero": 35.44704400020368,
+     "median_eur_per_inh_absent_as_zero": 29.164898583154596,
+     "share_with_row": 0.946256038647343,
+     "mean_eur_per_inh_rows_present_only": 37.460309422040396,
+     "N_rows_present": 3134
+    }
+   }
+  },
+  "change_2021_to_2023": {
+   "n": 7819,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": -1.9277789401052707,
+   "se_cluster_dept": 0.6133201002246488,
+   "cr1_half_width_1.96se": 1.2021073964403115,
+   "n_treated": 4507,
+   "n_control": 3312,
+   "mean_y_control": 9.958939824104453,
+   "mean_y_treated": 7.871715524893956,
+   "ri_p2.5": -0.937750822661243,
+   "ri_p97.5": 0.9356848227297393,
+   "ri_half_width": 0.9367178226954911,
+   "ri_two_sided_p": 0.000999000999000999,
+   "ri_draws": 1000,
+   "ri_sd": 0.463472473392453,
+   "outcome": "change in 60612 EUR per inhabitant, 2021 to 2023, absent row = 0 (as specified)",
+   "median_y_control": 4.289783197831978,
+   "median_y_treated": 4.543307810107196,
+   "y_min": -116.6282474226804,
+   "y_max": 389.8953333333333
+  },
+  "diagnostic_rows_in_both_2021_2023": {
+   "n": 7098,
+   "n_departments": 92,
+   "n_departments_with_variation": 91,
+   "estimate": 1.106043434195319,
+   "se_cluster_dept": 0.5131435447985887,
+   "cr1_half_width_1.96se": 1.0057613478052339,
+   "n_treated": 4346,
+   "n_control": 2752,
+   "mean_y_control": 5.5478127711479415,
+   "mean_y_treated": 6.81969620579985,
+   "ri_p2.5": -0.7181688458745379,
+   "ri_p97.5": 0.6876495480462187,
+   "ri_half_width": 0.7029091969603782,
+   "ri_two_sided_p": 0.001998001998001998,
+   "ri_draws": 1000,
+   "ri_sd": 0.3604497480951162,
+   "outcome": "DIAGNOSTIC ONLY (not the specified outcome): same change, communes with a 60612 row in both 2021 and 2023"
+  },
+  "change_2021_to_2022": {
+   "n": 7819,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.0038338799221591517,
+   "se_cluster_dept": 0.41302503880594155,
+   "cr1_half_width_1.96se": 0.8095290760596454,
+   "n_treated": 4507,
+   "n_control": 3312,
+   "mean_y_control": -1.4425078356575258,
+   "mean_y_treated": -1.15832961694772,
+   "ri_p2.5": -0.7350783656865307,
+   "ri_p97.5": 0.7144574959766765,
+   "ri_half_width": 0.7247679308316036,
+   "ri_two_sided_p": 0.99000999000999,
+   "ri_draws": 1000,
+   "ri_sd": 0.3640864486388447,
+   "outcome": "change in 60612 EUR per inhabitant, 2021 to 2022, absent row = 0 (as specified)",
+   "median_y_control": 0.0,
+   "median_y_treated": 0.6824479166666682,
+   "y_min": -454.96392523364483,
+   "y_max": 165.65712328767125
+  },
+  "diagnostic_rows_in_both_2021_2022": {
+   "n": 6240,
+   "n_departments": 92,
+   "n_departments_with_variation": 91,
+   "estimate": 0.06480751484597266,
+   "se_cluster_dept": 0.32864733903954846,
+   "cr1_half_width_1.96se": 0.644148784517515,
+   "n_treated": 3830,
+   "n_control": 2410,
+   "mean_y_control": 2.453909949527485,
+   "mean_y_treated": 2.651973101901564,
+   "ri_p2.5": -0.48627234200562075,
+   "ri_p97.5": 0.5079498274152092,
+   "ri_half_width": 0.497111084710415,
+   "ri_two_sided_p": 0.8121878121878122,
+   "ri_draws": 1000,
+   "ri_sd": 0.2577225452613878,
+   "outcome": "DIAGNOSTIC ONLY (not the specified outcome): same change, communes with a 60612 row in both 2021 and 2022"
+  },
+  "decision_rule": {
+   "rule": "2021-to-2023 contrast positive with randomisation p < 0.05",
+   "estimate_eur_per_inh": -1.9277789401052707,
+   "ri_two_sided_p": 0.000999000999000999,
+   "passes": false,
+   "label_for_steps_2_to_6": "descriptive only"
+  }
+ },
+ "step2_switch_off": {
+  "sample": "classifiable frame",
+  "treated_band": "10-19",
+  "sample_rule": "classifiable frame communes with no extinction date before 2022-01",
+  "N_classifiable_in_frame": 7819,
+  "N_with_pre2022_extinction_excluded": 2341,
+  "N_at_risk_by_band": {
+   "10-19": 3167,
+   "6-9": 2311
+  },
+  "extinction_2022-07_to_2023-12": {
+   "n": 5478,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.06796797122919687,
+   "se_cluster_dept": 0.013744922624681626,
+   "cr1_half_width_1.96se": 0.026940048344375987,
+   "n_treated": 3167,
+   "n_control": 2311,
+   "mean_y_control": 0.29987018606663784,
+   "mean_y_treated": 0.3511209346384591,
+   "ri_p2.5": -0.025707451029601616,
+   "ri_p97.5": 0.023491661369238147,
+   "ri_half_width": 0.02459955619941988,
+   "ri_two_sided_p": 0.000999000999000999,
+   "ri_draws": 1000,
+   "ri_sd": 0.012771544829087843,
+   "estimate_pp": 6.7967971229196875,
+   "se_cluster_dept_pp": 1.3744922624681626,
+   "cr1_half_width_1.96se_pp": 2.6940048344375986,
+   "ri_p2.5_pp": -2.5707451029601613,
+   "ri_p97.5_pp": 2.349166136923815,
+   "ri_half_width_pp": 2.4599556199419883,
+   "mean_y_control_pp": 29.987018606663785,
+   "mean_y_treated_pp": 35.11209346384591
+  },
+  "extinction_2022H2": {
+   "n": 5478,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.04928293873783311,
+   "se_cluster_dept": 0.011199564875567806,
+   "cr1_half_width_1.96se": 0.0219511471561129,
+   "n_treated": 3167,
+   "n_control": 2311,
+   "mean_y_control": 0.17005625270445696,
+   "mean_y_treated": 0.21029365329965266,
+   "ri_p2.5": -0.021754256475089065,
+   "ri_p97.5": 0.02118031206019358,
+   "ri_half_width": 0.021467284267641322,
+   "ri_two_sided_p": 0.000999000999000999,
+   "ri_draws": 1000,
+   "ri_sd": 0.010929883140357071,
+   "estimate_pp": 4.9282938737833115,
+   "se_cluster_dept_pp": 1.1199564875567807,
+   "cr1_half_width_1.96se_pp": 2.19511471561129,
+   "ri_p2.5_pp": -2.1754256475089067,
+   "ri_p97.5_pp": 2.118031206019358,
+   "ri_half_width_pp": 2.146728426764132,
+   "mean_y_control_pp": 17.005625270445694,
+   "mean_y_treated_pp": 21.029365329965266
+  },
+  "extinction_2023H1": {
+   "n": 5478,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.010691227704523052,
+   "se_cluster_dept": 0.007844827146162974,
+   "cr1_half_width_1.96se": 0.01537586120647943,
+   "n_treated": 3167,
+   "n_control": 2311,
+   "mean_y_control": 0.088273474686283,
+   "mean_y_treated": 0.09125355225765709,
+   "ri_p2.5": -0.014288884897823227,
+   "ri_p97.5": 0.015374998817462952,
+   "ri_half_width": 0.01483194185764309,
+   "ri_two_sided_p": 0.16983016983016982,
+   "ri_draws": 1000,
+   "ri_sd": 0.007822032965105223,
+   "estimate_pp": 1.0691227704523052,
+   "se_cluster_dept_pp": 0.7844827146162975,
+   "cr1_half_width_1.96se_pp": 1.537586120647943,
+   "ri_p2.5_pp": -1.4288884897823226,
+   "ri_p97.5_pp": 1.5374998817462953,
+   "ri_half_width_pp": 1.483194185764309,
+   "mean_y_control_pp": 8.8273474686283,
+   "mean_y_treated_pp": 9.12535522576571
+  },
+  "extinction_2023H2": {
+   "n": 5478,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.01211445856814787,
+   "se_cluster_dept": 0.006325492750735359,
+   "cr1_half_width_1.96se": 0.012397965791441303,
+   "n_treated": 3167,
+   "n_control": 2311,
+   "mean_y_control": 0.044569450454348764,
+   "mean_y_treated": 0.05683612251341964,
+   "ri_p2.5": -0.011304396996551754,
+   "ri_p97.5": 0.011333830049324548,
+   "ri_half_width": 0.01131911352293815,
+   "ri_two_sided_p": 0.04295704295704296,
+   "ri_draws": 1000,
+   "ri_sd": 0.005924039595800554,
+   "estimate_pp": 1.211445856814787,
+   "se_cluster_dept_pp": 0.6325492750735359,
+   "cr1_half_width_1.96se_pp": 1.2397965791441303,
+   "ri_p2.5_pp": -1.1304396996551753,
+   "ri_p97.5_pp": 1.1333830049324547,
+   "ri_half_width_pp": 1.131911352293815,
+   "mean_y_control_pp": 4.4569450454348765,
+   "mean_y_treated_pp": 5.683612251341964
+  },
+  "partial_or_renovation_2022-07_to_2023-12": {
+   "n": 5478,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.015308074237188675,
+   "se_cluster_dept": 0.006974615586841517,
+   "cr1_half_width_1.96se": 0.013670246550209373,
+   "n_treated": 3167,
+   "n_control": 2311,
+   "mean_y_control": 0.03894418000865426,
+   "mean_y_treated": 0.05209977897063467,
+   "ri_p2.5": -0.01123329540280423,
+   "ri_p97.5": 0.011404931643072073,
+   "ri_half_width": 0.011319113522938152,
+   "ri_two_sided_p": 0.012987012987012988,
+   "ri_draws": 1000,
+   "ri_sd": 0.0059458071468555486,
+   "estimate_pp": 1.5308074237188674,
+   "se_cluster_dept_pp": 0.6974615586841517,
+   "cr1_half_width_1.96se_pp": 1.3670246550209373,
+   "ri_p2.5_pp": -1.123329540280423,
+   "ri_p97.5_pp": 1.1404931643072074,
+   "ri_half_width_pp": 1.1319113522938151,
+   "mean_y_control_pp": 3.894418000865426,
+   "mean_y_treated_pp": 5.209977897063467
+  },
+  "partial_or_renovation_2022H2": {
+   "n": 5478,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.004069942768401761,
+   "se_cluster_dept": 0.0036685389851037874,
+   "cr1_half_width_1.96se": 0.007190336410803423,
+   "n_treated": 3167,
+   "n_control": 2311,
+   "mean_y_control": 0.016443098225876245,
+   "mean_y_treated": 0.01894537417113988,
+   "ri_p2.5": -0.007639485013948046,
+   "ri_p97.5": 0.00719245684369504,
+   "ri_half_width": 0.007415970928821543,
+   "ri_two_sided_p": 0.2997002997002997,
+   "ri_draws": 1000,
+   "ri_sd": 0.0037437686369819244,
+   "estimate_pp": 0.4069942768401761,
+   "se_cluster_dept_pp": 0.36685389851037875,
+   "cr1_half_width_1.96se_pp": 0.7190336410803423,
+   "ri_p2.5_pp": -0.7639485013948046,
+   "ri_p97.5_pp": 0.719245684369504,
+   "ri_half_width_pp": 0.7415970928821544,
+   "mean_y_control_pp": 1.6443098225876245,
+   "mean_y_treated_pp": 1.8945374171139882
+  },
+  "partial_or_renovation_2023H1": {
+   "n": 5478,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.004617725356152507,
+   "se_cluster_dept": 0.0035195269949280655,
+   "cr1_half_width_1.96se": 0.006898272910059009,
+   "n_treated": 3167,
+   "n_control": 2311,
+   "mean_y_control": 0.010817827780181739,
+   "mean_y_treated": 0.015156299336911904,
+   "ri_p2.5": -0.007091702426197299,
+   "ri_p97.5": 0.0061789823937991525,
+   "ri_half_width": 0.006635342409998225,
+   "ri_two_sided_p": 0.1838161838161838,
+   "ri_draws": 1000,
+   "ri_sd": 0.0032761300270999433,
+   "estimate_pp": 0.4617725356152507,
+   "se_cluster_dept_pp": 0.35195269949280655,
+   "cr1_half_width_1.96se_pp": 0.6898272910059009,
+   "ri_p2.5_pp": -0.7091702426197299,
+   "ri_p97.5_pp": 0.6178982393799153,
+   "ri_half_width_pp": 0.6635342409998225,
+   "mean_y_control_pp": 1.081782778018174,
+   "mean_y_treated_pp": 1.5156299336911905
+  },
+  "partial_or_renovation_2023H2": {
+   "n": 5478,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.008272461629458255,
+   "se_cluster_dept": 0.003840495100645685,
+   "cr1_half_width_1.96se": 0.007527370397265543,
+   "n_treated": 3167,
+   "n_control": 2311,
+   "mean_y_control": 0.013414106447425357,
+   "mean_y_treated": 0.021155667824439534,
+   "ri_p2.5": -0.007340108747008161,
+   "ri_p97.5": 0.007491833110634934,
+   "ri_half_width": 0.0074159709288215475,
+   "ri_two_sided_p": 0.027972027972027972,
+   "ri_draws": 1000,
+   "ri_sd": 0.0037601315920842405,
+   "estimate_pp": 0.8272461629458254,
+   "se_cluster_dept_pp": 0.3840495100645685,
+   "cr1_half_width_1.96se_pp": 0.7527370397265543,
+   "ri_p2.5_pp": -0.734010874700816,
+   "ri_p97.5_pp": 0.7491833110634935,
+   "ri_half_width_pp": 0.7415970928821547,
+   "mean_y_control_pp": 1.3414106447425358,
+   "mean_y_treated_pp": 2.1155667824439535
+  },
+  "label": "DESCRIPTIVE ONLY (first stage fails)"
+ },
+ "step3_radiance_event_study": {
+  "spec": "monthly radiance 2014-01..2025-12 (144 months), commune FE + department-by-month FE, band 10-19 x calendar-year dummies relative to 2021 (2021 = 0 by construction), SE clustered by department, RI permutes band within department. Post coefficient = band 10-19 x indicator(2022-09..2023-12) in a separate regression. Reading A (literal): all 144 months, months outside the window (incl. 2024-2025) form the comparison. Reading B: months restricted to 2014-01..2023-12. Coefficients in log (or arcsinh) points.",
+  "label": "DESCRIPTIVE ONLY (first stage fails)",
+  "log_radiance": {
+   "yearly_ref_2021": {
+    "2014": {
+     "estimate": 0.043335320125816,
+     "se_cluster_dept": 0.01421337941232787,
+     "ri_p2.5": -0.029443429345700087,
+     "ri_p97.5": 0.027466488384257828,
+     "ri_half_width": 0.02845495886497896,
+     "ri_two_sided_p": 0.005994005994005994,
+     "ri_draws": 1000,
+     "ri_sd": 0.014627863451854227
+    },
+    "2015": {
+     "estimate": 0.03841529555190001,
+     "se_cluster_dept": 0.015001423889136466,
+     "ri_p2.5": -0.028495968586013404,
+     "ri_p97.5": 0.02651312141850441,
+     "ri_half_width": 0.027504545002258907,
+     "ri_two_sided_p": 0.006993006993006993,
+     "ri_draws": 1000,
+     "ri_sd": 0.013775465190397494
+    },
+    "2016": {
+     "estimate": 0.02849106613898987,
+     "se_cluster_dept": 0.013794350331062757,
+     "ri_p2.5": -0.024674772617092236,
+     "ri_p97.5": 0.02462712773993695,
+     "ri_half_width": 0.024650950178514593,
+     "ri_two_sided_p": 0.025974025974025976,
+     "ri_draws": 1000,
+     "ri_sd": 0.012713771575429699
+    },
+    "2017": {
+     "estimate": 0.01988167549902812,
+     "se_cluster_dept": 0.013232919622158416,
+     "ri_p2.5": -0.023755623617186035,
+     "ri_p97.5": 0.023448578697762325,
+     "ri_half_width": 0.02360210115747418,
+     "ri_two_sided_p": 0.1068931068931069,
+     "ri_draws": 1000,
+     "ri_sd": 0.011778845523078311
+    },
+    "2018": {
+     "estimate": 0.021215218095971385,
+     "se_cluster_dept": 0.011117377964585748,
+     "ri_p2.5": -0.02117536850296498,
+     "ri_p97.5": 0.02026043511918917,
+     "ri_half_width": 0.020717901811077074,
+     "ri_two_sided_p": 0.04395604395604396,
+     "ri_draws": 1000,
+     "ri_sd": 0.010455575757944122
+    },
+    "2019": {
+     "estimate": 0.017010544860222156,
+     "se_cluster_dept": 0.009325308496045874,
+     "ri_p2.5": -0.016921176556399267,
+     "ri_p97.5": 0.015769220535513405,
+     "ri_half_width": 0.016345198545956334,
+     "ri_two_sided_p": 0.04195804195804196,
+     "ri_draws": 1000,
+     "ri_sd": 0.008550666359833144
+    },
+    "2020": {
+     "estimate": 0.023364626065597447,
+     "se_cluster_dept": 0.006498587954152667,
+     "ri_p2.5": -0.012189555944830602,
+     "ri_p97.5": 0.012299209439437861,
+     "ri_half_width": 0.012244382692134232,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.006421749443076957
+    },
+    "2022": {
+     "estimate": -0.028714227130268666,
+     "se_cluster_dept": 0.007701823440097151,
+     "ri_p2.5": -0.013797028431966821,
+     "ri_p97.5": 0.013716155459550506,
+     "ri_half_width": 0.013756591945758664,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.006916725593978362
+    },
+    "2023": {
+     "estimate": -0.1082076520563837,
+     "se_cluster_dept": 0.01556379298915347,
+     "ri_p2.5": -0.029639508089668903,
+     "ri_p97.5": 0.02726260479389823,
+     "ri_half_width": 0.028451056441783567,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.014456537574781015
+    },
+    "2024": {
+     "estimate": -0.10994836085270389,
+     "se_cluster_dept": 0.018497852720244165,
+     "ri_p2.5": -0.03476704985765824,
+     "ri_p97.5": 0.03138490052244831,
+     "ri_half_width": 0.03307597519005327,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.0164942964163848
+    },
+    "2025": {
+     "estimate": -0.0896096537313001,
+     "se_cluster_dept": 0.018167730014150795,
+     "ri_p2.5": -0.03414848097369955,
+     "ri_p97.5": 0.03233295905197691,
+     "ri_half_width": 0.03324072001283823,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.017209332108839192
+    }
+   },
+   "post_2022-09_2023-12_readingA_all144months": {
+    "post_104_119": {
+     "estimate": -0.09377889645752346,
+     "se_cluster_dept": 0.011945588542454503,
+     "ri_p2.5": -0.019619553709717626,
+     "ri_p97.5": 0.02085328096021317,
+     "ri_half_width": 0.0202364173349654,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.010229689227921916
+    }
+   },
+   "n_communes": 4699,
+   "n_departments": 92,
+   "n_treated": 2911,
+   "n_control": 1788,
+   "post_2022-09_2023-12_readingB_months_to_2023-12": {
+    "post_104_119": {
+     "estimate": -0.11642544393215659,
+     "se_cluster_dept": 0.015085034015926405,
+     "ri_p2.5": -0.024568209405893736,
+     "ri_p97.5": 0.02579632767916192,
+     "ri_half_width": 0.02518226854252783,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.012780879264024483
+    }
+   },
+   "n_dropped_from_frame_nonpositive_or_missing_month": 3120,
+   "group_means_by_year_control_6_9_vs_treated_10_19": {
+    "2014": {
+     "control": 0.6544646913010337,
+     "treated": 0.8547289961445924
+    },
+    "2015": {
+     "control": 0.6223519706494977,
+     "treated": 0.8126385203874529
+    },
+    "2016": {
+     "control": 0.5768887630736682,
+     "treated": 0.7575554999099713
+    },
+    "2017": {
+     "control": 0.5427836005641005,
+     "treated": 0.7113869900783473
+    },
+    "2018": {
+     "control": 0.4906774461865527,
+     "treated": 0.6620745162220385
+    },
+    "2019": {
+     "control": 0.4350138370035313,
+     "treated": 0.6051280519177166
+    },
+    "2020": {
+     "control": 0.35522971496807904,
+     "treated": 0.5250319527130552
+    },
+    "2021": {
+     "control": 0.36685305867051227,
+     "treated": 0.5218295215862359
+    },
+    "2022": {
+     "control": 0.41641250778978617,
+     "treated": 0.5488221776904433
+    },
+    "2023": {
+     "control": 0.23065733855864495,
+     "treated": 0.29602351377262826
+    },
+    "2024": {
+     "control": -0.026953425847760823,
+     "treated": 0.03979100031329316
+    },
+    "2025": {
+     "control": 0.036153534848757524,
+     "treated": 0.1209019977131194
+    }
+   }
+  },
+  "arcsinh_radiance": {
+   "yearly_ref_2021": {
+    "2014": {
+     "estimate": -0.0005334595230346265,
+     "se_cluster_dept": 0.01291427478539071,
+     "ri_p2.5": -0.022543656943851995,
+     "ri_p97.5": 0.021333442619289298,
+     "ri_half_width": 0.021938549781570647,
+     "ri_two_sided_p": 0.962037962037962,
+     "ri_draws": 1000,
+     "ri_sd": 0.010982695802066596
+    },
+    "2015": {
+     "estimate": 0.0002371166706845764,
+     "se_cluster_dept": 0.01222309622485489,
+     "ri_p2.5": -0.02030176619097356,
+     "ri_p97.5": 0.021389843947209327,
+     "ri_half_width": 0.020845805069091443,
+     "ri_two_sided_p": 0.98001998001998,
+     "ri_draws": 1000,
+     "ri_sd": 0.010520693242017232
+    },
+    "2016": {
+     "estimate": 0.003276921158062758,
+     "se_cluster_dept": 0.01112058165486021,
+     "ri_p2.5": -0.0185532501642078,
+     "ri_p97.5": 0.019721779869796695,
+     "ri_half_width": 0.019137515017002248,
+     "ri_two_sided_p": 0.7352647352647352,
+     "ri_draws": 1000,
+     "ri_sd": 0.009660217090008477
+    },
+    "2017": {
+     "estimate": 0.0005549380204242244,
+     "se_cluster_dept": 0.009897922689708995,
+     "ri_p2.5": -0.01726692518654345,
+     "ri_p97.5": 0.017247922568051282,
+     "ri_half_width": 0.017257423877297368,
+     "ri_two_sided_p": 0.9500499500499501,
+     "ri_draws": 1000,
+     "ri_sd": 0.008717248363097299
+    },
+    "2018": {
+     "estimate": 0.004628851977018166,
+     "se_cluster_dept": 0.008399783681288978,
+     "ri_p2.5": -0.014288285024912951,
+     "ri_p97.5": 0.015009798675422622,
+     "ri_half_width": 0.014649041850167787,
+     "ri_two_sided_p": 0.5414585414585414,
+     "ri_draws": 1000,
+     "ri_sd": 0.007503575089184266
+    },
+    "2019": {
+     "estimate": 0.00312377176615185,
+     "se_cluster_dept": 0.0062678879674847145,
+     "ri_p2.5": -0.011478765854731315,
+     "ri_p97.5": 0.01129370289248616,
+     "ri_half_width": 0.011386234373608738,
+     "ri_two_sided_p": 0.6033966033966034,
+     "ri_draws": 1000,
+     "ri_sd": 0.005923848626069546
+    },
+    "2020": {
+     "estimate": 0.008163775257415627,
+     "se_cluster_dept": 0.004913173040243027,
+     "ri_p2.5": -0.008737265483368964,
+     "ri_p97.5": 0.008437133624565668,
+     "ri_half_width": 0.008587199553967317,
+     "ri_two_sided_p": 0.07192807192807193,
+     "ri_draws": 1000,
+     "ri_sd": 0.004470335599183846
+    },
+    "2022": {
+     "estimate": -0.019700435409267063,
+     "se_cluster_dept": 0.004493759000209298,
+     "ri_p2.5": -0.008496530271932737,
+     "ri_p97.5": 0.008606195615453973,
+     "ri_half_width": 0.008551362943693356,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.004421012467953627
+    },
+    "2023": {
+     "estimate": -0.07653445533605734,
+     "se_cluster_dept": 0.010172306773615022,
+     "ri_p2.5": -0.018505246496954796,
+     "ri_p97.5": 0.018910998821796223,
+     "ri_half_width": 0.01870812265937551,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.009556045657790146
+    },
+    "2024": {
+     "estimate": -0.08291935121507935,
+     "se_cluster_dept": 0.011429793552753817,
+     "ri_p2.5": -0.02005170778324773,
+     "ri_p97.5": 0.019533353951660077,
+     "ri_half_width": 0.019792530867453903,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.01018482031328213
+    },
+    "2025": {
+     "estimate": -0.0744877775220035,
+     "se_cluster_dept": 0.011757718163893913,
+     "ri_p2.5": -0.019945212740309793,
+     "ri_p97.5": 0.021664932501350462,
+     "ri_half_width": 0.020805072620830128,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.010297874393125095
+    }
+   },
+   "post_2022-09_2023-12_readingA_all144months": {
+    "post_104_119": {
+     "estimate": -0.055034612100399644,
+     "se_cluster_dept": 0.007682152758278574,
+     "ri_p2.5": -0.013531663503397129,
+     "ri_p97.5": 0.01351722373265132,
+     "ri_half_width": 0.013524443618024224,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.007089620225126836
+    }
+   },
+   "n_communes": 7819,
+   "n_departments": 93,
+   "n_treated": 4507,
+   "n_control": 3312,
+   "post_2022-09_2023-12_readingB_months_to_2023-12": {
+    "post_104_119": {
+     "estimate": -0.07010446115938707,
+     "se_cluster_dept": 0.009494580255804312,
+     "ri_p2.5": -0.016632646414656154,
+     "ri_p97.5": 0.017133106660716105,
+     "ri_half_width": 0.01688287653768613,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.008690669132641627
+    }
+   },
+   "n_dropped_from_frame_nonpositive_or_missing_month": 0,
+   "group_means_by_year_control_6_9_vs_treated_10_19": {
+    "2014": {
+     "control": 1.331251284408308,
+     "treated": 1.510533885108052
+    },
+    "2015": {
+     "control": 1.274056753844783,
+     "treated": 1.4526955436337172
+    },
+    "2016": {
+     "control": 1.2073311898899983,
+     "treated": 1.3912318207854473
+    },
+    "2017": {
+     "control": 1.1578601425421418,
+     "treated": 1.3353339925195404
+    },
+    "2018": {
+     "control": 1.0926490940148095,
+     "treated": 1.2786323766912493
+    },
+    "2019": {
+     "control": 1.0360266841621493,
+     "treated": 1.2222031085218095
+    },
+    "2020": {
+     "control": 0.9648829932612888,
+     "treated": 1.153602700953365
+    },
+    "2021": {
+     "control": 0.9563322032701349,
+     "treated": 1.1400416449846398
+    },
+    "2022": {
+     "control": 0.9768059112128832,
+     "treated": 1.1438575309981087
+    },
+    "2023": {
+     "control": 0.8016768968915696,
+     "treated": 0.9218666829749892
+    },
+    "2024": {
+     "control": 0.6457005897451888,
+     "treated": 0.7620205755368463
+    },
+    "2025": {
+     "control": 0.6831242189037099,
+     "treated": 0.8057725868603329
+    }
+   }
+  }
+ },
+ "step4_persistence": {
+  "definition": "dark at month t = counting Cerema events dated <= t, the last extinction/abandon event is an extinction (d_extinct) and no abandon date (d_abandon) falls in that month or later up to t. 'Extension' (d_extens) and 'partial/renovation' (d_renov) dates are not treated as resumption. t = 2024-12 and 2025-12 (state at the end of the calendar year; the file's event dates end 2025-07, so 2025-12 = state at the end of the data).",
+  "resumption_detectable": "Partly. The file has an abandon-of-switch-off date field (d_abandon). It is filled for very few communes (see n_with_any_abandon_date), so most resumptions will not be detected; radiance year coefficients in (3) are the complement.",
+  "label": "DESCRIPTIVE ONLY (first stage fails)",
+  "n_communes_with_extinction_and_abandon_in_same_month": 0,
+  "n_with_any_abandon_date_by_band": {
+   "6-9": 51,
+   "10-19": 69
+  },
+  "P1_dark_share_all_classifiable_frame_communes_2024-12": {
+   "n": 7819,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.05142873555190183,
+   "se_cluster_dept": 0.011655052238418569,
+   "cr1_half_width_1.96se": 0.022843902387300396,
+   "n_treated": 4507,
+   "n_control": 3312,
+   "mean_y_control": 0.5310990338164251,
+   "mean_y_treated": 0.5686709562902152,
+   "ri_p2.5": -0.022792789805099325,
+   "ri_p97.5": 0.023798824652580226,
+   "ri_half_width": 0.023295807228839775,
+   "ri_two_sided_p": 0.000999000999000999,
+   "ri_draws": 1000,
+   "ri_sd": 0.011641019615703149,
+   "estimate_pp": 5.142873555190183,
+   "se_cluster_dept_pp": 1.1655052238418568,
+   "cr1_half_width_1.96se_pp": 2.2843902387300394,
+   "ri_p2.5_pp": -2.2792789805099325,
+   "ri_p97.5_pp": 2.3798824652580226,
+   "ri_half_width_pp": 2.3295807228839776,
+   "mean_y_control_pp": 53.10990338164251,
+   "mean_y_treated_pp": 56.86709562902153
+  },
+  "P2_switched_off_in_window_2022-07_2023-12_and_still_dark_2024-12_(sample_of_step2)": {
+   "n": 5478,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.06853034989533965,
+   "se_cluster_dept": 0.013724988894946907,
+   "cr1_half_width_1.96se": 0.026900978234095936,
+   "n_treated": 3167,
+   "n_control": 2311,
+   "mean_y_control": 0.2959757680657724,
+   "mean_y_treated": 0.34827912851278814,
+   "ri_p2.5": -0.026706329401105497,
+   "ri_p97.5": 0.02403452432241036,
+   "ri_half_width": 0.02537042686175793,
+   "ri_two_sided_p": 0.000999000999000999,
+   "ri_draws": 1000,
+   "ri_sd": 0.012720208319227053,
+   "estimate_pp": 6.853034989533965,
+   "se_cluster_dept_pp": 1.3724988894946908,
+   "cr1_half_width_1.96se_pp": 2.6900978234095936,
+   "ri_p2.5_pp": -2.6706329401105497,
+   "ri_p97.5_pp": 2.403452432241036,
+   "ri_half_width_pp": 2.537042686175793,
+   "mean_y_control_pp": 29.59757680657724,
+   "mean_y_treated_pp": 34.82791285127881
+  },
+  "P1_dark_share_all_classifiable_frame_communes_2025-12": {
+   "n": 7819,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.04669338208709609,
+   "se_cluster_dept": 0.011787113301867897,
+   "cr1_half_width_1.96se": 0.02310274207166108,
+   "n_treated": 4507,
+   "n_control": 3312,
+   "mean_y_control": 0.5304951690821256,
+   "mean_y_treated": 0.564011537608165,
+   "ri_p2.5": -0.02265227664061301,
+   "ri_p97.5": 0.023397574858256318,
+   "ri_half_width": 0.023024925749434662,
+   "ri_two_sided_p": 0.000999000999000999,
+   "ri_draws": 1000,
+   "ri_sd": 0.011559714001251574,
+   "estimate_pp": 4.669338208709609,
+   "se_cluster_dept_pp": 1.1787113301867898,
+   "cr1_half_width_1.96se_pp": 2.310274207166108,
+   "ri_p2.5_pp": -2.265227664061301,
+   "ri_p97.5_pp": 2.339757485825632,
+   "ri_half_width_pp": 2.302492574943466,
+   "mean_y_control_pp": 53.04951690821256,
+   "mean_y_treated_pp": 56.401153760816506
+  },
+  "P2_switched_off_in_window_2022-07_2023-12_and_still_dark_2025-12_(sample_of_step2)": {
+   "n": 5478,
+   "n_departments": 93,
+   "n_departments_with_variation": 92,
+   "estimate": 0.067807947663465,
+   "se_cluster_dept": 0.013791817999992089,
+   "cr1_half_width_1.96se": 0.027031963279984493,
+   "n_treated": 3167,
+   "n_control": 2311,
+   "mean_y_control": 0.29078321073128516,
+   "mean_y_treated": 0.3429112724976318,
+   "ri_p2.5": -0.025086846076510162,
+   "ri_p97.5": 0.02331212209053573,
+   "ri_half_width": 0.024199484083522946,
+   "ri_two_sided_p": 0.000999000999000999,
+   "ri_draws": 1000,
+   "ri_sd": 0.012527464960406576,
+   "estimate_pp": 6.7807947663465,
+   "se_cluster_dept_pp": 1.3791817999992089,
+   "cr1_half_width_1.96se_pp": 2.7031963279984494,
+   "ri_p2.5_pp": -2.5086846076510163,
+   "ri_p97.5_pp": 2.331212209053573,
+   "ri_half_width_pp": 2.4199484083522944,
+   "mean_y_control_pp": 29.078321073128517,
+   "mean_y_treated_pp": 34.29112724976318
+  },
+  "radiance_year_coefficients_from_step3": {
+   "log_radiance": {
+    "2024": {
+     "estimate": -0.10994836085270389,
+     "se_cluster_dept": 0.018497852720244165,
+     "ri_p2.5": -0.03476704985765824,
+     "ri_p97.5": 0.03138490052244831,
+     "ri_half_width": 0.03307597519005327,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.0164942964163848
+    },
+    "2025": {
+     "estimate": -0.0896096537313001,
+     "se_cluster_dept": 0.018167730014150795,
+     "ri_p2.5": -0.03414848097369955,
+     "ri_p97.5": 0.03233295905197691,
+     "ri_half_width": 0.03324072001283823,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.017209332108839192
+    }
+   },
+   "arcsinh_radiance": {
+    "2024": {
+     "estimate": -0.08291935121507935,
+     "se_cluster_dept": 0.011429793552753817,
+     "ri_p2.5": -0.02005170778324773,
+     "ri_p97.5": 0.019533353951660077,
+     "ri_half_width": 0.019792530867453903,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.01018482031328213
+    },
+    "2025": {
+     "estimate": -0.0744877775220035,
+     "se_cluster_dept": 0.011757718163893913,
+     "ri_p2.5": -0.019945212740309793,
+     "ri_p97.5": 0.021664932501350462,
+     "ri_half_width": 0.020805072620830128,
+     "ri_two_sided_p": 0.000999000999000999,
+     "ri_draws": 1000,
+     "ri_sd": 0.010297874393125095
+    }
+   }
+  }
+ },
+ "step5_fake_line": {
+  "frame": "band 20-49 (treated) vs band 10-19, receipts <= EUR 2M, classifiable (the gate's fake-line frame)",
+  "N_by_band": {
+   "10-19": 4507,
+   "20-49": 3613
+  },
+  "label": "DESCRIPTIVE ONLY (first stage fails)",
+  "step1_first_stage": {
+   "sample": "fake-line frame",
+   "treated_band": "20-49",
+   "levels_by_band_year": {
+    "10-19": {
+     "2018": {
+      "N": 4507,
+      "mean_eur_per_inh_absent_as_zero": 28.97592629955141,
+      "median_eur_per_inh_absent_as_zero": 26.027362162162163,
+      "share_with_row": 0.95606833814067,
+      "mean_eur_per_inh_rows_present_only": 30.30737986355957,
+      "N_rows_present": 4309
+     },
+     "2019": {
+      "N": 4507,
+      "mean_eur_per_inh_absent_as_zero": 28.80376607803428,
+      "median_eur_per_inh_absent_as_zero": 25.76085576923077,
+      "share_with_row": 0.9636121588639893,
+      "mean_eur_per_inh_rows_present_only": 29.89145146527757,
+      "N_rows_present": 4343
+     },
+     "2020": {
+      "N": 4507,
+      "mean_eur_per_inh_absent_as_zero": 28.481364040251282,
+      "median_eur_per_inh_absent_as_zero": 25.325644051130777,
+      "share_with_row": 0.965609052584868,
+      "mean_eur_per_inh_rows_present_only": 29.495750856942216,
+      "N_rows_present": 4352
+     },
+     "2021": {
+      "N": 4507,
+      "mean_eur_per_inh_absent_as_zero": 29.770904796282462,
+      "median_eur_per_inh_absent_as_zero": 26.780515723270437,
+      "share_with_row": 0.965609052584868,
+      "mean_eur_per_inh_rows_present_only": 30.831219650010354,
+      "N_rows_present": 4352
+     },
+     "2022": {
+      "N": 4507,
+      "mean_eur_per_inh_absent_as_zero": 28.612575179334748,
+      "median_eur_per_inh_absent_as_zero": 26.538176412289396,
+      "share_with_row": 0.8508986021743954,
+      "mean_eur_per_inh_rows_present_only": 33.626304128621044,
+      "N_rows_present": 3835
+     },
+     "2023": {
+      "N": 4507,
+      "mean_eur_per_inh_absent_as_zero": 37.64262032117642,
+      "median_eur_per_inh_absent_as_zero": 31.621761453396527,
+      "share_with_row": 0.9875748835145329,
+      "mean_eur_per_inh_rows_present_only": 38.116218779497224,
+      "N_rows_present": 4451
+     }
+    },
+    "20-49": {
+     "2018": {
+      "N": 3613,
+      "mean_eur_per_inh_absent_as_zero": 29.661910517240194,
+      "median_eur_per_inh_absent_as_zero": 27.521253561253562,
+      "share_with_row": 0.9820094104622198,
+      "mean_eur_per_inh_rows_present_only": 30.205322068429766,
+      "N_rows_present": 3548
+     },
+     "2019": {
+      "N": 3613,
+      "mean_eur_per_inh_absent_as_zero": 30.251950357851864,
+      "median_eur_per_inh_absent_as_zero": 27.94418512208972,
+      "share_with_row": 0.9958483254912814,
+      "mean_eur_per_inh_rows_present_only": 30.378070217598328,
+      "N_rows_present": 3598
+     },
+     "2020": {
+      "N": 3613,
+      "mean_eur_per_inh_absent_as_zero": 29.50614220063405,
+      "median_eur_per_inh_absent_as_zero": 27.202349528643946,
+      "share_with_row": 0.996401882092444,
+      "mean_eur_per_inh_rows_present_only": 29.61269215858078,
+      "N_rows_present": 3600
+     },
+     "2021": {
+      "N": 3613,
+      "mean_eur_per_inh_absent_as_zero": 30.167062886262254,
+      "median_eur_per_inh_absent_as_zero": 28.013006944444445,
+      "share_with_row": 0.9966786603930252,
+      "mean_eur_per_inh_rows_present_only": 30.267591837841024,
+      "N_rows_present": 3601
+     },
+     "2022": {
+      "N": 3613,
+      "mean_eur_per_inh_absent_as_zero": 29.54921897674231,
+      "median_eur_per_inh_absent_as_zero": 28.170408460977388,
+      "share_with_row": 0.8726819817326321,
+      "mean_eur_per_inh_rows_present_only": 33.860237286067225,
+      "N_rows_present": 3153
+     },
+     "2023": {
+      "N": 3613,
+      "mean_eur_per_inh_absent_as_zero": 40.77441834124888,
+      "median_eur_per_inh_absent_as_zero": 36.67141843971631,
+      "share_with_row": 0.996401882092444,
+      "mean_eur_per_inh_rows_present_only": 40.921659296370066,
+      "N_rows_present": 3600
+     }
+    }
+   },
+   "change_2021_to_2023": {
+    "n": 8120,
+    "n_departments": 95,
+    "n_departments_with_variation": 93,
+    "estimate": 2.6280843043463453,
+    "se_cluster_dept": 0.4801499810758203,
+    "cr1_half_width_1.96se": 0.9410939629086078,
+    "n_treated": 3613,
+    "n_control": 4507,
+    "mean_y_control": 7.871715524893956,
+    "mean_y_treated": 10.607355454986632,
+    "ri_p2.5": -0.7175285580025105,
+    "ri_p97.5": 0.7676050690153025,
+    "ri_half_width": 0.7425668135089065,
+    "ri_two_sided_p": 0.000999000999000999,
+    "ri_draws": 1000,
+    "ri_sd": 0.37605344103587235,
+    "outcome": "change in 60612 EUR per inhabitant, 2021 to 2023, absent row = 0 (as specified)",
+    "median_y_control": 4.543307810107196,
+    "median_y_treated": 8.809329120077784,
+    "y_min": -92.89759414225942,
+    "y_max": 250.26404166666669
+   },
+   "diagnostic_rows_in_both_2021_2023": {
+    "n": 7946,
+    "n_departments": 95,
+    "n_departments_with_variation": 92,
+    "estimate": 3.7557222412598192,
+    "se_cluster_dept": 0.37185596127190246,
+    "cr1_half_width_1.96se": 0.7288376840929288,
+    "n_treated": 3600,
+    "n_control": 4346,
+    "mean_y_control": 6.81969620579985,
+    "mean_y_treated": 10.660424972701067,
+    "ri_p2.5": -0.6613554611493595,
+    "ri_p97.5": 0.6284580668437056,
+    "ri_half_width": 0.6449067639965326,
+    "ri_two_sided_p": 0.000999000999000999,
+    "ri_draws": 1000,
+    "ri_sd": 0.3314140368919383,
+    "outcome": "DIAGNOSTIC ONLY (not the specified outcome): same change, communes with a 60612 row in both 2021 and 2023"
+   },
+   "change_2021_to_2022": {
+    "n": 8120,
+    "n_departments": 95,
+    "n_departments_with_variation": 93,
+    "estimate": 0.461270822027329,
+    "se_cluster_dept": 0.30975359757426146,
+    "cr1_half_width_1.96se": 0.6071170512455525,
+    "n_treated": 3613,
+    "n_control": 4507,
+    "mean_y_control": -1.15832961694772,
+    "mean_y_treated": -0.6178439095199453,
+    "ri_p2.5": -0.6443787484860578,
+    "ri_p97.5": 0.6689775292784054,
+    "ri_half_width": 0.6566781388822316,
+    "ri_two_sided_p": 0.15984015984015984,
+    "ri_draws": 1000,
+    "ri_sd": 0.33068256768674836,
+    "outcome": "change in 60612 EUR per inhabitant, 2021 to 2022, absent row = 0 (as specified)",
+    "median_y_control": 0.6824479166666682,
+    "median_y_treated": 1.5213799621928168,
+    "y_min": -149.39062034739453,
+    "y_max": 115.12921311475408
+   },
+   "diagnostic_rows_in_both_2021_2022": {
+    "n": 6983,
+    "n_departments": 95,
+    "n_departments_with_variation": 92,
+    "estimate": 1.1371944812375305,
+    "se_cluster_dept": 0.26910488560564244,
+    "cr1_half_width_1.96se": 0.5274455757870592,
+    "n_treated": 3153,
+    "n_control": 3830,
+    "mean_y_control": 2.651973101901564,
+    "mean_y_treated": 3.728934710934626,
+    "ri_p2.5": -0.4382669738122113,
+    "ri_p97.5": 0.43175481780915864,
+    "ri_half_width": 0.43501089581068497,
+    "ri_two_sided_p": 0.000999000999000999,
+    "ri_draws": 1000,
+    "ri_sd": 0.2178109791477884,
+    "outcome": "DIAGNOSTIC ONLY (not the specified outcome): same change, communes with a 60612 row in both 2021 and 2022"
+   }
+  },
+  "step2_switch_off": {
+   "sample": "fake-line frame",
+   "treated_band": "20-49",
+   "sample_rule": "no extinction date before 2022-01",
+   "N_classifiable_in_frame": 8120,
+   "N_with_pre2022_extinction_excluded": 2363,
+   "N_at_risk_by_band": {
+    "10-19": 3167,
+    "20-49": 2590
+   },
+   "extinction_2022-07_to_2023-12": {
+    "n": 5757,
+    "n_departments": 95,
+    "n_departments_with_variation": 93,
+    "estimate": 0.07124718892230107,
+    "se_cluster_dept": 0.013869113290927071,
+    "cr1_half_width_1.96se": 0.027183462050217058,
+    "n_treated": 2590,
+    "n_control": 3167,
+    "mean_y_control": 0.3511209346384591,
+    "mean_y_treated": 0.41003861003861003,
+    "ri_p2.5": -0.024760422978618087,
+    "ri_p97.5": 0.023970713365030264,
+    "ri_half_width": 0.024365568171824177,
+    "ri_two_sided_p": 0.000999000999000999,
+    "ri_draws": 1000,
+    "ri_sd": 0.012607070776483315,
+    "estimate_pp": 7.124718892230107,
+    "se_cluster_dept_pp": 1.386911329092707,
+    "cr1_half_width_1.96se_pp": 2.7183462050217058,
+    "ri_p2.5_pp": -2.4760422978618086,
+    "ri_p97.5_pp": 2.3970713365030263,
+    "ri_half_width_pp": 2.4365568171824177,
+    "mean_y_control_pp": 35.11209346384591,
+    "mean_y_treated_pp": 41.003861003861005
+   },
+   "extinction_2022H2": {
+    "n": 5757,
+    "n_departments": 95,
+    "n_departments_with_variation": 93,
+    "estimate": 0.05421888623701657,
+    "se_cluster_dept": 0.012130704267610358,
+    "cr1_half_width_1.96se": 0.023776180364516303,
+    "n_treated": 2590,
+    "n_control": 3167,
+    "mean_y_control": 0.21029365329965266,
+    "mean_y_treated": 0.2583011583011583,
+    "ri_p2.5": -0.02287813544099427,
+    "ri_p97.5": 0.022216348936710154,
+    "ri_half_width": 0.022547242188852214,
+    "ri_two_sided_p": 0.000999000999000999,
+    "ri_draws": 1000,
+    "ri_sd": 0.011460806978977379,
+    "estimate_pp": 5.421888623701657,
+    "se_cluster_dept_pp": 1.213070426761036,
+    "cr1_half_width_1.96se_pp": 2.37761803645163,
+    "ri_p2.5_pp": -2.287813544099427,
+    "ri_p97.5_pp": 2.2216348936710153,
+    "ri_half_width_pp": 2.2547242188852215,
+    "mean_y_control_pp": 21.029365329965266,
+    "mean_y_treated_pp": 25.83011583011583
+   },
+   "extinction_2023H1": {
+    "n": 5757,
+    "n_departments": 95,
+    "n_departments_with_variation": 93,
+    "estimate": 0.013615201996539589,
+    "se_cluster_dept": 0.008219558539381385,
+    "cr1_half_width_1.96se": 0.016110334737187513,
+    "n_treated": 2590,
+    "n_control": 3167,
+    "mean_y_control": 0.09125355225765709,
+    "mean_y_treated": 0.10077220077220077,
+    "ri_p2.5": -0.015478013731011648,
+    "ri_p97.5": 0.015069862782917161,
+    "ri_half_width": 0.015273938256964405,
+    "ri_two_sided_p": 0.08391608391608392,
+    "ri_draws": 1000,
+    "ri_sd": 0.00786162253772764,
+    "estimate_pp": 1.361520199653959,
+    "se_cluster_dept_pp": 0.8219558539381385,
+    "cr1_half_width_1.96se_pp": 1.6110334737187513,
+    "ri_p2.5_pp": -1.5478013731011648,
+    "ri_p97.5_pp": 1.506986278291716,
+    "ri_half_width_pp": 1.5273938256964406,
+    "mean_y_control_pp": 9.12535522576571,
+    "mean_y_treated_pp": 10.077220077220076
+   },
+   "extinction_2023H2": {
+    "n": 5757,
+    "n_departments": 95,
+    "n_departments_with_variation": 93,
+    "estimate": 0.004622858599012698,
+    "se_cluster_dept": 0.00573442123059097,
+    "cr1_half_width_1.96se": 0.0112394656119583,
+    "n_treated": 2590,
+    "n_control": 3167,
+    "mean_y_control": 0.05683612251341964,
+    "mean_y_treated": 0.05945945945945946,
+    "ri_p2.5": -0.012105740444329273,
+    "ri_p97.5": 0.011896162530900508,
+    "ri_half_width": 0.01200095148761489,
+    "ri_two_sided_p": 0.45754245754245754,
+    "ri_draws": 1000,
+    "ri_sd": 0.006199395646399014,
+    "estimate_pp": 0.46228585990126975,
+    "se_cluster_dept_pp": 0.573442123059097,
+    "cr1_half_width_1.96se_pp": 1.1239465611958301,
+    "ri_p2.5_pp": -1.2105740444329274,
+    "ri_p97.5_pp": 1.1896162530900507,
+    "ri_half_width_pp": 1.200095148761489,
+    "mean_y_control_pp": 5.683612251341964,
+    "mean_y_treated_pp": 5.9459459459459465
+   },
+   "partial_or_renovation_2022-07_to_2023-12": {
+    "n": 5757,
+    "n_departments": 95,
+    "n_departments_with_variation": 93,
+    "estimate": 0.03775987316580699,
+    "se_cluster_dept": 0.00818541505839087,
+    "cr1_half_width_1.96se": 0.016043413514446103,
+    "n_treated": 2590,
+    "n_control": 3167,
+    "mean_y_control": 0.05209977897063467,
+    "mean_y_treated": 0.08725868725868725,
+    "ri_p2.5": -0.013153254357407725,
+    "ri_p97.5": 0.013757970190577182,
+    "ri_half_width": 0.013455612273992452,
+    "ri_two_sided_p": 0.000999000999000999,
+    "ri_draws": 1000,
+    "ri_sd": 0.006902980224257233,
+    "estimate_pp": 3.775987316580699,
+    "se_cluster_dept_pp": 0.818541505839087,
+    "cr1_half_width_1.96se_pp": 1.6043413514446103,
+    "ri_p2.5_pp": -1.3153254357407724,
+    "ri_p97.5_pp": 1.3757970190577182,
+    "ri_half_width_pp": 1.3455612273992452,
+    "mean_y_control_pp": 5.209977897063467,
+    "mean_y_treated_pp": 8.725868725868725
+   },
+   "partial_or_renovation_2022H2": {
+    "n": 5757,
+    "n_departments": 95,
+    "n_departments_with_variation": 93,
+    "estimate": 0.020882118320573097,
+    "se_cluster_dept": 0.004258674249632387,
+    "cr1_half_width_1.96se": 0.00834700152927948,
+    "n_treated": 2590,
+    "n_control": 3167,
+    "mean_y_control": 0.01894537417113988,
+    "mean_y_treated": 0.03745173745173745,
+    "ri_p2.5": -0.008938427800166949,
+    "ri_p97.5": 0.009244832029552584,
+    "ri_half_width": 0.009091629914859766,
+    "ri_two_sided_p": 0.000999000999000999,
+    "ri_draws": 1000,
+    "ri_sd": 0.0045413358284967075,
+    "estimate_pp": 2.0882118320573095,
+    "se_cluster_dept_pp": 0.4258674249632387,
+    "cr1_half_width_1.96se_pp": 0.834700152927948,
+    "ri_p2.5_pp": -0.8938427800166949,
+    "ri_p97.5_pp": 0.9244832029552584,
+    "ri_half_width_pp": 0.9091629914859767,
+    "mean_y_control_pp": 1.8945374171139882,
+    "mean_y_treated_pp": 3.7451737451737452
+   },
+   "partial_or_renovation_2023H1": {
+    "n": 5757,
+    "n_departments": 95,
+    "n_departments_with_variation": 93,
+    "estimate": 0.004711810503299742,
+    "se_cluster_dept": 0.00363843412265831,
+    "cr1_half_width_1.96se": 0.007131330880410287,
+    "n_treated": 2590,
+    "n_control": 3167,
+    "mean_y_control": 0.015156299336911904,
+    "mean_y_treated": 0.019691119691119693,
+    "ri_p2.5": -0.00619814539453198,
+    "ri_p97.5": 0.006893801682866079,
+    "ri_half_width": 0.00654597353869903,
+    "ri_two_sided_p": 0.18681318681318682,
+    "ri_draws": 1000,
+    "ri_sd": 0.0033310029566767196,
+    "estimate_pp": 0.47118105032997415,
+    "se_cluster_dept_pp": 0.363843412265831,
+    "cr1_half_width_1.96se_pp": 0.7131330880410287,
+    "ri_p2.5_pp": -0.6198145394531981,
+    "ri_p97.5_pp": 0.689380168286608,
+    "ri_half_width_pp": 0.654597353869903,
+    "mean_y_control_pp": 1.5156299336911905,
+    "mean_y_treated_pp": 1.9691119691119692
+   },
+   "partial_or_renovation_2023H2": {
+    "n": 5757,
+    "n_departments": 95,
+    "n_departments_with_variation": 93,
+    "estimate": 0.012515893491168497,
+    "se_cluster_dept": 0.005120849697764578,
+    "cr1_half_width_1.96se": 0.010036865407618573,
+    "n_treated": 2590,
+    "n_control": 3167,
+    "mean_y_control": 0.021155667824439534,
+    "mean_y_treated": 0.033204633204633204,
+    "ri_p2.5": -0.008576687911306169,
+    "ri_p97.5": 0.008897424785054286,
+    "ri_half_width": 0.008737056348180228,
+    "ri_two_sided_p": 0.001998001998001998,
+    "ri_draws": 1000,
+    "ri_sd": 0.004373217199720348,
+    "estimate_pp": 1.2515893491168497,
+    "se_cluster_dept_pp": 0.5120849697764578,
+    "cr1_half_width_1.96se_pp": 1.0036865407618574,
+    "ri_p2.5_pp": -0.8576687911306169,
+    "ri_p97.5_pp": 0.8897424785054286,
+    "ri_half_width_pp": 0.8737056348180228,
+    "mean_y_control_pp": 2.1155667824439535,
+    "mean_y_treated_pp": 3.3204633204633205
+   }
+  },
+  "step3_radiance_post": {
+   "log_radiance": {
+    "post_2022-09_2023-12_readingA_all144months": {
+     "post_104_119": {
+      "estimate": -0.08311374470319537,
+      "se_cluster_dept": 0.010692968704945375,
+      "ri_p2.5": -0.018407919678444656,
+      "ri_p97.5": 0.019091231143146335,
+      "ri_half_width": 0.018749575410795496,
+      "ri_two_sided_p": 0.000999000999000999,
+      "ri_draws": 1000,
+      "ri_sd": 0.009589197161005402
+     }
+    },
+    "n_communes": 5844,
+    "n_departments": 95,
+    "n_treated": 2933,
+    "n_control": 2911,
+    "post_2022-09_2023-12_readingB_months_to_2023-12": {
+     "post_104_119": {
+      "estimate": -0.10261593495580221,
+      "se_cluster_dept": 0.013608975033928649,
+      "ri_p2.5": -0.023683282420215404,
+      "ri_p97.5": 0.023146150888836536,
+      "ri_half_width": 0.02341471665452597,
+      "ri_two_sided_p": 0.000999000999000999,
+      "ri_draws": 1000,
+      "ri_sd": 0.011967628796335157
+     }
+    },
+    "n_dropped_from_frame_nonpositive_or_missing_month": 2276
+   },
+   "arcsinh_radiance": {
+    "post_2022-09_2023-12_readingA_all144months": {
+     "post_104_119": {
+      "estimate": -0.05628188440278174,
+      "se_cluster_dept": 0.007461017782613022,
+      "ri_p2.5": -0.013143733755389625,
+      "ri_p97.5": 0.014383157500189259,
+      "ri_half_width": 0.013763445627789441,
+      "ri_two_sided_p": 0.000999000999000999,
+      "ri_draws": 1000,
+      "ri_sd": 0.006867613548175821
+     }
+    },
+    "n_communes": 8120,
+    "n_departments": 95,
+    "n_treated": 3613,
+    "n_control": 4507,
+    "post_2022-09_2023-12_readingB_months_to_2023-12": {
+     "post_104_119": {
+      "estimate": -0.07162524258574683,
+      "se_cluster_dept": 0.009031624285162831,
+      "ri_p2.5": -0.015832508365370368,
+      "ri_p97.5": 0.017603525672899634,
+      "ri_half_width": 0.016718017019135,
+      "ri_two_sided_p": 0.000999000999000999,
+      "ri_draws": 1000,
+      "ri_sd": 0.008465713771492165
+     }
+    },
+    "n_dropped_from_frame_nonpositive_or_missing_month": 0
+   }
+  }
+ },
+ "step6_local_version": {
+  "c_star_eur": 137515.64478549807,
+  "c_star_matches_gate_json": true,
+  "logit_intercept": -36.9688446732185,
+  "logit_slope_per_log_point": 3.1246136702569327,
+  "window": "0.7 <= personnel spending 2021 / c* <= 1.3, frame communes with positive spending, classifiable",
+  "N_window_all": 3902,
+  "N_window_classifiable": 2792,
+  "N_window_classifiable_by_band": {
+   "6-9": 1553,
+   "10-19": 1239
+  },
+  "phat_in_window": {
+   "mean": 0.48450315294779195,
+   "sd": 0.13159417858839081,
+   "p10": 0.29606045282177024,
+   "p90": 0.659440518788828
+  },
+  "label": "DESCRIPTIVE ONLY (first stage fails)",
+  "band": {
+   "change_2021_to_2023": {
+    "n": 2792,
+    "n_departments": 91,
+    "n_departments_with_variation": 89,
+    "estimate": -2.101345265031006,
+    "se_cluster_dept": 0.8011067525934451,
+    "cr1_half_width_1.96se": 1.5701692350831524,
+    "n_treated": 1239,
+    "n_control": 1553,
+    "mean_y_control": 9.702143506230705,
+    "mean_y_treated": 5.923489493586346,
+    "ri_p2.5": -1.3420552141681987,
+    "ri_p97.5": 1.5883931559738893,
+    "ri_half_width": 1.465224185071044,
+    "ri_two_sided_p": 0.003996003996003996,
+    "ri_draws": 1000,
+    "ri_sd": 0.7386288876495146,
+    "outcome": "change in 60612 EUR per inhabitant, 2021 to 2023, absent row = 0"
+   },
+   "change_2021_to_2022": {
+    "n": 2792,
+    "n_departments": 91,
+    "n_departments_with_variation": 89,
+    "estimate": 0.31478810581349864,
+    "se_cluster_dept": 0.6266979300224713,
+    "cr1_half_width_1.96se": 1.2283279428440437,
+    "n_treated": 1239,
+    "n_control": 1553,
+    "mean_y_control": -1.2548388912038926,
+    "mean_y_treated": -1.5801130300537594,
+    "ri_p2.5": -1.010827690800672,
+    "ri_p97.5": 1.015588965193792,
+    "ri_half_width": 1.013208327997232,
+    "ri_two_sided_p": 0.5414585414585414,
+    "ri_draws": 1000,
+    "ri_sd": 0.5156367691705448,
+    "outcome": "change in 60612 EUR per inhabitant, 2021 to 2022, absent row = 0"
+   },
+   "N_at_risk_step2_sample": 1930,
+   "step2_switch_off": {
+    "extinction_2022-07_to_2023-12": {
+     "n": 1930,
+     "n_departments": 91,
+     "n_departments_with_variation": 85,
+     "estimate": 0.004304558353514811,
+     "se_cluster_dept": 0.024939552390389693,
+     "cr1_half_width_1.96se": 0.0488815226851638,
+     "n_treated": 854,
+     "n_control": 1076,
+     "mean_y_control": 0.3252788104089219,
+     "mean_y_treated": 0.3255269320843091,
+     "ri_p2.5": -0.04512239582413954,
+     "ri_p97.5": 0.041963190107918144,
+     "ri_half_width": 0.04354279296602884,
+     "ri_two_sided_p": 0.8721278721278721,
+     "ri_draws": 1000,
+     "ri_sd": 0.021848972965040472,
+     "estimate_pp": 0.43045583535148113,
+     "se_cluster_dept_pp": 2.493955239038969,
+     "cr1_half_width_1.96se_pp": 4.88815226851638,
+     "ri_p2.5_pp": -4.512239582413954,
+     "ri_p97.5_pp": 4.1963190107918145,
+     "ri_half_width_pp": 4.354279296602884,
+     "mean_y_control_pp": 32.52788104089219,
+     "mean_y_treated_pp": 32.55269320843091
+    },
+    "extinction_2022H2": {
+     "n": 1930,
+     "n_departments": 91,
+     "n_departments_with_variation": 85,
+     "estimate": 0.01861865157531011,
+     "se_cluster_dept": 0.018470304085782267,
+     "cr1_half_width_1.96se": 0.03620179600813324,
+     "n_treated": 854,
+     "n_control": 1076,
+     "mean_y_control": 0.18029739776951673,
+     "mean_y_treated": 0.20491803278688525,
+     "ri_p2.5": -0.037869296056294896,
+     "ri_p97.5": 0.03509430296786155,
+     "ri_half_width": 0.03648179951207822,
+     "ri_two_sided_p": 0.32167832167832167,
+     "ri_draws": 1000,
+     "ri_sd": 0.01874468429063044,
+     "estimate_pp": 1.8618651575310108,
+     "se_cluster_dept_pp": 1.8470304085782268,
+     "cr1_half_width_1.96se_pp": 3.620179600813324,
+     "ri_p2.5_pp": -3.7869296056294894,
+     "ri_p97.5_pp": 3.509430296786155,
+     "ri_half_width_pp": 3.648179951207822,
+     "mean_y_control_pp": 18.029739776951672,
+     "mean_y_treated_pp": 20.491803278688526
+    },
+    "extinction_2023H1": {
+     "n": 1930,
+     "n_departments": 91,
+     "n_departments_with_variation": 85,
+     "estimate": -0.011620255099955557,
+     "se_cluster_dept": 0.013895356582482171,
+     "cr1_half_width_1.96se": 0.027234898901665056,
+     "n_treated": 854,
+     "n_control": 1076,
+     "mean_y_control": 0.10130111524163568,
+     "mean_y_treated": 0.08079625292740047,
+     "ri_p2.5": -0.028095906492506994,
+     "ri_p97.5": 0.02603837665444779,
+     "ri_half_width": 0.027067141573477393,
+     "ri_two_sided_p": 0.3866133866133866,
+     "ri_draws": 1000,
+     "ri_sd": 0.013668484743441043,
+     "estimate_pp": -1.1620255099955556,
+     "se_cluster_dept_pp": 1.3895356582482172,
+     "cr1_half_width_1.96se_pp": 2.7234898901665057,
+     "ri_p2.5_pp": -2.8095906492506995,
+     "ri_p97.5_pp": 2.603837665444779,
+     "ri_half_width_pp": 2.706714157347739,
+     "mean_y_control_pp": 10.130111524163569,
+     "mean_y_treated_pp": 8.079625292740047
+    },
+    "extinction_2023H2": {
+     "n": 1930,
+     "n_departments": 91,
+     "n_departments_with_variation": 85,
+     "estimate": 0.00033533093410068233,
+     "se_cluster_dept": 0.009078554332581664,
+     "cr1_half_width_1.96se": 0.01779396649186006,
+     "n_treated": 854,
+     "n_control": 1076,
+     "mean_y_control": 0.047397769516728624,
+     "mean_y_treated": 0.04449648711943794,
+     "ri_p2.5": -0.018493984943100988,
+     "ri_p97.5": 0.021518311295952556,
+     "ri_half_width": 0.020006148119526772,
+     "ri_two_sided_p": 0.985014985014985,
+     "ri_draws": 1000,
+     "ri_sd": 0.010410444795807494,
+     "estimate_pp": 0.033533093410068236,
+     "se_cluster_dept_pp": 0.9078554332581664,
+     "cr1_half_width_1.96se_pp": 1.779396649186006,
+     "ri_p2.5_pp": -1.8493984943100987,
+     "ri_p97.5_pp": 2.1518311295952555,
+     "ri_half_width_pp": 2.000614811952677,
+     "mean_y_control_pp": 4.739776951672862,
+     "mean_y_treated_pp": 4.449648711943794
+    },
+    "partial_or_renovation_2022-07_to_2023-12": {
+     "n": 1930,
+     "n_departments": 91,
+     "n_departments_with_variation": 85,
+     "estimate": -0.0007860722921995072,
+     "se_cluster_dept": 0.009174296037590715,
+     "cr1_half_width_1.96se": 0.017981620233677803,
+     "n_treated": 854,
+     "n_control": 1076,
+     "mean_y_control": 0.04460966542750929,
+     "mean_y_treated": 0.04332552693208431,
+     "ri_p2.5": -0.019615388169401175,
+     "ri_p97.5": 0.020396908069652355,
+     "ri_half_width": 0.020006148119526765,
+     "ri_two_sided_p": 0.949050949050949,
+     "ri_draws": 1000,
+     "ri_sd": 0.010043171025788108,
+     "estimate_pp": -0.07860722921995071,
+     "se_cluster_dept_pp": 0.9174296037590716,
+     "cr1_half_width_1.96se_pp": 1.7981620233677802,
+     "ri_p2.5_pp": -1.9615388169401176,
+     "ri_p97.5_pp": 2.0396908069652353,
+     "ri_half_width_pp": 2.0006148119526763,
+     "mean_y_control_pp": 4.4609665427509295,
+     "mean_y_treated_pp": 4.332552693208431
+    }
+   }
+  },
+  "continuous_phat": {
+   "change_2021_to_2023": {
+    "n": 2792,
+    "n_departments": 91,
+    "n_departments_with_variation": 91,
+    "estimate": -1.371139463860776,
+    "se_cluster_dept": 3.0168590802777295,
+    "cr1_half_width_1.96se": 5.91304379734435,
+    "mean_y": 8.025298118814387,
+    "mean_x": 0.48450315294779195,
+    "sd_x": 0.13157061018512337,
+    "x_p10": 0.29606045282177024,
+    "x_p90": 0.659440518788828,
+    "mean_y_x_below_median": 7.853793660827428,
+    "mean_y_x_above_median": 8.196802576801344,
+    "ri_p2.5": -5.608545695772269,
+    "ri_p97.5": 5.493823363235627,
+    "ri_half_width": 5.5511845295039475,
+    "ri_two_sided_p": 0.6353646353646354,
+    "ri_draws": 1000,
+    "ri_sd": 2.875053007243458,
+    "outcome": "change in 60612 EUR per inhabitant, 2021 to 2023, absent row = 0",
+    "effect_p10_to_p90_of_phat": -0.498244748827765
+   },
+   "change_2021_to_2022": {
+    "n": 2792,
+    "n_departments": 91,
+    "n_departments_with_variation": 91,
+    "estimate": 0.42052365559684496,
+    "se_cluster_dept": 1.8745927716117778,
+    "cr1_half_width_1.96se": 3.6742018323590844,
+    "mean_y": -1.3991851154284576,
+    "mean_x": 0.48450315294779195,
+    "sd_x": 0.13157061018512337,
+    "x_p10": 0.29606045282177024,
+    "x_p90": 0.659440518788828,
+    "mean_y_x_below_median": -1.41737396060932,
+    "mean_y_x_above_median": -1.380996270247595,
+    "ri_p2.5": -3.8625330766978543,
+    "ri_p97.5": 3.864136749936081,
+    "ri_half_width": 3.863334913316968,
+    "ri_two_sided_p": 0.8401598401598401,
+    "ri_draws": 1000,
+    "ri_sd": 1.9622358716739094,
+    "outcome": "change in 60612 EUR per inhabitant, 2021 to 2022, absent row = 0",
+    "effect_p10_to_p90_of_phat": 0.1528099137114898
+   },
+   "N_at_risk_step2_sample": 1930,
+   "step2_switch_off": {
+    "extinction_2022-07_to_2023-12": {
+     "n": 1930,
+     "n_departments": 91,
+     "n_departments_with_variation": 90,
+     "estimate": 0.05381412312128965,
+     "se_cluster_dept": 0.08728551268861527,
+     "cr1_half_width_1.96se": 0.17107960486968593,
+     "mean_y": 0.32538860103626943,
+     "mean_x": 0.4860235724988645,
+     "sd_x": 0.13199914065055685,
+     "x_p10": 0.2969485704773439,
+     "x_p90": 0.661645153803369,
+     "mean_y_x_below_median": 0.32849740932642485,
+     "mean_y_x_above_median": 0.322279792746114,
+     "ri_p2.5": -0.1490920380695187,
+     "ri_p97.5": 0.15545368735508577,
+     "ri_half_width": 0.15227286271230223,
+     "ri_two_sided_p": 0.5254745254745254,
+     "ri_draws": 1000,
+     "ri_sd": 0.07780577942603513,
+     "estimate_pp": 5.381412312128965,
+     "se_cluster_dept_pp": 8.728551268861526,
+     "cr1_half_width_1.96se_pp": 17.107960486968594,
+     "ri_p2.5_pp": -14.90920380695187,
+     "ri_p97.5_pp": 15.545368735508577,
+     "ri_half_width_pp": 15.227286271230223,
+     "effect_p10_to_p90_of_phat_pp": 1.9625826837020384
+    },
+    "extinction_2022H2": {
+     "n": 1930,
+     "n_departments": 91,
+     "n_departments_with_variation": 90,
+     "estimate": 0.00524020571072053,
+     "se_cluster_dept": 0.06597118401060773,
+     "cr1_half_width_1.96se": 0.12930352066079115,
+     "mean_y": 0.19119170984455958,
+     "mean_x": 0.4860235724988645,
+     "sd_x": 0.13199914065055685,
+     "x_p10": 0.2969485704773439,
+     "x_p90": 0.661645153803369,
+     "mean_y_x_below_median": 0.19689119170984457,
+     "mean_y_x_above_median": 0.18549222797927462,
+     "ri_p2.5": -0.13303127839327794,
+     "ri_p97.5": 0.13221753169884534,
+     "ri_half_width": 0.13262440504606166,
+     "ri_two_sided_p": 0.9230769230769231,
+     "ri_draws": 1000,
+     "ri_sd": 0.06528953198849723,
+     "estimate_pp": 0.524020571072053,
+     "se_cluster_dept_pp": 6.597118401060772,
+     "cr1_half_width_1.96se_pp": 12.930352066079115,
+     "ri_p2.5_pp": -13.303127839327795,
+     "ri_p97.5_pp": 13.221753169884535,
+     "ri_half_width_pp": 13.262440504606165,
+     "effect_p10_to_p90_of_phat_pp": 0.1911085118625302
+    },
+    "extinction_2023H1": {
+     "n": 1930,
+     "n_departments": 91,
+     "n_departments_with_variation": 90,
+     "estimate": 0.0543247451433475,
+     "se_cluster_dept": 0.05278642876379427,
+     "cr1_half_width_1.96se": 0.10346140037703676,
+     "mean_y": 0.0922279792746114,
+     "mean_x": 0.4860235724988645,
+     "sd_x": 0.13199914065055685,
+     "x_p10": 0.2969485704773439,
+     "x_p90": 0.661645153803369,
+     "mean_y_x_below_median": 0.08911917098445596,
+     "mean_y_x_above_median": 0.09533678756476684,
+     "ri_p2.5": -0.09560523412354346,
+     "ri_p97.5": 0.09074181453309489,
+     "ri_half_width": 0.09317352432831918,
+     "ri_two_sided_p": 0.27672327672327673,
+     "ri_draws": 1000,
+     "ri_sd": 0.04849908979035201,
+     "estimate_pp": 5.43247451433475,
+     "se_cluster_dept_pp": 5.278642876379426,
+     "cr1_half_width_1.96se_pp": 10.346140037703675,
+     "ri_p2.5_pp": -9.560523412354346,
+     "ri_p97.5_pp": 9.074181453309489,
+     "ri_half_width_pp": 9.31735243283192,
+     "effect_p10_to_p90_of_phat_pp": 1.9812048943835907
+    },
+    "extinction_2023H2": {
+     "n": 1930,
+     "n_departments": 91,
+     "n_departments_with_variation": 90,
+     "estimate": -0.013095227545309162,
+     "se_cluster_dept": 0.03701720554779771,
+     "cr1_half_width_1.96se": 0.0725537228736835,
+     "mean_y": 0.0461139896373057,
+     "mean_x": 0.4860235724988645,
+     "sd_x": 0.13199914065055685,
+     "x_p10": 0.2969485704773439,
+     "x_p90": 0.661645153803369,
+     "mean_y_x_below_median": 0.04870466321243523,
+     "mean_y_x_above_median": 0.043523316062176166,
+     "ri_p2.5": -0.06764578948599737,
+     "ri_p97.5": 0.07411641461914079,
+     "ri_half_width": 0.07088110205256908,
+     "ri_two_sided_p": 0.7422577422577422,
+     "ri_draws": 1000,
+     "ri_sd": 0.037207470078795844,
+     "estimate_pp": -1.3095227545309163,
+     "se_cluster_dept_pp": 3.701720554779771,
+     "cr1_half_width_1.96se_pp": 7.25537228736835,
+     "ri_p2.5_pp": -6.764578948599737,
+     "ri_p97.5_pp": 7.411641461914079,
+     "ri_half_width_pp": 7.088110205256908,
+     "effect_p10_to_p90_of_phat_pp": -0.47757847436511014
+    },
+    "partial_or_renovation_2022-07_to_2023-12": {
+     "n": 1930,
+     "n_departments": 91,
+     "n_departments_with_variation": 90,
+     "estimate": 0.008154089550886244,
+     "se_cluster_dept": 0.03247494471806358,
+     "cr1_half_width_1.96se": 0.06365089164740462,
+     "mean_y": 0.04404145077720207,
+     "mean_x": 0.4860235724988645,
+     "sd_x": 0.13199914065055685,
+     "x_p10": 0.2969485704773439,
+     "x_p90": 0.661645153803369,
+     "mean_y_x_below_median": 0.04766839378238342,
+     "mean_y_x_above_median": 0.04041450777202073,
+     "ri_p2.5": -0.06849318893450235,
+     "ri_p97.5": 0.0712492078891005,
+     "ri_half_width": 0.06987119841180142,
+     "ri_two_sided_p": 0.8221778221778222,
+     "ri_draws": 1000,
+     "ri_sd": 0.036177054302473866,
+     "estimate_pp": 0.8154089550886244,
+     "se_cluster_dept_pp": 3.247494471806358,
+     "cr1_half_width_1.96se_pp": 6.3650891647404615,
+     "ri_p2.5_pp": -6.849318893450235,
+     "ri_p97.5_pp": 7.12492078891005,
+     "ri_half_width_pp": 6.987119841180142,
+     "effect_p10_to_p90_of_phat_pp": 0.29737685993426555
+    }
+   }
+  }
+ },
+ "verification": {
+  "frame_counts": {
+   "frame_receipts_le_2M": {
+    "10-19": 5624,
+    "6-9": 5153
+   },
+   "classifiable": {
+    "10-19": 4507,
+    "6-9": 3312
+   },
+   "expected_classifiable": {
+    "6-9": 3312,
+    "10-19": 4507
+   },
+   "reproduced": true,
+   "fake_line_classifiable": {
+    "10-19": 4507,
+    "20-49": 3613
+   },
+   "local_window_classifiable": {
+    "6-9": 1553,
+    "10-19": 1239
+   },
+   "c_star_equals_gate_json": [
+    137515.64478549807,
+    137515.64478549807
+   ]
+  },
+  "gate_reproduction_placebo_2019_09": {
+   "this_script": {
+    "n": 6143,
+    "estimate_pp": -0.027163634623697953,
+    "se_pp": 0.6525149879881853,
+    "ri_half_width_pp": 1.146254292287964,
+    "ri_p": 0.955044955044955
+   },
+   "gate_json": {
+    "n": 6143,
+    "estimate_pp": -0.027163634623697953,
+    "se_pp": 0.6525149879881853,
+    "ri_half_width_pp": 1.146254292287964,
+    "ri_p": 0.955044955044955
+   },
+   "match": true
+  },
+  "gate_reproduction_event_study_log_radiance_2014_2021": {
+   "max_abs_difference_over_estimates_se_hw": 0.0,
+   "match": true
+  },
+  "boundary_permuted_exposure": {
+   "n_permutations": 300,
+   "mean_estimate_pp": 0.014956760888949983,
+   "sd_estimate_pp": 1.3306334364499155,
+   "mean_over_sd_of_mean": 0.1946882519759641,
+   "ri_sd_pp_from_main_run": 1.2771544829087842,
+   "real_estimate_pp": 6.7967971229196875
+  },
+  "boundary_known_effect_recovered": {
+   "injected": 0.07,
+   "estimate_minus_real_estimate": 0.07000000000000006,
+   "ok": true
+  },
+  "wrong_input_checks": {
+   "missing_radiance_column": "raised KeyError: \"None of [Index(['f2025_13'], dtype='str')] are in the [columns]\"",
+   "missing_date_column_in_frame": "raised KeyError: 'd_extinct'",
+   "nan_in_outcome": "raised ValueError: non-finite values in y or x",
+   "nonbinary_exposure_with_binary_flag": "raised ValueError: binary=True but x is not 0/1",
+   "length_mismatch": "raised ValueError: y, x, dep must be 1-d and of equal length",
+   "no_within_department_variation": "raised ValueError: no within-department variation in x",
+   "bad_date_token": "raised ValueError: bad date token '2022-13x'",
+   "date_outside_range": "raised ValueError: date outside 2014-01..2025-12: 2026-01",
+   "event_study_time_mismatch": "raised ValueError: time regressor matrix does not match T / labels"
+  },
+  "second_way_checks": {
+   "switch_off_by_hand_5_departments": {
+    "departments": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05"
+    ],
+    "per_department": {
+     "01": {
+      "n_band_6_9": 24,
+      "n_band_10_19": 61,
+      "switch_off_share_6_9": 0.25,
+      "switch_off_share_10_19": 0.3442622950819672,
+      "diff": 0.0942622950819672
+     },
+     "02": {
+      "n_band_6_9": 35,
+      "n_band_10_19": 56,
+      "switch_off_share_6_9": 0.17142857142857143,
+      "switch_off_share_10_19": 0.39285714285714285,
+      "diff": 0.22142857142857142
+     },
+     "03": {
+      "n_band_6_9": 15,
+      "n_band_10_19": 25,
+      "switch_off_share_6_9": 0.0,
+      "switch_off_share_10_19": 0.2,
+      "diff": 0.2
+     },
+     "04": {
+      "n_band_6_9": 19,
+      "n_band_10_19": 22,
+      "switch_off_share_6_9": 0.15789473684210525,
+      "switch_off_share_10_19": 0.36363636363636365,
+      "diff": 0.2057416267942584
+     },
+     "05": {
+      "n_band_6_9": 14,
+      "n_band_10_19": 22,
+      "switch_off_share_6_9": 0.35714285714285715,
+      "switch_off_share_10_19": 0.2727272727272727,
+      "diff": -0.08441558441558444
+     }
+    },
+    "weighted_by_hand_pp": 14.416856136317662,
+    "regression_on_same_subset_pp": 14.416856136317662,
+    "match": true
+   },
+   "raw_unconditional_difference_in_shares_full_sample_pp": 5.125074857182127,
+   "raw_unconditional_difference_note": "no department FE; shown only to contrast with the FE estimate",
+   "statsmodels_switch_off_2022-07_2023-12": {
+    "sm_estimate": 0.06796797122919647,
+    "my_estimate": 0.06796797122919687,
+    "sm_cluster_se": 0.013863125161714864,
+    "my_se_times_sqrt((N-1)/(N-K))": 0.013863125161714888,
+    "my_se": 0.013744922624681626,
+    "N": 5478,
+    "K": 94,
+    "match": true
+   },
+   "statsmodels_first_stage_2021_2023": {
+    "sm_estimate": -1.927778940105288,
+    "my_estimate": -1.9277789401052707,
+    "sm_cluster_se": 0.6170008850066597,
+    "my_se_times_sqrt((N-1)/(N-K))": 0.6170008850066596,
+    "my_se": 0.6133201002246488,
+    "N": 7819,
+    "K": 94,
+    "match": true
+   },
+   "event_study_closed_form_vs_explicit_dummy_regression": {
+    "yearly": {
+     "n_communes": 19,
+     "departments": [
+      "13",
+      "44",
+      "23"
+     ],
+     "max_abs_diff_coefficient_closed_form_vs_dummy_regression": 4.052314039881821e-15,
+     "match": true
+    },
+    "post": {
+     "n_communes": 19,
+     "departments": [
+      "13",
+      "44",
+      "23"
+     ],
+     "max_abs_diff_coefficient_closed_form_vs_dummy_regression": 3.7470027081099033e-16,
+     "match": true
+    }
+   }
+  }
+ },
+ "caveats_data": [
+  "Headcount band is the 2024 Sirene band (gate amendment): intention-to-treat; understates actual exposure effects.",
+  "Account 60612 file coverage by year differs strongly by band (share of classifiable frame communes with a principal-budget row, see step1_first_stage.levels_by_band_year[*][year].share_with_row); absent row = 0 per the gate convention, so changes in coverage enter the first-stage outcome mechanically. A diagnostic restricted to communes with a row in both years is reported separately and is not the specified outcome.",
+  "60612 includes building electricity, not only street lighting; BANATIC lighting-competence membership is not used in these estimates.",
+  "Cerema dates are detected, not observed; event dates in the file end 2025-07.",
+  "RI draws are centred near zero by construction (sharp null); the RI p-value and half-width are as defined in the gate."
+ ],
+ "runtime_seconds": 67.48236918449402
+}

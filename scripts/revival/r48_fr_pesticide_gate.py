@@ -475,14 +475,18 @@ def stage_exposure():
     u = urban_share()
     res["clc2012_communes"] = int(len(u))
     res["stations_matched_to_clc2012_commune"] = int(st.code_commune.isin(set(u.com)).sum())
-    f = ROOT / "communes" / "idf_zero_pesticide" / "objectif-zero-pesticide-en-ile-de-france-2014.csv"
-    z = pd.read_csv(f, sep=";", encoding="utf-8-sig")
-    res["idf_zero_pesticide_2014_snapshot"] = {str(k): int(v) for k, v in z.nom_usage.str.strip("[]'").value_counts().items()}
-    res["idf_zero_pesticide_2014_snapshot_n"] = int(len(z))
-    g = ROOT / "communes" / "idf_zero_pesticide" / "objectif-zero-pesticide-en-ile-de-france-2015.csv"
-    if g.exists():
-        z5 = pd.read_csv(g, sep=";", encoding="utf-8-sig")
-        res["idf_zero_pesticide_2015_snapshot"] = {str(k): int(v) for k, v in z5.nom_usage.str.strip("[]'").value_counts().items()}
+    # Ile-de-France "Objectif zero pesticide" regional survey snapshots (data.iledefrance.fr); no per-commune adoption year,
+    # only the practice level reported at the snapshot (cat_usage 1 = total zero, 2 = zero except constrained spaces, 3 = reduction, 4 = usual, 5 = not stated)
+    for yr in (2014, 2015):
+        f = ROOT / "communes" / "idf_zero_pesticide" / f"objectif-zero-pesticide-en-ile-de-france-{yr}.csv"
+        if not f.exists():
+            continue
+        z = pd.read_csv(f, sep=";", encoding="utf-8-sig")
+        z.columns = [c.lower() for c in z.columns]
+        z["nom_usage"] = z.nom_usage.astype(str).str.strip("[]'\" ")
+        vc = z.nom_usage.value_counts()
+        res[f"idf_zero_pesticide_snapshot_{yr}"] = {"n_communes": int(len(z)), "by_level": {str(k): int(v) for k, v in vc.items()},
+                                                    "zero_total_or_zero_except_constraints": int(z.cat_usage.isin([1, 2]).sum())}
     return res
 
 

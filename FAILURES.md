@@ -219,3 +219,8 @@ Rule: record rule adoption and effective dates beside every baseline and reject 
 Tried: R47 gate; 7,964 Italian refuse-collection notices matched to ISPRA municipal waste data 2010–2024; placebo-date event study.
 Failed: only 695 municipalities matched (69% of buyers are companies, consortia or central bodies), 68% southern; placebo estimates are not centred on zero (+1.8 / −5.7 points); ratio about 1.1, and 0.4 for operator changes.
 Rule: municipal waste designs need the national contract register (ANAC, not reachable here) to map contracts to municipalities; EU notices alone select too few.
+
+## 2026-12-05 — French street-light switch-off × regulated-tariff eligibility: refuted by its placebo line
+Tried: R49, pre-specified; 7,819 classifiable communes, 6–9 vs 10–19 employees (tariff line), Cerema satellite switch-off dates; gate passed on pre-2022 data.
+Failed: fake line at 20 employees gives the same contrast (+7.1 vs +6.8 points), no jump near the line (+0.4, SE 2.5), first stage negative; switch-off simply rises with commune size.
+Rule: a size-band contrast is not an eligibility test; require a local discontinuity and a placebo line before reading it, and never use post-response spending as a first stage.
