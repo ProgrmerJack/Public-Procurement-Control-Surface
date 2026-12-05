@@ -1,0 +1,1534 @@
+{
+ "script": "scripts/revival/r52_wastewater_gate_counts.py",
+ "run_date": "2026-12-05",
+ "E_i_ted_sewage_treatment_works_awards": {
+  "definition": {
+   "cpv_codes": [
+    "45252100",
+    "45252127",
+    "45252200",
+    "45232420",
+    "45232421"
+   ],
+   "match": "main CPV in set (cpv_main) OR any of the codes in ADDITIONAL_CPVS (split on '---') (cpv_any)",
+   "works_only": "TYPE_OF_CONTRACT == 'W'",
+   "cancelled_excluded": true,
+   "unit_award_rows": "distinct (ID_NOTICE_CAN, ID_LOT_AWARDED, ID_AWARD) rows (one row per awarded lot/contract-winner record)",
+   "unit_notices": "distinct ID_NOTICE_CAN",
+   "years_on_disk": "2012-2023 only (can_2012..can_2023); 2009-2011 NOT ON DISK",
+   "share_offers": "share of award rows with non-missing NUMBER_OFFERS (>0 not required; zero reported separately)",
+   "share_value": "share of award rows with non-missing AWARD_VALUE_EURO (value_euro = notice total not used)"
+  },
+  "counts": {
+   "cpv_any": {
+    "total_award_rows": 3711,
+    "total_notices": 3100,
+    "by_year": {
+     "2012": {
+      "award_rows": 286,
+      "notices": 233,
+      "share_with_offers": 0.843,
+      "share_with_value": 0.825
+     },
+     "2013": {
+      "award_rows": 348,
+      "notices": 307,
+      "share_with_offers": 0.888,
+      "share_with_value": 0.902
+     },
+     "2014": {
+      "award_rows": 335,
+      "notices": 283,
+      "share_with_offers": 0.86,
+      "share_with_value": 0.866
+     },
+     "2015": {
+      "award_rows": 226,
+      "notices": 179,
+      "share_with_offers": 0.867,
+      "share_with_value": 0.69
+     },
+     "2016": {
+      "award_rows": 168,
+      "notices": 149,
+      "share_with_offers": 0.81,
+      "share_with_value": 0.738
+     },
+     "2017": {
+      "award_rows": 242,
+      "notices": 204,
+      "share_with_offers": 0.847,
+      "share_with_value": 0.764
+     },
+     "2018": {
+      "award_rows": 247,
+      "notices": 219,
+      "share_with_offers": 0.66,
+      "share_with_value": 0.591
+     },
+     "2019": {
+      "award_rows": 348,
+      "notices": 268,
+      "share_with_offers": 0.713,
+      "share_with_value": 0.681
+     },
+     "2020": {
+      "award_rows": 328,
+      "notices": 277,
+      "share_with_offers": 0.75,
+      "share_with_value": 0.738
+     },
+     "2021": {
+      "award_rows": 345,
+      "notices": 288,
+      "share_with_offers": 0.806,
+      "share_with_value": 0.791
+     },
+     "2022": {
+      "award_rows": 426,
+      "notices": 368,
+      "share_with_offers": 0.784,
+      "share_with_value": 0.784
+     },
+     "2023": {
+      "award_rows": 412,
+      "notices": 325,
+      "share_with_offers": 0.723,
+      "share_with_value": 0.714
+     }
+    },
+    "by_country": {
+     "AT": {
+      "award_rows": 23,
+      "notices": 18,
+      "share_with_offers": 0.957,
+      "share_with_value": 0.739
+     },
+     "BE": {
+      "award_rows": 41,
+      "notices": 39,
+      "share_with_offers": 0.902,
+      "share_with_value": 0.902
+     },
+     "BG": {
+      "award_rows": 69,
+      "notices": 62,
+      "share_with_offers": 0.87,
+      "share_with_value": 0.841
+     },
+     "CH": {
+      "award_rows": 103,
+      "notices": 99,
+      "share_with_offers": 0.951,
+      "share_with_value": 0.942
+     },
+     "CY": {
+      "award_rows": 29,
+      "notices": 28,
+      "share_with_offers": 0.931,
+      "share_with_value": 0.966
+     },
+     "CZ": {
+      "award_rows": 119,
+      "notices": 118,
+      "share_with_offers": 0.916,
+      "share_with_value": 0.899
+     },
+     "DE": {
+      "award_rows": 602,
+      "notices": 486,
+      "share_with_offers": 0.837,
+      "share_with_value": 0.776
+     },
+     "DK": {
+      "award_rows": 73,
+      "notices": 59,
+      "share_with_offers": 0.795,
+      "share_with_value": 0.699
+     },
+     "EE": {
+      "award_rows": 18,
+      "notices": 15,
+      "share_with_offers": 0.889,
+      "share_with_value": 0.889
+     },
+     "ES": {
+      "award_rows": 283,
+      "notices": 213,
+      "share_with_offers": 0.901,
+      "share_with_value": 0.908
+     },
+     "FI": {
+      "award_rows": 41,
+      "notices": 10,
+      "share_with_offers": 0.854,
+      "share_with_value": 0.829
+     },
+     "FR": {
+      "award_rows": 450,
+      "notices": 365,
+      "share_with_offers": 0.744,
+      "share_with_value": 0.804
+     },
+     "GR": {
+      "award_rows": 153,
+      "notices": 150,
+      "share_with_offers": 0.876,
+      "share_with_value": 0.869
+     },
+     "HR": {
+      "award_rows": 77,
+      "notices": 75,
+      "share_with_offers": 0.688,
+      "share_with_value": 0.688
+     },
+     "HU": {
+      "award_rows": 249,
+      "notices": 208,
+      "share_with_offers": 0.936,
+      "share_with_value": 0.908
+     },
+     "IE": {
+      "award_rows": 46,
+      "notices": 25,
+      "share_with_offers": 0.63,
+      "share_with_value": 0.196
+     },
+     "IT": {
+      "award_rows": 67,
+      "notices": 67,
+      "share_with_offers": 0.925,
+      "share_with_value": 0.925
+     },
+     "LT": {
+      "award_rows": 13,
+      "notices": 12,
+      "share_with_offers": 0.538,
+      "share_with_value": 0.462
+     },
+     "LU": {
+      "award_rows": 5,
+      "notices": 5,
+      "share_with_offers": 0.8,
+      "share_with_value": 0.8
+     },
+     "LV": {
+      "award_rows": 6,
+      "notices": 6,
+      "share_with_offers": 0.0,
+      "share_with_value": 0.167
+     },
+     "MK": {
+      "award_rows": 5,
+      "notices": 4,
+      "share_with_offers": 0.8,
+      "share_with_value": 1.0
+     },
+     "MT": {
+      "award_rows": 4,
+      "notices": 3,
+      "share_with_offers": 0.75,
+      "share_with_value": 0.5
+     },
+     "NL": {
+      "award_rows": 46,
+      "notices": 36,
+      "share_with_offers": 0.87,
+      "share_with_value": 0.848
+     },
+     "NO": {
+      "award_rows": 40,
+      "notices": 34,
+      "share_with_offers": 0.8,
+      "share_with_value": 0.5
+     },
+     "PL": {
+      "award_rows": 518,
+      "notices": 459,
+      "share_with_offers": 0.699,
+      "share_with_value": 0.691
+     },
+     "PT": {
+      "award_rows": 84,
+      "notices": 77,
+      "share_with_offers": 0.762,
+      "share_with_value": 0.905
+     },
+     "RO": {
+      "award_rows": 208,
+      "notices": 189,
+      "share_with_offers": 0.683,
+      "share_with_value": 0.683
+     },
+     "SE": {
+      "award_rows": 135,
+      "notices": 105,
+      "share_with_offers": 0.563,
+      "share_with_value": 0.474
+     },
+     "SI": {
+      "award_rows": 27,
+      "notices": 22,
+      "share_with_offers": 0.963,
+      "share_with_value": 0.963
+     },
+     "SK": {
+      "award_rows": 79,
+      "notices": 78,
+      "share_with_offers": 0.785,
+      "share_with_value": 0.785
+     },
+     "UK": {
+      "award_rows": 98,
+      "notices": 33,
+      "share_with_offers": 0.541,
+      "share_with_value": 0.122
+     }
+    },
+    "by_country_year_award_rows": {
+     "AT": {
+      "2013": 1,
+      "2014": 1,
+      "2015": 1,
+      "2016": 1,
+      "2017": 1,
+      "2018": 7,
+      "2019": 2,
+      "2020": 4,
+      "2021": 1,
+      "2022": 1,
+      "2023": 3
+     },
+     "BE": {
+      "2012": 1,
+      "2013": 1,
+      "2015": 1,
+      "2017": 2,
+      "2018": 5,
+      "2019": 8,
+      "2020": 5,
+      "2021": 5,
+      "2022": 11,
+      "2023": 2
+     },
+     "BG": {
+      "2012": 6,
+      "2013": 30,
+      "2014": 8,
+      "2015": 2,
+      "2016": 2,
+      "2017": 5,
+      "2018": 4,
+      "2019": 3,
+      "2020": 5,
+      "2021": 2,
+      "2023": 2
+     },
+     "CH": {
+      "2015": 2,
+      "2016": 4,
+      "2017": 5,
+      "2018": 2,
+      "2019": 21,
+      "2020": 14,
+      "2021": 24,
+      "2022": 18,
+      "2023": 13
+     },
+     "CY": {
+      "2012": 5,
+      "2013": 3,
+      "2015": 5,
+      "2017": 1,
+      "2018": 1,
+      "2019": 2,
+      "2020": 5,
+      "2021": 2,
+      "2022": 1,
+      "2023": 4
+     },
+     "CZ": {
+      "2012": 16,
+      "2013": 13,
+      "2014": 34,
+      "2015": 10,
+      "2016": 6,
+      "2017": 6,
+      "2018": 2,
+      "2019": 4,
+      "2020": 3,
+      "2021": 2,
+      "2022": 11,
+      "2023": 12
+     },
+     "DE": {
+      "2012": 29,
+      "2013": 19,
+      "2014": 35,
+      "2015": 53,
+      "2016": 30,
+      "2017": 49,
+      "2018": 30,
+      "2019": 82,
+      "2020": 83,
+      "2021": 57,
+      "2022": 69,
+      "2023": 66
+     },
+     "DK": {
+      "2012": 7,
+      "2013": 10,
+      "2014": 6,
+      "2015": 1,
+      "2016": 5,
+      "2017": 4,
+      "2018": 2,
+      "2019": 11,
+      "2020": 4,
+      "2021": 10,
+      "2022": 5,
+      "2023": 8
+     },
+     "EE": {
+      "2012": 11,
+      "2013": 2,
+      "2014": 1,
+      "2015": 2,
+      "2018": 1,
+      "2019": 1
+     },
+     "ES": {
+      "2012": 6,
+      "2013": 9,
+      "2014": 12,
+      "2015": 3,
+      "2016": 17,
+      "2017": 20,
+      "2018": 11,
+      "2019": 23,
+      "2020": 9,
+      "2021": 59,
+      "2022": 63,
+      "2023": 51
+     },
+     "FI": {
+      "2013": 4,
+      "2017": 2,
+      "2018": 1,
+      "2020": 9,
+      "2023": 25
+     },
+     "FR": {
+      "2012": 58,
+      "2013": 49,
+      "2014": 40,
+      "2015": 38,
+      "2016": 40,
+      "2017": 29,
+      "2018": 41,
+      "2019": 41,
+      "2020": 24,
+      "2021": 19,
+      "2022": 45,
+      "2023": 26
+     },
+     "GR": {
+      "2012": 12,
+      "2013": 17,
+      "2014": 21,
+      "2015": 7,
+      "2016": 3,
+      "2017": 2,
+      "2018": 2,
+      "2019": 5,
+      "2020": 10,
+      "2021": 21,
+      "2022": 21,
+      "2023": 32
+     },
+     "HR": {
+      "2014": 1,
+      "2015": 3,
+      "2016": 1,
+      "2017": 1,
+      "2019": 8,
+      "2020": 20,
+      "2021": 21,
+      "2022": 15,
+      "2023": 7
+     },
+     "HU": {
+      "2012": 23,
+      "2013": 54,
+      "2014": 43,
+      "2015": 8,
+      "2016": 8,
+      "2017": 37,
+      "2018": 20,
+      "2019": 12,
+      "2020": 7,
+      "2021": 7,
+      "2022": 26,
+      "2023": 4
+     },
+     "IE": {
+      "2012": 4,
+      "2013": 2,
+      "2014": 2,
+      "2015": 1,
+      "2018": 3,
+      "2019": 26,
+      "2020": 3,
+      "2021": 2,
+      "2022": 1,
+      "2023": 2
+     },
+     "IT": {
+      "2012": 5,
+      "2013": 5,
+      "2014": 2,
+      "2015": 5,
+      "2016": 11,
+      "2017": 3,
+      "2019": 5,
+      "2020": 5,
+      "2021": 7,
+      "2022": 8,
+      "2023": 11
+     },
+     "LT": {
+      "2013": 1,
+      "2015": 1,
+      "2016": 2,
+      "2018": 1,
+      "2019": 5,
+      "2020": 2,
+      "2023": 1
+     },
+     "LU": {
+      "2014": 1,
+      "2019": 1,
+      "2020": 3
+     },
+     "LV": {
+      "2021": 1,
+      "2022": 2,
+      "2023": 3
+     },
+     "MK": {
+      "2015": 2,
+      "2016": 1,
+      "2018": 1,
+      "2023": 1
+     },
+     "MT": {
+      "2017": 1,
+      "2019": 1,
+      "2023": 2
+     },
+     "NL": {
+      "2013": 1,
+      "2015": 1,
+      "2016": 1,
+      "2017": 5,
+      "2018": 4,
+      "2019": 4,
+      "2020": 4,
+      "2021": 8,
+      "2022": 13,
+      "2023": 5
+     },
+     "NO": {
+      "2012": 1,
+      "2014": 3,
+      "2015": 3,
+      "2016": 7,
+      "2017": 5,
+      "2018": 1,
+      "2020": 8,
+      "2022": 7,
+      "2023": 5
+     },
+     "PL": {
+      "2012": 32,
+      "2013": 54,
+      "2014": 65,
+      "2015": 32,
+      "2016": 11,
+      "2017": 40,
+      "2018": 74,
+      "2019": 52,
+      "2020": 47,
+      "2021": 28,
+      "2022": 41,
+      "2023": 42
+     },
+     "PT": {
+      "2012": 6,
+      "2013": 12,
+      "2014": 11,
+      "2015": 7,
+      "2016": 4,
+      "2017": 3,
+      "2018": 9,
+      "2019": 4,
+      "2020": 6,
+      "2021": 6,
+      "2022": 15,
+      "2023": 1
+     },
+     "RO": {
+      "2012": 37,
+      "2013": 27,
+      "2014": 16,
+      "2015": 4,
+      "2016": 1,
+      "2017": 1,
+      "2018": 4,
+      "2019": 12,
+      "2020": 13,
+      "2021": 15,
+      "2022": 28,
+      "2023": 50
+     },
+     "SE": {
+      "2012": 3,
+      "2013": 9,
+      "2014": 3,
+      "2015": 6,
+      "2016": 4,
+      "2017": 3,
+      "2018": 11,
+      "2019": 10,
+      "2020": 14,
+      "2021": 27,
+      "2022": 18,
+      "2023": 27
+     },
+     "SI": {
+      "2012": 4,
+      "2013": 13,
+      "2014": 2,
+      "2015": 2,
+      "2016": 1,
+      "2019": 2,
+      "2020": 1,
+      "2021": 2
+     },
+     "SK": {
+      "2012": 7,
+      "2013": 7,
+      "2014": 10,
+      "2015": 6,
+      "2016": 6,
+      "2017": 14,
+      "2018": 4,
+      "2019": 1,
+      "2020": 1,
+      "2021": 9,
+      "2022": 7,
+      "2023": 7
+     },
+     "UK": {
+      "2012": 13,
+      "2013": 5,
+      "2014": 18,
+      "2015": 20,
+      "2016": 2,
+      "2017": 3,
+      "2018": 6,
+      "2019": 2,
+      "2020": 19,
+      "2021": 10
+     }
+    }
+   },
+   "cpv_main": {
+    "total_award_rows": 2347,
+    "total_notices": 2007,
+    "by_year": {
+     "2012": {
+      "award_rows": 170,
+      "notices": 149,
+      "share_with_offers": 0.765,
+      "share_with_value": 0.871
+     },
+     "2013": {
+      "award_rows": 211,
+      "notices": 189,
+      "share_with_offers": 0.848,
+      "share_with_value": 0.929
+     },
+     "2014": {
+      "award_rows": 161,
+      "notices": 146,
+      "share_with_offers": 0.82,
+      "share_with_value": 0.87
+     },
+     "2015": {
+      "award_rows": 124,
+      "notices": 115,
+      "share_with_offers": 0.847,
+      "share_with_value": 0.79
+     },
+     "2016": {
+      "award_rows": 120,
+      "notices": 104,
+      "share_with_offers": 0.783,
+      "share_with_value": 0.725
+     },
+     "2017": {
+      "award_rows": 133,
+      "notices": 106,
+      "share_with_offers": 0.857,
+      "share_with_value": 0.782
+     },
+     "2018": {
+      "award_rows": 134,
+      "notices": 117,
+      "share_with_offers": 0.694,
+      "share_with_value": 0.604
+     },
+     "2019": {
+      "award_rows": 215,
+      "notices": 182,
+      "share_with_offers": 0.763,
+      "share_with_value": 0.753
+     },
+     "2020": {
+      "award_rows": 248,
+      "notices": 213,
+      "share_with_offers": 0.75,
+      "share_with_value": 0.734
+     },
+     "2021": {
+      "award_rows": 255,
+      "notices": 209,
+      "share_with_offers": 0.835,
+      "share_with_value": 0.824
+     },
+     "2022": {
+      "award_rows": 295,
+      "notices": 255,
+      "share_with_offers": 0.814,
+      "share_with_value": 0.824
+     },
+     "2023": {
+      "award_rows": 281,
+      "notices": 222,
+      "share_with_offers": 0.737,
+      "share_with_value": 0.73
+     }
+    },
+    "by_country": {
+     "AT": {
+      "award_rows": 21,
+      "notices": 16,
+      "share_with_offers": 0.952,
+      "share_with_value": 0.762
+     },
+     "BE": {
+      "award_rows": 40,
+      "notices": 38,
+      "share_with_offers": 0.9,
+      "share_with_value": 0.9
+     },
+     "BG": {
+      "award_rows": 35,
+      "notices": 34,
+      "share_with_offers": 0.857,
+      "share_with_value": 0.857
+     },
+     "CH": {
+      "award_rows": 78,
+      "notices": 74,
+      "share_with_offers": 0.936,
+      "share_with_value": 0.923
+     },
+     "CY": {
+      "award_rows": 20,
+      "notices": 19,
+      "share_with_offers": 0.9,
+      "share_with_value": 0.95
+     },
+     "CZ": {
+      "award_rows": 52,
+      "notices": 51,
+      "share_with_offers": 0.865,
+      "share_with_value": 0.846
+     },
+     "DE": {
+      "award_rows": 451,
+      "notices": 366,
+      "share_with_offers": 0.823,
+      "share_with_value": 0.778
+     },
+     "DK": {
+      "award_rows": 42,
+      "notices": 31,
+      "share_with_offers": 0.857,
+      "share_with_value": 0.786
+     },
+     "EE": {
+      "award_rows": 11,
+      "notices": 10,
+      "share_with_offers": 0.818,
+      "share_with_value": 0.818
+     },
+     "ES": {
+      "award_rows": 243,
+      "notices": 177,
+      "share_with_offers": 0.889,
+      "share_with_value": 0.897
+     },
+     "FI": {
+      "award_rows": 38,
+      "notices": 7,
+      "share_with_offers": 0.895,
+      "share_with_value": 0.868
+     },
+     "FR": {
+      "award_rows": 371,
+      "notices": 311,
+      "share_with_offers": 0.717,
+      "share_with_value": 0.803
+     },
+     "GR": {
+      "award_rows": 122,
+      "notices": 119,
+      "share_with_offers": 0.861,
+      "share_with_value": 0.869
+     },
+     "HR": {
+      "award_rows": 73,
+      "notices": 71,
+      "share_with_offers": 0.685,
+      "share_with_value": 0.685
+     },
+     "HU": {
+      "award_rows": 36,
+      "notices": 32,
+      "share_with_offers": 0.944,
+      "share_with_value": 0.917
+     },
+     "IE": {
+      "award_rows": 16,
+      "notices": 16,
+      "share_with_offers": 0.875,
+      "share_with_value": 0.375
+     },
+     "IT": {
+      "award_rows": 64,
+      "notices": 64,
+      "share_with_offers": 0.922,
+      "share_with_value": 0.922
+     },
+     "LT": {
+      "award_rows": 8,
+      "notices": 7,
+      "share_with_offers": 0.625,
+      "share_with_value": 0.5
+     },
+     "LU": {
+      "award_rows": 4,
+      "notices": 4,
+      "share_with_offers": 0.75,
+      "share_with_value": 0.75
+     },
+     "LV": {
+      "award_rows": 6,
+      "notices": 6,
+      "share_with_offers": 0.0,
+      "share_with_value": 0.167
+     },
+     "MK": {
+      "award_rows": 5,
+      "notices": 4,
+      "share_with_offers": 0.8,
+      "share_with_value": 1.0
+     },
+     "MT": {
+      "award_rows": 4,
+      "notices": 3,
+      "share_with_offers": 0.75,
+      "share_with_value": 0.5
+     },
+     "NL": {
+      "award_rows": 30,
+      "notices": 26,
+      "share_with_offers": 0.9,
+      "share_with_value": 0.867
+     },
+     "NO": {
+      "award_rows": 13,
+      "notices": 9,
+      "share_with_offers": 0.769,
+      "share_with_value": 0.692
+     },
+     "PL": {
+      "award_rows": 255,
+      "notices": 242,
+      "share_with_offers": 0.714,
+      "share_with_value": 0.714
+     },
+     "PT": {
+      "award_rows": 78,
+      "notices": 71,
+      "share_with_offers": 0.744,
+      "share_with_value": 0.897
+     },
+     "RO": {
+      "award_rows": 130,
+      "notices": 117,
+      "share_with_offers": 0.631,
+      "share_with_value": 0.631
+     },
+     "SE": {
+      "award_rows": 57,
+      "notices": 47,
+      "share_with_offers": 0.596,
+      "share_with_value": 0.544
+     },
+     "SI": {
+      "award_rows": 15,
+      "notices": 12,
+      "share_with_offers": 0.933,
+      "share_with_value": 0.933
+     },
+     "SK": {
+      "award_rows": 8,
+      "notices": 8,
+      "share_with_offers": 0.875,
+      "share_with_value": 0.875
+     },
+     "UK": {
+      "award_rows": 21,
+      "notices": 15,
+      "share_with_offers": 0.571,
+      "share_with_value": 0.333
+     }
+    },
+    "by_country_year_award_rows": {
+     "AT": {
+      "2013": 1,
+      "2014": 1,
+      "2015": 1,
+      "2016": 1,
+      "2017": 1,
+      "2018": 7,
+      "2019": 1,
+      "2020": 4,
+      "2021": 1,
+      "2022": 1,
+      "2023": 2
+     },
+     "BE": {
+      "2012": 1,
+      "2013": 1,
+      "2015": 1,
+      "2017": 2,
+      "2018": 4,
+      "2019": 8,
+      "2020": 5,
+      "2021": 5,
+      "2022": 11,
+      "2023": 2
+     },
+     "BG": {
+      "2012": 3,
+      "2013": 10,
+      "2014": 4,
+      "2015": 1,
+      "2016": 2,
+      "2017": 3,
+      "2019": 3,
+      "2020": 5,
+      "2021": 2,
+      "2023": 2
+     },
+     "CH": {
+      "2015": 1,
+      "2016": 3,
+      "2017": 3,
+      "2018": 2,
+      "2019": 18,
+      "2020": 12,
+      "2021": 19,
+      "2022": 10,
+      "2023": 10
+     },
+     "CY": {
+      "2012": 2,
+      "2013": 2,
+      "2015": 4,
+      "2017": 1,
+      "2018": 1,
+      "2019": 2,
+      "2020": 3,
+      "2021": 1,
+      "2023": 4
+     },
+     "CZ": {
+      "2012": 7,
+      "2013": 5,
+      "2014": 7,
+      "2015": 1,
+      "2016": 3,
+      "2017": 4,
+      "2019": 4,
+      "2020": 2,
+      "2021": 1,
+      "2022": 8,
+      "2023": 10
+     },
+     "DE": {
+      "2012": 16,
+      "2013": 13,
+      "2014": 26,
+      "2015": 34,
+      "2016": 26,
+      "2017": 41,
+      "2018": 16,
+      "2019": 56,
+      "2020": 70,
+      "2021": 44,
+      "2022": 53,
+      "2023": 56
+     },
+     "DK": {
+      "2012": 4,
+      "2013": 7,
+      "2014": 3,
+      "2016": 5,
+      "2018": 1,
+      "2019": 8,
+      "2020": 1,
+      "2021": 4,
+      "2022": 1,
+      "2023": 8
+     },
+     "EE": {
+      "2012": 5,
+      "2013": 2,
+      "2015": 2,
+      "2018": 1,
+      "2019": 1
+     },
+     "ES": {
+      "2012": 5,
+      "2013": 9,
+      "2014": 10,
+      "2015": 2,
+      "2016": 16,
+      "2017": 20,
+      "2018": 11,
+      "2019": 23,
+      "2020": 8,
+      "2021": 56,
+      "2022": 58,
+      "2023": 25
+     },
+     "FI": {
+      "2013": 4,
+      "2017": 1,
+      "2020": 8,
+      "2023": 25
+     },
+     "FR": {
+      "2012": 52,
+      "2013": 48,
+      "2014": 36,
+      "2015": 28,
+      "2016": 32,
+      "2017": 24,
+      "2018": 34,
+      "2019": 22,
+      "2020": 22,
+      "2021": 17,
+      "2022": 33,
+      "2023": 23
+     },
+     "GR": {
+      "2012": 5,
+      "2013": 10,
+      "2014": 13,
+      "2015": 5,
+      "2016": 2,
+      "2018": 2,
+      "2019": 4,
+      "2020": 10,
+      "2021": 21,
+      "2022": 20,
+      "2023": 30
+     },
+     "HR": {
+      "2014": 1,
+      "2015": 3,
+      "2016": 1,
+      "2019": 7,
+      "2020": 19,
+      "2021": 21,
+      "2022": 14,
+      "2023": 7
+     },
+     "HU": {
+      "2012": 9,
+      "2013": 14,
+      "2014": 6,
+      "2015": 4,
+      "2017": 1,
+      "2020": 1,
+      "2021": 1
+     },
+     "IE": {
+      "2012": 2,
+      "2013": 1,
+      "2014": 2,
+      "2018": 3,
+      "2019": 3,
+      "2020": 3,
+      "2021": 2
+     },
+     "IT": {
+      "2012": 5,
+      "2013": 5,
+      "2014": 2,
+      "2015": 5,
+      "2016": 11,
+      "2017": 3,
+      "2019": 4,
+      "2020": 5,
+      "2021": 5,
+      "2022": 8,
+      "2023": 11
+     },
+     "LT": {
+      "2015": 1,
+      "2016": 2,
+      "2018": 1,
+      "2019": 2,
+      "2020": 1,
+      "2023": 1
+     },
+     "LU": {
+      "2019": 1,
+      "2020": 3
+     },
+     "LV": {
+      "2021": 1,
+      "2022": 2,
+      "2023": 3
+     },
+     "MK": {
+      "2015": 2,
+      "2016": 1,
+      "2018": 1,
+      "2023": 1
+     },
+     "MT": {
+      "2017": 1,
+      "2019": 1,
+      "2023": 2
+     },
+     "NL": {
+      "2013": 1,
+      "2016": 1,
+      "2017": 4,
+      "2018": 2,
+      "2019": 3,
+      "2020": 4,
+      "2021": 6,
+      "2022": 4,
+      "2023": 5
+     },
+     "NO": {
+      "2014": 1,
+      "2015": 2,
+      "2016": 2,
+      "2017": 1,
+      "2020": 5,
+      "2022": 1,
+      "2023": 1
+     },
+     "PL": {
+      "2012": 18,
+      "2013": 31,
+      "2014": 35,
+      "2015": 15,
+      "2016": 5,
+      "2017": 20,
+      "2018": 32,
+      "2019": 27,
+      "2020": 27,
+      "2021": 17,
+      "2022": 22,
+      "2023": 6
+     },
+     "PT": {
+      "2012": 5,
+      "2013": 12,
+      "2014": 8,
+      "2015": 7,
+      "2016": 4,
+      "2017": 3,
+      "2018": 9,
+      "2019": 4,
+      "2020": 5,
+      "2021": 5,
+      "2022": 15,
+      "2023": 1
+     },
+     "RO": {
+      "2012": 26,
+      "2013": 20,
+      "2014": 4,
+      "2015": 1,
+      "2018": 1,
+      "2019": 6,
+      "2020": 11,
+      "2021": 11,
+      "2022": 17,
+      "2023": 33
+     },
+     "SE": {
+      "2014": 1,
+      "2018": 5,
+      "2019": 5,
+      "2020": 4,
+      "2021": 13,
+      "2022": 16,
+      "2023": 13
+     },
+     "SI": {
+      "2012": 4,
+      "2013": 8,
+      "2015": 1,
+      "2019": 2
+     },
+     "SK": {
+      "2012": 1,
+      "2013": 3,
+      "2014": 1,
+      "2016": 1,
+      "2020": 1,
+      "2022": 1
+     },
+     "UK": {
+      "2013": 4,
+      "2015": 3,
+      "2016": 2,
+      "2018": 1,
+      "2020": 9,
+      "2021": 2
+     }
+    }
+   }
+  },
+  "countries_ranked_award_rows_cpv_any": {
+   "DE": 602,
+   "PL": 518,
+   "FR": 450,
+   "ES": 283,
+   "HU": 249,
+   "RO": 208,
+   "GR": 153,
+   "SE": 135,
+   "CZ": 119,
+   "CH": 103,
+   "UK": 98,
+   "PT": 84,
+   "SK": 79,
+   "HR": 77,
+   "DK": 73,
+   "BG": 69,
+   "IT": 67,
+   "NL": 46,
+   "IE": 46,
+   "BE": 41,
+   "FI": 41,
+   "NO": 40,
+   "CY": 29,
+   "SI": 27,
+   "AT": 23,
+   "EE": 18,
+   "LT": 13,
+   "LV": 6,
+   "LU": 5,
+   "MK": 5,
+   "MT": 4
+  },
+  "example_titles_evenly_spaced_by_notice_id_main_cpv_first": {
+   "DE": [
+    {
+     "notice": "201221401",
+     "year": 2012,
+     "cpv": "45252100",
+     "title": "Errichtung einer Industriekl\u00e4ranlage."
+    },
+    {
+     "notice": "2019189077",
+     "year": 2019,
+     "cpv": "45252100",
+     "title": "Kl\u00e4ranlage Schwarzenbruck, Bautechnik Los 03"
+    },
+    {
+     "notice": "2020348507",
+     "year": 2020,
+     "cpv": "45252100",
+     "title": "31469/25091 KW Wa\u00dfmannsdorf, VE 51 Flockungsfiltration Bau, Objekt 5"
+    },
+    {
+     "notice": "202231553",
+     "year": 2022,
+     "cpv": "45232420",
+     "title": "Kl\u00e4ranlage Duisburg - Ka\u00dflerfeld, Betonbohr- und S\u00e4gearbeiten "
+    },
+    {
+     "notice": "202398596",
+     "year": 2023,
+     "cpv": "45252100",
+     "title": "EMSR-technische Ausr\u00fcstung Kl\u00e4ranlage"
+    }
+   ],
+   "PL": [
+    {
+     "notice": "2013258084",
+     "year": 2013,
+     "cpv": "45232421",
+     "title": "Modernizacja i rozbudowa oczyszczalni \u015bciek\u00f3w Kujawy"
+    },
+    {
+     "notice": "2018263202",
+     "year": 2018,
+     "cpv": "45252100",
+     "title": "Modernizacja gospodarki osadowej na oczyszczalni \u015bciek\u00f3w w Cielczy k/Jarocina \u2013 zaprojektowanie, wykonanie i utrzymanie"
+    },
+    {
+     "notice": "2019503596",
+     "year": 2019,
+     "cpv": "45252100",
+     "title": "Przebudowa pompowni g\u0142\u00f3wnej wraz z infrastruktur\u0105 towarzysz\u0105c\u0105"
+    },
+    {
+     "notice": "2021324469",
+     "year": 2021,
+     "cpv": "45252127",
+     "title": "Zag\u0119szczanie i uzdatnianie osad\u00f3w"
+    },
+    {
+     "notice": "2023557918",
+     "year": 2023,
+     "cpv": "45252100",
+     "title": "Rozbudowa Oczyszczalni \u015aciek\u00f3w w Dzier\u017coniowie, przewidziana do dofinansowania ze \u015brodk\u00f3w Unii Europejskiej"
+    }
+   ],
+   "FR": [
+    {
+     "notice": "2012154497",
+     "year": 2012,
+     "cpv": "45232420",
+     "title": "Station d'\u00e9puration."
+    },
+    {
+     "notice": "2014255882",
+     "year": 2014,
+     "cpv": "45232420",
+     "title": "Commune de Moy-de-L'Aisne (d\u00e9partement de l'Aisne) Construction de la station d'\u00e9puration intercommunale d'une capacit\u00e9 de traitement de 3 100 \u00e9quivalent/habita"
+    },
+    {
+     "notice": "2018179852",
+     "year": 2018,
+     "cpv": "45232420",
+     "title": "Travaux pour la construction de la nouvelle station d'\u00e9puration de Saint-Flour"
+    },
+    {
+     "notice": "2021129320",
+     "year": 2021,
+     "cpv": "45232420",
+     "title": "Travaux pour la r\u00e9habilitation et l'extension de la station d'\u00e9puration de Lunel"
+    },
+    {
+     "notice": "202390799",
+     "year": 2023,
+     "cpv": "45232420",
+     "title": "commune de THEROUANNE - (D\u00e9partement du Pas-De-Calais) - construction de la station d'\u00e9puration communale d'une capacit\u00e9 de 1300 EH"
+    }
+   ],
+   "ES": [
+    {
+     "notice": "2016356168",
+     "year": 2016,
+     "cpv": "45232420",
+     "title": "Proyecto y obras de adecuaci\u00f3n al plan nacional de calidad de las aguas EDAR Soto guti\u00e9rrez TM Ciempozuelos"
+    },
+    {
+     "notice": "2020589890",
+     "year": 2020,
+     "cpv": "45232420",
+     "title": "Contrataci\u00f3n conjunta de elaboraci\u00f3n del proyecto y ejecuci\u00f3n de las obras de ampliaci\u00f3n de la estaci\u00f3n depuradora de aguas residuales de Almansa (Albacete)"
+    },
+    {
+     "notice": "2021599168",
+     "year": 2021,
+     "cpv": "45232420",
+     "title": "NUEVA EDAR DE LA AGLOMERACI\u00d3N DE PUERTO REAL (C\u00c1DIZ)"
+    },
+    {
+     "notice": "2022598861",
+     "year": 2022,
+     "cpv": "45252100",
+     "title": "Mejoras en Plantas de la Cuenca del Alto Manzanares (Zona Norte del \u00c1rea Depuraci\u00f3n Cuencas Guadarrama y Alto Manzanares)"
+    },
+    {
+     "notice": "2023793411",
+     "year": 2023,
+     "cpv": "45232420",
+     "title": "Ejecuci\u00f3n de obras y puesta en marcha del proyecto constructivo nueva EDAR de Silvouta y Adenda 06/23 (Santiago de Compostela).Cofinanciado por el Fondo de Reco"
+    }
+   ],
+   "HU": [
+    {
+     "notice": "2012122807",
+     "year": 2012,
+     "cpv": "45232420",
+     "title": "Szentl\u0151rinck\u00e1ta; T\u00e1pi\u00f3szele; T\u00e1pi\u00f3szentm\u00e1rton; S\u00fclys\u00e1p szennyv\u00edztelepek \u00e9p\u00edt\u00e9se;valamint Nagyk\u00e1ta szennyv\u00edztelep b\u0151v\u00edt\u00e9se."
+    },
+    {
+     "notice": "2013101519",
+     "year": 2013,
+     "cpv": "45232420",
+     "title": "\"K\u00e1li szennyv\u00edzelvezet\u00e9si agglomer\u00e1ci\u00f3 csatorn\u00e1z\u00e1sa \u00e9s szennyv\u00edztiszt\u00edt\u00e1sa\" elnevez\u00e9s\u0171 KEOP-1.2.0/2F/09-2010-0031 azonos\u00edt\u00f3 sz\u00e1m\u00fa projektben szennyv\u00edztelep terv"
+    },
+    {
+     "notice": "2013377054",
+     "year": 2013,
+     "cpv": "45232420",
+     "title": "V\u00e1llalkoz\u00e1si szerz\u0151d\u00e9s keret\u00e9ben \u00faj szennyv\u00edztiszt\u00edt\u00f3 telep tervez\u00e9se \u00e9s \u00e9p\u00edt\u00e9se a FIDIC S\u00e1rga k\u00f6nyv szerz\u0151d\u00e9ses felt\u00e9telei alkalmaz\u00e1s\u00e1val - KEOP-1.2.0/2F/09-20"
+    },
+    {
+     "notice": "2014180002",
+     "year": 2014,
+     "cpv": "45232420",
+     "title": "1"
+    },
+    {
+     "notice": "2020539328",
+     "year": 2020,
+     "cpv": "45232420",
+     "title": "Szennyv\u00edztiszt\u00edt\u00f3 fejleszt\u00e9se H\u00f3dmez\u0151v\u00e1s\u00e1rhelyen"
+    }
+   ],
+   "RO": [
+    {
+     "notice": "2019497801",
+     "year": 2019,
+     "cpv": "45232420",
+     "title": "Lucr\u0103ri de construc\u021bii sta\u021bii de epurare a apelor uzate \u00een ora\u0219ele T\u0103\u0219nad \u0219i Ardud \u2014 terminare lucr\u0103ri, num\u0103r de identificare: SM-CL-05"
+    },
+    {
+     "notice": "2021245062",
+     "year": 2021,
+     "cpv": "45232420",
+     "title": "Extinderea statiilor de epurare din localit\u0103\u021bile Medie\u0219u Aurit \u0219i Turulung, num\u0103r de identificare POIM-SM-CL-13"
+    },
+    {
+     "notice": "2022196673",
+     "year": 2022,
+     "cpv": "45232420",
+     "title": "Extindere Statie de Epurare Ape Uzate in Drobeta Turnu Severin"
+    },
+    {
+     "notice": "2023184485",
+     "year": 2023,
+     "cpv": "45232420",
+     "title": "Constructie Statie de Epurare pentru Aglomerarea Gura Vaii"
+    },
+    {
+     "notice": "2023541483",
+     "year": 2023,
+     "cpv": "45232420",
+     "title": "Acord Contractual proiectare si executie lucrari"
+    }
+   ],
+   "GR": [
+    {
+     "notice": "2012223985",
+     "year": 2012,
+     "cpv": "45232420",
+     "title": "\u03a3\u03cd\u03bc\u03b2\u03b1\u03c3\u03b7 \u03ba\u03b1\u03c4\u03b1\u03c3\u03ba\u03b5\u03c5\u03ae\u03c2 \u03ad\u03c1\u03b3\u03bf\u03c5 \u03c0\u03bf\u03c3\u03bf\u03cd 6 438 139;69 EUR (\u03bc\u03b5 \u03a6\u03a0\u0391)."
+    },
+    {
+     "notice": "2021294921",
+     "year": 2021,
+     "cpv": "45232421",
+     "title": "\u00ab\u0395\u03b3\u03ba\u03b1\u03c4\u03ac\u03c3\u03c4\u03b1\u03c3\u03b7 \u0395\u03c0\u03b5\u03be\u03b5\u03c1\u03b3\u03b1\u03c3\u03af\u03b1\u03c2 \u039b\u03c5\u03bc\u03ac\u03c4\u03c9\u03bd \u0394.\u0394. \u039a\u03b5\u03c6\u03ac\u03bb\u03bf\u03c5 \u03bd\u03ae\u03c3\u03bf\u03c5 \u039a\u03c9\u00bb."
+    },
+    {
+     "notice": "2022125541",
+     "year": 2022,
+     "cpv": "45232421",
+     "title": "\u039c\u0395\u039b\u0395\u03a4\u0397-\u039a\u0391\u03a4\u0391\u03a3\u039a\u0395\u03a5\u0397 \u0395\u0393\u039a\u0391\u03a4\u0391\u03a3\u03a4\u0391\u03a3\u0397\u03a3 \u0395\u03a0\u0395\u039e\u0395\u03a1\u0393\u0391\u03a3\u0399\u0391\u03a3 \u039b\u03a5\u039c\u0391\u03a4\u03a9\u039d \u0398\u0395\u03a1\u039c\u0397\u03a3"
+    },
+    {
+     "notice": "2023221779",
+     "year": 2023,
+     "cpv": "45252127",
+     "title": "\u039c\u03b5\u03bb\u03ad\u03c4\u03b7 \u03ba\u03b1\u03b9 \u039a\u03b1\u03c4\u03b1\u03c3\u03ba\u03b5\u03c5\u03ae \u03bd\u03ad\u03b1\u03c2 \u03bc\u03bf\u03bd\u03ac\u03b4\u03b1\u03c2 \u03b1\u03c6\u03c5\u03b4\u03ac\u03c4\u03c9\u03c3\u03b7\u03c2 \u03b9\u03bb\u03cd\u03bf\u03c2  \u03ba\u03b1\u03b9 \u03c4\u03b7\u03c2 \u039c\u03bf\u03bd\u03ac\u03b4\u03b1\u03c2 \u0397\u03bb\u03b9\u03b1\u03ba\u03ae\u03c2 \u039e\u03ae\u03c1\u03b1\u03bd\u03c3\u03b7\u03c2 \u03c4\u03b7\u03c2 \u0395\u0395\u039b \u039b\u03ac\u03c1\u03b9\u03c3\u03b1\u03c2"
+    },
+    {
+     "notice": "2023790054",
+     "year": 2023,
+     "cpv": "45232420",
+     "title": "\u0395\u03a0\u0395\u0399\u0393\u039f\u03a5\u03a3\u0395\u03a3 \u0395\u03a0\u0395\u039c\u0392\u0391\u03a3\u0395\u0399\u03a3 \u03a3\u03a4\u039f \u0391\u03a0\u039f\u03a7\u0395\u03a4\u0395\u03a5\u03a4\u0399\u039a\u039f \u03a3\u03a5\u03a3\u03a4\u0397\u039c\u0391 \u039a\u03a5\u039d\u039f\u03a0\u0399\u0391\u03a3\u03a4\u03a9\u039d"
+    }
+   ],
+   "SE": [
+    {
+     "notice": "2018175825",
+     "year": 2018,
+     "cpv": "45252127",
+     "title": "Utbyggnad av Stors\u00e4terns ARV 2018/41"
+    },
+    {
+     "notice": "20182228",
+     "year": 2018,
+     "cpv": "45252100",
+     "title": "AD01 Reningsanl\u00e4ggning f\u00f6r lakvatten vid Brudaremossen, Delentreprenad DE01 Maskin, Bygg, VVS, Mark"
+    },
+    {
+     "notice": "2022715218",
+     "year": 2022,
+     "cpv": "45232421",
+     "title": "Rening av lakvatten p\u00e5 Mosstorps Avfallsupplag"
+    },
+    {
+     "notice": "2023196632",
+     "year": 2023,
+     "cpv": "45252127",
+     "title": "Om- och tillbyggnad av Avloppsreningsverk f\u00f6r Nodava i Strategisk partnering"
+    },
+    {
+     "notice": "2023328361",
+     "year": 2023,
+     "cpv": "45232421",
+     "title": "Upphandling av Faluns Nya Avloppsreningsverk Framtidens Fr\u00e4mby"
+    }
+   ]
+  }
+ },
+ "A_plant_register": {
+  "status": "inputs_missing",
+  "looked_in": "/home/user/zdata/wastewater/uwwtd",
+  "note": "no UWWTPS-like CSV found"
+ },
+ "B_river_stations": {
+  "status": "inputs_missing",
+  "looked_in": "/home/user/zdata/wastewater/wq",
+  "annual_found": 0,
+  "site_found": 0
+ },
+ "C_pairing_potential": {
+  "status": "inputs_missing",
+  "needs": "A events and B annual table and station table"
+ }
+}
