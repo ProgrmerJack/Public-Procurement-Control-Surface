@@ -106,3 +106,14 @@ for winners and for losers, and through which funds did losers obtain theirs?
   difference); award amounts at selection, withdrawals counted in full, non-electric awards included.
 * Caveats unchanged: the adoption dataset is compiled from announcements and may miss non-federal buses; buses in
   service are a delivery measure.
+
+## R54c: conditioning on the lottery's funding pool (specified 2026-12-05 before it is run)
+The lottery was drawn within two funding pools (zero-emission buses; other clean buses) as well as by state and
+priority status. R54b conditions on state and priority only.
+* Pool of a district: "zero-emission" if every bus it requested (waitlist) or was awarded (selectee file) is
+  electric; "clean" otherwise (any propane, natural-gas or other non-electric bus requested or awarded). Districts
+  whose pool cannot be determined are listed and excluded from this check.
+* Re-run R54b's balance test and its headline differences with state-by-pool fixed effects and permutation of
+  winner status within state and pool; report beside the R54b figures. Report the selection share by pool.
+* No other change. Whatever it shows is reported; if the headline difference moves by more than its standard
+  error, R54b's figure is replaced by this one.

@@ -1246,3 +1246,28 @@ an asset tracked by an outside system, and timing set by contract expiry or by l
   plan's stop rule waits only on the untested EU-wide version.
 * Data supplied by the author and now on disk: Polish river results 2016–2025 and station programmes, nine French
   portal exports 2016–2024, EU plant and discharge-point archives.
+
+### R63 and desk review of the zero-emission fleet configuration (2026-12-05)
+* R63: the fleet cases on one measure (`results/revival/r63_common_measure.json`,
+  `figures/fig_headroom_delivery.png`). All stored numbers re-ran exactly except the federal baseline: the memo's
+  "0.3% in FY21" was hard-coded and does not reproduce; from the stored panel the zero-emission share of
+  acquisitions excluding the Postal Service is 0.8, 0.8, 0.7, 3.3, 14.4, 13.1, 2.4% for FY2019–25.
+* Prior-work search for the bus lottery: nothing found that uses the 2022–2024 lotteries as random assignment
+  (`research_notes/School bus lottery prior work/notes.md`); several indexes were blocked. The lottery was drawn
+  within funding pool as well as state and priority; R54b does not yet condition on pool.
+* **Fresh desk review of the composite (package: lottery, ferries, federal series, slack cases, audit as context):
+  decline at desk. Article about 5%, Analysis about 10%.** My own prior estimate (15–25% as an Article) was too
+  high.
+  * Its reading: the one strong result shows that paying for buses yields buses; it is a take-up rate, not a test
+    of requirements. The cases do not share units, a rebate has no "required share", and only two points in the
+    figure are interpretable. Not one argument.
+  * Its advice: two narrower papers. (1) The lottery alone, deepened: condition on funding pool; verify buses in
+    both arms from administrative records; add diesel displaced, tonnes and cost per tonne; replicate on the 2023
+    round; develop the small-district non-completion gradient. It puts that at about 20–25% as an Article after
+    two to four months. (2) The audit as a standalone Analysis after human validation, about 25%.
+  * Defects it found, accepted: 84.0 − 8.0 = 76.0 but the table says 76.2 (the latter is the state-adjusted
+    difference; unexplained in the package); the federal "100% required" was a 2027 target and the series covers
+    all acquisitions, not light-duty only; announcements-based outcome data probably record federally funded buses
+    better, which inflates the effect and helps produce the no-crowding-out null; internal jargon on the figure.
+* Four configurations have now been reviewed (audit alone; audit plus older results; this composite): every
+  composite scored below its parts. Composites are closed as a route.
