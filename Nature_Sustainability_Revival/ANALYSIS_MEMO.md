@@ -1203,3 +1203,26 @@ Pattern across failures (about 40 in the log): the link from a purchase to the p
 public buyers are a small share of the pressure; binding rules above practice are rare and uniform; few treated
 units survive matching. The two designs that worked (Norwegian ferries, the bus lottery) have a sole public buyer,
 an asset tracked by an outside system, and timing set by contract expiry or by lottery.
+
+### R46 repairs after the desk review (2026-12-05; supersedes the last-layer and compliance numbers in R46 above)
+* One reading of "before the rule was adopted" is now applied to every baseline: it must predate the first binding
+  version of the same numeric requirement (protocol, clarification of 2026-12-05). UK paper and China's
+  energy-saving list move to "no baseline found"; EU building renovation is "binds" for both tiers.
+* Last layer (ICIO, central codes, Gt incl. China; numeric layer 0.93): binds 0.155 (2.1% of world); partly 0.045;
+  no baseline found 0.593; slack 0.137. Nested: 0.155 / 0.200 / 0.793.
+* Monitored compliance of the 0.200 Gt that binds or partly binds: met 0; part-met 0.032; reported but not on the
+  rule's measure 0.016; unmonitored 0.031; rule under 12 months old 0.121. No emissions sit under a rule that
+  official monitoring shows to be met on the rule's own measure.
+* Baseline table: 13 mismatches corrected at the primary documents; dates verified for 29 of 41 rows (not verified:
+  UK standards other than food, India, Colombia, France).
+* By product group (Gt, world total / numeric / binds): construction 2.69 / 0.07 / 0.01; other 2.37 / 0.08 / 0;
+  equipment 0.71 / 0.48 / 0; electricity and heat 0.61 / 0.07 / 0.05; vehicles and fuel 0.37 / 0.16 / 0.03;
+  public direct 0.35 / 0.07 / 0.04; food 0.31 / 0.01 / 0.002. Construction is 36% of procurement emissions and has
+  0.4% of them under a rule that binds above practice.
+* 88 vs 93 tools: the tracker comparison also drops five tools not in force on the reference date.
+* Denominator benchmark: the WEF/BCG 2022 report could not be opened (blocked); a search summary gives "roughly
+  15%" and 7.5 Gt, not verified. Peer-reviewed, abstracts only: Hertwich and Peters 2009, government consumption
+  10% of global greenhouse gases.
+* Figure redrawn: law-firm bars shown without China; "reported, not on the rule's measure" as its own segment.
+* Still to do in the text: lead with the figures excluding China; describe the first two layers as "a listed
+  instrument exists / is binding law", not as climate rules; replace "upper bound" with the two-sided statement.

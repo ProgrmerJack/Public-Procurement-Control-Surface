@@ -225,3 +225,15 @@ The first run coded Germany's federal administration "met" although its report g
 above. A sixth status is added for such rows, shown as its own segment: **reported, not comparable** (official
 monitoring exists but does not report the rule's own measure). Precedence: met > part-met > not moved > reported,
 not comparable > unmonitored > too recent.
+
+### Clarification of "before the rule was adopted" (2026-12-05, post hoc, after the source check of baseline dates)
+The verdict rule did not say whether "the rule" is the listed instrument or the requirement it carries. One reading
+is now applied to every row: **the baseline must predate the first binding version of the same numeric
+requirement.** A figure measured under an earlier mandatory version is compliance with that version, not pre-rule
+practice, and the row is "no baseline found". Consequences, all applied together:
+* UK recycled paper (figure from 2007–09, after the 2003 mandatory standard): partly → no baseline found.
+* China's energy-saving list (figure from 2018, after the 2007 mandatory list): partly → no baseline found.
+* Italy's minimum criteria (figure from 2015, before the first mandate of 2016): unchanged.
+* EU public-building renovation: the requirement to renovate to nearly-zero-energy standard is new for both tiers,
+  and the 0.2% a year figure is on that metric, so "binds" now applies to central government too (it was "partly"
+  on the strength of a predecessor rule with a lower standard).
