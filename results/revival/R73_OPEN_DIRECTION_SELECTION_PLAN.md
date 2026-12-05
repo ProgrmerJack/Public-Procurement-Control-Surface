@@ -111,3 +111,29 @@ Verdict of the search: partly taken; the core is taken.
   years; and the effect already reported is modest.
 * Diagnosis: the question is sound and someone has answered its main form. Closed for this project.
 * Search limits: about 45 searches and 45 index queries; some preprint servers not searched directly.
+
+### Fuel-price reforms read in satellite nitrogen dioxide: survives stage 1 (2026-12-05)
+Verdict of the search: open for this design.
+* Nothing found that runs a multi-country event study of fuel-price reforms on satellite nitrogen dioxide, reads a
+  price response from it, or measures leakage to border cities from space.
+* Closest: a 133-country annual panel on fuel prices and fine particles in capital cities (correlational); a 2026
+  single-country study of Bolivia's December 2025 repricing (no significant step in five months); before-and-after
+  studies of Nigeria 2023 without a control group (not significant); older single-city studies of Iran and Kuwait.
+* Rivals: the author of the Bolivian study (also working on other fuel shocks); a World Bank group; a group that
+  uses nitrogen dioxide to nowcast oil demand.
+* Pitfalls: instrument processing changes (mid-2021 and December 2025); weather and season; the share of urban
+  nitrogen dioxide that comes from road fuel varies by city; rationing and currency crises at the time of reform;
+  short windows; signs are not guaranteed (two single-city studies found increases).
+* Search limits: about 25 searches and 70 index queries; no conference programmes; very recent preprints may be
+  unindexed.
+
+## Stage 1 summary
+| Lead | Verdict | Status |
+|---|---|---|
+| Ship-fuel sulphur limits | partly taken; worldwide claim largely filled | reserve |
+| Building in floodplains | core taken (October 2026 deposit) | closed |
+| Fuel-price reforms and nitrogen dioxide | open | to stage 2 (R74) |
+| Targets that fell due | partly taken; broad remainder | to stage 2 (R75) |
+| Gas flaring | partly taken; remainder needs blocked or commercial data | closed |
+Two leads go to a data gate. The reserves (forest loss around new mines; climate laws in countries not yet
+evaluated; trade bans; the Mediterranean sulphur step) get prior-work searches only if both gates fail.
