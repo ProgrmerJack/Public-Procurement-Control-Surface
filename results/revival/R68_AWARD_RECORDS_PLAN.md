@@ -69,3 +69,73 @@ If the gate fails on B3–B6 the 2023 round is recorded as closed with the reaso
   undercount recent deliveries in both arms.
 * The export has no non-federal buses; A4 adds information only on federally funded buses.
 * The spending records may list the applicant organisation (a contractor) rather than the district.
+
+## Part A result (`results/revival/r68_award_records.json`; 2026-12-05; re-creation pending)
+Baseline reproduced (368 / 889; +75.97 points, SE 3.36; 4.76 buses).
+* **A1. IDs confirmed.** 341 selectees match the export by ID; all 341 also match by name; no disagreement. The
+  export resolves 5 of my 6 unassigned selectees. With them added (372 / 889): +75.9 points (SE 3.3), +4.78 buses
+  (0.51), any stage +63.0.
+* **A2. Attrition and status.** 44 of the 391 selectees are absent from the export; 42 are in the sample and all
+  42 are among the 56 selected districts I had classed as having no bus from the round. Status of the rest: 341
+  Project Complete, 25 Funds Awarded. Against the adoption data, for the 365 selected districts:
+
+  | Agency status | Adoption data: delivered or operating | any stage only | none |
+  |---|---|---|---|
+  | Project Complete (306) | 289 | 4 | 13 |
+  | Funds Awarded (17) | 17 | 0 | 0 |
+  | Absent (42) | 0 | 1 | 41 |
+
+  The 13 "none" are consistent with the 14 non-electric awards, which the adoption data do not cover. For selected
+  districts the adoption data agree with the agency's record, bar 4 districts closed out but shown as not yet
+  delivered.
+* **Status definitions (agency page, quoted in the output):** "Project Complete" means a close-out form has been
+  submitted; "Funds Awarded" an approved payment request; "Selected" no approved payment request yet. The agency
+  notes that more buses are deployed than its close-out count shows. So "Project Complete" is a conservative record
+  of delivery.
+* **A3. Dollars.** The agency's current "Total Awarded" for sample selectees still in the programme is USD 736.6
+  million, giving **USD 419,000 per additional bus (346,000–531,000)**; USD 424,000 (350,000–538,000) with the
+  single-rule divisor. This equals my earlier proxy, because the districts absent from the table are the ones with
+  no bus. Spending records match 357 of 365 winners (97.8%): net obligations USD 804.9 million (USD 458,000 per
+  additional bus), with no de-obligation recorded for matched awards; outlay fields are blank for 345 of 358 awards
+  and are not usable. The award at selection (USD 462,000) and net obligations overstate what was spent; the
+  agency's current table is the main figure.
+* **A4. Administrative outcome.** Selected 85.2%, non-selected 10.7%; **+74.5 points (SE 3.1)**, randomisation
+  p = 0.001. It lies between the two readings (63.1 any stage; 76.0 recorded as delivered), near the top.
+  * Non-selected districts holding a 2023-round rebate: 70 (37 Project Complete, 21 Funds Awarded, 11 Selected, 1
+    tentative). The adoption data show a delivered bus for 6 of the 70. The stage lag found in New York is confirmed
+    nationally: 37 are closed out and 6 recorded.
+  * Limit: the export covers the rebate rounds only. Non-selected districts' buses under the 2023 grant round and
+    other federal programmes are still measured by the adoption data alone.
+
+## Sensitivity added after seeing A4 (post hoc, labelled)
+Close-out lags delivery, and all 17 selected districts at "Funds Awarded" already have delivered buses. So A4 is
+re-run counting "Funds Awarded" projects with an electric bus as delivered, in both arms (A4b), and counting every
+project in the export regardless of status (A4c). These bound the rebate-round part of the lag from the other side.
+
+## Part B gate result (counts only; no 2023 outcome by arm has been tabulated)
+* B1: 416 export districts for 2023, 338 on the waitlist, 38 on both (pulled from the waitlist later).
+* **B2 fails the 10% rule.** The agency selected "more than 550" districts (555 in its table of September 2024);
+  the export holds 416, of which 378 were original selectees. Between 24% and 31% of the original selectees are
+  absent. The comparison cannot be intention-to-treat.
+* B3: priority status in 2023 has two forms (listed, and self-certified). 40% of export districts and 62% of
+  waitlisted districts are on the listed sheet; 57% and 80% on either.
+* **B4 fails on the listed sheet** (147 or 167 selected priority districts against a bar of 200) and passes only if
+  self-certified districts are counted (212 or 236). 37 states have both arms.
+* B6: the waitlist has 338 rows in alphabetical order by state; no agency count to check it against.
+* B5 (balance) is not run: with a quarter or more of the selected arm missing for reasons related to the outcome,
+  a balance test on the remainder says nothing about the draw.
+**Decision: the 2023 round is closed as a replication of the 2022 estimate.** The absent selectees' states and
+priority status are unknown, so they cannot be added back within the strata in which the lottery was drawn. What
+the counts support, and only this, is specified below as R68b.
+
+## R68b, specified now on the counts above (to be reviewed by a second analyst before any outcome is tabulated)
+1. **Retention, from counts already in hand (not a lottery contrast):** share of original selectees still holding
+   an award: 2022 round 347 of 391; 2023 round 378 of 550–555. And the share closed out: 2022 round 341 of 391;
+   2023 round from the export.
+2. **A bound for 2023, all applicants, raw:** original selectees = the 378 export districts not on the waitlist
+   plus the absent ones (550 − 378, also with 530 and 555), the absent counted as having no bus; non-selected = the
+   338 waitlisted districts, including the 38 selected later. Outcome: a bus at any stage in the adoption data or a
+   current award in the export. Reported as a difference in raw shares with no fixed effects and no standard error
+   claimed as a lottery estimate, because priority status affected selection odds and cannot be conditioned on for
+   the absent districts. Labelled "bound, not a replication".
+3. Nothing else from the 2023 round.

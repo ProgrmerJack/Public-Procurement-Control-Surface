@@ -1,0 +1,1315 @@
+{
+ "plan": "results/revival/R68_AWARD_RECORDS_PLAN.md",
+ "run_date": "2026-12-05",
+ "scope": "Part A (A1-A4) in full; Part B counts B1, B2, B3, B4, B6 only. B5 and any outcome by 2023 arm NOT computed (instruction).",
+ "randomisation": {
+  "seed": 45,
+  "draws": 1000,
+  "note": "as R54b / R66: within-state permutation of selection; p = (1 + #{|perm| >= |obs|}) / (draws + 1)"
+ },
+ "baseline_reproduction": {
+  "N": {
+   "all_in_sheet": {
+    "selected": 368,
+    "non_selected": 889
+   },
+   "informative_states_(estimation_sample)": {
+    "selected": 365,
+    "non_selected": 889
+   }
+  },
+  "estimates": {
+   "all_delivered_or_operating|share_with_ge1": {
+    "difference": 0.7597,
+    "se_state_clustered": 0.0336,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 0.8384,
+    "mean_non_selected": 0.0787
+   },
+   "all_delivered_or_operating|mean_buses": {
+    "difference": 4.7584,
+    "se_state_clustered": 0.5138,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 5.2685,
+    "mean_non_selected": 0.4769
+   },
+   "all_committed|share_with_ge1": {
+    "difference": 0.6312,
+    "se_state_clustered": 0.0342,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 0.8521,
+    "mean_non_selected": 0.2227
+   },
+   "all_committed|mean_buses": {
+    "difference": 4.272,
+    "se_state_clustered": 0.7969,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "mean_selected": 6.674,
+    "mean_non_selected": 2.3971
+   }
+  },
+  "stored_in_r66_json_equal": true,
+  "expected": {
+   "all_in_sheet": [
+    368,
+    889
+   ],
+   "delivered_share_diff": 0.7597,
+   "se": 0.0336,
+   "mean_buses_diff": 4.7584
+  },
+  "matches_expected": true
+ },
+ "status_definitions": {
+  "source": "awards_page.html (live page fetched 2026-12-05, 'Last updated on July 1, 2026'; the same definitions are in snap2025_awards.html)",
+  "quotes": {
+   "Tentatively Selected": {
+    "file": "awards_page.html",
+    "quote": "Rebates \u2013 Applicants tentatively selected in the Lottery that have NOT yet received initial approval due to ongoing review; if applicants do not provide all required documentation in a timely manner, then they may be marked ineligible.",
+    "found_verbatim_in_saved_file": true
+   },
+   "Selected": {
+    "file": "awards_page.html",
+    "quote": "Rebates \u2013 Selected Applicants WITHOUT an approved Payment Request Form.",
+    "found_verbatim_in_saved_file": true
+   },
+   "Funds Awarded": {
+    "file": "awards_page.html",
+    "quote": "Rebates \u2013 Selected Applicants WITH an approved Payment Request Form.",
+    "found_verbatim_in_saved_file": true
+   },
+   "Project Complete": {
+    "file": "awards_page.html",
+    "quote": "Rebates \u2013 Selected Applicants that have submitted a Close Out Form. Upon submission, EPA will review, and potentially request edits, before approving the submitted Close Out Form.",
+    "found_verbatim_in_saved_file": true
+   },
+   "context_closeout_timing": {
+    "file": "awards_page.html",
+    "quote": "The dashboard below will be updated as additional selectees submit Close Out Forms for EPA review and approval.",
+    "found_verbatim_in_saved_file": true
+   }
+  },
+  "snapshot_2025_matches": {
+   "Tentatively Selected": true,
+   "Selected": true,
+   "Funds Awarded": true,
+   "Project Complete": true
+  },
+  "tentatively_selected_also_defined_in": {
+   "file": "fy23-csb-rebate-q-and-a-2024-12-30.pdf",
+   "quote": "Tentatively selected applicants are those that have been selected in the Lottery but have not yet received an official selection due to ongoing review of the application",
+   "found_verbatim_in_saved_file": true
+  },
+  "guide_or_page_statement_that_Project_Complete_means_buses_delivered": "none found: the definition is submission of a Close Out Form (with EPA review before approval), not delivery. The page adds that 'EPA expects that there are more new buses currently deployed than reflected in the numbers for projects with a Close Out Form submitted' (snap2025_awards.html)",
+  "expects_more_buses_than_closeout_quote": {
+   "file": "snap2025_awards.html",
+   "quote": "EPA expects that there are more new buses currently deployed than reflected in the numbers for projects with a Close Out Form submitted",
+   "found_verbatim_in_saved_file": true
+  }
+ },
+ "A1_ids": {
+  "export_2022_rows": 366,
+  "selectee_rows": 391,
+  "selectee_rows_with_name_matched_id": 385,
+  "matching": "export 2022 rows vs the 391 selectee rows (crosswalk): (i) by ID = crosswalk nces_id equals export NCES District ID; (ii) by state + district name after normalisation (upper case, '&' -> AND, punctuation removed, spaces collapsed; unique match required; no export (state, name) key is duplicated)",
+  "matched_by_ID": 341,
+  "matched_by_name": 347,
+  "matched_by_either": 347,
+  "matched_by_both_same_export_row": 341,
+  "id_hit_but_state_differs": 0,
+  "id_hit_but_name_not_matched": 0,
+  "name_hit_but_id_differs_where_crosswalk_has_an_id": 0,
+  "disagreements_listed": [],
+  "crosswalk_ids_found_only_in_export_2023_rows": 1,
+  "unassigned_selectees_(6)": [
+   {
+    "row_id": 26,
+    "state": "CA",
+    "name": "Lakeside Union Elementary",
+    "cw_candidates": "0620760;0620790",
+    "export_id": "0620790",
+    "export_id_is_7_digit_federal_id": true,
+    "export_status": "Funds Awarded",
+    "export_applicant": "Lakeside Union School District",
+    "export_id_in_cw_ambiguity_candidates": true
+   },
+   {
+    "row_id": 31,
+    "state": "CA",
+    "name": "Morongo School",
+    "cw_candidates": null,
+    "export_id": "A999999",
+    "export_id_is_7_digit_federal_id": false,
+    "export_status": "Project Complete",
+    "export_applicant": "Morongo Band Of Mission Indians",
+    "export_id_in_cw_ambiguity_candidates": false
+   },
+   {
+    "row_id": 139,
+    "state": "ME",
+    "name": "Pleasant Point",
+    "cw_candidates": "2300003;2300069",
+    "export_id": "2300069",
+    "export_id_is_7_digit_federal_id": true,
+    "export_status": "Funds Awarded",
+    "export_applicant": "The Lion Electric Co Usa Inc",
+    "export_id_in_cw_ambiguity_candidates": true
+   },
+   {
+    "row_id": 205,
+    "state": "MS",
+    "name": "CHICKASAW CO SCHOOL DIST",
+    "cw_candidates": "2800200;2800960",
+    "export_id": "2800960",
+    "export_id_is_7_digit_federal_id": true,
+    "export_status": "Project Complete",
+    "export_applicant": "Chickasaw County School District",
+    "export_id_in_cw_ambiguity_candidates": true
+   },
+   {
+    "row_id": 263,
+    "state": "OH",
+    "name": "Eastern Local School District",
+    "cw_candidates": "3904603;3904912",
+    "export_id": "3904912",
+    "export_id_is_7_digit_federal_id": true,
+    "export_status": "Project Complete",
+    "export_applicant": "Eastern Local School District",
+    "export_id_in_cw_ambiguity_candidates": true
+   },
+   {
+    "row_id": 273,
+    "state": "OK",
+    "name": "GROVE",
+    "cw_candidates": "4013500;4013530",
+    "export_id": "4013530",
+    "export_id_is_7_digit_federal_id": true,
+    "export_status": "Project Complete",
+    "export_applicant": "The Lion Electric Co Usa Inc",
+    "export_id_in_cw_ambiguity_candidates": true
+   }
+  ],
+  "unassigned_resolved_by_export_to_a_7_digit_federal_ID": 5,
+  "unassigned_resolved_but_export_ID_not_a_federal_ID": [
+   {
+    "row_id": 31,
+    "state": "CA",
+    "name": "Morongo School",
+    "cw_candidates": null,
+    "export_id": "A999999",
+    "export_id_is_7_digit_federal_id": false,
+    "export_status": "Project Complete",
+    "export_applicant": "Morongo Band Of Mission Indians",
+    "export_id_in_cw_ambiguity_candidates": false
+   }
+  ],
+  "unassigned_not_resolved": [],
+  "export_2022_rows_not_matched_to_any_selectee_row_(by_ID_or_name)": 19,
+  "id_changes_to_existing_ids": 0,
+  "rerun_with_export_ids": {
+   "overrides_applied_(crosswalk_row_id: export_ID)": {
+    "26": "0620790",
+    "139": "2300069",
+    "205": "2800960",
+    "263": "3904912",
+    "273": "4013530"
+   },
+   "new_ids_also_on_2022_waitlist": [],
+   "new_ids_status": {
+    "0620790": {
+     "in_WRI_district_sheet": true,
+     "on_May_2022_priority_list": true,
+     "state": "CA",
+     "in_new_sample_all_in_sheet": true,
+     "in_new_estimation_sample": true
+    },
+    "2300069": {
+     "in_WRI_district_sheet": true,
+     "on_May_2022_priority_list": true,
+     "state": "ME",
+     "in_new_sample_all_in_sheet": true,
+     "in_new_estimation_sample": true
+    },
+    "2800960": {
+     "in_WRI_district_sheet": false,
+     "on_May_2022_priority_list": true,
+     "state": "MS",
+     "in_new_sample_all_in_sheet": false,
+     "in_new_estimation_sample": false
+    },
+    "3904912": {
+     "in_WRI_district_sheet": true,
+     "on_May_2022_priority_list": true,
+     "state": "OH",
+     "in_new_sample_all_in_sheet": true,
+     "in_new_estimation_sample": true
+    },
+    "4013530": {
+     "in_WRI_district_sheet": true,
+     "on_May_2022_priority_list": true,
+     "state": "OK",
+     "in_new_sample_all_in_sheet": true,
+     "in_new_estimation_sample": true
+    }
+   },
+   "sample_N_old": {
+    "all_in_sheet": {
+     "selected": 368,
+     "non_selected": 889
+    },
+    "informative_states_(estimation_sample)": {
+     "selected": 365,
+     "non_selected": 889
+    }
+   },
+   "sample_N_new": {
+    "all_in_sheet": {
+     "selected": 372,
+     "non_selected": 889
+    },
+    "informative_states_(estimation_sample)": {
+     "selected": 369,
+     "non_selected": 889
+    }
+   },
+   "old": {
+    "all_delivered_or_operating|share_with_ge1": {
+     "difference": 0.7597,
+     "se_state_clustered": 0.0336,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "mean_selected": 0.8384,
+     "mean_non_selected": 0.0787
+    },
+    "all_delivered_or_operating|mean_buses": {
+     "difference": 4.7584,
+     "se_state_clustered": 0.5138,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "mean_selected": 5.2685,
+     "mean_non_selected": 0.4769
+    },
+    "all_committed|share_with_ge1": {
+     "difference": 0.6312,
+     "se_state_clustered": 0.0342,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "mean_selected": 0.8521,
+     "mean_non_selected": 0.2227
+    },
+    "all_committed|mean_buses": {
+     "difference": 4.272,
+     "se_state_clustered": 0.7969,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "mean_selected": 6.674,
+     "mean_non_selected": 2.3971
+    }
+   },
+   "new": {
+    "all_delivered_or_operating|share_with_ge1": {
+     "difference": 0.7588,
+     "se_state_clustered": 0.0331,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "mean_selected": 0.8374,
+     "mean_non_selected": 0.0787
+    },
+    "all_delivered_or_operating|mean_buses": {
+     "difference": 4.7797,
+     "se_state_clustered": 0.5132,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "mean_selected": 5.29,
+     "mean_non_selected": 0.4769
+    },
+    "all_committed|share_with_ge1": {
+     "difference": 0.6302,
+     "se_state_clustered": 0.0338,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "mean_selected": 0.8509,
+     "mean_non_selected": 0.2227
+    },
+    "all_committed|mean_buses": {
+     "difference": 4.3024,
+     "se_state_clustered": 0.8052,
+     "p_cluster": 0.0,
+     "randomisation_p": 0.001,
+     "mean_selected": 6.7019,
+     "mean_non_selected": 2.3971
+    }
+   },
+   "headline_changed": true
+  },
+  "rerun_note": "No existing crosswalk ID disagrees with the export. The re-run adds the unassigned selectees that the export resolves to federal IDs; this is done because the plan assigns them from the export. The baseline sample used in A2-A4 is the plan's 368 / 889 sample (unchanged IDs)."
+ },
+ "A2_attrition_status": {
+  "selectee_rows": 391,
+  "selectees_absent_from_export_2022_(neither_ID_nor_name_match)": 44,
+  "absent_with_crosswalk_ID": 44,
+  "absent_without_ID": 0,
+  "absent_selectees_in_the_365_estimation_sample_winners": 42,
+  "absent_selectees_among_the_56_selected_districts_with_no_2022_round_bus_at_any_stage": 42,
+  "the_56": {
+   "definition": "selected districts in the estimation sample (365) with no 2022-round bus at any stage (awarded, ordered, delivered, operating) in the adoption data (r66 item 4(b))",
+   "n": 56,
+   "present_in_export_2022": 14,
+   "absent_from_export_2022": 42,
+   "present_by_export_status": {
+    "Project Complete": 14
+   }
+  },
+  "export_2022_status_counts": {
+   "Project Complete": 341,
+   "Funds Awarded": 25
+  },
+  "export_2022_status_counts_for_rows_on_selectee_list": {
+   "Project Complete": 322,
+   "Funds Awarded": 25
+  },
+  "export_2022_status_counts_for_rows_not_on_selectee_list": {
+   "Project Complete": 19
+  },
+  "two_way_table": {
+   "sample": "the 365 selected districts in the estimation sample (single priority rule); rows = export 2022-funding-year row status for the district ID; columns = adoption data (all rounds, headline outcome columns)",
+   "export_status_by_adoption_stage": {
+    "Project Complete": {
+     "delivered_or_operating": 289,
+     "any_stage_only": 4,
+     "none": 13
+    },
+    "Funds Awarded": {
+     "delivered_or_operating": 17,
+     "any_stage_only": 0,
+     "none": 0
+    },
+    "other": {
+     "delivered_or_operating": 0,
+     "any_stage_only": 0,
+     "none": 0
+    },
+    "absent": {
+     "delivered_or_operating": 0,
+     "any_stage_only": 1,
+     "none": 41
+    }
+   },
+   "n": 365,
+   "absent_of_which_the_district_has_a_2023_row_in_export": 1
+  },
+  "two_way_table_adoption_2022_round_buses_only": {
+   "Project Complete": {
+    "delivered_or_operating": 288,
+    "any_stage_only": 4,
+    "none": 14
+   },
+   "Funds Awarded": {
+    "delivered_or_operating": 17,
+    "any_stage_only": 0,
+    "none": 0
+   },
+   "other": {
+    "delivered_or_operating": 0,
+    "any_stage_only": 0,
+    "none": 0
+   },
+   "absent": {
+    "delivered_or_operating": 0,
+    "any_stage_only": 0,
+    "none": 42
+   }
+  }
+ },
+ "A3_dollars": {
+  "a_export_total_awarded_vs_award_at_selection": {
+   "all_347_selectee_rows_present_in_export_(by_ID_or_name)": {
+    "districts": 347,
+    "award_at_selection_total_usd": 840394000,
+    "export_total_awarded_usd": 856399161.2,
+    "export_minus_selection_usd": 16005161.2,
+    "districts_where_they_differ_(abs>0.5)": 205,
+    "of_which_export_lower": 191,
+    "of_which_export_higher": 14
+   },
+   "selectee_rows_with_a_crosswalk_ID_present_in_export_(341)": {
+    "districts": 341,
+    "award_at_selection_total_usd": 822459000,
+    "export_total_awarded_usd": 837391692.32,
+    "export_minus_selection_usd": 14932692.32,
+    "districts_where_they_differ_(abs>0.5)": 203,
+    "of_which_export_lower": 190,
+    "of_which_export_higher": 13,
+    "equal": 138
+   },
+   "estimation_sample_selected_present_in_export": {
+    "districts": 323,
+    "award_at_selection_total_usd": 742160000,
+    "export_total_awarded_usd": 736609087.8,
+    "export_minus_selection_usd": -5550912.2,
+    "districts_where_they_differ_(abs>0.5)": 190,
+    "of_which_export_lower": 182,
+    "of_which_export_higher": 8
+   },
+   "estimation_sample_selected_absent_from_export": {
+    "districts": 42,
+    "award_at_selection_total_usd": 70560000
+   },
+   "estimation_sample_selected_award_at_selection_total_usd": 812720000,
+   "export_2022_all_rows_total_awarded_usd": 879172803.73,
+   "export_2022_rows_not_on_selectee_list_total_awarded_usd": 22773642.53,
+   "unassigned_selectees_resolved_by_name": [
+    {
+     "row_id": 26,
+     "award_at_selection": 4990000,
+     "export_total_awarded": 4990000.0
+    },
+    {
+     "row_id": 31,
+     "award_at_selection": 1580000,
+     "export_total_awarded": 1580000.0
+    },
+    {
+     "row_id": 139,
+     "award_at_selection": 1095000,
+     "export_total_awarded": 2181627.96
+    },
+    {
+     "row_id": 205,
+     "award_at_selection": 4345000,
+     "export_total_awarded": 4345000.0
+    },
+    {
+     "row_id": 263,
+     "award_at_selection": 790000,
+     "export_total_awarded": 790000.0
+    },
+    {
+     "row_id": 273,
+     "award_at_selection": 5135000,
+     "export_total_awarded": 5120840.92
+    }
+   ],
+   "largest_differences_(export_minus_selection)": [
+    {
+     "id": "4221090",
+     "state": "PA",
+     "name": "Scranton SD",
+     "award_at_selection": 9875000,
+     "export": 0.0
+    },
+    {
+     "id": "0625470",
+     "state": "CA",
+     "name": "Montebello Unified",
+     "award_at_selection": 9875000,
+     "export": 19750000.0
+    },
+    {
+     "id": "3200060",
+     "state": "NV",
+     "name": "CLARK COUNTY SCHOOL DISTRICT",
+     "award_at_selection": 9875000,
+     "export": 19250000.0
+    },
+    {
+     "id": "0900002",
+     "state": "CT",
+     "name": "Connecticut Technical Education and Career System",
+     "award_at_selection": 7625000,
+     "export": 15250000.0
+    },
+    {
+     "id": "1100030",
+     "state": "DC",
+     "name": "District of Columbia Public Schools",
+     "award_at_selection": 7625000,
+     "export": 15240164.17
+    },
+    {
+     "id": "4700148",
+     "state": "TN",
+     "name": "Shelby County",
+     "award_at_selection": 6715000,
+     "export": 13382985.99
+    },
+    {
+     "id": "4825660",
+     "state": "TX",
+     "name": "KILLEEN ISD",
+     "award_at_selection": 9875000,
+     "export": 3950000.0
+    },
+    {
+     "id": "2201050",
+     "state": "LA",
+     "name": "Madison Parish",
+     "award_at_selection": 5530000,
+     "export": 11031472.6
+    }
+   ]
+  },
+  "b_spending_records": {
+   "files": [
+    "Assistance_PrimeAwardSummaries_2026-12-05_H19M05S49_1.csv (1,091 awards; CFDA 66.045)",
+    "Assistance_PrimeTransactions_2026-12-05_H19M06S10_1.csv (1,412 transactions)"
+   ],
+   "awards_with_description_'[CSB PROGRAM:] 2022 <name>'_(one award, Goochland, lacks the 'CSB PROGRAM:' prefix)": 410,
+   "total_awards_by_description_year": {
+    "2023": 614,
+    "2022": 410,
+    "NaN": 67
+   },
+   "state_of_performance_field": "primary_place_of_performance_state_name (mapped to postal code); recipient state not used",
+   "matching_rules": [
+    "description text after '[CSB PROGRAM:] 2022' normalised (upper case, & -> AND, punctuation removed, spaces collapsed) compared with the selectee's district name, same state, unique match only",
+    "stages in order: S1_selectee_list_district_name; S2_export_2022_district_name_for_the_selectee_ID; S3_federal_district_directory_name_(CCD); an award is matched at the first stage that gives a unique selectee row",
+    "all awards matched to a selectee row are summed for that row (net obligated = total_obligated_amount of the award summary; checked equal to the sum of federal_action_obligation over the award's transactions)",
+    "outlay = total_outlayed_amount of the award summary; de-obligation = an award with at least one transaction whose federal_action_obligation is negative"
+   ],
+   "awards_matched_by_stage": {
+    "S1_selectee_list_district_name": 383,
+    "unmatched": 27
+   },
+   "awards_2022_not_matched_to_any_selectee_row": 27,
+   "unmatched_awards_total_obligated_usd": 29916000.0,
+   "unmatched_awards_listed": [
+    {
+     "st": "VA",
+     "description_name": "GOOCHLAND COUNTY PUBLIC SCHOOLS",
+     "recipient_name": "GOOCHLAND COUNTY PUBLIC SCHOOLS",
+     "obl": 1185000.0
+    },
+    {
+     "st": "CA",
+     "description_name": "SOUTHWEST TRANSPORTATION AGENCY",
+     "recipient_name": "SOUTHWEST TRANSPORTATION AGENCY",
+     "obl": 450000.0
+    },
+    {
+     "st": "VA",
+     "description_name": "AMELIA CO PBLC SCHS",
+     "recipient_name": "AMELIA COUNTY PUBLIC SCHOOLS",
+     "obl": 395000.0
+    },
+    {
+     "st": "MO",
+     "description_name": "CLARK CO. R-I",
+     "recipient_name": "THE LION ELECTRIC CO USA INC",
+     "obl": 1185000.0
+    },
+    {
+     "st": "SC",
+     "description_name": "OCONEE 01",
+     "recipient_name": "SOUTH CAROLINA DEPARTMENT OF EDUCATION",
+     "obl": 6320000.0
+    },
+    {
+     "st": "IA",
+     "description_name": "AUDUBON COMM SCHOOL DISTRICT",
+     "recipient_name": "AUDUBON SCHOOLS",
+     "obl": 395000.0
+    },
+    {
+     "st": "CA",
+     "description_name": "ATWATER ELEMENTARY",
+     "recipient_name": "ATWATER ELEMENTARY SCH DISTR",
+     "obl": 790000.0
+    },
+    {
+     "st": "FL",
+     "description_name": "GLADES",
+     "recipient_name": "FLORIDA TRANSPORTATION SYSTEMS, INC.",
+     "obl": 5135000.0
+    },
+    {
+     "st": "WA",
+     "description_name": "TEKOA SCHOOL DISTRICT",
+     "recipient_name": "TEKOA SCHOOL DISTRICT",
+     "obl": 395000.0
+    },
+    {
+     "st": "PA",
+     "description_name": "PITTSBURGH SD",
+     "recipient_name": "BOARD OF PUBLIC EDUCATION SCHOOL DISTRICT OF PITTSBURGH",
+     "obl": 6460000.0
+    },
+    {
+     "st": "IL",
+     "description_name": "STEWARDSON-STRASBURG CUD 5A",
+     "recipient_name": "STEWARDSON-STRASBURG COMMUNITY UNIT SCHOOL DISTRICT 5A",
+     "obl": 395000.0
+    },
+    {
+     "st": "VI",
+     "description_name": "SAINT THOMAS - SAINT JOHN SCHOOL DISTRICT",
+     "recipient_name": "ION VEHICLE TECHNOLOGY, LLC",
+     "obl": 3950000.0
+    },
+    {
+     "st": "GU",
+     "description_name": "GUAM DEPARTMENT OF EDUCATION",
+     "recipient_name": "GOVERNMENT OF GUAM- DEPARTMENT OF ADMINISTRATION",
+     "obl": 0.0
+    },
+    {
+     "st": "AZ",
+     "description_name": "LIBERTY TRADITIONAL CHARTER SCHOOL (10968)",
+     "recipient_name": "LIBERTY TRADITIONAL CHARTER SCHOOL",
+     "obl": 395000.0
+    },
+    {
+     "st": "WY",
+     "description_name": "ALBANY COUNTY SCHOOL DISTRICT #1",
+     "recipient_name": "ALBANY COUNTY SCHOOL DISTRICT",
+     "obl": 526000.0
+    },
+    {
+     "st": "GA",
+     "description_name": "MCDUFFIE COUNTY",
+     "recipient_name": "MCDUFFIE COUNTY BOARD OF EDUCATION",
+     "obl": 120000.0
+    },
+    {
+     "st": "WI",
+     "description_name": "RIVER RIDGE SCHOOL DISTRICT",
+     "recipient_name": "INTERNATIONAL MOTORS, LLC",
+     "obl": 30000.0
+    },
+    {
+     "st": "WI",
+     "description_name": "POTOSI SCHOOL DISTRICT",
+     "recipient_name": "INTERNATIONAL MOTORS, LLC",
+     "obl": 30000.0
+    },
+    {
+     "st": "IA",
+     "description_name": "SIGOURNEY COMM SCHOOL DISTRICT",
+     "recipient_name": "SIGOURNEY COMMUNITY SCHOOL DISTRICT",
+     "obl": 30000.0
+    },
+    {
+     "st": "OH",
+     "description_name": "ELMWOOD LOCAL",
+     "recipient_name": "ELMWOOD BOARD OF EDUCATION",
+     "obl": 30000.0
+    },
+    {
+     "st": "WI",
+     "description_name": "NECEDAH AREA SCHOOL DISTRICT",
+     "recipient_name": "NECEDAH AREA SCHOOL DISTRICT",
+     "obl": 30000.0
+    },
+    {
+     "st": "NM",
+     "description_name": "LOVING MUNICIPAL SCHOOLS",
+     "recipient_name": "LOVING MUNICIPAL SCHOOLS",
+     "obl": 30000.0
+    },
+    {
+     "st": "WI",
+     "description_name": "PHILLIPS SCHOOL DISTRICT",
+     "recipient_name": "SCHOOL DISTRICT OF PHILLIPS",
+     "obl": 30000.0
+    },
+    {
+     "st": "IL",
+     "description_name": "NORTH CLAY CUSD 25",
+     "recipient_name": "NORTH CLAY COMM UNIT 25",
+     "obl": 30000.0
+    },
+    {
+     "st": "SD",
+     "description_name": "BRIDGEWATER-EMERY 30-3",
+     "recipient_name": "FOREMAN SALES AND SERVICE, INC.",
+     "obl": 790000.0
+    },
+    {
+     "st": "KS",
+     "description_name": "WHEATLAND",
+     "recipient_name": "UNIFIED SCHOOL DISTRICT NO. 292",
+     "obl": 395000.0
+    },
+    {
+     "st": "NE",
+     "description_name": "HYANNIS AREA SCHOOLS",
+     "recipient_name": "COLORADO/WEST EQUIPMENT, INC.",
+     "obl": 395000.0
+    }
+   ],
+   "estimation_sample_selected_districts_without_a_matched_award_(listed)": [
+    {
+     "row_id": 103,
+     "id": "1800118",
+     "state": "IN",
+     "name": "North Central Parke Comm Schl Corp",
+     "award_at_selection": 395000,
+     "in_export_2022": true,
+     "in_export_2023": true
+    },
+    {
+     "row_id": 109,
+     "id": "2012030",
+     "state": "KS",
+     "name": "Sterling",
+     "award_at_selection": 790000,
+     "in_export_2022": true,
+     "in_export_2023": false
+    },
+    {
+     "row_id": 307,
+     "id": "4502100",
+     "state": "SC",
+     "name": "Fairfield 01",
+     "award_at_selection": 3160000,
+     "in_export_2022": true,
+     "in_export_2023": false
+    },
+    {
+     "row_id": 325,
+     "id": "4701020",
+     "state": "TN",
+     "name": "Dickson County",
+     "award_at_selection": 90000,
+     "in_export_2022": false,
+     "in_export_2023": false
+    },
+    {
+     "row_id": 354,
+     "id": "5101650",
+     "state": "VA",
+     "name": "GOOCHLAND CO PBLC SCHS",
+     "award_at_selection": 1185000,
+     "in_export_2022": true,
+     "in_export_2023": false
+    },
+    {
+     "row_id": 371,
+     "id": "5502790",
+     "state": "WI",
+     "name": "Colfax School District",
+     "award_at_selection": 30000,
+     "in_export_2022": true,
+     "in_export_2023": false
+    },
+    {
+     "row_id": 381,
+     "id": "5511350",
+     "state": "WI",
+     "name": "Palmyra-Eagle Area School District",
+     "award_at_selection": 2370000,
+     "in_export_2022": true,
+     "in_export_2023": false
+    },
+    {
+     "row_id": 382,
+     "id": "5511130",
+     "state": "WI",
+     "name": "Parkview School District",
+     "award_at_selection": 150000,
+     "in_export_2022": true,
+     "in_export_2023": false
+    }
+   ],
+   "estimation_sample_365_selected": {
+    "selected_districts": 365,
+    "districts_with_at_least_one_matched_award": 357,
+    "coverage_share": 0.9781,
+    "matched_awards": 358,
+    "net_obligated_usd": 804945000.0,
+    "net_outlayed_usd_(sum_of_reported_values)": -1268002.54,
+    "awards_with_a_negative_transaction_(de-obligation)": 0,
+    "awards_outlay_blank": 345,
+    "awards_outlay_zero": 4,
+    "awards_outlay_positive": 0,
+    "awards_outlay_negative": 9,
+    "awards_net_obligation_zero": 0,
+    "obligated_equals_sum_of_transaction_obligations_for_all_matched_awards": true
+   },
+   "baseline_368_selected_in_sheet": {
+    "selected_districts": 368,
+    "districts_with_at_least_one_matched_award": 359,
+    "coverage_share": 0.9755,
+    "matched_awards": 360,
+    "net_obligated_usd": 812965000.0,
+    "net_outlayed_usd_(sum_of_reported_values)": -1268002.54,
+    "awards_with_a_negative_transaction_(de-obligation)": 0,
+    "awards_outlay_blank": 347,
+    "awards_outlay_zero": 4,
+    "awards_outlay_positive": 0,
+    "awards_outlay_negative": 9,
+    "awards_net_obligation_zero": 0,
+    "obligated_equals_sum_of_transaction_obligations_for_all_matched_awards": true
+   },
+   "all_391_selectee_rows": {
+    "selected_districts": 391,
+    "districts_with_at_least_one_matched_award": 382,
+    "coverage_share": 0.977,
+    "matched_awards": 383,
+    "net_obligated_usd": 890742000.0,
+    "net_outlayed_usd_(sum_of_reported_values)": -3119329.14,
+    "awards_with_a_negative_transaction_(de-obligation)": 1,
+    "awards_outlay_blank": 368,
+    "awards_outlay_zero": 4,
+    "awards_outlay_positive": 0,
+    "awards_outlay_negative": 11,
+    "awards_net_obligation_zero": 0,
+    "obligated_equals_sum_of_transaction_obligations_for_all_matched_awards": true
+   },
+   "coverage_rule": "if fewer than 90% of estimation-sample winners match a spending record the spending-record figure is reported as partial and the export amount is the main one",
+   "coverage_share_estimation_sample": 0.9781,
+   "coverage_rule_passed": true,
+   "all_2022_awards_outlay_values": {
+    "blank": 394,
+    "zero": 5,
+    "positive": 0,
+    "negative": 11,
+    "sum_of_reported_usd": -3119329.14,
+    "all_2022_awards_net_obligated_usd": 920658000.0
+   },
+   "all_2023_labelled_awards_outlay_values_for_comparison": {
+    "blank": 110,
+    "zero": 137,
+    "positive": 367
+   }
+  },
+  "c_dollars_per_additional_bus": {
+   "divisors": {
+    "previous": "365 x 4.8157 (SE 0.5177)",
+    "single_priority_rule_sample": "365 selected districts in states with both arms x 4.7584 (SE 0.5138)"
+   },
+   "bases": {
+    "award_at_selection": {
+     "previous_divisor": {
+      "numerator_usd": 812720000.0,
+      "divisor_additional_buses": 1757.73,
+      "point": 462369.0,
+      "low_(difference_plus_1.96se)": 381901.0,
+      "high_(difference_minus_1.96se)": 585800.0
+     },
+     "single_priority_rule_divisor": {
+      "numerator_usd": 812720000.0,
+      "divisor_additional_buses": 1736.82,
+      "point": 467937.0,
+      "low_(difference_plus_1.96se)": 386202.0,
+      "high_(difference_minus_1.96se)": 593554.0
+     }
+    },
+    "export_total_awarded_(absent_selectees_count_zero)": {
+     "previous_divisor": {
+      "numerator_usd": 736609087.8,
+      "divisor_additional_buses": 1757.73,
+      "point": 419068.0,
+      "low_(difference_plus_1.96se)": 346136.0,
+      "high_(difference_minus_1.96se)": 530940.0
+     },
+     "single_priority_rule_divisor": {
+      "numerator_usd": 736609087.8,
+      "divisor_additional_buses": 1736.82,
+      "point": 424115.0,
+      "low_(difference_plus_1.96se)": 350035.0,
+      "high_(difference_minus_1.96se)": 537968.0
+     }
+    },
+    "spending_net_obligated_(unmatched_count_zero)": {
+     "previous_divisor": {
+      "numerator_usd": 804945000.0,
+      "divisor_additional_buses": 1757.73,
+      "point": 457946.0,
+      "low_(difference_plus_1.96se)": 378247.0,
+      "high_(difference_minus_1.96se)": 580196.0
+     },
+     "single_priority_rule_divisor": {
+      "numerator_usd": 804945000.0,
+      "divisor_additional_buses": 1736.82,
+      "point": 463460.0,
+      "low_(difference_plus_1.96se)": 382508.0,
+      "high_(difference_minus_1.96se)": 587876.0
+     }
+    },
+    "spending_net_outlayed_(sum_of_reported_values;_unmatched_and_blank_count_zero)": {
+     "previous_divisor": {
+      "numerator_usd": -1268002.54,
+      "divisor_additional_buses": 1757.73,
+      "point": -721.0,
+      "low_(difference_plus_1.96se)": -596.0,
+      "high_(difference_minus_1.96se)": -914.0
+     },
+     "single_priority_rule_divisor": {
+      "numerator_usd": -1268002.54,
+      "divisor_additional_buses": 1736.82,
+      "point": -730.0,
+      "low_(difference_plus_1.96se)": -603.0,
+      "high_(difference_minus_1.96se)": -926.0
+     }
+    }
+   },
+   "spending_basis_status": "coverage rule passed (>= 90%)",
+   "outlay_note": "outlay is blank for most 2022 awards in the spending records (see b_spending_records.all_2022_awards_outlay_values); the outlay figure is the sum of the values that are reported"
+  }
+ },
+ "A4_administrative_outcome": {
+  "definition": "delivered electric bus = adoption data record >= 1 electric bus as delivered or operating (all rounds) OR the export lists a project for the district ID (either funding year) with status 'Project Complete' and >= 1 electric bus",
+  "sample": "single priority rule (May 2022 list, both arms), estimation sample (informative states)",
+  "N": {
+   "selected": 365,
+   "non_selected": 889
+  },
+  "estimate": {
+   "difference_state_adjusted": 0.7445,
+   "se_state_clustered": 0.0313,
+   "p_cluster": 0.0,
+   "randomisation_p": 0.001,
+   "mean_selected": 0.8521,
+   "mean_non_selected": 0.1069
+  },
+  "existing_readings_same_sample_from_r66_json_(single_priority_rule)": {
+   "recorded_as_delivered_or_operating": {
+    "difference": 0.7597,
+    "se_state_clustered": 0.0336,
+    "randomisation_p": 0.001
+   },
+   "any_stage": {
+    "difference": 0.6312,
+    "se_state_clustered": 0.0342,
+    "randomisation_p": 0.001
+   }
+  },
+  "components_by_arm_levels": {
+   "selected": {
+    "n": 365,
+    "adoption_delivered_or_operating": 306,
+    "export_complete_electric_(either_FY)": 294,
+    "either": 311,
+    "export_only_(not_adoption_delivered)": 5,
+    "adoption_only_(no_export_complete)": 17
+   },
+   "non_selected": {
+    "n": 889,
+    "adoption_delivered_or_operating": 70,
+    "export_complete_electric_(either_FY)": 34,
+    "either": 95,
+    "export_only_(not_adoption_delivered)": 25,
+    "adoption_only_(no_export_complete)": 61
+   }
+  },
+  "named_sentence_filled_mechanically": "On the agency's own completion records the effect is 74.45 points (3.13), between the two readings (63.12 any stage; 75.97 recorded as delivered).",
+  "levels_by_2022_arm_districts_with_2023_funding_year_export_project": {
+   "definition_of_later_round_buses_in_adoption_data": "WRI bus rows funded by 'Clean School Bus Rebate Program Round 3' or 'Clean School Bus Grant Program Round 2' (the later_csb_federal flag); delivered_or_operating = status Delivered/Operating; ordered_or_awarded_only = status Awarded/Ordered with none delivered/operating",
+   "arms": {
+    "selected": {
+     "districts_in_arm": 365,
+     "districts_with_a_2023_funding_year_project_in_export": 21,
+     "by_export_2023_status": {
+      "Project Complete": 15,
+      "Selected": 5,
+      "Funds Awarded": 1
+     },
+     "adoption_data_later_round_buses_of_those_districts": {
+      "delivered_or_operating": 2,
+      "ordered_or_awarded_only": 17,
+      "none": 2
+     },
+     "by_export_status_and_adoption_later_round": {
+      "Funds Awarded": {
+       "delivered_or_operating": 0,
+       "ordered_or_awarded_only": 1,
+       "none": 0
+      },
+      "Project Complete": {
+       "delivered_or_operating": 2,
+       "ordered_or_awarded_only": 11,
+       "none": 2
+      },
+      "Selected": {
+       "delivered_or_operating": 0,
+       "ordered_or_awarded_only": 5,
+       "none": 0
+      }
+     }
+    },
+    "non_selected": {
+     "districts_in_arm": 889,
+     "districts_with_a_2023_funding_year_project_in_export": 70,
+     "by_export_2023_status": {
+      "Project Complete": 37,
+      "Funds Awarded": 21,
+      "Selected": 11,
+      "Tentatively Selected": 1
+     },
+     "adoption_data_later_round_buses_of_those_districts": {
+      "delivered_or_operating": 6,
+      "ordered_or_awarded_only": 57,
+      "none": 7
+     },
+     "by_export_status_and_adoption_later_round": {
+      "Funds Awarded": {
+       "delivered_or_operating": 3,
+       "ordered_or_awarded_only": 18,
+       "none": 0
+      },
+      "Project Complete": {
+       "delivered_or_operating": 2,
+       "ordered_or_awarded_only": 28,
+       "none": 7
+      },
+      "Selected": {
+       "delivered_or_operating": 0,
+       "ordered_or_awarded_only": 11,
+       "none": 0
+      },
+      "Tentatively Selected": {
+       "delivered_or_operating": 1,
+       "ordered_or_awarded_only": 0,
+       "none": 0
+      }
+     }
+    }
+   }
+  }
+ },
+ "B_gate_counts_only": {
+  "provenance": "waitlist = the agency's May 2024 waitlist PDF (2023-csb-rebates-waitlist-2024-05.pdf), which the agency later removed from its site (fall 2024; 2023 Q&A 6.14) and which was recovered from a public web archive (Internet Archive capture 2024-07-01; epa/SOURCES.md)",
+  "B1": {
+   "export_2023_rows": 416,
+   "export_2023_distinct_ids": 416,
+   "export_2023_duplicate_id_rows": 0,
+   "export_2023_ids_not_7_digit_federal": 0,
+   "waitlist_rows": 338,
+   "waitlist_distinct_ids": 338,
+   "waitlist_duplicate_id_rows": 0,
+   "waitlist_rows_identical_in_all_columns": 0,
+   "waitlist_ids_not_7_digit_federal": 0,
+   "overlap_distinct_districts_in_both_(by_ID)": 38,
+   "overlap_of_export_2023_rows": 38,
+   "overlap_of_waitlist_rows": 38,
+   "export_2023_rows_not_on_waitlist": 378,
+   "waitlist_rows_not_in_export_2023": 300
+  },
+  "B2": {
+   "agency_statements": {
+    "fourth_report_selected": {
+     "file": "reports/420r25004.pdf",
+     "quote": "The 2023 CSB Rebate Program selections were announced in May 2024. The EPA selected more than 550 school districts spanning nearly every state, Washington, D.C., and several Tribes and U.S. territories.",
+     "found_verbatim_in_saved_file": true
+    },
+    "fourth_report_table6_555": {
+     "file": "420r25004.pdf",
+     "quote": "Table 6. 2023 CSB Rebate Program Recipients by Bus Type and School District Prioritization (as of September 30, 2024): Total 555 school districts, 3,631 buses, $928,315,000",
+     "found_verbatim_in_saved_file": true
+    },
+    "fourth_report_footnote_o": {
+     "file": "reports/420r25004.pdf",
+     "quote": "An additional 68 schools were tentatively selected from the waitlist and are currently undergoing eligibility checks. These potential recipients are not included in Table 6.",
+     "found_verbatim_in_saved_file": true
+    },
+    "fourth_report_waitlist_pulls": {
+     "file": "reports/420r25004.pdf",
+     "quote": "A total of 61 school districts were selected from the waitlist to receive 284 buses under the 2023 CSB Rebate Program.",
+     "found_verbatim_in_saved_file": true
+    },
+    "fourth_report_withdrawals": {
+     "file": "reports/420r25004.pdf",
+     "quote": "a total of six applicants (1 percent of selectees) had withdrawn their applications under the 2023 CSB Rebate Program",
+     "found_verbatim_in_saved_file": true
+    },
+    "oig_24_E_0050_selected": {
+     "file": "reports/_epaoig_20240731-24-e-0050_osre-fy23-0099.pdf",
+     "quote": "On May 31, 2024, the EPA announced that it selected approximately 530 applicants to receive nearly $900 million",
+     "found_verbatim_in_saved_file": true
+    }
+   },
+   "main_stated_number_of_districts_selected_in_May_2024": ">550 (Fourth Report: 'more than 550 school districts'); lower bound 550 used",
+   "export_2023_rows": 416,
+   "export_2023_distinct_districts": 416,
+   "export_2023_districts_not_on_the_waitlist_file": 378,
+   "export_2023_districts_also_on_the_waitlist_file": 38,
+   "ten_percent_rule": {
+    "stated_550_(main)": {
+     "stated": 550,
+     "absent_if_all_416_export_rows_count_as_original_selectees": 134,
+     "share": 0.2436,
+     "absent_if_only_export_rows_not_on_waitlist_count": 172,
+     "share_not_on_waitlist_basis": 0.3127,
+     "more_than_10_percent_absent_(both_bases)": true
+    },
+    "stated_530_(OIG_24-E-0050,_applicants)": {
+     "stated": 530,
+     "absent_if_all_416_export_rows_count_as_original_selectees": 114,
+     "share": 0.2151,
+     "absent_if_only_export_rows_not_on_waitlist_count": 152,
+     "share_not_on_waitlist_basis": 0.2868,
+     "more_than_10_percent_absent_(both_bases)": true
+    },
+    "stated_555_(Fourth_Report_Table_6,_30_Sept_2024)": {
+     "stated": 555,
+     "absent_if_all_416_export_rows_count_as_original_selectees": 139,
+     "share": 0.2505,
+     "absent_if_only_export_rows_not_on_waitlist_count": 177,
+     "share_not_on_waitlist_basis": 0.3189,
+     "more_than_10_percent_absent_(both_bases)": true
+    }
+   },
+   "branch_that_holds": "more than 10% of the original selectees are absent on every stated figure and on both bases: the 2023 comparison is not intention-to-treat; it can be reported only with the absent selectees added back as districts with no bus (a bound), labelled so",
+   "other_figure_in_notes_not_a_saved_document": "research_notes/School bus lottery prior work/notes.md item 9 quotes EPA OIG 26-N-0021 (1 Apr 2026): '2023 rebate: ~$815m, 458 districts, 3,241 buses'; that report is not among the saved files. With 458 the absent share on the all-rows basis is 0.0917 and on the not-on-waitlist basis 0.1747 (not used for the branch)"
+  },
+  "B3": {
+   "priority_list": "fy23-csb-rebates-prioritized-detailed-list-2023-09.xlsx: sheet 'Prioritized Districts' (header: 'ALL the districts listed in the table below are prioritized') and sheet 'Self-Certifiable Districts'",
+   "list_sizes": {
+    "prioritized_sheet_ids": 5572,
+    "self_certifiable_sheet_ids": 6287,
+    "on_both": 0
+   },
+   "export_2023_districts": {
+    "n": 416,
+    "found_on_prioritized_sheet_(incl_both)": 167,
+    "share_on_prioritized_sheet": 0.4014,
+    "found_on_either_sheet": 236,
+    "share_on_either_sheet": 0.5673,
+    "own_priority_column_(Prioritization)_by_list_status": {
+     "No": {
+      "on_prioritized_sheet": 0,
+      "on_both_sheets": 0,
+      "self_certifiable_sheet_only": 17,
+      "neither": 180
+     },
+     "Yes": {
+      "on_prioritized_sheet": 167,
+      "on_both_sheets": 0,
+      "self_certifiable_sheet_only": 0,
+      "neither": 0
+     },
+     "Yes, Self-Certified": {
+      "on_prioritized_sheet": 0,
+      "on_both_sheets": 0,
+      "self_certifiable_sheet_only": 52,
+      "neither": 0
+     }
+    }
+   },
+   "waitlist_2023_districts": {
+    "n": 338,
+    "found_on_prioritized_sheet_(incl_both)": 209,
+    "share_on_prioritized_sheet": 0.6183,
+    "found_on_either_sheet": 269,
+    "share_on_either_sheet": 0.7959,
+    "own_priority_column_(Prioritized)_by_list_status": {
+     "No": {
+      "on_prioritized_sheet": 0,
+      "on_both_sheets": 0,
+      "self_certifiable_sheet_only": 2,
+      "neither": 69
+     },
+     "Yes": {
+      "on_prioritized_sheet": 209,
+      "on_both_sheets": 0,
+      "self_certifiable_sheet_only": 58,
+      "neither": 0
+     }
+    }
+   }
+  },
+  "B4": {
+   "arm_definitions": {
+    "V1_main": "selected = export 2023 districts not on the waitlist file (survivors of the original selection); non-selected = all waitlist districts",
+    "V2": "selected = all export 2023 districts; non-selected = waitlist districts not in the export"
+   },
+   "V1": {
+    "priority_=_on_prioritized_sheet": {
+     "selected_districts": 147,
+     "non_selected_districts": 209,
+     "states_with_both_arms": 37,
+     "selected_districts_in_states_with_both_arms": 139,
+     "non_selected_in_states_with_both_arms": 201
+    },
+    "priority_=_on_either_sheet": {
+     "selected_districts": 212,
+     "non_selected_districts": 269,
+     "states_with_both_arms": 41,
+     "selected_districts_in_states_with_both_arms": 201,
+     "non_selected_in_states_with_both_arms": 264
+    },
+    "any_district": {
+     "selected_districts": 378,
+     "non_selected_districts": 338,
+     "states_with_both_arms": 42,
+     "selected_districts_in_states_with_both_arms": 364,
+     "non_selected_in_states_with_both_arms": 338
+    }
+   },
+   "V2": {
+    "priority_=_on_prioritized_sheet": {
+     "selected_districts": 167,
+     "non_selected_districts": 189,
+     "states_with_both_arms": 37,
+     "selected_districts_in_states_with_both_arms": 159,
+     "non_selected_in_states_with_both_arms": 181
+    },
+    "priority_=_on_either_sheet": {
+     "selected_districts": 236,
+     "non_selected_districts": 245,
+     "states_with_both_arms": 41,
+     "selected_districts_in_states_with_both_arms": 225,
+     "non_selected_in_states_with_both_arms": 240
+    },
+    "any_district": {
+     "selected_districts": 416,
+     "non_selected_districts": 300,
+     "states_with_both_arms": 42,
+     "selected_districts_in_states_with_both_arms": 402,
+     "non_selected_in_states_with_both_arms": 300
+    }
+   },
+   "thresholds": ">= 30 states with both arms and >= 200 selected priority districts",
+   "gate_on_priority_=_on_prioritized_sheet": {
+    "V1": {
+     "states_ge_30": true,
+     "selected_priority_ge_200": false
+    },
+    "V2": {
+     "states_ge_30": true,
+     "selected_priority_ge_200": false
+    }
+   }
+  },
+  "B6": {
+   "waitlist_rows_parsed": 338,
+   "independent_count_of_pdf_text_lines_ending_in_a_dollar_amount": 338,
+   "pdf_pages": 17,
+   "agency_statements_of_the_waitlist_size": "none found in the saved agency documents (searched all saved pages, guides, Q&A, reports); the figure 338 is the row count of the parse (epa/SOURCES.md)",
+   "related_agency_counts": {
+    "districts_selected_from_the_waitlist_(Fourth_Report)": 61,
+    "additional_tentatively_selected_from_waitlist": 68,
+    "sum": 129,
+    "waitlist_rows_exceed_sum": true
+   },
+   "pdf_states_its_own_ordering": "no",
+   "pdf_text_hits_for_random_alphabetical_lottery_order_sorted_ranking": [],
+   "pdf_metadata_subject": "Subject:         List of waitlisted applicants from the 2022 Clean School Bus rebates program who are eligible for the 2023 Clean School Bus Rebate Program.",
+   "archived_awards_page_statement": {
+    "file": "wb_awards_20240701173520.html",
+    "quote": "Please note that the waitlist is in alphabetical order rather than by lottery selection order.",
+    "found_verbatim_in_saved_file": true
+   },
+   "fourth_report_statement": {
+    "file": "reports/420r25004.pdf",
+    "quote": "Applicants that were not selected during the initial lottery and selection process remained in random number order on a waitlist.",
+    "found_verbatim_in_saved_file": true
+   },
+   "rows_in_state_order": true,
+   "inversions_in_district_name_order_within_state_(partial_names)": 57,
+   "so_waitlist_ordering": "state then district name (alphabetical), not random-number order; the agency's archived page says so"
+  }
+ },
+ "not_computed_as_specified_or_caveats": [
+  "B5 (balance) and any outcome by 2023 arm were NOT computed (instruction). No 2023 bus counts, status or delivery were tabulated by 2023 arm; the overlap count in B1 and the priority/state counts in B3-B4 are the only 2023 tabulations.",
+  "A1 re-run: no existing ID disagreed; the re-run adds the selectees the export assigns (see A1.rerun).",
+  "A2 two-way table uses the adoption data's all-round outcome columns (headline); the 2022-round-only version is in the JSON beside it.",
+  "A3(b): outlays are blank for most 2022 awards in the spending records; the outlay figure is the sum of the reported values only.",
+  "B2: the agency's number of 2023 selectees is stated as 'more than 550' (Fourth Report), 'approximately 530 applicants' (OIG) and 555 (Table 6, 30 Sept 2024); 550 is used as the main stated figure."
+ ]
+}
