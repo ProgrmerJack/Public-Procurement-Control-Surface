@@ -151,3 +151,51 @@ edition, so it post-dates the cut-off by five months.
 * 10 voucher rows are closed with no closing date and are not counted as completed. Counts of districts on the
   list are lower bounds because abbreviated names do not match.
 * An independent re-creation and a row-level look at the missed districts are running; appended below when done.
+
+## Independent re-creation of Step 3 (R64b), 2026-12-05
+A second analyst rebuilt the tables from the raw files without opening the script or output (they had read the
+headline numbers in this plan, which is a limit on independence).
+* Sample reproduced exactly: 368 selected, 917 non-selected; 84.0% and 8.0% with a bus delivered or operating.
+* With the recorded conventions, every difference and standard error matches to four decimals. Permutation
+  p-values: enrolment 0.90 (same), poverty 0.47 against 0.46, locale 0.39 against 0.36 (different random draws).
+* **With the analyst's own reasonable choices the locale result is weaker than I stated.** One pooled model with
+  group interactions, all mixed awards classed with electric, and an F statistic give: enrolment thirds
+  76.0 / 79.7 / 76.3 points (p = 0.66); poverty thirds 73.6 / 81.5 / 76.4 (p = 0.23); city / suburb / town / rural
+  64.1 / 86.3 / 79.7 / 77.3 (p = 0.10), against the recorded 68.0 / 92.8 / 81.3 / 77.0 (p = 0.36).
+  The plan said only "tested for equality", so neither version is the pre-specified one. **Corrected statement: no
+  specification rejects equal effects at 5%; across specifications the city effect is the lowest (64–68 points),
+  consistent with non-selected city districts obtaining buses anyway (18%).** "Uniform across locale" is
+  withdrawn in favour of that sentence.
+* Non-selected shares differ by under one point depending on whether all 917 or the estimation sample is used.
+* Non-conversion among selected districts depends on the definition: the recorded one (no bus from the 2022 round
+  among electric and mixed awards) is reproduced within 0.3 points; counting all selected districts and any source
+  gives higher shares (city 21.1% against 11.8%), because it counts winners of non-electric awards. The recorded
+  definition is the one that answers the question and is kept, with the definition stated wherever it is quoted.
+
+## Step 6 (R65), added 2026-12-05 before any value is read: published benefits per federal dollar (MODELLED)
+* **Why.** The cost per tonne above leaves out diesel exhaust, which is the programme's first stated purpose. A
+  cost-per-tonne result alone would mislead.
+* **Named sentence to be filled or refused:** "Each additional electric bus cost the federal government USD 462,000
+  and, on the one published per-bus valuation, returns USD X in health and climate benefits; in [group], which
+  received N% of the additional buses, USD Y."
+* **Source.** The published per-bus health and climate valuation (Choma, Robinson and Nadeau, PNAS 2024, open
+  access), read with verbatim quotes: per-bus health and climate benefits by replaced-bus model year and by county
+  size class, its carbon price, discount rate and dollar year. Plus the federal social cost of carbon (agency
+  final report) for a second valuation of the R64c tonnes.
+* **Calculation, fixed now.**
+  1. Federal dollars per additional bus from R54b (already computed).
+  2. Additional buses by district group from the lottery (difference in buses per district × selected districts in
+     the group), groups being those the published valuation distinguishes. The mapping from district to the
+     published county class is by the district's county and the classification the paper names; if that
+     classification cannot be obtained as a public file, the district locale (city, suburb, town, rural) is used
+     and the mismatch stated.
+  3. Published benefit per bus for the replaced-bus vintage nearest the programme's rule (model year 2010 or
+     older), applied by group; the fleet-average value as a second case. No adjustment of the published values
+     except a stated dollar-year note.
+  4. Ratio of published benefit to federal dollars per additional bus, overall and by group, with the interval on
+     dollars carried through.
+* **Stop rule.** If the by-vintage and by-county-class values cannot be read with quotes from the paper or its
+  supplement, only the fleet-average value (USD 84,200 per bus, already in the notes) is used and no group
+  breakdown is claimed.
+* **What this is not.** It is one study's valuation applied to lottery quantities; it is not an estimate of health
+  effects from this programme.
