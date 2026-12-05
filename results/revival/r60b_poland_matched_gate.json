@@ -1,0 +1,427 @@
+{
+ "plan": "results/revival/R60_POLAND_WASTEWATER_PLAN.md, section R60b",
+ "run_date": "2026-12-05 16:02",
+ "eligibility_reading": "B (nearest eligible station that also has the needed pair of years), single reading",
+ "rule": "no value dated at or after a station's cut-off is read: values come only from the first script's loader (rows at or after the cut-off: presence only), every use goes through val() which asserts year < cut-off; the station-year table is asserted as well. The estimate on main pairs is NOT run.",
+ "loading": {
+  "kept_rows": 203151,
+  "kept_rows_by_parameter": {
+   "BOD5": 66746,
+   "NH4": 68264,
+   "TP": 68141
+  }
+ },
+ "consistency_with_first_gate": {
+  "event_units_here": 138,
+  "event_units_first_gate_reading_B": 138,
+  "identical_unit_sets": true,
+  "pool_size_here": 1980,
+  "pool_size_first_gate": 1980,
+  "voivodeships_with_pool": 16
+ },
+ "event_units_diagnostics": {
+  "gate_events_placed_on_network": 338,
+  "with_eligible_downstream_station": 168,
+  "event_units_with_placebo_pair_reading_B": 138,
+  "units_sharing_a_station_with_another_plant": 6
+ },
+ "pool_sd_of_log_ammonium_by_year": {
+  "2016": {
+   "sd": 1.0457,
+   "n_pool_stations_with_level": 378
+  },
+  "2017": {
+   "sd": 1.0292,
+   "n_pool_stations_with_level": 374
+  },
+  "2018": {
+   "sd": 1.0352,
+   "n_pool_stations_with_level": 525
+  },
+  "2019": {
+   "sd": 1.063,
+   "n_pool_stations_with_level": 517
+  },
+  "2020": {
+   "sd": 1.0267,
+   "n_pool_stations_with_level": 466
+  },
+  "2021": {
+   "sd": 0.9844,
+   "n_pool_stations_with_level": 503
+  },
+  "2022": {
+   "sd": 0.9324,
+   "n_pool_stations_with_level": 402
+  },
+  "2023": {
+   "sd": 0.9214,
+   "n_pool_stations_with_level": 358
+  }
+ },
+ "placebo_ammonium_caliper_0.25": {
+  "caliper_in_pool_sd": 0.25,
+  "outcome": "NH4",
+  "units_in_strata_events": 138,
+  "units_in_strata_pool_stations": 1080,
+  "n_strata": 72,
+  "N_event_units": 138,
+  "N_matched": 106,
+  "estimate": 0.08895219657115058,
+  "interval_2_5": -0.13027459544083578,
+  "interval_97_5": 0.142097117872423,
+  "centre": 0.005911261215793606,
+  "half_width": 0.13618585665662938,
+  "permutation_mean": 0.005572065467784125,
+  "permutation_sd": 0.07154894990453464,
+  "draws_with_no_matched_event": 0,
+  "mean_matched_events_per_draw": 109.428,
+  "estimate_inside_interval": true,
+  "matching": {
+   "event_units": 138,
+   "with_at_least_one_match": 106,
+   "matched_share": 0.7681159420289855,
+   "units_without_match": 32,
+   "number_of_matches_bins": {
+    "0": 32,
+    "1": 27,
+    "2": 17,
+    "3-4": 26,
+    "5-9": 33,
+    "10-19": 2,
+    "20+": 1
+   },
+   "matches_per_matched_unit": {
+    "min": 1,
+    "median": 3.0,
+    "mean": 3.8207547169811322,
+    "max": 22
+   },
+   "matches_exact_distribution": {
+    "0": 32,
+    "1": 27,
+    "2": 17,
+    "3": 19,
+    "4": 7,
+    "5": 12,
+    "6": 6,
+    "7": 7,
+    "8": 4,
+    "9": 4,
+    "11": 1,
+    "13": 1,
+    "22": 1
+   }
+  },
+  "balance_after_matching": {
+   "NH4": {
+    "N_matched_event_units_with_variable": 106,
+    "mean_difference_log_units": 0.011463747864364018,
+    "pooled_within_stratum_sd": 1.0449473300018202,
+    "standardised_difference": 0.010970646591674673,
+    "alt_denominator_pool_sd_first_year": 1.042017813458693,
+    "alt_standardised_difference": 0.01100148933760858
+   },
+   "BOD5": {
+    "N_matched_event_units_with_variable": 105,
+    "mean_difference_log_units": 0.007091024105343906,
+    "pooled_within_stratum_sd": 0.40733191331039303,
+    "standardised_difference": 0.017408466839033156,
+    "alt_denominator_pool_sd_first_year": 0.4408535919250396,
+    "alt_standardised_difference": 0.016084759737082115
+   },
+   "TP": {
+    "N_matched_event_units_with_variable": 105,
+    "mean_difference_log_units": 0.11531794802407,
+    "pooled_within_stratum_sd": 0.67492171463397,
+    "standardised_difference": 0.1708612206774386,
+    "alt_denominator_pool_sd_first_year": 0.7565508820575033,
+    "alt_standardised_difference": 0.15242589858656064
+   }
+  },
+  "balance_before_matching_NH4_level": {
+   "N_events": 135,
+   "standardised_difference": 0.3765734784057531
+  }
+ },
+ "sample_bar": {
+  "counts": {
+   "events_placed_on_network": 706,
+   "events_with_main_pair": 222,
+   "events_with_main_pair_and_a_match": 158,
+   "main_pair_but_no_usable_pre_year_level": 1
+  },
+  "by_first_year": {
+   "2018": {
+    "events_placed": 119,
+    "with_main_pair": 27,
+    "with_main_pair_and_match": 20
+   },
+   "2019": {
+    "events_placed": 141,
+    "with_main_pair": 54,
+    "with_main_pair_and_match": 44
+   },
+   "2020": {
+    "events_placed": 108,
+    "with_main_pair": 34,
+    "with_main_pair_and_match": 21
+   },
+   "2021": {
+    "events_placed": 81,
+    "with_main_pair": 22,
+    "with_main_pair_and_match": 14
+   },
+   "2022": {
+    "events_placed": 112,
+    "with_main_pair": 46,
+    "with_main_pair_and_match": 31
+   },
+   "2023": {
+    "events_placed": 78,
+    "with_main_pair": 32,
+    "with_main_pair_and_match": 23
+   },
+   "2024": {
+    "events_placed": 67,
+    "with_main_pair": 7,
+    "with_main_pair_and_match": 5
+   }
+  }
+ },
+ "information_only": {
+  "placebo_BOD5_caliper_0.25": {
+   "caliper_in_pool_sd": 0.25,
+   "outcome": "BOD5",
+   "units_in_strata_events": 135,
+   "units_in_strata_pool_stations": 1077,
+   "n_strata": 72,
+   "N_event_units": 135,
+   "N_matched": 105,
+   "estimate": 0.028883351336929517,
+   "interval_2_5": -0.07218734456534638,
+   "interval_97_5": 0.06851106499259071,
+   "centre": -0.0018381397863778334,
+   "half_width": 0.07034920477896855,
+   "permutation_mean": -0.004024709709163406,
+   "permutation_sd": 0.03682113968169687,
+   "draws_with_no_matched_event": 0,
+   "mean_matched_events_per_draw": 108.918,
+   "estimate_inside_interval": true,
+   "matching": {
+    "event_units": 135,
+    "with_at_least_one_match": 105,
+    "matched_share": 0.7777777777777778,
+    "units_without_match": 30,
+    "number_of_matches_bins": {
+     "0": 30,
+     "1": 27,
+     "2": 16,
+     "3-4": 26,
+     "5-9": 33,
+     "10-19": 2,
+     "20+": 1
+    },
+    "matches_per_matched_unit": {
+     "min": 1,
+     "median": 3.0,
+     "mean": 3.8380952380952382,
+     "max": 22
+    },
+    "matches_exact_distribution": {
+     "0": 30,
+     "1": 27,
+     "2": 16,
+     "3": 19,
+     "4": 7,
+     "5": 12,
+     "6": 6,
+     "7": 7,
+     "8": 4,
+     "9": 4,
+     "11": 1,
+     "13": 1,
+     "22": 1
+    }
+   }
+  },
+  "placebo_TP_caliper_0.25": {
+   "caliper_in_pool_sd": 0.25,
+   "outcome": "TP",
+   "units_in_strata_events": 134,
+   "units_in_strata_pool_stations": 1058,
+   "n_strata": 72,
+   "N_event_units": 134,
+   "N_matched": 104,
+   "estimate": -0.01979382704856569,
+   "interval_2_5": -0.09632056310679081,
+   "interval_97_5": 0.09350611567721595,
+   "centre": -0.0014072237147874297,
+   "half_width": 0.09491333939200339,
+   "permutation_mean": -0.0028499139427460457,
+   "permutation_sd": 0.04709489225207008,
+   "draws_with_no_matched_event": 0,
+   "mean_matched_events_per_draw": 106.335,
+   "estimate_inside_interval": true,
+   "matching": {
+    "event_units": 134,
+    "with_at_least_one_match": 104,
+    "matched_share": 0.7761194029850746,
+    "units_without_match": 30,
+    "number_of_matches_bins": {
+     "0": 30,
+     "1": 27,
+     "2": 15,
+     "3-4": 26,
+     "5-9": 33,
+     "10-19": 2,
+     "20+": 1
+    },
+    "matches_per_matched_unit": {
+     "min": 1,
+     "median": 3.0,
+     "mean": 3.855769230769231,
+     "max": 22
+    },
+    "matches_exact_distribution": {
+     "0": 30,
+     "1": 27,
+     "2": 15,
+     "3": 19,
+     "4": 7,
+     "5": 12,
+     "6": 6,
+     "7": 7,
+     "8": 4,
+     "9": 4,
+     "11": 1,
+     "13": 1,
+     "22": 1
+    }
+   }
+  },
+  "placebo_NH4_caliper_0.5": {
+   "caliper_in_pool_sd": 0.5,
+   "outcome": "NH4",
+   "units_in_strata_events": 138,
+   "units_in_strata_pool_stations": 1080,
+   "n_strata": 72,
+   "N_event_units": 138,
+   "N_matched": 124,
+   "estimate": 0.11624206850440069,
+   "interval_2_5": -0.11541712498458573,
+   "interval_97_5": 0.13886657990760307,
+   "centre": 0.011724727461508669,
+   "half_width": 0.12714185244609438,
+   "permutation_mean": 0.005957433700525084,
+   "permutation_sd": 0.06463613528911553,
+   "draws_with_no_matched_event": 0,
+   "mean_matched_events_per_draw": 123.498,
+   "estimate_inside_interval": true,
+   "matching": {
+    "event_units": 138,
+    "with_at_least_one_match": 124,
+    "matched_share": 0.8985507246376812,
+    "units_without_match": 14,
+    "number_of_matches_bins": {
+     "0": 14,
+     "1": 22,
+     "2": 16,
+     "3-4": 23,
+     "5-9": 40,
+     "10-19": 21,
+     "20+": 2
+    },
+    "matches_per_matched_unit": {
+     "min": 1,
+     "median": 5.0,
+     "mean": 5.919354838709677,
+     "max": 29
+    },
+    "matches_exact_distribution": {
+     "0": 14,
+     "1": 22,
+     "2": 16,
+     "3": 12,
+     "4": 11,
+     "5": 8,
+     "6": 12,
+     "7": 15,
+     "8": 3,
+     "9": 2,
+     "10": 2,
+     "12": 7,
+     "13": 2,
+     "14": 1,
+     "15": 2,
+     "16": 2,
+     "17": 4,
+     "18": 1,
+     "20": 1,
+     "29": 1
+    }
+   },
+   "balance_after_matching": {
+    "NH4": {
+     "N_matched_event_units_with_variable": 124,
+     "mean_difference_log_units": 0.060325630530469916,
+     "pooled_within_stratum_sd": 1.0383832075977926,
+     "standardised_difference": 0.05809573006291956,
+     "alt_denominator_pool_sd_first_year": 1.0395615630485624,
+     "alt_standardised_difference": 0.058029877858856396
+    },
+    "BOD5": {
+     "N_matched_event_units_with_variable": 123,
+     "mean_difference_log_units": 0.04203859383437002,
+     "pooled_within_stratum_sd": 0.40751404853077694,
+     "standardised_difference": 0.10315863707259434,
+     "alt_denominator_pool_sd_first_year": 0.4369617064982432,
+     "alt_standardised_difference": 0.09620658563255367
+    },
+    "TP": {
+     "N_matched_event_units_with_variable": 122,
+     "mean_difference_log_units": 0.12237241653366972,
+     "pooled_within_stratum_sd": 0.6770550837099347,
+     "standardised_difference": 0.18074218697705954,
+     "alt_denominator_pool_sd_first_year": 0.7499073172365257,
+     "alt_standardised_difference": 0.16318338776133404
+    }
+   },
+   "balance_before_matching_NH4_level": {
+    "N_events": 135,
+    "standardised_difference": 0.3765734784057531
+   }
+  },
+  "sample_bar_counts_caliper_0.5": {
+   "events_placed_on_network": 706,
+   "events_with_main_pair": 222,
+   "events_with_main_pair_and_a_match": 184,
+   "main_pair_but_no_usable_pre_year_level": 1
+  }
+ },
+ "gate_table": [
+  {
+   "bar": "1 placebo estimate inside its interval and half-width <= 0.15 (ammonium, 2021-2024 first years, placebo pairs)",
+   "judged_on": "N=106 matched event units (of 138)",
+   "verdict": "PASS (estimate 0.089, interval [-0.130, 0.142], centre 0.006, half-width 0.136)"
+  },
+  {
+   "bar": "2 sample: >= 150 event units with a main pair and >= 1 match",
+   "judged_on": "158 of 222 events with a main pair",
+   "verdict": "PASS"
+  },
+  {
+   "bar": "3 balance on BOD5 and TP in the first year of the pair, |SMD| <= 0.25 each",
+   "judged_on": "BOD5 0.017 (N=105), TP 0.171 (N=105)",
+   "verdict": "PASS (alternative denominator, pool SD of the first year: BOD5 0.016, TP 0.152; verdict on it: PASS)"
+  },
+  {
+   "bar": "4 matched share >= 80%",
+   "judged_on": "106 of 138 event units",
+   "verdict": "FAIL (0.768)"
+  }
+ ],
+ "all_four_bars_pass": false,
+ "estimate_run": "NOT run (by instruction: the lead launches it separately if the gate passes)",
+ "elapsed_seconds": 17
+}

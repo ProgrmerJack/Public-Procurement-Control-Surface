@@ -116,3 +116,21 @@ because it relies on other rivers, and is labelled so.
   4. matched share: at least 80% of event units keep a match.
 * If all four hold, the estimate is run once on main pairs: ammonium primary; oxygen demand and phosphorus
   secondary. If not, Poland is closed for link 3 and the French design with yearly data becomes the only route.
+
+## R60b gate result (2026-12-05; `results/revival/r60b_poland_matched_gate.json`): fails on matched share; Poland closed for link 3
+| Bar | Result |
+|---|---|
+| 1 Placebo inside interval, half-width at most 0.15 | PASS: +0.089, interval [−0.130, +0.142], half-width 0.136 (106 plants) |
+| 2 At least 150 plants with a main pair and a match | PASS: 158 |
+| 3 Balance on oxygen demand and phosphorus | PASS: 0.017 and 0.171 |
+| 4 At least 80% of plants keep a match | FAIL: 76.8% (106 of 138) |
+
+* The estimate was not run. As stated before the run, Poland is closed for this link. A wider caliper (0.5) would
+  have kept 90%, but it was information only and is not adopted after the fact.
+* What the failure means: a quarter of the rivers below investing plants have no comparable river in the same
+  region and years, so a result would describe only the rest.
+* A pattern worth carrying forward, not a result: in both France and Poland the placebo is positive (+0.04 to
+  +0.09): rivers below plants that are about to be rebuilt or upgraded were getting worse beforehand. Works
+  follow deterioration. Any design for this question has to deal with that, in any country.
+* What would lift Poland: yearly sampling at more stations (not available), or the EU river tables when the
+  agency's servers return, which may add stations.

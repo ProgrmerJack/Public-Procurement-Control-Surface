@@ -264,3 +264,8 @@ Rule: with a 4% base rate of later adoption, one lottery round cannot see neighb
 Tried: R57 gate; 2,050 plants ≥ 2,000 EH commissioned 2005–2021, Hub'Eau stations paired along HydroRIVERS; placebo four years before commissioning, pre-event data only.
 Failed: downstream ammonium already rising before commissioning (+0.09 vs upstream, +0.04 vs later plants); 342 placeholder dates (2006-01-01); a 2024 ministry working paper already reports −26% at water-body level in one basin.
 Rule: plants are replaced when failing, so commissioning dates are not exogenous; take timing from regulatory deadlines or recorded treatment-level changes, show leads, and bound the effect.
+
+## 2026-12-05 — Poland: treatment-plant works → river quality: closed at the gate after one redesign
+Tried: R60 (within-plant and across-plant) and R60b (comparison rivers matched on starting ammonium); programme files 2018–2024 × inspectorate river data 2016–2025; pre-works data only.
+Failed: within-plant design has 19–33 plants (three-yearly sampling, shared stations); matched across-plant design keeps 76.8% of plants (bar 80%); placebo positive in both countries (+0.04 to +0.09).
+Rule: treatment works follow river deterioration; do not use works dates as if exogenous, and check sampling frequency before planning a within-plant design.
