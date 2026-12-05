@@ -1,0 +1,1197 @@
+{
+ "run_date": "2026-12-05",
+ "seed": 45,
+ "n_draws": 1000,
+ "events": {
+  "plants_total_union_of_layers": 24844,
+  "plants_in_latest_layer": 22770,
+  "plants_closed_not_in_latest_layer": 2074,
+  "placeholder_or_missing_date": 75,
+  "with_commissioning_date": 24769,
+  "plants_by_commissioning_year_and_size_2000_2023": {
+   "2000": {
+    "<2000": 493,
+    "2000-9999": 47,
+    "10000+": 30,
+    "na": 0,
+    "total": 570
+   },
+   "2001": {
+    "<2000": 512,
+    "2000-9999": 52,
+    "10000+": 42,
+    "na": 0,
+    "total": 606
+   },
+   "2002": {
+    "<2000": 467,
+    "2000-9999": 50,
+    "10000+": 40,
+    "na": 0,
+    "total": 557
+   },
+   "2003": {
+    "<2000": 443,
+    "2000-9999": 55,
+    "10000+": 52,
+    "na": 0,
+    "total": 550
+   },
+   "2004": {
+    "<2000": 487,
+    "2000-9999": 64,
+    "10000+": 43,
+    "na": 0,
+    "total": 594
+   },
+   "2005": {
+    "<2000": 558,
+    "2000-9999": 66,
+    "10000+": 41,
+    "na": 0,
+    "total": 665
+   },
+   "2006": {
+    "<2000": 940,
+    "2000-9999": 259,
+    "10000+": 192,
+    "na": 0,
+    "total": 1391
+   },
+   "2007": {
+    "<2000": 895,
+    "2000-9999": 106,
+    "10000+": 60,
+    "na": 0,
+    "total": 1061
+   },
+   "2008": {
+    "<2000": 704,
+    "2000-9999": 136,
+    "10000+": 54,
+    "na": 0,
+    "total": 894
+   },
+   "2009": {
+    "<2000": 593,
+    "2000-9999": 122,
+    "10000+": 58,
+    "na": 0,
+    "total": 773
+   },
+   "2010": {
+    "<2000": 504,
+    "2000-9999": 134,
+    "10000+": 30,
+    "na": 0,
+    "total": 668
+   },
+   "2011": {
+    "<2000": 541,
+    "2000-9999": 132,
+    "10000+": 39,
+    "na": 0,
+    "total": 712
+   },
+   "2012": {
+    "<2000": 546,
+    "2000-9999": 84,
+    "10000+": 24,
+    "na": 0,
+    "total": 654
+   },
+   "2013": {
+    "<2000": 556,
+    "2000-9999": 87,
+    "10000+": 13,
+    "na": 0,
+    "total": 656
+   },
+   "2014": {
+    "<2000": 535,
+    "2000-9999": 76,
+    "10000+": 22,
+    "na": 0,
+    "total": 633
+   },
+   "2015": {
+    "<2000": 461,
+    "2000-9999": 45,
+    "10000+": 11,
+    "na": 0,
+    "total": 517
+   },
+   "2016": {
+    "<2000": 320,
+    "2000-9999": 45,
+    "10000+": 13,
+    "na": 0,
+    "total": 378
+   },
+   "2017": {
+    "<2000": 267,
+    "2000-9999": 41,
+    "10000+": 5,
+    "na": 0,
+    "total": 313
+   },
+   "2018": {
+    "<2000": 370,
+    "2000-9999": 28,
+    "10000+": 10,
+    "na": 0,
+    "total": 408
+   },
+   "2019": {
+    "<2000": 319,
+    "2000-9999": 34,
+    "10000+": 5,
+    "na": 0,
+    "total": 358
+   },
+   "2020": {
+    "<2000": 452,
+    "2000-9999": 34,
+    "10000+": 6,
+    "na": 0,
+    "total": 492
+   },
+   "2021": {
+    "<2000": 437,
+    "2000-9999": 25,
+    "10000+": 13,
+    "na": 0,
+    "total": 475
+   },
+   "2022": {
+    "<2000": 263,
+    "2000-9999": 16,
+    "10000+": 7,
+    "na": 0,
+    "total": 286
+   },
+   "2023": {
+    "<2000": 270,
+    "2000-9999": 28,
+    "10000+": 3,
+    "na": 0,
+    "total": 301
+   }
+  },
+  "totals_2000_2023_by_size": {
+   "<2000": 11933,
+   "2000-9999": 1766,
+   "10000+": 813,
+   "na": 0,
+   "total": 14512
+  },
+  "primary_sample_n": 2050,
+  "primary_by_year": {
+   "2005": 107,
+   "2006": 451,
+   "2007": 166,
+   "2008": 190,
+   "2009": 180,
+   "2010": 164,
+   "2011": 171,
+   "2012": 108,
+   "2013": 100,
+   "2014": 98,
+   "2015": 56,
+   "2016": 58,
+   "2017": 46,
+   "2018": 38,
+   "2019": 39,
+   "2020": 40,
+   "2021": 38
+  },
+  "primary_by_size": {
+   "2000-9999": 1454,
+   "10000+": 596
+  },
+  "primary_by_nature": {
+   "1": 2016,
+   "5": 19,
+   "2": 9,
+   "4": 6
+  },
+  "primary_coordinates": {
+   "with_discharge_point_coordinate": 1945,
+   "plant_coordinate_only": 105,
+   "no_coordinate": 0
+  },
+  "primary_in_latest_layer": 1964,
+  "primary_flags": {
+   "flag_after_first_layer": 51,
+   "flag_future": 0,
+   "flag_jan1": 596,
+   "flag_jan1_2006": 342,
+   "flag_date_unstable": 136,
+   "flag_hard": 51,
+   "flag_soft": 477
+  },
+  "primary_flag_free_n": 1570,
+  "primary_not_hard_flagged_n": 1999,
+  "flags_all_dated_plants_2000_2023": {
+   "flag_after_first_layer": 350,
+   "flag_future": 0,
+   "flag_jan1": 4848,
+   "flag_jan1_2006": 785,
+   "flag_date_unstable": 1028
+  },
+  "jan1_by_year_2000_2023_[n_jan1, n_all]": {
+   "2000": [
+    162,
+    570
+   ],
+   "2001": [
+    170,
+    606
+   ],
+   "2002": [
+    153,
+    557
+   ],
+   "2003": [
+    129,
+    550
+   ],
+   "2004": [
+    131,
+    594
+   ],
+   "2005": [
+    139,
+    665
+   ],
+   "2006": [
+    785,
+    1391
+   ],
+   "2007": [
+    388,
+    1061
+   ],
+   "2008": [
+    213,
+    894
+   ],
+   "2009": [
+    197,
+    773
+   ],
+   "2010": [
+    147,
+    668
+   ],
+   "2011": [
+    170,
+    712
+   ],
+   "2012": [
+    163,
+    654
+   ],
+   "2013": [
+    165,
+    656
+   ],
+   "2014": [
+    176,
+    633
+   ],
+   "2015": [
+    151,
+    517
+   ],
+   "2016": [
+    74,
+    378
+   ],
+   "2017": [
+    89,
+    313
+   ],
+   "2018": [
+    142,
+    408
+   ],
+   "2019": [
+    152,
+    358
+   ],
+   "2020": [
+    319,
+    492
+   ],
+   "2021": [
+    308,
+    475
+   ],
+   "2022": [
+    156,
+    286
+   ],
+   "2023": [
+    169,
+    301
+   ]
+  },
+  "under2000_2005_2021_n": 8949,
+  "under2000_coordinates": {
+   "discharge": 7372,
+   "plant_only": 1577
+  }
+ },
+ "bar1_presence": {
+  "ammonium": {
+   "5km": {
+    "events_with_usable_downstream_station": 352,
+    "of_which_also_usable_upstream_station": 74,
+    "events_with_usable_upstream_station": 303
+   },
+   "10km": {
+    "events_with_usable_downstream_station": 685,
+    "of_which_also_usable_upstream_station": 230,
+    "events_with_usable_upstream_station": 504
+   },
+   "20km": {
+    "events_with_usable_downstream_station": 1085,
+    "of_which_also_usable_upstream_station": 480,
+    "events_with_usable_upstream_station": 710
+   },
+   "20km_by_event_year": {
+    "2005": [
+     107,
+     52,
+     24
+    ],
+    "2006": [
+     451,
+     209,
+     92
+    ],
+    "2007": [
+     166,
+     69,
+     26
+    ],
+    "2008": [
+     190,
+     95,
+     36
+    ],
+    "2009": [
+     180,
+     88,
+     34
+    ],
+    "2010": [
+     164,
+     87,
+     36
+    ],
+    "2011": [
+     171,
+     114,
+     50
+    ],
+    "2012": [
+     108,
+     57,
+     27
+    ],
+    "2013": [
+     100,
+     53,
+     26
+    ],
+    "2014": [
+     98,
+     61,
+     33
+    ],
+    "2015": [
+     56,
+     35,
+     11
+    ],
+    "2016": [
+     58,
+     40,
+     22
+    ],
+    "2017": [
+     46,
+     28,
+     16
+    ],
+    "2018": [
+     38,
+     24,
+     11
+    ],
+    "2019": [
+     39,
+     22,
+     11
+    ],
+    "2020": [
+     40,
+     24,
+     11
+    ],
+    "2021": [
+     38,
+     27,
+     14
+    ]
+   },
+   "20km_by_event_year_note": "[primary events, with usable downstream station, with usable downstream and upstream]",
+   "20km_flag_free_events": {
+    "n_events": 1570,
+    "with_usable_downstream": 845,
+    "with_both": 358
+   },
+   "20km_excluding_all_jan1_dates": {
+    "n_events": 1454,
+    "with_usable_downstream": 790,
+    "with_both": 339
+   },
+   "20km_by_size": {
+    "2000-9999": {
+     "events": 1454,
+     "with_usable_downstream": 761,
+     "with_both": 293
+    },
+    "10000+": {
+     "events": 596,
+     "with_usable_downstream": 324,
+     "with_both": 187
+    }
+   },
+   "20km_by_coordinate_source": {
+    "discharge_point": {
+     "events": 1945,
+     "with_usable_downstream": 1033
+    },
+    "plant": {
+     "events": 105,
+     "with_usable_downstream": 52
+    }
+   },
+   "events_with_any_station_with_presence_downstream": 1560
+  },
+  "bod5": {
+   "5km": {
+    "events_with_usable_downstream_station": 348,
+    "of_which_also_usable_upstream_station": 71,
+    "events_with_usable_upstream_station": 299
+   },
+   "10km": {
+    "events_with_usable_downstream_station": 679,
+    "of_which_also_usable_upstream_station": 225,
+    "events_with_usable_upstream_station": 501
+   },
+   "20km": {
+    "events_with_usable_downstream_station": 1078,
+    "of_which_also_usable_upstream_station": 476,
+    "events_with_usable_upstream_station": 707
+   },
+   "20km_by_event_year": {
+    "2005": [
+     107,
+     51,
+     23
+    ],
+    "2006": [
+     451,
+     207,
+     91
+    ],
+    "2007": [
+     166,
+     68,
+     26
+    ],
+    "2008": [
+     190,
+     95,
+     36
+    ],
+    "2009": [
+     180,
+     87,
+     34
+    ],
+    "2010": [
+     164,
+     87,
+     36
+    ],
+    "2011": [
+     171,
+     114,
+     50
+    ],
+    "2012": [
+     108,
+     57,
+     27
+    ],
+    "2013": [
+     100,
+     53,
+     26
+    ],
+    "2014": [
+     98,
+     61,
+     33
+    ],
+    "2015": [
+     56,
+     35,
+     11
+    ],
+    "2016": [
+     58,
+     39,
+     21
+    ],
+    "2017": [
+     46,
+     28,
+     16
+    ],
+    "2018": [
+     38,
+     24,
+     11
+    ],
+    "2019": [
+     39,
+     22,
+     11
+    ],
+    "2020": [
+     40,
+     24,
+     11
+    ],
+    "2021": [
+     38,
+     26,
+     13
+    ]
+   },
+   "20km_by_event_year_note": "[primary events, with usable downstream station, with usable downstream and upstream]",
+   "20km_flag_free_events": {
+    "n_events": 1570,
+    "with_usable_downstream": 841,
+    "with_both": 356
+   },
+   "20km_excluding_all_jan1_dates": {
+    "n_events": 1454,
+    "with_usable_downstream": 784,
+    "with_both": 336
+   },
+   "20km_by_size": {
+    "2000-9999": {
+     "events": 1454,
+     "with_usable_downstream": 756,
+     "with_both": 290
+    },
+    "10000+": {
+     "events": 596,
+     "with_usable_downstream": 322,
+     "with_both": 186
+    }
+   },
+   "20km_by_coordinate_source": {
+    "discharge_point": {
+     "events": 1945,
+     "with_usable_downstream": 1027
+    },
+    "plant": {
+     "events": 105,
+     "with_usable_downstream": 51
+    }
+   },
+   "events_with_any_station_with_presence_downstream": 1553
+  },
+  "orthophosphate": {
+   "5km": {
+    "events_with_usable_downstream_station": 351,
+    "of_which_also_usable_upstream_station": 73,
+    "events_with_usable_upstream_station": 301
+   },
+   "10km": {
+    "events_with_usable_downstream_station": 685,
+    "of_which_also_usable_upstream_station": 228,
+    "events_with_usable_upstream_station": 503
+   },
+   "20km": {
+    "events_with_usable_downstream_station": 1085,
+    "of_which_also_usable_upstream_station": 477,
+    "events_with_usable_upstream_station": 708
+   },
+   "20km_by_event_year": {
+    "2005": [
+     107,
+     51,
+     23
+    ],
+    "2006": [
+     451,
+     209,
+     92
+    ],
+    "2007": [
+     166,
+     69,
+     26
+    ],
+    "2008": [
+     190,
+     95,
+     36
+    ],
+    "2009": [
+     180,
+     89,
+     34
+    ],
+    "2010": [
+     164,
+     87,
+     36
+    ],
+    "2011": [
+     171,
+     114,
+     50
+    ],
+    "2012": [
+     108,
+     57,
+     27
+    ],
+    "2013": [
+     100,
+     53,
+     26
+    ],
+    "2014": [
+     98,
+     61,
+     33
+    ],
+    "2015": [
+     56,
+     35,
+     11
+    ],
+    "2016": [
+     58,
+     40,
+     22
+    ],
+    "2017": [
+     46,
+     28,
+     16
+    ],
+    "2018": [
+     38,
+     24,
+     11
+    ],
+    "2019": [
+     39,
+     22,
+     11
+    ],
+    "2020": [
+     40,
+     24,
+     10
+    ],
+    "2021": [
+     38,
+     27,
+     13
+    ]
+   },
+   "20km_by_event_year_note": "[primary events, with usable downstream station, with usable downstream and upstream]",
+   "20km_flag_free_events": {
+    "n_events": 1570,
+    "with_usable_downstream": 846,
+    "with_both": 357
+   },
+   "20km_excluding_all_jan1_dates": {
+    "n_events": 1454,
+    "with_usable_downstream": 790,
+    "with_both": 336
+   },
+   "20km_by_size": {
+    "2000-9999": {
+     "events": 1454,
+     "with_usable_downstream": 762,
+     "with_both": 291
+    },
+    "10000+": {
+     "events": 596,
+     "with_usable_downstream": 323,
+     "with_both": 186
+    }
+   },
+   "20km_by_coordinate_source": {
+    "discharge_point": {
+     "events": 1945,
+     "with_usable_downstream": 1033
+    },
+    "plant": {
+     "events": 105,
+     "with_usable_downstream": 52
+    }
+   },
+   "events_with_any_station_with_presence_downstream": 1559
+  },
+  "total_phosphorus": {
+   "5km": {
+    "events_with_usable_downstream_station": 344,
+    "of_which_also_usable_upstream_station": 69,
+    "events_with_usable_upstream_station": 301
+   },
+   "10km": {
+    "events_with_usable_downstream_station": 677,
+    "of_which_also_usable_upstream_station": 226,
+    "events_with_usable_upstream_station": 501
+   },
+   "20km": {
+    "events_with_usable_downstream_station": 1077,
+    "of_which_also_usable_upstream_station": 475,
+    "events_with_usable_upstream_station": 706
+   },
+   "20km_by_event_year": {
+    "2005": [
+     107,
+     52,
+     24
+    ],
+    "2006": [
+     451,
+     208,
+     91
+    ],
+    "2007": [
+     166,
+     68,
+     25
+    ],
+    "2008": [
+     190,
+     94,
+     35
+    ],
+    "2009": [
+     180,
+     88,
+     34
+    ],
+    "2010": [
+     164,
+     85,
+     35
+    ],
+    "2011": [
+     171,
+     113,
+     50
+    ],
+    "2012": [
+     108,
+     57,
+     27
+    ],
+    "2013": [
+     100,
+     52,
+     26
+    ],
+    "2014": [
+     98,
+     61,
+     33
+    ],
+    "2015": [
+     56,
+     35,
+     11
+    ],
+    "2016": [
+     58,
+     40,
+     22
+    ],
+    "2017": [
+     46,
+     28,
+     16
+    ],
+    "2018": [
+     38,
+     24,
+     11
+    ],
+    "2019": [
+     39,
+     22,
+     11
+    ],
+    "2020": [
+     40,
+     24,
+     11
+    ],
+    "2021": [
+     38,
+     26,
+     13
+    ]
+   },
+   "20km_by_event_year_note": "[primary events, with usable downstream station, with usable downstream and upstream]",
+   "20km_flag_free_events": {
+    "n_events": 1570,
+    "with_usable_downstream": 838,
+    "with_both": 354
+   },
+   "20km_excluding_all_jan1_dates": {
+    "n_events": 1454,
+    "with_usable_downstream": 783,
+    "with_both": 335
+   },
+   "20km_by_size": {
+    "2000-9999": {
+     "events": 1454,
+     "with_usable_downstream": 754,
+     "with_both": 288
+    },
+    "10000+": {
+     "events": 596,
+     "with_usable_downstream": 323,
+     "with_both": 187
+    }
+   },
+   "20km_by_coordinate_source": {
+    "discharge_point": {
+     "events": 1945,
+     "with_usable_downstream": 1026
+    },
+    "plant": {
+     "events": 105,
+     "with_usable_downstream": 51
+    }
+   },
+   "events_with_any_station_with_presence_downstream": 1558
+  },
+  "primary_events_snapped_to_river_network": {
+   "n": 2050,
+   "snapped": 1780,
+   "snap_tolerance_km": 1.5
+  },
+  "gate_bar_1_definition": "ammonium; station-years with >=1 analysis (presence files); >=3 in Y-5..Y-1 and >=3 in Y+1..Y+5 (Y excluded), downstream station within 20 km along HydroRIVERS; after-years never read as values"
+ },
+ "water_quality": {
+  "ammonium": {
+   "load": {
+    "rows_loaded": 138385,
+    "rows_without_cutoff": 0,
+    "rows_dropped_at_or_after_cutoff": 0,
+    "rows_dropped_support_fraction_unit_or_missing": 794,
+    "rows_nonpositive_dropped": 41,
+    "rows_remark_below_but_value_above_recorded_LQ_treated_as_quantified": 10096,
+    "station_years": 16833,
+    "stations": 3708,
+    "analyses": 137550,
+    "analyses_below_limit_share": 0.2657942566339513,
+    "limit_used_quantiles_mg_per_L_(0,10,50,90,100)": [
+     0.004,
+     0.02,
+     0.05,
+     0.1,
+     2.09
+    ]
+   },
+   "bar3_primary_downstream_station_years": {
+    "downstream_station_years_before_events": 9455,
+    "stations": 1873,
+    "station_years_more_than_half_below_limit": 1984,
+    "share_station_years_more_than_half_below_limit": 0.2098360655737705,
+    "share_of_all_analyses_below_limit_(info)": 0.23245729934898024,
+    "station_years_all_analyses_below_limit_(info)": 0.0750925436277102,
+    "limit_median_mg_per_L_(station_years_with_any_below)": 0.05
+   },
+   "limit_by_year_median_of_below_rows": null,
+   "placebo": {
+    "main": {
+     "stack_build": {
+      "events_considered": 2050,
+      "events_in_design_a": 139,
+      "events_in_design_b": 358
+     },
+     "a_upstream_controls": {
+      "label": "ammonium/main/a",
+      "n_rows": 3264,
+      "n_stacks_events": 139,
+      "n_station_stack_pairs": 453,
+      "n_distinct_stations": 421,
+      "n_treated_station_stack_pairs": 185,
+      "n_control_station_stack_pairs": 268,
+      "clusters_with_variation": 139,
+      "estimate": 0.09137897138262167,
+      "se_cluster_plant": 0.03924034576171594,
+      "ci95_normal": [
+       0.014467893689658423,
+       0.16829004907558492
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.09471664170131842,
+      "rand_p97.5": 0.08853985372544489,
+      "rand_centre": -0.003088393987936769,
+      "rand_half_width": 0.09162824771338166,
+      "rand_mean": 2.7900507106721205e-05,
+      "rand_sd": 0.04678704819843595,
+      "estimate_inside_interval": false,
+      "fe_iterations_max": 17
+     },
+     "b_later_downstream_controls": {
+      "label": "ammonium/main/b",
+      "n_rows": 207395,
+      "n_stacks_events": 358,
+      "n_station_stack_pairs": 29808,
+      "n_distinct_stations": 513,
+      "n_treated_station_stack_pairs": 445,
+      "n_control_station_stack_pairs": 29363,
+      "clusters_with_variation": 353,
+      "estimate": 0.040620155947446016,
+      "se_cluster_plant": 0.024666681879967248,
+      "ci95_normal": [
+       -0.007726540537289786,
+       0.08896685243218182
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.05712636784401562,
+      "rand_p97.5": 0.05527126463485392,
+      "rand_centre": -0.0009275516045808493,
+      "rand_half_width": 0.05619881623943477,
+      "rand_mean": 0.001160216706320619,
+      "rand_sd": 0.02895063468145466,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 18
+     }
+    },
+    "t0_included_as_post": {
+     "stack_build": {
+      "events_considered": 2050,
+      "events_in_design_a": 166,
+      "events_in_design_b": 415
+     },
+     "a_upstream_controls": {
+      "label": "ammonium/t0_included_as_post/a",
+      "n_rows": 4304,
+      "n_stacks_events": 166,
+      "n_station_stack_pairs": 540,
+      "n_distinct_stations": 485,
+      "n_treated_station_stack_pairs": 222,
+      "n_control_station_stack_pairs": 318,
+      "clusters_with_variation": 166,
+      "estimate": 0.05646835525045619,
+      "se_cluster_plant": 0.03471987529703603,
+      "ci95_normal": [
+       -0.011582600331734437,
+       0.1245193108326468
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.08045090350779435,
+      "rand_p97.5": 0.07395686588866218,
+      "rand_centre": -0.003247018809566085,
+      "rand_half_width": 0.07720388469822827,
+      "rand_mean": 0.0003378835822456243,
+      "rand_sd": 0.03989607631062196,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 18
+     },
+     "b_later_downstream_controls": {
+      "label": "ammonium/t0_included_as_post/b",
+      "n_rows": 293030,
+      "n_stacks_events": 415,
+      "n_station_stack_pairs": 37554,
+      "n_distinct_stations": 575,
+      "n_treated_station_stack_pairs": 532,
+      "n_control_station_stack_pairs": 37022,
+      "clusters_with_variation": 409,
+      "estimate": 0.03667052122440972,
+      "se_cluster_plant": 0.021036676461311084,
+      "ci95_normal": [
+       -0.004561364639760007,
+       0.07790240708857944
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.050145841307602544,
+      "rand_p97.5": 0.04936675187918222,
+      "rand_centre": -0.00038954471421016185,
+      "rand_half_width": 0.04975629659339238,
+      "rand_mean": 0.0008496706162945927,
+      "rand_sd": 0.025396480355677927,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 17
+     }
+    },
+    "strict_cutoff_all_dated_plants": {
+     "load": {
+      "rows_loaded": 138385,
+      "rows_without_cutoff": 0,
+      "rows_dropped_at_or_after_cutoff": 71771,
+      "rows_dropped_support_fraction_unit_or_missing": 454,
+      "rows_nonpositive_dropped": 2,
+      "rows_remark_below_but_value_above_recorded_LQ_treated_as_quantified": 7063,
+      "station_years": 7912,
+      "stations": 2323,
+      "analyses": 66158,
+      "analyses_below_limit_share": 0.22893678769007528,
+      "limit_used_quantiles_mg_per_L_(0,10,50,90,100)": [
+       0.004,
+       0.025,
+       0.05,
+       0.1,
+       2.0
+      ]
+     },
+     "stack_build": {
+      "events_considered": 2050,
+      "events_in_design_a": 21,
+      "events_in_design_b": 100
+     },
+     "bar3": {
+      "downstream_station_years_before_events": 4299,
+      "stations": 1180,
+      "station_years_more_than_half_below_limit": 772,
+      "share_station_years_more_than_half_below_limit": 0.17957664573156548,
+      "share_of_all_analyses_below_limit_(info)": 0.19289660217440657,
+      "station_years_all_analyses_below_limit_(info)": 0.05675738543847406,
+      "limit_median_mg_per_L_(station_years_with_any_below)": 0.05
+     },
+     "a_upstream_controls": {
+      "label": "strict/a",
+      "n_rows": 387,
+      "n_stacks_events": 21,
+      "n_station_stack_pairs": 57,
+      "n_distinct_stations": 57,
+      "n_treated_station_stack_pairs": 24,
+      "n_control_station_stack_pairs": 33,
+      "clusters_with_variation": 21,
+      "estimate": 0.016413828853734165,
+      "se_cluster_plant": 0.1235550758648263,
+      "ci95_normal": [
+       -0.22575411984132537,
+       0.2585817775487937
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.26234752412906215,
+      "rand_p97.5": 0.265601788113608,
+      "rand_centre": 0.0016271319922729344,
+      "rand_half_width": 0.2639746561213351,
+      "rand_mean": 0.006355710713768665,
+      "rand_sd": 0.13698658412286877,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 12
+     },
+     "b_later_downstream_controls": {
+      "label": "strict/b",
+      "n_rows": 19397,
+      "n_stacks_events": 100,
+      "n_station_stack_pairs": 2977,
+      "n_distinct_stations": 149,
+      "n_treated_station_stack_pairs": 115,
+      "n_control_station_stack_pairs": 2862,
+      "clusters_with_variation": 88,
+      "estimate": 0.0003593471484932733,
+      "se_cluster_plant": 0.07025281836996243,
+      "ci95_normal": [
+       -0.13733617685663307,
+       0.13805487115361964
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.14454387824213824,
+      "rand_p97.5": 0.1363503838673807,
+      "rand_centre": -0.004096747187378777,
+      "rand_half_width": 0.14044713105475948,
+      "rand_mean": 0.003885460344050772,
+      "rand_sd": 0.07579215104098753,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 21
+     }
+    },
+    "flag_free_events": {
+     "stack_build": {
+      "events_considered": 1570,
+      "events_in_design_a": 124,
+      "events_in_design_b": 338
+     },
+     "a_upstream_controls": {
+      "label": "flagfree/a",
+      "n_rows": 2812,
+      "n_stacks_events": 124,
+      "n_station_stack_pairs": 392,
+      "n_distinct_stations": 369,
+      "n_treated_station_stack_pairs": 165,
+      "n_control_station_stack_pairs": 227,
+      "clusters_with_variation": 124,
+      "estimate": 0.06799572390188544,
+      "se_cluster_plant": 0.0416289403241395,
+      "ci95_normal": [
+       -0.01359699913342799,
+       0.14958844693719886
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.10385300429763719,
+      "rand_p97.5": 0.09708387830878183,
+      "rand_centre": -0.0033845629944276798,
+      "rand_half_width": 0.1004684413032095,
+      "rand_mean": -0.0009852370816799255,
+      "rand_sd": 0.05144783721594501,
+      "estimate_inside_interval": true,
+      "fe_iterations_max": 17
+     },
+     "b_later_downstream_controls": {
+      "label": "flagfree/b",
+      "n_rows": 177368,
+      "n_stacks_events": 338,
+      "n_station_stack_pairs": 25946,
+      "n_distinct_stations": 497,
+      "n_treated_station_stack_pairs": 421,
+      "n_control_station_stack_pairs": 25525,
+      "clusters_with_variation": 321,
+      "estimate": -0.0619342254194669,
+      "se_cluster_plant": 0.024299103093580417,
+      "ci95_normal": [
+       -0.10956046748288452,
+       -0.014307983356049284
+      ],
+      "rand_draws_valid": 1000,
+      "rand_p2.5": -0.048732132568751294,
+      "rand_p97.5": 0.04959306266836383,
+      "rand_centre": 0.00043046504980626815,
+      "rand_half_width": 0.04916259761855756,
+      "rand_mean": 0.0010912347077572631,
+      "rand_sd": 0.025368794214535712,
+      "estimate_inside_interval": false,
+      "fe_iterations_max": 18
+     }
+    }
+   }
+  }
+ }
+}

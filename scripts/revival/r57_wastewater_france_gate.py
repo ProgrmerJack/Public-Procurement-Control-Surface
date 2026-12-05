@@ -695,7 +695,7 @@ def bar3(sy, pr_down_sites):
             "limit_median_mg_per_L_(station_years_with_any_below)": float(d[d.n_below > 0].lim_med.median()) if (d.n_below > 0).any() else None}
 
 
-def stage_analyse(do_info=True):
+def stage_analyse(do_info=True, only=None):
     ev, pr = get_events_pairs("primary")
     res = {"run_date": "2026-12-05", "seed": SEED, "n_draws": NDRAW}
     res["events"] = json.load(open(f"{DER}/events_summary.json"))
@@ -706,7 +706,7 @@ def stage_analyse(do_info=True):
         if not glob.glob(f"{VALS}/{name}/primary_cut*_*.parquet"):
             allr[name] = {"status": "not fetched"}
             continue
-        if name != "ammonium" and not do_info:
+        if (name != "ammonium" and not do_info) or (only and code not in only):
             continue
         sy, ls = load_values(code)
         r = {"load": ls}
@@ -781,7 +781,7 @@ if __name__ == "__main__":
     elif st == "presence":
         print(json.dumps(stage_presence(), indent=1)[:6000])
     elif st == "analyse":
-        stage_analyse()
+        stage_analyse(only=sys.argv[2].split(",") if len(sys.argv) > 2 else None)
     elif st == "fetch":
         stage_fetch(param_codes=sys.argv[2].split(",") if len(sys.argv) > 2 else None)
     elif st == "fetch_u2000":
