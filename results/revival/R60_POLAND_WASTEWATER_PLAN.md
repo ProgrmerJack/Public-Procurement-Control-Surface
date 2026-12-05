@@ -5,63 +5,80 @@ gate (R57), before any Polish water-quality value has been compared across an in
 (effectiveness) and link 4 (cost) of the R56 plan. To be reviewed by the second agent before anything runs.
 
 ## Question
-After a municipal treatment plant in Poland completed a new build, modernisation or extension (2018–2024), did
-measured river quality downstream change relative to upstream of the same plant and to comparable rivers, and how
-much river improvement did each million zloty buy?
+After a municipal treatment plant in Poland carried out a new build, modernisation or extension (2018–2024), did
+measured river quality downstream change relative to upstream of the same plant and to comparable rivers?
+(Cost per unit of improvement is not part of this specification; cost scope differs between the 2018–21 and
+2022–24 files and will be specified separately if this passes.)
 
 ## Sentence each outcome would change
-* Effect: "Downstream ammonium fell by X% after the investment (N plants); the gain per million zloty was Y times
-  larger for [new builds / small rivers / EU-funded works]."
-* Bounded null: "No downstream change larger than Z%": the monitoring network cannot see plant-level investments,
-  and link 3 would be closed for Poland.
+* Effect: "Downstream ammonium fell by X% after the works (N plants)."
+* Bounded null: "No downstream change larger than Z%": the monitoring network cannot see plant-level works, and
+  link 3 would be closed for Poland.
 
 ## What R57 taught, built in here
-* In France, rivers were already worsening before a replacement plant opened. So the gate here tests for a
-  pre-trend directly, and the estimate is not run if one is found.
-* Dates must be real: Polish events are investment completions reported in the national programme's yearly files,
-  not register entries.
+In France, rivers were already worsening before a replacement plant opened. The gate here tests for a pre-trend
+directly; a design whose placebo fails is not estimated.
 
-## Data
-* Events: plant-years with a completed investment of type new build, modernisation, extension, or extension with
-  modernisation in the yearly programme files, 2018–2024 (748 plants, 1,029 plant-years; sludge-only work
-  excluded). For a plant with several event years the first is the event; later ones are recorded as dose.
-* Outcome: the inspectorate's river results 2016–2025 (author-supplied), annual station means of log concentration
-  for ammonium nitrogen (primary), 5-day biochemical oxygen demand and total phosphorus; values flagged below the
-  quantification limit set to half the lowest reported value for that parameter and year, with the share flagged
-  reported.
-* Location: station coordinates from the yearly monitoring programmes; plants' discharge points from the programme
-  files; upstream and downstream within 20 km along HydroRIVERS.
-* Cost: plant expenditure and foreign funds in the programme files (reporting-year amounts, summed over the event
-  window; stated as a limit).
+## Definitions (version 2, after the second agent's review; every choice below is fixed)
+* **Event.** One per plant. Works = any record in the yearly programme files 2018–2024 of type new build,
+  modernisation, extension, extension with modernisation, or "several" (type unstated). Sludge-only works and
+  liquidation are ignored. The event's *first year* is the first year with works; its *last year* is the end of
+  the run of consecutive works years starting there (ongoing works reported year after year are one event).
+  Later, separate runs are not events; plants with one are flagged.
+* **Station location.** Coordinates from the earliest programme year in which the station appears. Stations whose
+  coordinates differ by more than 1 km across years are dropped.
+* **Exposure of a station.** Downstream or upstream of an event plant within 20 km along HydroRIVERS (discharge
+  point and station snapped within 1.5 km). A station's *cut-off* is the earliest first year of any event plant
+  it is downstream or upstream of.
+* **Shared stations.** A station exposed to event plants with different first years is dropped from the primary
+  analysis (count reported).
+* **One station per side.** For each event: the nearest eligible downstream station along the river, and the
+  nearest eligible upstream station.
+* **Year pairs.** Main pair: the station's last result year before the event's first year and its first result
+  year after the event's last year. Placebo pair: the station's last two result years before its cut-off.
+* **Below the quantification limit.** Half of the row's own limit; if the limit is missing, half the lowest limit
+  reported for that parameter and year. The share flagged is reported.
+* **Outcome.** Change in the annual station mean of log ammonium nitrogen (primary); 5-day biochemical oxygen
+  demand and total phosphorus as secondary outcomes.
 
-## Design
-Most stations are sampled every third year, so the unit is a station-level long difference: the last result year
-before the event year and the first result year at least one year after it.
-* (a) Within plant: downstream change minus upstream change (233 events have both).
-* (b) Across plants: downstream change at event plants against the same-years change at stations that are not
-  within 20 km downstream of any event plant, within river-basin district and sampling cohort (same pair of years).
-* Standard errors clustered by plant; randomisation by permuting the downstream/upstream label within plant for
-  (a) and event status across stations within basin district and cohort for (b).
+## Designs
+* **(a) Primary: within plant.** Downstream change minus upstream change, for events whose two stations share the
+  same pair of years. One observation per plant. Inference: 1,000 random swaps of the downstream/upstream label
+  within plant; the interval is the 2.5–97.5 percentiles.
+* **(b) Secondary: across plants.** Downstream change at event plants (one station per plant) against the change
+  over the same pair of years at comparison stations in the same voivodeship. Comparison stations are those that
+  are not downstream within 50 km of any plant with any recorded works (including sludge-only, "several" and
+  liquidation), are not within 20 km of an event plant that cannot be placed on the river network, and are
+  themselves snapped to the network. Inference: 1,000 permutations of event status across these units within
+  voivodeship and year pair; 2.5–97.5 percentiles. Plants that invested before 2018 are not in the files, so
+  some comparison stations may be affected by earlier works; stated as a limit.
+* Each design is judged by its own placebo. (a) decides the headline; (b) is reported beside it if its placebo
+  passes.
 
-## Gate (pre-event years only; no value at or after an event year is read)
-1. Pre-trend and precision: for events in 2021–2024 whose stations have two result years before the event year,
-   estimate (a) and (b) on the change between those two pre-event years. Bars: randomisation interval centred
-   within ±0.03 of zero; placebo estimate inside it; half-width at most 0.15 log points for ammonium in at least
-   one of (a), (b). Report how many events enter.
-2. Sample: at least 150 events with a downstream station having a result year before and one after (presence
-   only).
-3. Quantification limit: under 40% of pre-event downstream station-years with more than half of ammonium results
-   flagged.
-4. Balance for (b): event and comparison stations must not differ in pre-event ammonium level by more than 0.25
-   standard deviations after basin-district and cohort effects.
-5. Prior work: a dedicated search for Polish or EU-wide studies with a comparison design; any found is cited and
-   the claim of novelty adjusted, but this bar does not stop the estimate.
-If bars 1–4 hold, the estimate is run once as specified. If bar 1 fails on the pre-trend, the estimate is not run
-and the timing source is reconsidered (accession-treaty compliance deadlines by agglomeration size).
+## Gate (no value at or after a station's cut-off is read)
+1. Pre-trend and precision, on plants whose first year is 2021–2024, using placebo pairs: for each design, the
+   placebo estimate must lie inside its randomisation interval and the half-width must be at most 0.15 log points
+   for ammonium. Also reported, not a bar: the same on six-year placebo pairs where they exist, since many main
+   pairs span six years.
+2. Sample (presence only): at least 100 events in (a) and 150 in (b) with a main pair.
+3. Quantification limit: under 40% of pre-cut-off downstream station-years with more than half of ammonium
+   results flagged.
+4. Balance for (b): event and comparison stations must not differ in pre-cut-off ammonium level by more than 0.25
+   standard deviations within voivodeship and year pair.
+5. Prior work: a dedicated search for Polish or EU-wide comparison-design studies; any found is cited and novelty
+   adjusted; not a stop.
+If bars 1–3 hold for (a), (a) is estimated once as specified; (b) is estimated only if bars 1–4 hold for it. If
+(a)'s placebo fails, nothing is estimated and the source of timing is reconsidered.
 
 ## Limits stated in advance
-* One or two readings on each side per station; no yearly path.
-* Completion is reported by year, not date; the year of the event is dropped from the outcome.
-* Expenditure is by reporting year; a total project cost is not published.
-* Works contracts could be matched by town name for only 11% of plants, so the competition question is not part of
-  this specification.
+* One reading on each side per station; no yearly path; main pairs span three to six years.
+* Works are reported by year, not date.
+* Earlier (pre-2018) works are unobserved.
+* Works contracts could be matched by town name for only 11% of plants, so competition is not tested here.
+
+## Changes made after the review (defects the second agent demonstrated, all accepted)
+Event unit and consecutive-year records; shared stations (212 of 968 downstream stations lie below two or more
+plants); non-unique pairs and multiple stations per side; a randomisation bar that could not fail ("centred on
+zero"); permutation at station level where treatment is by plant; no basin field in the data (voivodeship used);
+a contaminated comparison pool (410 stations 20–50 km downstream, 645 near plants off the network); an ambiguous
+rule for flagged values; cost and heterogeneity claims with no estimator (removed); shifting station coordinates.
