@@ -294,6 +294,118 @@ def pair_events(ev, st, net, key="code"):
     return pr[["code", "site", "dir", "km"]], snapped
 
 
+# ----------------------------------------------------------------------------------------------- 3. presence, cutoffs
+def load_presence(code):
+    """station-year presence files (made earlier from requests that carried no value field); returns bool matrix 2000..2024"""
+    f = glob.glob(f"{ROOT}/hubeau/presence/{code}_*_station_year.parquet")[0]
+    d = pd.read_parquet(f).reset_index(drop=True)
+    d = d[d.n_analyses > 0]
+    M = pd.crosstab(d.code_station, d.year).reindex(columns=np.arange(2000, 2025), fill_value=0) > 0
+    return M
+
+
+def get_events_pairs(sample):
+    """sample: 'primary' | 'under2000' | 'all_dated'. returns events (index code, year) and pairs restricted to them."""
+    e = pd.read_parquet(f"{DER}/events_all.parquet")
+    pr = pd.read_parquet(f"{DER}/pairs_all_dated_plants.parquet")
+    if sample == "primary":
+        m = e.primary
+    elif sample == "under2000":
+        m = e.under2000
+    elif sample == "all_dated":
+        m = e.year.between(2000, TODAY_YEAR)
+    else:
+        raise ValueError(sample)
+    ev = e[m]
+    pr = pr[pr.code.isin(ev.index)].copy()
+    pr["year"] = ev.year.reindex(pr.code).astype(int).values
+    return ev, pr
+
+
+def station_cutoffs(samples):
+    """cutoff year of a station = minimum true commissioning year over all events of the given samples that it is paired with (either direction)"""
+    parts = [get_events_pairs(s)[1] for s in samples]
+    return pd.concat(parts).groupby("site").year.min()
+
+
+# ----------------------------------------------------------------------------------------------- 4. fetch (pre-cutoff only)
+FIELDS = ("code_station,date_prelevement,resultat,code_remarque,limite_quantification,limite_detection,code_unite,symbole_unite,"
+          "code_support,code_fraction,code_parametre")
+
+
+def hb_get(params, tries=6, timeout=120):
+    import requests
+    last = None
+    for i in range(tries):
+        try:
+            r = requests.get(HUBEAU + "analyse_pc", params=params, timeout=timeout)
+            if r.status_code in (200, 206):
+                return r.json()
+            last = f"HTTP {r.status_code}"
+            if r.status_code in (400, 403, 404):
+                break
+        except Exception as ex:  # noqa
+            last = repr(ex)[:120]
+        time.sleep(5 * (i + 1))
+    raise RuntimeError(f"GET failed {params}: {last}")
+
+
+def hb_window(code, stations, d0, d1, cutoff):
+    """rows for the stations in [d0, d1]; refuses any window that reaches the cutoff year; splits by year if > 20000 rows"""
+    assert int(d1[:4]) < cutoff, (d1, cutoff)
+    p = {"code_parametre": code, "code_station": ",".join(stations), "date_debut_prelevement": d0, "date_fin_prelevement": d1,
+         "size": 20000, "fields": FIELDS}
+    js = hb_get(p)
+    time.sleep(0.6)
+    if js.get("count", 0) <= 20000:
+        return js.get("data", [])
+    y0, y1 = int(d0[:4]), int(d1[:4])
+    if y0 == y1:
+        raise RuntimeError(f"one year exceeds 20000 rows {code} {stations[:2]} {d0}")
+    rows = []
+    for y in range(y0, y1 + 1):
+        rows += hb_window(code, stations, f"{y}-01-01", f"{y}-12-31", cutoff)
+    return rows
+
+
+def stage_fetch(param_codes=None, chunk=40, samples=("primary",), tag="primary"):
+    cut = station_cutoffs(samples)
+    for code, name in PARAMS.items():
+        if param_codes and code not in param_codes:
+            continue
+        M = load_presence(code)
+        outd = f"{VALS}/{name}"
+        os.makedirs(outd, exist_ok=True)
+        # stations with at least one presence year BEFORE their cutoff (presence files carry no values)
+        sel = []
+        for s, c in cut.items():
+            if s in M.index and M.loc[s, [y for y in M.columns if y < c]].any():
+                sel.append((int(c), s))
+        sel = pd.DataFrame(sel, columns=["cutoff", "site"]).sort_values(["cutoff", "site"])
+        n_req = 0
+        for c, g in sel.groupby("cutoff"):
+            sts = g.site.tolist()
+            for i in range(0, len(sts), chunk):
+                f = f"{outd}/{tag}_cut{c}_{i // chunk:03d}.parquet"
+                if os.path.exists(f):
+                    continue
+                part = sts[i:i + chunk]
+                rows = hb_window(code, part, "2000-01-01", f"{c - 1}-12-31", c)
+                df = pd.DataFrame(rows)
+                if len(df) == 0:
+                    df = pd.DataFrame(columns=FIELDS.split(","))
+                df["cutoff"] = c
+                df["requested_stations"] = len(part)
+                assert (pd.to_datetime(df.date_prelevement).dt.year < c).all()
+                df.to_parquet(f)
+                n_req += 1
+                print(name, "cutoff", c, "chunk", i // chunk, "rows", len(df), flush=True)
+        print(name, "stations selected", len(sel), "requests (chunks) this run", n_req, flush=True)
+        json.dump({"param": code, "name": name, "stations": int(len(sel)), "chunk": chunk, "samples": list(samples), "tag": tag,
+                   "request": "analyse_pc, code_parametre, code_station list, date_debut 2000-01-01, date_fin = (cutoff-1)-12-31, fields=" + FIELDS},
+                  open(f"{outd}/manifest_{tag}.json", "w"))
+
+
 # ----------------------------------------------------------------------------------------------- main
 def stage_network():
     e = pd.read_parquet(f"{DER}/events_all.parquet")
@@ -331,3 +443,5 @@ if __name__ == "__main__":
         print(json.dumps(s, indent=1, default=str))
     elif st == "network":
         stage_network()
+    elif st == "fetch":
+        stage_fetch(param_codes=sys.argv[2].split(",") if len(sys.argv) > 2 else None)

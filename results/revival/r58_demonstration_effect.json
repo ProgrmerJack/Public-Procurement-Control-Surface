@@ -1,0 +1,791 @@
+{
+ "gate_verdict": "GATE FAILS (bar 3)",
+ "plan": "results/revival/R58_DEMONSTRATION_EFFECT_PLAN.md",
+ "run_date": "2026-12-05",
+ "seed": 45,
+ "redraws": 2000,
+ "radii_km": [
+  50,
+  25,
+  100
+ ],
+ "wri": {
+  "version": "WRI v10 (June 2026)",
+  "latest_stage_quarter_recorded": "2025 Q4",
+  "district_sheet_rows_with_id": 19474
+ },
+ "edge": {
+  "file": "NCES EDGE public LEA geocodes 2021-22 (EDGE_GEOCODE_PUBLICLEA_2122.xlsx), columns LAT/LON",
+  "rows": 19713,
+  "rows_with_coordinates": 19713,
+  "what_the_point_is": "EDGE LEA geocode = location of the LEA (administrative office address), NOT a polygon centroid of the district boundary; boundary shapefiles were removed from disk. The plan says 'centroid'; this point is used instead.",
+  "no_geocoding_by_name": true
+ },
+ "state_checks": {
+  "ids_without_state": 1,
+  "edge_state_vs_used_state_mismatch": 0
+ },
+ "applicants": {
+  "selectees_matched": 385,
+  "waitlisted": 1546,
+  "applicants_without_coordinates": 3,
+  "applicants_without_coordinates_by_status": {
+   "waitlisted": 3
+  },
+  "selectees_without_coordinates": 0,
+  "applicants_without_state": 0,
+  "excluded_selectees_ambiguous_or_no_id_not_in_exposure": 6
+ },
+ "samples_definition": {
+  "primary": "prioritised (waitlist flag) 2022 losers = waitlisted districts, in WRI district sheet, with coordinates and state (the 7 later pulled from the waitlist stay losers, as in R54b)",
+  "secondary": "all 2022 losers (waitlisted, any priority flag), same filters",
+  "tertiary": "districts (every NCES LEA in EDGE, any LEA type) that are in the WRI district sheet, have coordinates, did not apply (not selectee, not waitlisted), and are not (i) holders of a 2022-round bus in WRI (they must have applied) nor (ii) a candidate ID of the 6 unmatched/ambiguous selectees (applicant status unknown). Exclusions counted below.",
+  "outcome_stage": {
+   "a": [
+    "not2022_committed",
+    "any electric bus committed (any stage: awarded, ordered, delivered, operating) not funded by the 2022 round"
+   ],
+   "b": [
+    "not2022_delivered_or_operating",
+    "any bus delivered or operating not funded by the 2022 round"
+   ],
+   "c": [
+    "cat_strict_nonfederal_committed",
+    "any strictly non-federal bus (bus-level category strict_nonfederal, R54b definition), committed stage"
+   ]
+  }
+ },
+ "sample_sizes": {
+  "primary": {
+   "N": 917,
+   "states": 47,
+   "dropped_no_coords_or_sheet": 11
+  },
+  "secondary": {
+   "N": 1534,
+   "states": 49,
+   "dropped_no_coords_or_sheet": 12
+  },
+  "tertiary": {
+   "N": 17408,
+   "states": 53,
+   "edge_districts_in_sheet_with_coords_not_applied": 17429,
+   "excluded_as_2022_round_bus_holders_not_on_either_list": 17,
+   "excluded_as_ambiguous_candidates": 8,
+   "lea_type_counts": {
+    "Regular public school district that is not a component of a supervisory union": 11489,
+    "Independent charter district": 4111,
+    "Service agency": 681,
+    "Specialized public school district": 438,
+    "Other local education agency": 236,
+    "State operated agency": 188,
+    "Regular public school district that is a component of a supervisory union": 155,
+    "Supervisory union": 107,
+    "Federal operated agency": 3
+   },
+   "districts_with_coordinates_not_in_wri_sheet_(outcome_missing_excluded)": 356
+  },
+  "district_table_rows": 19717,
+  "district_table_rows_with_coordinates": 19713,
+  "district_table_status": {
+   "not_applied": 17786,
+   "waitlisted": 1546,
+   "selectee": 385
+  }
+ },
+ "redraw_design": {
+  "groups_state_x_priority": 98,
+  "pool_total": 1931,
+  "winners_per_draw_total": 385,
+  "every_draw_reproduces_winners_per_group": true,
+  "groups_with_variation_k_between_0_and_n": 56,
+  "pool": "all matched selectees (385) + all waitlisted applicants (1,546); group = state x agency-prioritised flag (waitlist flag for waitlisted, crosswalk/May-2022-list flag for selectees)",
+  "unit_sets_fixed_note": "Units keep their ACTUAL status (primary = actual prioritised losers). In a re-draw a losing unit may be drawn as a winner; this is ignored for the unit itself: exposure of unit i = re-drawn winners among OTHER applicants within the radius (self excluded)."
+ },
+ "exposure_distribution": {
+  "primary": {
+   "50km": {
+    "actual": {
+     "N": 917,
+     "mean": 0.8124,
+     "sd": 1.0182,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.0,
+     "median": 1.0,
+     "p75": 1.0,
+     "p95": 3.0,
+     "p99": 4.0,
+     "max": 5.0
+    },
+    "expected": {
+     "N": 917,
+     "mean": 0.7997,
+     "sd": 0.721,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.258,
+     "median": 0.594,
+     "p75": 1.2175,
+     "p95": 2.1941,
+     "p99": 2.79,
+     "max": 4.2135
+    },
+    "recentred": {
+     "N": 917,
+     "mean": 0.0127,
+     "sd": 0.7551,
+     "min": -2.3365,
+     "p1": -1.7623,
+     "p5": -1.2005,
+     "p25": -0.391,
+     "median": 0.0,
+     "p75": 0.4935,
+     "p95": 1.3092,
+     "p99": 2.2018,
+     "max": 2.9455
+    }
+   },
+   "25km": {
+    "actual": {
+     "N": 917,
+     "mean": 0.2617,
+     "sd": 0.6013,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.0,
+     "median": 0.0,
+     "p75": 0.0,
+     "p95": 1.0,
+     "p99": 3.0,
+     "max": 4.0
+    },
+    "expected": {
+     "N": 917,
+     "mean": 0.2722,
+     "sd": 0.4445,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.0,
+     "median": 0.0,
+     "p75": 0.347,
+     "p95": 1.2541,
+     "p99": 1.9134,
+     "max": 3.246
+    },
+    "recentred": {
+     "N": 917,
+     "mean": -0.0105,
+     "sd": 0.4625,
+     "min": -1.83,
+     "p1": -1.2749,
+     "p5": -0.6818,
+     "p25": -0.1685,
+     "median": 0.0,
+     "p75": 0.0,
+     "p95": 0.759,
+     "p99": 1.47,
+     "max": 3.264
+    }
+   },
+   "100km": {
+    "actual": {
+     "N": 917,
+     "mean": 2.8462,
+     "sd": 2.3132,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 1.0,
+     "median": 2.0,
+     "p75": 4.0,
+     "p95": 7.0,
+     "p99": 9.0,
+     "max": 10.0
+    },
+    "expected": {
+     "N": 917,
+     "mean": 2.7676,
+     "sd": 1.9077,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.2552,
+     "p25": 1.2015,
+     "median": 2.5305,
+     "p75": 4.0075,
+     "p95": 6.5236,
+     "p99": 7.7786,
+     "max": 9.3385
+    },
+    "recentred": {
+     "N": 917,
+     "mean": 0.0787,
+     "sd": 1.2252,
+     "min": -4.357,
+     "p1": -2.7947,
+     "p5": -1.9468,
+     "p25": -0.677,
+     "median": 0.0645,
+     "p75": 0.8395,
+     "p95": 2.1562,
+     "p99": 2.7944,
+     "max": 4.076
+    }
+   }
+  },
+  "secondary": {
+   "50km": {
+    "actual": {
+     "N": 1534,
+     "mean": 0.8761,
+     "sd": 1.0722,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.0,
+     "median": 1.0,
+     "p75": 1.0,
+     "p95": 3.0,
+     "p99": 4.0,
+     "max": 5.0
+    },
+    "expected": {
+     "N": 1534,
+     "mean": 0.8531,
+     "sd": 0.786,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.2684,
+     "median": 0.6028,
+     "p75": 1.2772,
+     "p95": 2.3006,
+     "p99": 3.6975,
+     "max": 5.586
+    },
+    "recentred": {
+     "N": 1534,
+     "mean": 0.0231,
+     "sd": 0.7479,
+     "min": -2.6015,
+     "p1": -1.7225,
+     "p5": -1.1205,
+     "p25": -0.407,
+     "median": 0.0,
+     "p75": 0.5019,
+     "p95": 1.3384,
+     "p99": 2.1122,
+     "max": 2.9455
+    }
+   },
+   "25km": {
+    "actual": {
+     "N": 1534,
+     "mean": 0.2836,
+     "sd": 0.6439,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.0,
+     "median": 0.0,
+     "p75": 0.0,
+     "p95": 2.0,
+     "p99": 3.0,
+     "max": 4.0
+    },
+    "expected": {
+     "N": 1534,
+     "mean": 0.2869,
+     "sd": 0.44,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.0,
+     "median": 0.081,
+     "p75": 0.377,
+     "p95": 1.2347,
+     "p99": 1.9622,
+     "max": 3.246
+    },
+    "recentred": {
+     "N": 1534,
+     "mean": -0.0034,
+     "sd": 0.4879,
+     "min": -1.831,
+     "p1": -1.2715,
+     "p5": -0.6844,
+     "p25": -0.2037,
+     "median": 0.0,
+     "p75": 0.0,
+     "p95": 0.821,
+     "p99": 1.7373,
+     "max": 3.264
+    }
+   },
+   "100km": {
+    "actual": {
+     "N": 1534,
+     "mean": 2.9322,
+     "sd": 2.2979,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 1.0,
+     "median": 2.0,
+     "p75": 4.0,
+     "p95": 7.0,
+     "p99": 9.0,
+     "max": 10.0
+    },
+    "expected": {
+     "N": 1534,
+     "mean": 2.8232,
+     "sd": 1.9227,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.2966,
+     "p25": 1.239,
+     "median": 2.6392,
+     "p75": 3.9754,
+     "p95": 6.5237,
+     "p99": 8.0412,
+     "max": 9.7255
+    },
+    "recentred": {
+     "N": 1534,
+     "mean": 0.109,
+     "sd": 1.2001,
+     "min": -4.357,
+     "p1": -2.7934,
+     "p5": -1.8888,
+     "p25": -0.6149,
+     "median": 0.0727,
+     "p75": 0.8406,
+     "p95": 2.1822,
+     "p99": 2.768,
+     "max": 4.076
+    }
+   }
+  },
+  "tertiary": {
+   "50km": {
+    "actual": {
+     "N": 17408,
+     "mean": 0.8263,
+     "sd": 1.1163,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.0,
+     "median": 0.0,
+     "p75": 1.0,
+     "p95": 3.0,
+     "p99": 4.0,
+     "max": 7.0
+    },
+    "expected": {
+     "N": 17408,
+     "mean": 0.8158,
+     "sd": 0.8408,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.228,
+     "median": 0.5175,
+     "p75": 1.2125,
+     "p95": 2.434,
+     "p99": 4.1503,
+     "max": 5.12
+    },
+    "recentred": {
+     "N": 17408,
+     "mean": 0.0105,
+     "sd": 0.7307,
+     "min": -2.6825,
+     "p1": -1.7503,
+     "p5": -1.1326,
+     "p25": -0.382,
+     "median": 0.0,
+     "p75": 0.398,
+     "p95": 1.4186,
+     "p99": 2.133,
+     "max": 4.006
+    }
+   },
+   "25km": {
+    "actual": {
+     "N": 17408,
+     "mean": 0.3108,
+     "sd": 0.7272,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.0,
+     "median": 0.0,
+     "p75": 0.0,
+     "p95": 2.0,
+     "p99": 3.0,
+     "max": 4.0
+    },
+    "expected": {
+     "N": 17408,
+     "mean": 0.3007,
+     "sd": 0.4991,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 0.0,
+     "median": 0.0475,
+     "p75": 0.356,
+     "p95": 1.4585,
+     "p99": 2.2156,
+     "max": 3.721
+    },
+    "recentred": {
+     "N": 17408,
+     "mean": 0.01,
+     "sd": 0.5101,
+     "min": -2.259,
+     "p1": -1.218,
+     "p5": -0.6456,
+     "p25": -0.187,
+     "median": 0.0,
+     "p75": 0.0,
+     "p95": 0.893,
+     "p99": 1.8055,
+     "max": 2.981
+    }
+   },
+   "100km": {
+    "actual": {
+     "N": 17408,
+     "mean": 2.5007,
+     "sd": 2.2058,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.0,
+     "p25": 1.0,
+     "median": 2.0,
+     "p75": 4.0,
+     "p95": 7.0,
+     "p99": 9.0,
+     "max": 13.0
+    },
+    "expected": {
+     "N": 17408,
+     "mean": 2.4746,
+     "sd": 1.9149,
+     "min": 0.0,
+     "p1": 0.0,
+     "p5": 0.098,
+     "p25": 0.9685,
+     "median": 2.1385,
+     "p75": 3.4425,
+     "p95": 6.3786,
+     "p99": 8.4345,
+     "max": 11.23
+    },
+    "recentred": {
+     "N": 17408,
+     "mean": 0.0262,
+     "sd": 1.0745,
+     "min": -4.727,
+     "p1": -2.7708,
+     "p5": -1.7768,
+     "p25": -0.577,
+     "median": 0.0,
+     "p75": 0.678,
+     "p95": 1.8235,
+     "p99": 2.7273,
+     "max": 5.1425
+    }
+   }
+  }
+ },
+ "gate": {
+  "balance": {
+   "bar": "joint randomisation p > 0.10",
+   "sample": "primary",
+   "radius_km": 50,
+   "N_complete_cases": 868,
+   "dropped_for_missing_covariate": 49,
+   "states": 46,
+   "joint_statistic": "state-clustered Wald chi2 that the six pre-lottery variables jointly predict ACTUAL exposure in: exposure ~ log enrolment + suburb + town + rural (city omitted) + child poverty + buses committed before Oct 2022 + expected exposure + state FE; the same statistic recomputed on each re-drawn exposure",
+   "chi2_actual": 10.7176,
+   "F_actual": 1.7863,
+   "statsmodels_F_matches": true,
+   "p_cluster_wald_F": 0.1235,
+   "redraw_chi2_mean": 9.9565,
+   "redraw_chi2_p95": 24.2679,
+   "randomisation_p": 0.3198,
+   "randomisation_p_plain_share": 0.3195,
+   "per_variable_regression_of_covariate_on_actual_exposure_controlling_expected_exposure_and_state_FE": {
+    "log_enrol": {
+     "coef_on_actual_exposure": -0.06774,
+     "se_state_clustered": 0.07262,
+     "p_cluster": 0.3509,
+     "randomisation_p": 0.4265,
+     "fwl_equals_ols": true
+    },
+    "loc_suburb": {
+     "coef_on_actual_exposure": -0.02765,
+     "se_state_clustered": 0.01509,
+     "p_cluster": 0.0669,
+     "randomisation_p": 0.1735,
+     "fwl_equals_ols": true
+    },
+    "loc_town": {
+     "coef_on_actual_exposure": 0.00423,
+     "se_state_clustered": 0.01635,
+     "p_cluster": 0.7959,
+     "randomisation_p": 0.8145,
+     "fwl_equals_ols": true
+    },
+    "loc_rural": {
+     "coef_on_actual_exposure": 0.03326,
+     "se_state_clustered": 0.01602,
+     "p_cluster": 0.0379,
+     "randomisation_p": 0.21,
+     "fwl_equals_ols": true
+    },
+    "pov_rate": {
+     "coef_on_actual_exposure": -0.00863,
+     "se_state_clustered": 0.00315,
+     "p_cluster": 0.0061,
+     "randomisation_p": 0.0305,
+     "fwl_equals_ols": true
+    },
+    "pre_oct22": {
+     "coef_on_actual_exposure": -0.01933,
+     "se_state_clustered": 0.04745,
+     "p_cluster": 0.6837,
+     "randomisation_p": 0.8815,
+     "fwl_equals_ols": true
+    }
+   },
+   "holds": true
+  },
+  "variation": {
+   "bar": "SD of recentred exposure in the primary sample >= 0.5 winners (50 km)",
+   "sd": 0.7551,
+   "sd_population_ddof0": 0.7547,
+   "holds": true
+  },
+  "precision": {
+   "bar": "2.5-97.5 percentile half-width of the re-draw coefficient for outcome (a) <= 3 percentage points per additional nearby winner in the primary OR the secondary sample (50 km)",
+   "primary": {
+    "N": 917,
+    "outcome_a_mean": 0.2225,
+    "redraw_coef_pp_per_winner": {
+     "mean": -0.0022,
+     "sd": 2.0781,
+     "p2.5": -3.9648,
+     "p97.5": 4.156
+    },
+    "half_width_pp": 4.0604,
+    "degenerate_draws": 0,
+    "holds": false
+   },
+   "secondary": {
+    "N": 1534,
+    "outcome_a_mean": 0.2855,
+    "redraw_coef_pp_per_winner": {
+     "mean": 0.0005,
+     "sd": 1.7885,
+     "p2.5": -3.4969,
+     "p97.5": 3.5507
+    },
+    "half_width_pp": 3.5238,
+    "degenerate_draws": 0,
+    "holds": false
+   },
+   "holds": false
+  },
+  "verdict": "GATE FAILS (bar 3)"
+ },
+ "verification": {
+  "exposure_hand_check_three_districts": [
+   {
+    "district": "5306990",
+    "state": "WA",
+    "lat_lon": [
+     47.8236,
+     -122.87439
+    ],
+    "selectees_within_25km": [],
+    "selectees_within_50km": [
+     [
+      "5308190",
+      40.06
+     ]
+    ],
+    "n_within_100km": 1,
+    "hand_count_25_50_100": [
+     0,
+     1,
+     1
+    ],
+    "script_count_25_50_100": [
+     0,
+     1,
+     1
+    ],
+    "match": true
+   },
+   {
+    "district": "3602460",
+    "state": "NY",
+    "lat_lon": [
+     42.65307,
+     -73.75495
+    ],
+    "selectees_within_25km": [],
+    "selectees_within_50km": [
+     [
+      "3607110",
+      34.62
+     ],
+     [
+      "3609360",
+      37.09
+     ]
+    ],
+    "n_within_100km": 10,
+    "hand_count_25_50_100": [
+     0,
+     2,
+     10
+    ],
+    "script_count_25_50_100": [
+     0,
+     2,
+     10
+    ],
+    "match": true
+   },
+   {
+    "district": "2622380",
+    "state": "MI",
+    "lat_lon": [
+     42.15553,
+     -84.02948
+    ],
+    "selectees_within_25km": [
+     [
+      "2626520",
+      21.78
+     ],
+     [
+      "2606930",
+      24.82
+     ]
+    ],
+    "selectees_within_50km": [
+     [
+      "2626520",
+      21.78
+     ],
+     [
+      "2606930",
+      24.82
+     ],
+     [
+      "2636630",
+      33.33
+     ],
+     [
+      "2619620",
+      33.55
+     ],
+     [
+      "2630780",
+      37.97
+     ]
+    ],
+    "n_within_100km": 9,
+    "hand_count_25_50_100": [
+     2,
+     5,
+     9
+    ],
+    "script_count_25_50_100": [
+     2,
+     5,
+     9
+    ],
+    "match": true
+   }
+  ],
+  "exposure_dense_recomputation_300_random_units_x_3_radii_mismatches": 0,
+  "redraw_winners_per_group": {
+   "all_2000_draws_all_groups_match_actual": true,
+   "total_winners_per_draw_min_max": [
+    385,
+    385
+   ],
+   "actual_total": 385,
+   "example_groups_(state|P=prioritised,N=not)_[pool,selected]": {
+    "CA|N": [
+     83,
+     2
+    ],
+    "MO|P": [
+     73,
+     26
+    ],
+    "OK|P": [
+     70,
+     17
+    ],
+    "NY|P": [
+     68,
+     20
+    ],
+    "WI|P": [
+     61,
+     19
+    ]
+   },
+   "mean_over_draws_of_expected_total_equals_actual": 385.0
+  },
+  "noise_outcome_coefficient_on_actual_exposure_50km": {
+   "primary": {
+    "n_noise_vectors": 500,
+    "mean_coef": -0.0044,
+    "sd_coef_across_noise_vectors": 0.04708,
+    "mean_over_sd_x_sqrt_500": -2.088,
+    "share_noise_vectors_|coef|_>_1.96_sd": 0.054,
+    "fwl_equals_statsmodels_first_vector": true
+   },
+   "secondary": {
+    "n_noise_vectors": 500,
+    "mean_coef": -0.00115,
+    "sd_coef_across_noise_vectors": 0.03516,
+    "mean_over_sd_x_sqrt_500": -0.732,
+    "share_noise_vectors_|coef|_>_1.96_sd": 0.05,
+    "fwl_equals_statsmodels_first_vector": true
+   },
+   "tertiary": {
+    "n_noise_vectors": 500,
+    "mean_coef": -1e-05,
+    "sd_coef_across_noise_vectors": 0.01058,
+    "mean_over_sd_x_sqrt_500": -0.026,
+    "share_noise_vectors_|coef|_>_1.96_sd": 0.052,
+    "fwl_equals_statsmodels_first_vector": true
+   }
+  }
+ },
+ "not_computed_as_specified_or_caveats": [
+  "Location = NCES EDGE LEA geocode (administrative office point), not a boundary centroid; BIE-ID applicants have no EDGE coordinates and are dropped from samples and exposure (counted in 'applicants').",
+  "Exposure counts the 385 selectees matched to a district ID (all, withdrawn or not); the 6 ambiguous/unmatched selectees are in neither exposure nor the draws; 2022-round bus holders in WRI that are on neither list are not counted as selectees in exposure.",
+  "Outcome (c) stage not specified in the plan; committed stage used (any bus, any status Awarded/Ordered/Delivered/Operating), same stage as (a).",
+  "Re-draw approximates the agency's stepwise procedure (stated in the plan); unit sets fixed at actual status; self never counted as neighbour.",
+  "Re-draw 'expected exposure' is the mean over the same 2,000 re-draws used for inference. Randomisation p = share of re-draw coefficients with |b| >= |actual|; balance randomisation p uses (1 + #>=)/(N + 1), the plain share is also stored.",
+  "Balance joint statistic is my choice of a single joint statistic (clustered Wald of exposure on the six pre-lottery variables); the plan does not name one.",
+  "Primary/secondary samples include all states (state FE absorb states without variation); no 'informative state' filter."
+ ]
+}

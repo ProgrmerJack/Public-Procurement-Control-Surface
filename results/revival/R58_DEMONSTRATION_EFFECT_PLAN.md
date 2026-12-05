@@ -40,3 +40,26 @@ If any fails: reported, diagnosed, not relaxed; the estimate is not computed.
 * Neighbours may share a bus dealer, utility or contractor; an effect would not say which channel.
 * An effect on applying to later rounds is partly mechanical if winners cannot re-apply; outcome (a) for losers is
   not affected by that, but it is noted.
+
+## Gate result (2026-12-05; `results/revival/r58_demonstration_effect.json`): fails on precision; estimate not computed
+* Balance holds (joint randomisation p = 0.32; child poverty alone p = 0.03, noted). Variation holds (SD of
+  recentred exposure 0.755).
+* Precision fails: ±4.06 points per nearby winner among prioritised losers and ±3.52 among all losers, against a bar
+  of 3. No coefficient on actual exposure was computed or printed.
+* Diagnosis. Not a flaw in the identification, and not fatal to the question: the losers are too few (917 and
+  1,534) for a per-neighbour effect. The 17,408 districts that never applied were in the plan as a third sample but
+  not in the gate's bar, and their noise is about four times smaller. They are also where a demonstration effect
+  matters most: districts that had shown no interest.
+* This gate stays failed. One redesign follows.
+
+## R58b (specified 2026-12-05 before it is run; no relationship between actual exposure and any outcome has been seen)
+* Sample: every district not selected in 2022 (losers and non-applicants pooled), with state-by-applicant-status
+  fixed effects. Exposure, re-draws, recentring and outcomes as above.
+* The bar is now stated as what the test must be able to rule out, not as an arbitrary width: let K be the mean
+  number of non-selected districts within 50 km of a selectee, and h the 2.5–97.5 half-width of the re-draw
+  distribution of the coefficient for outcome (a). The test is informative if h × K ≤ 0.19, that is, if it could
+  rule out neighbours' extra adoption adding more than a quarter to the direct effect (0.76 districts per selectee).
+* Balance and variation bars as before, on this sample.
+* If the bar holds, the estimate is computed once for outcomes (a), (b), (c) at 50 km, with 25 and 100 km as
+  secondary, and for regular districts only (charters excluded) as a stated secondary sample.
+* If it fails, the direction is closed for these data: district-level adoption is too sparse to see spread.
