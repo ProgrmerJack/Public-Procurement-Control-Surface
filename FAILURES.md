@@ -274,3 +274,18 @@ Rule: treatment works follow river deterioration; do not use works dates as if e
 Tried: R62 (newly bound vs other basins) and R62b (bound-not-compliant vs bound-compliant vs unbound, within basin); plant exports 2016–2024 × Hub'Eau stations; reviewed on counts before any river value was read.
 Failed: zone orders cover whole basins (no within-basin comparison); deadline fields unstable across exports; after dropping stations shared between groups only 54 and 68 stations remain for the two bound groups (bar 100).
 Rule: have the second agent count groups, stations and field stability before writing bars; four of five specifications this week had defects only a count could show.
+
+## 2026-12-05 — School-bus lottery as a stand-alone paper: holds as a result, declined as an Article at desk
+Tried: R64–R66; funding pool, small-district analysis, modelled carbon and published benefits, by-quarter series, New York records check, eleven repairs after a fresh desk review; every result re-created independently.
+Failed: no sustainability outcome is measured (absenteeism published only to 2022–23; test scores under-powered, R55); the 2023 round needs the agency's award-table export; reviewer's odds Article 10%, Analysis 30%.
+Rule: a randomised first stage on a delivery count is Analysis-grade at this journal; an Article needs a measured consequence or a second round, so check outcome-data vintage before promising one.
+
+## 2026-12-05 — Lessons from the lottery repairs (errors of mine caught by checkers or review)
+Tried: writing headline sentences and a parameter list from memory of the tables.
+Failed: "three-fifths" was 52.6%; a 1.35 kWh/mile "source value" was my own midpoint; "federal outlay" was the award at selection; "mainly later federal rounds" held only for buses on order; "uniform across locale" depended on an unspecified test.
+Rule: every number or adjective in a summary is copied from the result file with its key beside it, and any test in a plan names its statistic; have the reviewer check the summary against the files before it is shown.
+
+## 2026-12-05 — Outcome data compiled from announcements: status lags and state-funded buses go missing
+Tried: New York state voucher list against the adoption dataset by lottery arm (R64d), then Florida, Massachusetts and California records (R66).
+Failed: three districts with completed state-funded buses absent; four with completed later-round buses still "ordered"; only New York supports the check (Florida's inventory is eighteen months older, the rest are totals); vintage coverage 44% against a bar of 50%, bracket kept.
+Rule: report an announcement-based outcome on two readings (recorded as delivered; any stage) from the start, and do not call either a bound; a coverage bar that fails on the named field is not rescued by a broader field found afterwards.

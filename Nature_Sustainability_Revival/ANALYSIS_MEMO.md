@@ -1271,3 +1271,27 @@ an asset tracked by an outside system, and timing set by contract expiry or by l
     better, which inflates the effect and helps produce the no-crowding-out null; internal jargon on the figure.
 * Four configurations have now been reviewed (audit alone; audit plus older results; this composite): every
   composite scored below its parts. Composites are closed as a route.
+
+### R64–R66: the school-bus lottery as a stand-alone paper (2026-12-05)
+Full record: `results/revival/R64_LOTTERY_PAPER_PLAN.md`; working summary: `LOTTERY_PAPER_SUMMARY.md`; figures:
+`figures/fig_lottery_by_quarter.png`, `figures/fig_lottery_benefit_by_county.png`.
+* **Result (re-created independently at every step).** One priority rule for both arms (368 selected, 889
+  non-selected): +76.0 points (SE 3.4) in districts with an electric bus recorded as delivered, +4.76 buses
+  (SE 0.51); within application type +77.0 (3.4); counting buses awarded or ordered +63.1 (3.4). At the draw 3.0%
+  against 2.6%. Buses requested balanced (p = 0.32); joint covariate test p = 0.09.
+* **Without the award:** non-selected districts rose from 2.6% to 8.0% delivered in three years; 48 of the 73 with a
+  bus have one with no federal source on record; a further 15% hold a later federal award not recorded as delivered.
+* **Take-up:** 13% of electric awards produced no bus; 16.8% of the smallest third of winners against 6.2% of the
+  largest.
+* **Cost:** award per additional bus USD 462,000 (382,000–586,000); USD 419,000 excluding awards with no bus.
+* **Modelled:** 7.0 t CO2 per bus-year (3.9–15.2); published health-plus-climate benefit per additional bus USD
+  51,000–116,000 against a published extra cost of 156,000; 53% (44–61) of additional buses in small-metro,
+  micropolitan and rural counties.
+* **Threats sized:** stage lag (effect 63 points if every ordered bus were delivered); omitted state-funded buses
+  (New York only); about 63 applications on neither list (64 points if all were bus-less winners). Not a floor.
+* **Desk review (fresh reviewer, before repairs):** Article 10%, Analysis 30%, Brief Communication 20%. Eleven
+  errors or overstatements accepted and repaired (R66). Framing adopted from it: full subsidy, near-total
+  additionality, incomplete take-up. Not followed: dropping the benefit calculation entirely; it is kept as a
+  labelled second-order result.
+* **Open, needs the author:** the Excel export of the agency's award table (2023 round, dollars paid, withdrawals,
+  close-out). **Closed for now:** a measured downstream outcome (R55); vintage of scrapped buses (coverage 44%).
