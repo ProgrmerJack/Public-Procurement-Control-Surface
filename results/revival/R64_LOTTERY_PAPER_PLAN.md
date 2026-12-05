@@ -350,3 +350,16 @@ The stop rule's condition is met for the 2017 fleet average (per bus, by class, 
   replaced buses' true vintage (2010 or older) lies between the two derived cases or older.
 * The federal figure is an outlay for the whole bus and charger, most of which is a transfer to districts; the
   comparison with the extra cost of 156,000 is the one that bears on whether the buses are worth their resources.
+
+## Independent re-creation of R64e and R65 (2026-12-05)
+* **R64e reproduces**: all eight columns over 13 quarters within 5e-5. The analyst had not seen the result. Dating
+  the 31 undated non-selected buses at their previous dated stage instead of the last quarter changes the 2023 Q4
+  and 2024 Q4 differences by 0.1–0.2 points and the last quarter not at all. Limit: the analyst reused the
+  waitlist parser, so that parse is not independently rebuilt here (it was in the R54b re-creation).
+* **R65 reproduces**: class counts, means, additional buses and shares identical; overall benefit per additional
+  bus 51,249 / 115,871 / 77,276 against the same recorded values (largest difference USD 0.14). All published
+  values used are quoted in the notes. On the 365-district sample the overall values are 51,032 / 114,227 / 76,660.
+  The conversion from per-mile to per-bus is weakly pinned (the per-mile figures are printed to two significant
+  digits; the eight ratios range 152,727–158,400).
+* Figures: `figures/fig_lottery_by_quarter.png`, `figures/fig_lottery_benefit_by_county.png`
+  (`scripts/revival/r64f_lottery_figures.py`).

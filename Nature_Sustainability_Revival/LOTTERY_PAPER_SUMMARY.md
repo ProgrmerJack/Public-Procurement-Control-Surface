@@ -24,8 +24,7 @@ districts had no bus from the round three years on.
   from the public adoption dataset (June 2026 edition, stages dated to 2025 Q4).
 * Estimator: selected minus non-selected with state fixed effects, state-clustered standard errors, and
   randomisation inference permuting selection within state. Repeated within funding pool.
-* Results 1 to 4 were re-created by a second analyst from the raw files; result 5 and the by-quarter series are
-  being re-created.
+* Every result below was re-created by a second analyst from the raw files or the published values.
 
 ## Results
 1. **The effect on buses** (`r54b_school_bus_itt.json`, `r54c_school_bus_pool.json`, `r64e_effect_by_quarter.csv`).
