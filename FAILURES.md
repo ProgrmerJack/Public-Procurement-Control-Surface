@@ -234,3 +234,8 @@ Rule: not dead; needs purchase data by buyer postcode (official files blocked he
 Tried: R50; 6,509 French electricity-supply awards (TED, eForms, DECP) to date each commune's contract renewal; outcome masked.
 Failed: usable contract date for 2.9% of communes (0.3% of small ones), 36 communes in the "locked" cohort, unit price for 0.3% of awards; syndicates publish no member lists.
 Rule: notices cannot assign a contract or price to small communes; measure realised price (spending ÷ metered kWh) or obtain syndicate member lists and price schedules from the syndicates.
+
+## 2026-12-05 — Italian waste redesign: no open operator-by-municipality source; parked (question open)
+Tried: scouting for operator, entrustment form/expiry and collection-system data covering all municipalities (ARERA, ISPRA, ANAC, ReOPEN, regional observatories).
+Failed: ARERA's operator registry is login-only, ANAC's entrustment reports are blocked here, ReOPEN does not resolve, regional data are PDF snapshots; ISPRA has costs and aggregations but no operator.
+Rule: needs a data request to ARERA or ANAC (or a browser download of ANAC's entrustment reports); note Lear/AGCM (June 2026) already ran a cross-section of 2,400 municipalities on tender vs no tender.
