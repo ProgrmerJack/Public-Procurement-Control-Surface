@@ -199,3 +199,8 @@ Rule: take jurisdiction and firm from each survey's own answers; deduplicate by 
 Tried: scouted open registrations by owner sector × fuel in 17 countries (DE, FR, SE, DK, NL, NO, UK, AT, ES, CH, FI, IE, IT, PL, BE, PT, CZ).
 Failed: none has a public-sector holder category crossed with fuel before 2021 (KBA FZ 24: sector, no fuel; FZ 28: fuel, no sector; FR RSVERO: 2022+ only).
 Rule: this design needs paid custom tables from statistical offices (KBA, Trafikanalys, SSB, DST, CBS); do not re-scout open portals.
+
+## 2026-12-05 — Norway zero-emission vehicle requirement × municipal fleets (KOSTRA): closed at the gate
+Tried: R46 gate on pre-rule years only (SSB 13227/14725, 339 municipalities; placebo slope of 2018–21 change on local headroom).
+Failed: leased vehicles excluded, cars and vans not separable, 2023 carried forward, definition break in 2024 (+25% vehicles), median fleet 15; placebo SE 0.32, ratio ≈ 2 at best and a null could not be read.
+Rule: do not test this rule on KOSTRA own-fleet counts; it needs DFØ's purchase reports under FOR-2022-12-20-2384 (not yet published).

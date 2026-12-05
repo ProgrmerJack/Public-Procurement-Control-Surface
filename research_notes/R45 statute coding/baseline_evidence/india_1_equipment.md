@@ -1,0 +1,3 @@
+# india#1 equipment
+Opened 2026-12-05: https://energy.prayaspune.org/power-perspectives/public-procurement-of-energy-efficient-appliances-can-be-improved (Table 1 thresholds; Table 2 GeM Jan 2018-Nov 2020: ACs 1,18,278 units Rs 476.24 cr; water heaters 41,445; ceiling fans 6,03,200; refrigerators 29,631; total 7,92,554, Rs 644.34 cr; text 'about 49% ceiling fans, 75% refrigerators, and 36% of water heaters ... below the prescribed thresholds ... ACs only about 48% are 5 star while about 43% have 3 star'). https://doe.gov.in/files/circulars_document/Manual_Goods_2024.pdf para listing thresholds (OM date not given). CAG Report 3 of 2020 ch.V (cag.gov.in) opened: BEE S&L audit, no relevant numeric.
+

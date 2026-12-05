@@ -1,0 +1,3 @@
+# canada#1 / #3 construction
+Read 2026-12-05 via fetch tool (curl to canada.ca failed): TBS Progress on greening procurement: Other procurement (modified 2026-05-27): 'In 2024-25, the embodied carbon of the ready-mix concrete used in one qualifying major construction project ... was reduced by 21% relative to the project baseline'; 'the number reporting is small but will gradually increase'; regional average 31 tCO2e; 'an embodied carbon reduction of at least 10% compared to the regional industry average'. OAG Report 2 (2024-04-30): 'as of now, the standard applies only to ready-mix concrete'; PSPC 'has not finished incorporating the requirements of the standard'.
+

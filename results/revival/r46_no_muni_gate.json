@@ -1,0 +1,382 @@
+{
+  "script": "scripts/revival/r46_no_muni_gate.py",
+  "pre_period_only": true,
+  "last_pre_outcome_year": 2021,
+  "seed": 45,
+  "n_perm": 2000,
+  "inputs_sha256": {
+    "/home/user/zdata/cvd_holder/no/ssb_13227_kommunale_nullutslipp_2015_2023/KostraKlimaogene0087.csv": "c7ed0df8639ebc9870c16c43272f81bc7920a54ba4f948958298db6e3117d2e8",
+    "/home/user/zdata/cvd_holder/no/ssb_14725_kommunale_nullutslipp_2024_2025/SamfKostra01.csv": "4b9b6256574b144d76e6b2b1c16b046f1471678b6f09b6c0dddd04fddf7a4a2a",
+    "/home/user/zdata/no_muni_fleet/07849/07849_2018.csv": "241a0813b7259b95980dd182fc1f014fae06f1a7317713767dcff541ef427e16"
+  },
+  "b_reporting_municipalities_by_year": {
+    "2015": {
+      "municipality_rows_in_file": 472,
+      "with_denominator": 330,
+      "with_denominator_klass": 330,
+      "klass_municipalities_in_structure": 356,
+      "klass_codes_without_denominator": [
+        "0301",
+        "1145",
+        "1573",
+        "1841",
+        "1845",
+        "1848",
+        "1851",
+        "1853",
+        "1856",
+        "1857",
+        "1867",
+        "1874",
+        "3012",
+        "3812",
+        "5020",
+        "5041",
+        "5043",
+        "5415",
+        "5434",
+        "5435",
+        "5436",
+        "5438",
+        "5439",
+        "5442",
+        "5443",
+        "5444"
+      ]
+    },
+    "2016": {
+      "municipality_rows_in_file": 472,
+      "with_denominator": 333,
+      "with_denominator_klass": 333,
+      "klass_municipalities_in_structure": 356,
+      "klass_codes_without_denominator": [
+        "0301",
+        "1145",
+        "1573",
+        "1851",
+        "1853",
+        "1856",
+        "1857",
+        "1867",
+        "1874",
+        "3012",
+        "3037",
+        "3812",
+        "4620",
+        "5020",
+        "5041",
+        "5430",
+        "5434",
+        "5435",
+        "5436",
+        "5438",
+        "5442",
+        "5443",
+        "5444"
+      ]
+    },
+    "2017": {
+      "municipality_rows_in_file": 472,
+      "with_denominator": 341,
+      "with_denominator_klass": 341,
+      "klass_municipalities_in_structure": 356,
+      "klass_codes_without_denominator": [
+        "0301",
+        "1573",
+        "1838",
+        "1853",
+        "3012",
+        "3037",
+        "3812",
+        "4620",
+        "5029",
+        "5041",
+        "5042",
+        "5043",
+        "5052",
+        "5058",
+        "5435"
+      ]
+    },
+    "2018": {
+      "municipality_rows_in_file": 472,
+      "with_denominator": 345,
+      "with_denominator_klass": 345,
+      "klass_municipalities_in_structure": 356,
+      "klass_codes_without_denominator": [
+        "0301",
+        "1573",
+        "1853",
+        "3012",
+        "3037",
+        "3812",
+        "5041",
+        "5052",
+        "5053",
+        "5054",
+        "5060"
+      ]
+    },
+    "2019": {
+      "municipality_rows_in_file": 472,
+      "with_denominator": 351,
+      "with_denominator_klass": 351,
+      "klass_municipalities_in_structure": 356,
+      "klass_codes_without_denominator": [
+        "0301",
+        "3012",
+        "3037",
+        "3812",
+        "5041"
+      ]
+    },
+    "2020": {
+      "municipality_rows_in_file": 472,
+      "with_denominator": 350,
+      "with_denominator_klass": 350,
+      "klass_municipalities_in_structure": 356,
+      "klass_codes_without_denominator": [
+        "0301",
+        "3012",
+        "3037",
+        "3812",
+        "4203",
+        "5041"
+      ]
+    },
+    "2021": {
+      "municipality_rows_in_file": 472,
+      "with_denominator": 350,
+      "with_denominator_klass": 350,
+      "klass_municipalities_in_structure": 356,
+      "klass_codes_without_denominator": [
+        "0301",
+        "3012",
+        "3037",
+        "3812",
+        "4203",
+        "5041"
+      ]
+    },
+    "2022": {
+      "municipality_rows_in_file": 472,
+      "with_denominator": 356,
+      "with_denominator_klass": 355,
+      "klass_municipalities_in_structure": 356,
+      "klass_codes_without_denominator": [
+        "0301"
+      ]
+    },
+    "2023": {
+      "municipality_rows_in_file": 472,
+      "with_denominator": 356,
+      "with_denominator_klass": 355,
+      "klass_municipalities_in_structure": 356,
+      "klass_codes_without_denominator": [
+        "0301"
+      ]
+    },
+    "2024": {
+      "municipality_rows_in_file": 357,
+      "with_denominator": 357,
+      "with_denominator_klass": 357,
+      "klass_municipalities_in_structure": 357,
+      "klass_codes_without_denominator": []
+    },
+    "2025": {
+      "municipality_rows_in_file": 357,
+      "with_denominator": 357,
+      "with_denominator_klass": 357,
+      "klass_municipalities_in_structure": 357,
+      "klass_codes_without_denominator": []
+    }
+  },
+  "b_identity_2022_vs_2023_13227": {
+    "Person- og varebiler kommunen selv eier (antall)": {
+      "rows": 492,
+      "identical_rows": 492,
+      "all_identical": true
+    },
+    "Nullutslippsperson- og varebiler kommunen selv eier (antall)": {
+      "rows": 492,
+      "identical_rows": 492,
+      "all_identical": true
+    },
+    "Andel nullutslippskjøretøy av totalt antall person- og varebiler kommunen eier (prosent)": {
+      "rows": 492,
+      "identical_rows": 492,
+      "all_identical": true
+    },
+    "all_three_columns": {
+      "rows": 492,
+      "identical_rows": 492,
+      "all_identical": true
+    }
+  },
+  "b_municipalities_in_2020_structure": 356,
+  "b_share_consistency_pre_period": {
+    "max_abs_diff_computed_vs_ssb_share_pp": 0.5,
+    "n_cells_compared": 2400,
+    "n_cells_ssb_share_present_but_counts_missing_or_zero_fleet": 92
+  },
+  "b_fleet_size_2021": {
+    "n": 350,
+    "p10": 4.0,
+    "p50": 15.0,
+    "p90": 67.10000000000002,
+    "mean": 32.831428571428575,
+    "min": 1.0,
+    "max": 587.0,
+    "share_lt_10": 0.31142857142857144,
+    "n_lt_10": 109,
+    "share_lt_20": 0.5657142857142857,
+    "n_zero": 0
+  },
+  "b_fleet_size_2018": {
+    "n": 345,
+    "p10": 4.0,
+    "p50": 14.0,
+    "p90": 58.0,
+    "share_lt_10": 0.336231884057971
+  },
+  "b_pooled_ze_share_pre_period": {
+    "2015": {
+      "n_municipalities": 330,
+      "fleet_total": 6991.0,
+      "ze_total": 374.0,
+      "pooled_share_pct": 5.349735374052353
+    },
+    "2018": {
+      "n_municipalities": 345,
+      "fleet_total": 9535.0,
+      "ze_total": 711.0,
+      "pooled_share_pct": 7.45673833245936
+    },
+    "2021": {
+      "n_municipalities": 350,
+      "fleet_total": 11491.0,
+      "ze_total": 2028.0,
+      "pooled_share_pct": 17.648594552258288
+    }
+  },
+  "c_crosswalk_2020_to_2024": {
+    "n_2020_municipalities": 356,
+    "n_2024_municipalities": 357,
+    "one_to_one_by_territory_n": 355,
+    "one_to_one_same_code_n": 242,
+    "one_to_one_code_changed_n": 113,
+    "code_changed_note": "county reorganisation: Viken 30xx -> 31/32/33xx, Vestfold og Telemark 38xx -> 39/40xx, Troms og Finnmark 54xx -> 55/56xx",
+    "not_one_to_one": {
+      "1507": [
+        "1508",
+        "1580"
+      ]
+    },
+    "not_one_to_one_note": "1507 Aalesund (2020 structure, incl. former Haram) -> 1508 Aalesund + 1580 Haram (re-split 2024-01-01)",
+    "one_to_one_with_boundary_adjustment_in_2024": {
+      "1108": "Sandnes (border with 1130 Strand)",
+      "1130": "Strand (border with 1108 Sandnes)",
+      "1825": "Grane (border with 1826 Hattfjelldal)",
+      "1826": "Hattfjelldal (border with 1825 Grane)"
+    },
+    "method": "KLASS 131 change tables 1012 (2022-2020), 1013 (2023-2022), 2490 (2024-2023), composed; codes absent from a change table treated as unchanged; boundary adjustments appear only in the KLASS change-log text"
+  },
+  "e_i_sd_of_change_in_share": [
+    {
+      "years": "2015->2018",
+      "n": 325,
+      "mean_change_pp_unweighted": 1.2150924969890144,
+      "sd_change_pp_unweighted": 9.45269278532125,
+      "mean_change_pp_weighted_by_start_fleet": 1.8488042652399024,
+      "sd_change_pp_weighted_by_start_fleet": 12.229283919431431,
+      "weights": "owned cars+vans in the start year"
+    },
+    {
+      "years": "2018->2021",
+      "n": 344,
+      "mean_change_pp_unweighted": 5.47253783917008,
+      "sd_change_pp_unweighted": 11.345327698427948,
+      "mean_change_pp_weighted_by_start_fleet": 8.307752731192345,
+      "sd_change_pp_weighted_by_start_fleet": 11.866869840098321,
+      "weights": "owned cars+vans in the start year"
+    }
+  ],
+  "e_ii_dose_construction": {
+    "definition": "dose_i = 100 - zero-emission share (%) of the local stock of passenger cars + vans in 2018; zero-emission = fuel 'El.' in SSB table 07849 (hydrogen not separable; plug-in hybrids not included); all 7 'type kjoring' categories; 2018-structure units summed into 2020-structure municipalities via KLASS 131",
+    "n_2020_municipalities_with_dose": 351,
+    "n_excluded": 5,
+    "excluded": {
+      "1806": "component 2018 unit split across two 2020 municipalities: 1850",
+      "1875": "component 2018 unit split across two 2020 municipalities: 1850",
+      "5055": "component 2018 unit split across two 2020 municipalities: 5012",
+      "5056": "component 2018 unit split across two 2020 municipalities: 5012",
+      "5059": "component 2018 unit split across two 2020 municipalities: 5012"
+    }
+  },
+  "e_ii_dose_stats": {
+    "n": 351,
+    "mean": 97.01626517218436,
+    "sd": 3.063683994807867,
+    "p10": 92.4187725631769,
+    "p90": 99.48216340621404,
+    "min": 79.09414305679076,
+    "max": 100.0,
+    "mean_weighted_by_2018_municipal_fleet": 96.11146337333324,
+    "sd_weighted_by_2018_municipal_fleet": 2.9688874074955405,
+    "ze_share_of_stock_2018_mean_pct": 2.983734827815631
+  },
+  "e_iii_placebo_2018_to_2021": {
+    "label": "main: all vehicle-use types",
+    "n": 339,
+    "n_clusters_county2020": 10,
+    "dependent_variable": "share_2021 - share_2018 (percentage points), municipal fleet",
+    "regressor": "dose (pp)",
+    "weights": "owned cars+vans 2018",
+    "coef": -0.44217158893925596,
+    "se_hc1": 0.3229174682667298,
+    "se_cluster_county2020": 0.327459245519356,
+    "t_hc1": -1.369302166626744,
+    "t_cluster": -1.350310290485047,
+    "intercept": 50.888069519320254,
+    "sensitivity_unweighted_coef": -0.34886850775931805,
+    "sensitivity_unweighted_se_hc1": 0.1983038765220026,
+    "outcome_mean_change_pp_weighted": 8.39069791783605,
+    "dose_sd_in_sample": 3.0813271703874907,
+    "permutation": {
+      "n_perm": 2000,
+      "seed": 45,
+      "coef_p2.5": -0.8163727298341175,
+      "coef_p97.5": 0.7769933093073456,
+      "coef_sd": 0.41045878449425666,
+      "two_sided_p_of_observed": 0.293
+    },
+    "note": "county2020 = first two digits of the 2020-structure municipal code"
+  },
+  "e_iii_placebo_2018_to_2021_egentransport_dose": {
+    "label": "sensitivity: dose from 'Egentransport' only",
+    "n": 339,
+    "n_clusters_county2020": 10,
+    "dependent_variable": "share_2021 - share_2018 (percentage points), municipal fleet",
+    "regressor": "dose (pp)",
+    "weights": "owned cars+vans 2018",
+    "coef": -0.41831275269735296,
+    "se_hc1": 0.3284758268423735,
+    "se_cluster_county2020": 0.33358416785264194,
+    "t_hc1": -1.2734963078366488,
+    "t_cluster": -1.2539946226768748,
+    "intercept": 48.587142647452865,
+    "sensitivity_unweighted_coef": -0.3415710183043101,
+    "sensitivity_unweighted_se_hc1": 0.19799418845600283,
+    "outcome_mean_change_pp_weighted": 8.39069791783605,
+    "dose_sd_in_sample": 3.0938792701141034,
+    "permutation": {
+      "n_perm": 2000,
+      "seed": 45,
+      "coef_p2.5": -0.8135928974113441,
+      "coef_p97.5": 0.7706057708183898,
+      "coef_sd": 0.40882663106277356,
+      "two_sided_p_of_observed": 0.318
+    },
+    "note": "county2020 = first two digits of the 2020-structure municipal code"
+  }
+}
