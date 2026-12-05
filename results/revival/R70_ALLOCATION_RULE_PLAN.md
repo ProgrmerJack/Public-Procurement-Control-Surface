@@ -102,3 +102,33 @@ cap, 51 of them in large central metro counties.
 * Not adjusted for: the truncation of large districts' requests by the 25-bus cap (which understates what a
   ranked rule could do), within-class differences, and how districts would have applied under another rule.
 * Sample note: the additionality ratios here use the 368 / 917 sample; R69 will restate them on the main sample.
+
+## Independent re-creation and attack (second analyst, 2026-12-05); corrections to the Result above
+* **Reproduces exactly**: classed applications, requests, the five rules and their ratios, with an independently
+  written waitlist parse. On the main sample (372 / 889) the additionality ratio for large central metro is 0.87
+  (0.90 above) and the adjusted ratios are 2.25 (rule 3) and 1.67 (rule 4), against 2.31 and 1.68.
+* **Corrections to my wording, accepted:**
+  * "31%" for priority applicants in large central metro is 30% (0.305).
+  * "The first two rows reproduce the reviewer's figures" should say three rows.
+  * "No bus would have gone to rural priority districts" is wrong: about 15% of rule 4's buses go to districts
+    flagged rural that lie in metropolitan counties. What is true: no bus goes to non-core counties, and 263
+    priority districts selected as run (small-metro, micropolitan and non-core) would receive nothing; about 259
+    priority districts would be served instead of 358.
+  * The 93% priority share uses the May 2022 list; counting self-certified districts as the agency does, it is
+    98.8% as run and about 66% under a plain lottery.
+* **Like for like.** The as-run allocation (38,302) lies within one random draw of the proportional-among-priority
+  expectation (36,687): 2,000 simulated whole-application draws give a mean of 36,692, a 95% range of
+  33,683–39,682, and 14.5% of draws at or above the realised value.
+* **Rule 4 is a fractional allocation** (the marginal class, medium metro, receives 39% of its requests). Its ratio
+  to rule 1 is 1.60 with average-2017 values, 1.76 with 2005 values, 1.70 with 2010 values, 1.62 with mixed awards
+  at their minimum, 1.66–1.79 with other sources for the priority flag.
+* **The values are rough for any one district.** The valuation reports district values from about USD 503,300 to
+  below zero, and USD 11,200 to 135,500 within large metropolitan areas; it excludes exposure on the bus, which it
+  says matters most in rural areas; 38% of small-metro requests come from rural-locale districts valued at the
+  metro average.
+* **The comparison holds buses fixed, not dollars**; non-priority rebates are smaller per bus, so rules that shift
+  buses to non-priority districts would buy more buses for the same money.
+* **Where I do not follow the analyst.** It would delete "the loss comes from drawing at random among priority
+  applicants", because the as-run allocation is within noise of a random draw. That is the point of the sentence,
+  not a reason to cut it: the allocation as run is what a random draw yields, and a ranked rule would yield 1.6
+  times as much. I keep the claim, reworded that way in the summary.
