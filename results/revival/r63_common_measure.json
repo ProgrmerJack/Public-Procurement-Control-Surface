@@ -1,0 +1,1042 @@
+{
+ "plan": "results/revival/R63_COMMON_MEASURE_PLAN.md",
+ "run_date": "2026-12-05",
+ "definitions": {
+  "headroom": "required or intended share minus share without the instrument (pp)",
+  "delivered": "share with minus share without, from the case's own design (pp)",
+  "share_closed": "delivered / headroom; undefined where headroom <= 0",
+  "interval_95": "estimate +/- 1.96 x stored SE; divided by headroom for share closed"
+ },
+ "not_claimed": "no pooled effect across cases; tonnes only where stored, labelled measured or modelled",
+ "regen_dir_used": "/tmp/claude-0/s/850753382021/scratchpad/mirror/repo/results/revival",
+ "rows": [
+  {
+   "id": "school_bus_2022",
+   "case": "US electric school buses 2022 (R54b)",
+   "instrument": "federal rebate awarded by lottery (Clean School Bus, 2022 round)",
+   "outcome": "share of prioritised school districts with at least one electric-bus-era bus delivered or operating by end-2025 (all funding sources), percent of districts",
+   "required_or_intended_share_pct": 100.0,
+   "required_basis": "100% of selected districts with at least one bus delivered or operating",
+   "share_without_pct": 8.0,
+   "without_basis": "non-selected prioritised districts (N=917); levels, all prioritised districts in the sheet",
+   "share_with_pct": 84.0,
+   "with_basis": "selected districts (N=368); same outcome",
+   "headroom_pp": 92.0,
+   "delivered_pp": 76.17,
+   "delivered_basis": "winner minus loser, state fixed effects, informative states (N=1,282)",
+   "share_closed": 0.828,
+   "delivered_se_pp": 3.33,
+   "interval_95": {
+    "delivered_pp": [
+     69.64,
+     82.7
+    ],
+    "share_closed": [
+     0.757,
+     0.898
+    ]
+   },
+   "interval_basis": "estimate +/- 1.96 x state-clustered SE from r54b (headroom treated as fixed)",
+   "diff_levels_pp": 76.0,
+   "design": "randomised (lottery); intention to treat",
+   "grade": "A",
+   "grade_note": "balance borderline (cluster-Wald p 0.09; randomisation p 0.52)",
+   "tonnes_effect": null,
+   "tonnes_label": null,
+   "tonnes_note": "no tonnes stored for the bus case (plan: none)",
+   "source": "results/revival/r54b_school_bus_itt.json",
+   "source_keys": [
+    "outcomes.levels_all_in_sheet_prioritised",
+    "outcomes.differences_state_FE_informative_states[all_delivered_or_operating|share_with_ge1]"
+   ],
+   "script": "scripts/revival/r54b_school_bus_itt.py",
+   "reproduced": true,
+   "reproduction": [
+    {
+     "number": "with = selected, share with >=1 bus delivered or operating",
+     "file": "r54b_school_bus_itt.json",
+     "stored": 0.8397,
+     "regenerated": 0.8397,
+     "status": "exact"
+    },
+    {
+     "number": "without = non-selected prioritised",
+     "file": "r54b_school_bus_itt.json",
+     "stored": 0.0796,
+     "regenerated": 0.0796,
+     "status": "exact"
+    },
+    {
+     "number": "difference, state-FE informative states",
+     "file": "r54b_school_bus_itt.json",
+     "stored": 0.7617,
+     "regenerated": 0.7617,
+     "status": "exact"
+    },
+    {
+     "number": "state-clustered SE of the difference",
+     "file": "r54b_school_bus_itt.json",
+     "stored": 0.0333,
+     "regenerated": 0.0333,
+     "status": "exact"
+    }
+   ],
+   "plotted": true
+  },
+  {
+   "id": "norway_ferries",
+   "case": "Norwegian ferries (R25-R31)",
+   "instrument": "low/zero-emission requirement in ferry tenders (post-2015)",
+   "outcome": "battery share of car-ferry energy (MarU car-ferry segment 400-4,999 GT, non-transit), percent of energy; municipality ITT",
+   "required_or_intended_share_pct": 100.0,
+   "required_basis": "R35 stored target (100% of energy)",
+   "share_without_pct": 9.49,
+   "without_basis": "pre-requirement level of the treated municipalities (stored); the counterfactual change comes from not-yet and never-treated municipalities",
+   "share_with_pct": null,
+   "with_basis": "post-period level not stored; delivered = staggered DiD difference",
+   "headroom_pp": 90.51,
+   "delivered_pp": 20.11,
+   "delivered_basis": "staggered DiD (R30 MarU decomposition, ITT), pp of energy",
+   "share_closed": 0.222,
+   "delivered_se_pp": 3.71,
+   "interval_95": {
+    "delivered_pp": [
+     12.84,
+     27.38
+    ],
+    "share_closed": [
+     0.142,
+     0.303
+    ]
+   },
+   "interval_basis": "estimate +/- 1.96 x municipality-clustered SE stored in r30 (headroom treated as fixed)",
+   "design": "staggered contract dates; six heterogeneity-robust estimators agree on the CO2e outcome (-0.27 to -0.31 log)",
+   "grade": "B",
+   "grade_note": "outcome for tonnes is modelled (AIS-based)",
+   "tonnes_effect": {
+    "passenger_ship_CO2e_ITT_pct": {
+     "twfe": -23.7,
+     "imputation": -26.2,
+     "stacked": -24.8,
+     "lpdid": -25.5
+    },
+    "tonnes_avoided_kt_per_year": {
+     "twfe": 175.8,
+     "imputation": 194.2,
+     "stacked": 183.7
+    }
+   },
+   "tonnes_label": "modelled",
+   "tonnes_note": "municipal passenger-ship CO2e from the AIS-based Miljodirektoratet/MarU model; kt/yr = ITT estimate x pre-treatment CO2e of the 79 treated municipalities (R31)",
+   "source": "results/revival/r35_delivery_measures.csv (cell 7), r30_ferry_hardening.json, r27_ferry_robust.json, r31_ferry_cost_per_tonne.json",
+   "source_keys": [
+    "r35 cell 7",
+    "r30.maru_decomposition.itt.bshare",
+    "r30.maru_decomposition.itt.pre_mean_battery_share_treated",
+    "r27.mdir_itt",
+    "r31.tonnes_avoided_kt_per_year"
+   ],
+   "script": "scripts/revival/r30_ferry_hardening.py; r27_ferry_robust_estimators.py; r31_ferry_cost_per_tonne.py; r35_delivery_measures.py",
+   "reproduced": true,
+   "reproduction": [
+    {
+     "number": "battery share of car-ferry energy, ITT (pp)",
+     "file": "r30_ferry_hardening.json",
+     "stored": 20.1113,
+     "regenerated": 20.1113,
+     "status": "exact"
+    },
+    {
+     "number": "its SE",
+     "file": "r30_ferry_hardening.json",
+     "stored": 3.7084,
+     "regenerated": 3.7084,
+     "status": "exact"
+    },
+    {
+     "number": "pre-rule battery share, treated",
+     "file": "r30_ferry_hardening.json",
+     "stored": 9.49,
+     "regenerated": 9.49,
+     "status": "exact"
+    },
+    {
+     "number": "R35 cell 7 delta",
+     "file": "r35_delivery_measures.csv",
+     "stored": 20.11,
+     "regenerated": 20.11,
+     "status": "exact"
+    },
+    {
+     "number": "R27 ITT TWFE log passenger CO2e",
+     "file": "r27_ferry_robust.json",
+     "stored": -0.271,
+     "regenerated": -0.271,
+     "status": "exact"
+    },
+    {
+     "number": "R27 ITT imputation",
+     "file": "r27_ferry_robust.json",
+     "stored": -0.3042,
+     "regenerated": -0.3042,
+     "status": "exact"
+    },
+    {
+     "number": "R27 ITT stacked",
+     "file": "r27_ferry_robust.json",
+     "stored": -0.2851,
+     "regenerated": -0.2851,
+     "status": "exact"
+    },
+    {
+     "number": "R31 tonnes avoided kt/yr (3 estimators)",
+     "file": "r31_ferry_cost_per_tonne.json",
+     "stored": {
+      "twfe": 175.8,
+      "imputation": 194.2,
+      "stacked": 183.7
+     },
+     "regenerated": {
+      "twfe": 175.8,
+      "imputation": 194.2,
+      "stacked": 183.7
+     },
+     "status": "exact"
+    },
+    {
+     "number": "R30b Callaway-Sant'Anna never-treated (text block)",
+     "file": "r30b_cs.json",
+     "stored": "==============================================================================\n Aggregate Treatment Effects\n==============================================================================\n\n Overall ATT:\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502     ATT \u2502 Std. Error \u2502 [95% Conf. Interval]   \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 -0.3052 \u2502     0.0704 \u2502 [ -0.4432,  -0.1672] * \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n------------------------------------------------------------------------------\n Signif. codes: '*' confidence band does not cover 0\n\n------------------------------------------------------------------------------\n Data Info\n------------------------------------------------------------------------------\n Control Group: Never Treated\n Anticipation Periods: 0\n\n------------------------------------------------------------------------------\n Estimation Details\n------------------------------------------------------------------------------\n Estimation Method: Doubly Robust\n\n------------------------------------------------------------------------------\n Inference\n------------------------------------------------------------------------------\n Significance level: 0.05\n Analytical standard errors\n==============================================================================\n Reference: Callaway and Sant'Anna (2021)",
+     "regenerated": "==============================================================================\n Aggregate Treatment Effects\n==============================================================================\n\n Overall ATT:\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502     ATT \u2502 Std. Error \u2502 [95% Conf. Interval]   \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 -0.3052 \u2502     0.0704 \u2502 [ -0.4432,  -0.1672] * \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n------------------------------------------------------------------------------\n Signif. codes: '*' confidence band does not cover 0\n\n------------------------------------------------------------------------------\n Data Info\n------------------------------------------------------------------------------\n Control Group: Never Treated\n Anticipation Periods: 0\n\n------------------------------------------------------------------------------\n Estimation Details\n------------------------------------------------------------------------------\n Estimation Method: Doubly Robust\n\n------------------------------------------------------------------------------\n Inference\n------------------------------------------------------------------------------\n Significance level: 0.05\n Analytical standard errors\n==============================================================================\n Reference: Callaway and Sant'Anna (2021)",
+     "status": "exact"
+    }
+   ],
+   "plotted": true
+  },
+  {
+   "id": "us_federal_fleet",
+   "case": "US federal fleet (R28), EO 14057 imposed Dec 2021, revoked Jan 2025",
+   "instrument": "executive order requiring zero-emission light-duty acquisitions",
+   "outcome": "zero-emission share (battery electric + plug-in hybrid + fuel cell) of federal vehicle acquisitions, excluding the Postal Service, percent of acquisitions per fiscal year",
+   "required_or_intended_share_pct": 100.0,
+   "required_basis": "100% of light-duty acquisitions zero-emission; memo R28: 'a 100% light-duty acquisition target'; order of Dec 2021 (memo). The target year (FY2027) is recorded in results/revival/slack_atlas.csv, not in the memo",
+   "share_without_pct": null,
+   "without_basis": "no comparison group; the series is shown before, during and after the order",
+   "share_with_pct": null,
+   "with_basis": null,
+   "headroom_pp": null,
+   "delivered_pp": null,
+   "share_closed": null,
+   "delivered_se_pp": null,
+   "interval_95": null,
+   "interval_basis": null,
+   "left_out": {
+    "reason": "the stored baseline and delivered change do not reproduce: r35 cell 10 hard-codes baseline 0.3% (FY2021) and delivered +14.1 pp; rebuilding the series from the stored panel gives FY2021 = 0.65% and FY2023 = 14.42% (FY2022-FY2025 match the memo to one decimal, FY2021 does not); the script that produced 0.3 and 14.1 is not in the repository, so the discrepancy cannot be traced",
+    "stored_not_reproduced": {
+     "baseline_pp": 0.3,
+     "delivered_pp": 14.1,
+     "headroom_pp": 99.7,
+     "share_closed": 0.141
+    }
+   },
+   "acquisitions_share_excl_usps_by_fy": {
+    "2019": {
+     "zev_acquisitions": 363.0,
+     "all_acquisitions": 46769.0,
+     "share_pct": 0.78,
+     "all_agency_total_acquisitions": 50830.0,
+     "memo_value_pct": null,
+     "matches_memo_to_1dp": null
+    },
+    "2020": {
+     "zev_acquisitions": 295.0,
+     "all_acquisitions": 38976.0,
+     "share_pct": 0.76,
+     "all_agency_total_acquisitions": 49315.0,
+     "memo_value_pct": null,
+     "matches_memo_to_1dp": null
+    },
+    "2021": {
+     "zev_acquisitions": 257.0,
+     "all_acquisitions": 39374.0,
+     "share_pct": 0.65,
+     "all_agency_total_acquisitions": 55818.0,
+     "memo_value_pct": 0.3,
+     "matches_memo_to_1dp": false
+    },
+    "2022": {
+     "zev_acquisitions": 920.0,
+     "all_acquisitions": 27909.0,
+     "share_pct": 3.3,
+     "all_agency_total_acquisitions": 38411.0,
+     "memo_value_pct": 3.3,
+     "matches_memo_to_1dp": true
+    },
+    "2023": {
+     "zev_acquisitions": 6124.0,
+     "all_acquisitions": 42480.0,
+     "share_pct": 14.42,
+     "all_agency_total_acquisitions": 57915.0,
+     "memo_value_pct": 14.4,
+     "matches_memo_to_1dp": true
+    },
+    "2024": {
+     "zev_acquisitions": 6511.0,
+     "all_acquisitions": 49857.0,
+     "share_pct": 13.06,
+     "all_agency_total_acquisitions": 75047.0,
+     "memo_value_pct": 13.1,
+     "matches_memo_to_1dp": true
+    },
+    "2025": {
+     "zev_acquisitions": 847.0,
+     "all_acquisitions": 35703.0,
+     "share_pct": 2.37,
+     "all_agency_total_acquisitions": 43705.0,
+     "memo_value_pct": 2.4,
+     "matches_memo_to_1dp": true
+    }
+   },
+   "acquisitions_series_note": "rebuilt from the stored GSA panel (table 5-4); no stored result file holds this series; all-agency FY2023 total 57,915 equals the official total cited in the memo",
+   "fleet_zev_share_pct": {
+    "FY2021": 0.64,
+    "FY2025": 3.88
+   },
+   "fleet_note": "stock share of the fleet, r28_federal_zev_delivery.json (BEV+PHEV+FCEV incl. low-speed EVs)",
+   "us_market_share_alongside": null,
+   "market_share_note": "no US zero-emission market share is stored in the repository; not looked up",
+   "design": "before, during, after; no comparison group",
+   "grade": "C",
+   "grade_note": "no comparison group; Postal Service excluded because it bought with its own funding (memo)",
+   "tonnes_effect": null,
+   "tonnes_label": null,
+   "tonnes_note": "no tonnes stored; the memo claims vehicles and electricity, not tonnes",
+   "source": "results/revival/r28_federal_zev_delivery.json; $ZD/us_ffr_panel/ffr_agency_year.parquet (acquisitions); ANALYSIS_MEMO.md R28; r35_delivery_measures.csv cell 10",
+   "source_keys": [
+    "r28.federal_totals",
+    "panel table=acquisitions"
+   ],
+   "script": "scripts/revival/us/r28b_federal_zev_delivery.py; r28_federal_fleet_panel.py",
+   "reproduced": false,
+   "reproduced_note": "fleet totals reproduce exactly; the acquisitions shares reproduce for FY2022-FY2025 only; the baseline and delivered change used in r35 do not (see left_out)",
+   "reproduction": [
+    {
+     "number": "R28b federal fleet totals FY2011-FY2025 (incl. ZEV share of fleet)",
+     "file": "r28_federal_zev_delivery.json",
+     "stored": {
+      "2011": {
+       "fleet": 659858.0,
+       "bev": 3941.0,
+       "phev": 9.0,
+       "zev": 3950.0,
+       "petro": 399317170.0,
+       "electricity": 89863.0,
+       "gasoline": 321065651.0,
+       "zev_share": 0.006,
+       "petro_per_vehicle": 605.2,
+       "elec_per_bev": 22.8
+      },
+      "2012": {
+       "fleet": 454623.0,
+       "bev": 3979.0,
+       "phev": 167.0,
+       "zev": 4146.0,
+       "petro": 375317659.0,
+       "electricity": 85443.0,
+       "gasoline": 302089296.0,
+       "zev_share": 0.0091,
+       "petro_per_vehicle": 825.6,
+       "elec_per_bev": 21.5
+      },
+      "2013": {
+       "fleet": 635748.0,
+       "bev": 3848.0,
+       "phev": 509.0,
+       "zev": 4357.0,
+       "petro": 362407269.0,
+       "electricity": 87718.0,
+       "gasoline": 295075647.0,
+       "zev_share": 0.0069,
+       "petro_per_vehicle": 570.0,
+       "elec_per_bev": 22.8
+      },
+      "2014": {
+       "fleet": 633851.0,
+       "bev": 4023.0,
+       "phev": 622.0,
+       "zev": 4645.0,
+       "petro": 361251467.0,
+       "electricity": 141712.0,
+       "gasoline": 296083128.0,
+       "zev_share": 0.0073,
+       "petro_per_vehicle": 569.9,
+       "elec_per_bev": 35.2
+      },
+      "2015": {
+       "fleet": 640304.0,
+       "bev": 3896.0,
+       "phev": 760.0,
+       "zev": 4656.0,
+       "petro": 377151980.0,
+       "electricity": 196740.0,
+       "gasoline": 310415783.0,
+       "zev_share": 0.0073,
+       "petro_per_vehicle": 589.0,
+       "elec_per_bev": 50.5
+      },
+      "2016": {
+       "fleet": 661628.0,
+       "bev": 3476.0,
+       "phev": 595.0,
+       "zev": 4071.0,
+       "petro": 385395561.0,
+       "electricity": 85974.0,
+       "gasoline": 315039903.0,
+       "zev_share": 0.0062,
+       "petro_per_vehicle": 582.5,
+       "elec_per_bev": 24.7
+      },
+      "2017": {
+       "fleet": 640918.0,
+       "bev": 3449.0,
+       "phev": 70.0,
+       "zev": 3519.0,
+       "petro": 378328575.0,
+       "electricity": 64308.0,
+       "gasoline": 305977893.0,
+       "zev_share": 0.0055,
+       "petro_per_vehicle": 590.3,
+       "elec_per_bev": 18.6
+      },
+      "2018": {
+       "fleet": 644545.0,
+       "bev": 3337.0,
+       "phev": 1046.0,
+       "zev": 4383.0,
+       "petro": 365153615.7,
+       "electricity": 31310.2,
+       "gasoline": 307560670.0,
+       "zev_share": 0.0068,
+       "petro_per_vehicle": 566.5,
+       "elec_per_bev": 9.4
+      },
+      "2019": {
+       "fleet": 645047.0,
+       "bev": 3215.0,
+       "phev": 1260.0,
+       "zev": 4475.0,
+       "petro": 374463214.3,
+       "electricity": 39243.9,
+       "gasoline": 312172139.0,
+       "zev_share": 0.0069,
+       "petro_per_vehicle": 580.5,
+       "elec_per_bev": 12.2
+      },
+      "2020": {
+       "fleet": 657506.0,
+       "bev": 3170.0,
+       "phev": 1271.0,
+       "zev": 4441.0,
+       "petro": 364032373.2,
+       "electricity": 42486.4,
+       "gasoline": 297381512.0,
+       "zev_share": 0.0068,
+       "petro_per_vehicle": 553.7,
+       "elec_per_bev": 13.4
+      },
+      "2021": {
+       "fleet": 656724.0,
+       "bev": 2935.0,
+       "phev": 1285.0,
+       "zev": 4220.0,
+       "petro": 360006501.6,
+       "electricity": 37857.7,
+       "gasoline": 306815290.0,
+       "zev_share": 0.0064,
+       "petro_per_vehicle": 548.2,
+       "elec_per_bev": 12.9
+      },
+      "2022": {
+       "fleet": 656494.0,
+       "bev": 2909.0,
+       "phev": 1937.0,
+       "zev": 4846.0,
+       "petro": 371516713.1,
+       "electricity": 41838.1,
+       "gasoline": 311260688.0,
+       "zev_share": 0.0074,
+       "petro_per_vehicle": 565.9,
+       "elec_per_bev": 14.4
+      },
+      "2023": {
+       "fleet": 671078.0,
+       "bev": 4610.0,
+       "phev": 6110.0,
+       "zev": 10721.0,
+       "petro": 393043912.7,
+       "electricity": 97325.8,
+       "gasoline": 333743129.0,
+       "zev_share": 0.016,
+       "petro_per_vehicle": 585.7,
+       "elec_per_bev": 21.1
+      },
+      "2024": {
+       "fleet": 685888.0,
+       "bev": 9722.0,
+       "phev": 10441.0,
+       "zev": 20165.0,
+       "petro": 389722373.1,
+       "electricity": 219925.3,
+       "gasoline": 329466185.0,
+       "zev_share": 0.0294,
+       "petro_per_vehicle": 568.2,
+       "elec_per_bev": 22.6
+      },
+      "2025": {
+       "fleet": 688443.0,
+       "bev": 15615.0,
+       "phev": 11108.0,
+       "zev": 26725.0,
+       "petro": 392748129.4,
+       "electricity": 491747.5,
+       "gasoline": 321337520.0,
+       "zev_share": 0.0388,
+       "petro_per_vehicle": 570.5,
+       "elec_per_bev": 31.5
+      }
+     },
+     "regenerated": {
+      "2011": {
+       "fleet": 659858.0,
+       "bev": 3941.0,
+       "phev": 9.0,
+       "zev": 3950.0,
+       "petro": 399317170.0,
+       "electricity": 89863.0,
+       "gasoline": 321065651.0,
+       "zev_share": 0.006,
+       "petro_per_vehicle": 605.2,
+       "elec_per_bev": 22.8
+      },
+      "2012": {
+       "fleet": 454623.0,
+       "bev": 3979.0,
+       "phev": 167.0,
+       "zev": 4146.0,
+       "petro": 375317659.0,
+       "electricity": 85443.0,
+       "gasoline": 302089296.0,
+       "zev_share": 0.0091,
+       "petro_per_vehicle": 825.6,
+       "elec_per_bev": 21.5
+      },
+      "2013": {
+       "fleet": 635748.0,
+       "bev": 3848.0,
+       "phev": 509.0,
+       "zev": 4357.0,
+       "petro": 362407269.0,
+       "electricity": 87718.0,
+       "gasoline": 295075647.0,
+       "zev_share": 0.0069,
+       "petro_per_vehicle": 570.0,
+       "elec_per_bev": 22.8
+      },
+      "2014": {
+       "fleet": 633851.0,
+       "bev": 4023.0,
+       "phev": 622.0,
+       "zev": 4645.0,
+       "petro": 361251467.0,
+       "electricity": 141712.0,
+       "gasoline": 296083128.0,
+       "zev_share": 0.0073,
+       "petro_per_vehicle": 569.9,
+       "elec_per_bev": 35.2
+      },
+      "2015": {
+       "fleet": 640304.0,
+       "bev": 3896.0,
+       "phev": 760.0,
+       "zev": 4656.0,
+       "petro": 377151980.0,
+       "electricity": 196740.0,
+       "gasoline": 310415783.0,
+       "zev_share": 0.0073,
+       "petro_per_vehicle": 589.0,
+       "elec_per_bev": 50.5
+      },
+      "2016": {
+       "fleet": 661628.0,
+       "bev": 3476.0,
+       "phev": 595.0,
+       "zev": 4071.0,
+       "petro": 385395561.0,
+       "electricity": 85974.0,
+       "gasoline": 315039903.0,
+       "zev_share": 0.0062,
+       "petro_per_vehicle": 582.5,
+       "elec_per_bev": 24.7
+      },
+      "2017": {
+       "fleet": 640918.0,
+       "bev": 3449.0,
+       "phev": 70.0,
+       "zev": 3519.0,
+       "petro": 378328575.0,
+       "electricity": 64308.0,
+       "gasoline": 305977893.0,
+       "zev_share": 0.0055,
+       "petro_per_vehicle": 590.3,
+       "elec_per_bev": 18.6
+      },
+      "2018": {
+       "fleet": 644545.0,
+       "bev": 3337.0,
+       "phev": 1046.0,
+       "zev": 4383.0,
+       "petro": 365153615.7,
+       "electricity": 31310.2,
+       "gasoline": 307560670.0,
+       "zev_share": 0.0068,
+       "petro_per_vehicle": 566.5,
+       "elec_per_bev": 9.4
+      },
+      "2019": {
+       "fleet": 645047.0,
+       "bev": 3215.0,
+       "phev": 1260.0,
+       "zev": 4475.0,
+       "petro": 374463214.3,
+       "electricity": 39243.9,
+       "gasoline": 312172139.0,
+       "zev_share": 0.0069,
+       "petro_per_vehicle": 580.5,
+       "elec_per_bev": 12.2
+      },
+      "2020": {
+       "fleet": 657506.0,
+       "bev": 3170.0,
+       "phev": 1271.0,
+       "zev": 4441.0,
+       "petro": 364032373.2,
+       "electricity": 42486.4,
+       "gasoline": 297381512.0,
+       "zev_share": 0.0068,
+       "petro_per_vehicle": 553.7,
+       "elec_per_bev": 13.4
+      },
+      "2021": {
+       "fleet": 656724.0,
+       "bev": 2935.0,
+       "phev": 1285.0,
+       "zev": 4220.0,
+       "petro": 360006501.6,
+       "electricity": 37857.7,
+       "gasoline": 306815290.0,
+       "zev_share": 0.0064,
+       "petro_per_vehicle": 548.2,
+       "elec_per_bev": 12.9
+      },
+      "2022": {
+       "fleet": 656494.0,
+       "bev": 2909.0,
+       "phev": 1937.0,
+       "zev": 4846.0,
+       "petro": 371516713.1,
+       "electricity": 41838.1,
+       "gasoline": 311260688.0,
+       "zev_share": 0.0074,
+       "petro_per_vehicle": 565.9,
+       "elec_per_bev": 14.4
+      },
+      "2023": {
+       "fleet": 671078.0,
+       "bev": 4610.0,
+       "phev": 6110.0,
+       "zev": 10721.0,
+       "petro": 393043912.7,
+       "electricity": 97325.8,
+       "gasoline": 333743129.0,
+       "zev_share": 0.016,
+       "petro_per_vehicle": 585.7,
+       "elec_per_bev": 21.1
+      },
+      "2024": {
+       "fleet": 685888.0,
+       "bev": 9722.0,
+       "phev": 10441.0,
+       "zev": 20165.0,
+       "petro": 389722373.1,
+       "electricity": 219925.3,
+       "gasoline": 329466185.0,
+       "zev_share": 0.0294,
+       "petro_per_vehicle": 568.2,
+       "elec_per_bev": 22.6
+      },
+      "2025": {
+       "fleet": 688443.0,
+       "bev": 15615.0,
+       "phev": 11108.0,
+       "zev": 26725.0,
+       "petro": 392748129.4,
+       "electricity": 491747.5,
+       "gasoline": 321337520.0,
+       "zev_share": 0.0388,
+       "petro_per_vehicle": 570.5,
+       "elec_per_bev": 31.5
+      }
+     },
+     "status": "exact"
+    },
+    {
+     "number": "R28b dose-response",
+     "file": "r28_federal_zev_delivery.json",
+     "stored": {
+      "bev_sh": {
+       "b_per_pp": -0.0304,
+       "se": 0.0062
+      },
+      "phev_sh": {
+       "b_per_pp": -0.0098,
+       "se": 0.0072
+      },
+      "N": 482
+     },
+     "regenerated": {
+      "bev_sh": {
+       "b_per_pp": -0.0304,
+       "se": 0.0062
+      },
+      "phev_sh": {
+       "b_per_pp": -0.0098,
+       "se": 0.0072
+      },
+      "N": 482
+     },
+     "status": "exact"
+    },
+    {
+     "number": "R35 cell 10 delta (14.1) -- hard-coded in the script, not computed",
+     "file": "r35_delivery_measures.csv",
+     "stored": 14.1,
+     "regenerated": 14.1,
+     "status": "exact"
+    }
+   ],
+   "plotted": false
+  },
+  {
+   "id": "eu_cvd_buses",
+   "case": "EU Clean Vehicles Directive, buses (R35 cell 6, R38)",
+   "instrument": "national minimum shares of zero-emission buses in public purchases",
+   "outcome": "zero-emission share of new bus and coach registrations (Eurostat; coaches included), percent of registrations",
+   "required_or_intended_share_pct": 19.57,
+   "required_basis": "R35 stored target: mean of the 27 countries' zero-emission minimum (half the clean-bus target)",
+   "share_without_pct": 5.2,
+   "without_basis": "EU27 level 2019-20 (pre-rule); counterfactual change taken from Switzerland (one comparison country, all registrations)",
+   "share_with_pct": 14.63,
+   "with_basis": "EU27 level 2022-24 (stored base + stored change)",
+   "headroom_pp": 14.37,
+   "delivered_pp": -8.94,
+   "delivered_basis": "EU27 change minus Switzerland's change (R35 definition)",
+   "share_closed": -0.622,
+   "delivered_se_pp": null,
+   "interval_95": null,
+   "interval_basis": "none: R35 stores no SE (one comparison country). The range -15.5 to -0.9 pp drawn in R39 comes from an R38 sensitivity over comparison sets that has no stored output and could not be re-derived; left out",
+   "interval_left_out": {
+    "stored_range_pp": [
+     -15.5,
+     -0.9
+    ],
+    "where_recorded": "ANALYSIS_MEMO.md R38 entry and hard-coded in scripts/revival/r39_headroom_figure.py",
+    "reason": "no stored result file or script computes it"
+   },
+   "design": "EU27 against non-EU countries; the sign depends on the comparison set (R38)",
+   "grade": "slack case (plan grade)",
+   "grade_note": "stored class: binding; R38: no differential delivery against comparison at the same headroom",
+   "tonnes_effect": null,
+   "tonnes_label": null,
+   "tonnes_note": "no tonnes stored",
+   "source": "results/revival/r35_delivery_measures.csv (cell 6), r35_delivery_measures.json (cvd), r38_unit_headroom.json",
+   "source_keys": [
+    "r35 cell 6",
+    "r35.cvd"
+   ],
+   "script": "scripts/revival/r35_delivery_measures.py; r38_unit_headroom.py",
+   "reproduced": true,
+   "reproduction": [
+    {
+     "number": "R35 cell 6 delta (EU27 vs Switzerland)",
+     "file": "r35_delivery_measures.csv",
+     "stored": -8.94,
+     "regenerated": -8.94,
+     "status": "exact"
+    },
+    {
+     "number": "R35 cell 6 baseline",
+     "file": "r35_delivery_measures.csv",
+     "stored": 5.2,
+     "regenerated": 5.2,
+     "status": "exact"
+    },
+    {
+     "number": "R35 cell 6 headroom",
+     "file": "r35_delivery_measures.csv",
+     "stored": 14.37,
+     "regenerated": 14.37,
+     "status": "exact"
+    },
+    {
+     "number": "R38 CVD unit-level summary",
+     "file": "r38_unit_headroom.json",
+     "stored": {
+      "n_treated": 27,
+      "n_comparison": 13,
+      "n_treated_slack": 2,
+      "n_treated_binding": 25,
+      "slope_comparison": -2.358,
+      "slope_comparison_se": 1.174,
+      "slope_difference_treated_minus_comparison": 2.472,
+      "slope_difference_se": 1.19,
+      "slack_treated_mean_change_pp": -6.06,
+      "slack_treated_mean_headroom_pp": -19.79,
+      "binding_treated_minus_comparison_pp": 6.66,
+      "binding_se": 2.89,
+      "binding_treated_mean_change_pp": 10.85,
+      "binding_treated_mean_headroom_pp": 17.22
+     },
+     "regenerated": {
+      "n_treated": 27,
+      "n_comparison": 13,
+      "n_treated_slack": 2,
+      "n_treated_binding": 25,
+      "slope_comparison": -2.358,
+      "slope_comparison_se": 1.174,
+      "slope_difference_treated_minus_comparison": 2.472,
+      "slope_difference_se": 1.19,
+      "slack_treated_mean_change_pp": -6.06,
+      "slack_treated_mean_headroom_pp": -19.79,
+      "binding_treated_minus_comparison_pp": 6.66,
+      "binding_se": 2.89,
+      "binding_treated_mean_change_pp": 10.85,
+      "binding_treated_mean_headroom_pp": 17.22
+     },
+     "status": "exact"
+    }
+   ],
+   "plotted": true
+  },
+  {
+   "id": "california_state_fleet",
+   "case": "California state fleet (R35 cell 40)",
+   "instrument": "state purchase requirement for zero-emission light-duty vehicles (escalator)",
+   "outcome": "zero-emission share of light-duty state-fleet purchases, percent of purchases, enforced years FY17/18-FY18/19",
+   "required_or_intended_share_pct": 17.5,
+   "required_basis": "mean required share, FY17/18 and FY18/19 (R35 'required')",
+   "share_without_pct": 32.8,
+   "without_basis": "linear pre-rule trend (FY14/15-FY16/17) forecast, mean of the two enforced years",
+   "share_with_pct": 32.0,
+   "with_basis": "actual share, mean of the two enforced years",
+   "headroom_pp": -15.3,
+   "headroom_basis": "R39 definition: mean required minus trend forecast (R35 stores none)",
+   "delivered_pp": -0.83,
+   "delivered_basis": "actual minus trend forecast (R35 mean gap)",
+   "share_closed": null,
+   "share_closed_note": "undefined: headroom <= 0 (slack)",
+   "delivered_se_pp": null,
+   "interval_95": null,
+   "interval_basis": "none stored (3 pre-years; R40: residual SD 0.8 pp)",
+   "design": "against the pre-rule trend",
+   "grade": "slack case",
+   "grade_note": "stored class: slack; requirement below practice",
+   "tonnes_effect": null,
+   "tonnes_label": null,
+   "tonnes_note": "no tonnes stored",
+   "source": "results/revival/r35_delivery_measures.csv (cell 40), r35_delivery_measures.json (ca_fleet)",
+   "source_keys": [
+    "r35 cell 40",
+    "r35.ca_fleet"
+   ],
+   "script": "scripts/revival/r35_delivery_measures.py",
+   "reproduced": true,
+   "reproduction": [
+    {
+     "number": "R35 CA state fleet (trend, actual, required)",
+     "file": "r35_delivery_measures.json",
+     "stored": {
+      "pre_trend_slope_pp_per_year": 5.0,
+      "forecast": [
+       30.3,
+       35.3
+      ],
+      "actual": [
+       30,
+       34
+      ],
+      "required": [
+       15,
+       20
+      ],
+      "mean_gap_pp": -0.83
+     },
+     "regenerated": {
+      "pre_trend_slope_pp_per_year": 5.0,
+      "forecast": [
+       30.3,
+       35.3
+      ],
+      "actual": [
+       30,
+       34
+      ],
+      "required": [
+       15,
+       20
+      ],
+      "mean_gap_pp": -0.83
+     },
+     "status": "exact"
+    },
+    {
+     "number": "R35 cell 40 delta",
+     "file": "r35_delivery_measures.csv",
+     "stored": -0.83,
+     "regenerated": -0.83,
+     "status": "exact"
+    }
+   ],
+   "plotted": true
+  },
+  {
+   "id": "connecticut",
+   "case": "Connecticut transit buses (R35 cell 37)",
+   "instrument": "state purchase rule: no diesel transit bus purchases from 2024 (repealed 2026, memo R35-R37)",
+   "outcome": "non-diesel share of buses acquired (NTD; manufacture year as acquisition year), percent of buses, CTtransit divisions",
+   "required_or_intended_share_pct": 100.0,
+   "required_basis": "R35 stored target",
+   "share_without_pct": 52.6,
+   "without_basis": "treated agencies' pre-rule level (3 model years before); counterfactual change from the comparison agencies",
+   "share_with_pct": 100.0,
+   "with_basis": "treated agencies' post-rule level (56 buses), stored",
+   "headroom_pp": 47.4,
+   "delivered_pp": 51.64,
+   "delivered_basis": "DiD coefficient (R35)",
+   "share_closed": 1.089,
+   "delivered_se_pp": 16.13,
+   "interval_95": {
+    "delivered_pp": [
+     20.03,
+     83.25
+    ],
+    "share_closed": [
+     0.422,
+     1.756
+    ]
+   },
+   "interval_basis": "estimate +/- 1.96 x agency-clustered SE stored in R35 (headroom treated as fixed); placebo p 0.0115",
+   "design": "difference-in-differences against 76 agencies in states without a purchase statute, model years from 2024",
+   "grade": "as stored",
+   "grade_note": "stored class: intermediate; rule later repealed (V4 valve); treated agencies 6",
+   "tonnes_effect": null,
+   "tonnes_label": null,
+   "tonnes_note": "no tonnes stored",
+   "source": "results/revival/r35_delivery_measures.csv (cell 37), r35_delivery_measures.json (ntd_37)",
+   "source_keys": [
+    "r35 cell 37",
+    "r35.ntd_37"
+   ],
+   "script": "scripts/revival/r35_delivery_measures.py",
+   "reproduced": true,
+   "reproduction": [
+    {
+     "number": "R35 cell 37 delta",
+     "file": "r35_delivery_measures.csv",
+     "stored": 51.64,
+     "regenerated": 51.64,
+     "status": "exact"
+    },
+    {
+     "number": "R35 cell 37 SE",
+     "file": "r35_delivery_measures.csv",
+     "stored": 16.13,
+     "regenerated": 16.13,
+     "status": "exact"
+    },
+    {
+     "number": "R35 cell 37 headroom",
+     "file": "r35_delivery_measures.csv",
+     "stored": 47.4,
+     "regenerated": 47.4,
+     "status": "exact"
+    }
+   ],
+   "plotted": true
+  },
+  {
+   "id": "maryland",
+   "case": "Maryland MTA (R35 cell 36)",
+   "instrument": "state purchase rule: zero-emission-only bus contracts from FY2023 (replaced 2024, memo R35-R37)",
+   "outcome": "zero-emission share of buses acquired (NTD; manufacture year as acquisition year), percent of buses",
+   "required_or_intended_share_pct": 100.0,
+   "required_basis": "R35 stored target",
+   "share_without_pct": 0.0,
+   "without_basis": "treated agencies' pre-rule level (3 model years before); counterfactual change from the comparison agencies",
+   "share_with_pct": 0.0,
+   "with_basis": "treated agencies' post-rule level (138 buses), stored",
+   "headroom_pp": 100.0,
+   "delivered_pp": -12.24,
+   "delivered_basis": "DiD coefficient (R35)",
+   "share_closed": -0.122,
+   "delivered_se_pp": 4.27,
+   "interval_95": {
+    "delivered_pp": [
+     -20.61,
+     -3.87
+    ],
+    "share_closed": [
+     -0.206,
+     -0.039
+    ]
+   },
+   "interval_basis": "estimate +/- 1.96 x agency-clustered SE stored in R35 (headroom treated as fixed); placebo p 0.6598",
+   "design": "difference-in-differences against 76 agencies in states without a purchase statute, model years from 2023",
+   "grade": "as stored",
+   "grade_note": "stored class: binding; rule later replaced (V4 valve); treated agencies 1",
+   "tonnes_effect": null,
+   "tonnes_label": null,
+   "tonnes_note": "no tonnes stored",
+   "source": "results/revival/r35_delivery_measures.csv (cell 36), r35_delivery_measures.json (ntd_36)",
+   "source_keys": [
+    "r35 cell 36",
+    "r35.ntd_36"
+   ],
+   "script": "scripts/revival/r35_delivery_measures.py",
+   "reproduced": true,
+   "reproduction": [
+    {
+     "number": "R35 cell 36 delta",
+     "file": "r35_delivery_measures.csv",
+     "stored": -12.24,
+     "regenerated": -12.24,
+     "status": "exact"
+    },
+    {
+     "number": "R35 cell 36 SE",
+     "file": "r35_delivery_measures.csv",
+     "stored": 4.27,
+     "regenerated": 4.27,
+     "status": "exact"
+    },
+    {
+     "number": "R35 cell 36 headroom",
+     "file": "r35_delivery_measures.csv",
+     "stored": 100.0,
+     "regenerated": 100.0,
+     "status": "exact"
+    }
+   ],
+   "plotted": true
+  }
+ ]
+}
