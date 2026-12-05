@@ -1,0 +1,589 @@
+{
+ "plan": "results/revival/R72_ATTENDANCE_POWER_GATE_PLAN.md (items 1-6 of 'This stage')",
+ "run_date": "2026-12-05",
+ "seed": 20261205,
+ "draws": 2000,
+ "strict_rule": "no selected-minus-non-selected difference in an attendance or absenteeism outcome is computed or stored with the real labels; real labels only fix the number of selected per state (permutation sizes) and arm-size counts of coverage",
+ "sample": {
+  "selected": 369,
+  "non_selected": 889,
+  "states_with_both_arms": 47,
+  "note": "built as r69 main(): May-2022 priority list both arms, states with both arms; asserts 372/889 in sheet before restriction, 369/889 after"
+ },
+ "chronic_absenteeism_data": {
+  "measure": "DG814PCT, subgroup ALLLEA (percent of students absent 10 percent or more of school days), LEA level, ED Data Express / EDFacts",
+  "units": "percent of students (percentage points)",
+  "files": {
+   "2020-21": {
+    "file": "SY2021_Chronic_Absenteeism_EDE_11.12.24.zip::SY2021_DG814PCT_LEA_110324.csv",
+    "rows": 17526,
+    "numeric": 17512,
+    "non_numeric_rows_by_TEXT_VALUE": {
+     "S": 12,
+     "MISSING": 2
+    },
+    "all_numeric_rows_have_plain_percent_TEXT_VALUE_(no_ranges)": true,
+    "placeholder_LEAID_0000000_rows_dropped": 2,
+    "rows_with_valid_7digit_LEAID": 17524,
+    "duplicated_valid_ids": 0,
+    "numeric_min_max": [
+     0.0,
+     100.0
+    ]
+   },
+   "2021-22": {
+    "file": "SY2122_Chronic_Absenteeism_EDE_110724.zip::SY2122_DG814PCT_LEA_110124.csv",
+    "rows": 17802,
+    "numeric": 17783,
+    "non_numeric_rows_by_TEXT_VALUE": {
+     "S": 18,
+     "MISSING": 1
+    },
+    "all_numeric_rows_have_plain_percent_TEXT_VALUE_(no_ranges)": true,
+    "placeholder_LEAID_0000000_rows_dropped": 1,
+    "rows_with_valid_7digit_LEAID": 17801,
+    "duplicated_valid_ids": 0,
+    "numeric_min_max": [
+     0.0,
+     100.0
+    ]
+   },
+   "2022-23": {
+    "file": "SY2223_Chronic_Absenteeism_EDE_110724.zip::SY2223_DG814PCT_LEA_082724.csv",
+    "rows": 17996,
+    "numeric": 17982,
+    "non_numeric_rows_by_TEXT_VALUE": {
+     "S": 14
+    },
+    "all_numeric_rows_have_plain_percent_TEXT_VALUE_(no_ranges)": true,
+    "placeholder_LEAID_0000000_rows_dropped": 0,
+    "rows_with_valid_7digit_LEAID": 17996,
+    "duplicated_valid_ids": 0,
+    "numeric_min_max": [
+     0.0,
+     100.0
+    ]
+   }
+  },
+  "non_numeric_handling": "NUMERIC_VALUE parsed with errors='coerce'; rows whose NUMERIC_VALUE is blank (TEXT_VALUE 'S' = suppressed, 'MISSING') are treated as missing and the district is excluded from any statistic using that year; the file's numerator/denominator are NOT used to recover suppressed values; no imputation. Numeric values (which ED states are privacy-perturbed) are used as published; no value in any file was a range or inequality (checked on TEXT_VALUE)."
+ },
+ "item2_coverage_by_arm_size": {
+  "2020-21": {
+   "selected": 357,
+   "non_selected": 870,
+   "all": 1227
+  },
+  "2021-22": {
+   "selected": 360,
+   "non_selected": 877,
+   "all": 1237
+  },
+  "2022-23": {
+   "selected": 362,
+   "non_selected": 883,
+   "all": 1245
+  },
+  "2021-22_and_2022-23": {
+   "selected": 360,
+   "non_selected": 877,
+   "all": 1237
+  },
+  "2020-21_and_2021-22": {
+   "selected": 357,
+   "non_selected": 870,
+   "all": 1227
+  },
+  "sample": {
+   "selected": 369,
+   "non_selected": 889
+  }
+ },
+ "item4b_fleet_and_weights": {
+  "fleet_size_sources": {
+   "primary": "WRI Dataset of U.S. School Bus Fleets v3 (May 2024), sheet 'Compiled district-level data', 'Total number of buses', keyed on LEAID (0 or missing = unknown)",
+   "fill_in_where_primary_missing": "WRI ESB adoption dataset v10 district sheet, '2a. Total number of buses' (0 or missing = unknown)"
+  },
+  "coverage_by_arm_size": {
+   "national_fleet_file": {
+    "selected": 59,
+    "non_selected": 126,
+    "all": 185
+   },
+   "adoption_district_sheet": {
+    "selected": 288,
+    "non_selected": 697,
+    "all": 985
+   },
+   "either_(primary_then_fill_in)": {
+    "selected": 288,
+    "non_selected": 697,
+    "all": 985
+   },
+   "of_sample": {
+    "selected": 369,
+    "non_selected": 889
+   }
+  },
+  "where_both_sources_have_a_value": {
+   "n": 185,
+   "equal": 181,
+   "median_ratio_adoption_over_national": 1.0
+  },
+  "buses_requested": {
+   "selected": "'buses requested' on the October 2022 selectee list (the list gives buses requested and rebate awarded in dollars; no separate awarded-bus count is on it), as r66 'requested'",
+   "non_selected": "'buses requested' (n_total) on the October 2022 waitlist",
+   "missing_count": 0
+  },
+  "weight_definition": "weight_i = min(1, buses requested_i / fleet size_i), the same formula for every district (selected: buses on the selectee list; non-selected: buses requested on the waitlist; the non-selected weight is therefore buses requested over fleet size, as specified). Fixed per district, so it does not change across permutations. Capping at 1 is mine (a share of a fleet cannot exceed 1); the uncapped weight is reported as a sensitivity.",
+  "weight_among_covered_both_pre_years_and_fleet_known": {
+   "n": 970,
+   "arm_sizes": {
+    "selected": 282,
+    "non_selected": 688,
+    "all": 970
+   },
+   "mean_share_cap1": 0.2339,
+   "median_share_cap1": 0.1559,
+   "districts_with_share_above_1_(capped)": 17,
+   "mean_share_uncapped": 0.2965,
+   "max_share_uncapped": 22.0
+  }
+ },
+ "item3_pooled_moments": {
+  "pair_2021-22_to_2022-23": {
+   "n": 1237,
+   "mean_2022-23": 27.2155,
+   "sd_2022-23": 14.4754,
+   "mean_2021-22": 30.8465,
+   "sd_2021-22": 16.9094,
+   "mean_change_2021-22_to_2022-23": -3.631,
+   "sd_change": 9.2098,
+   "sd_change_within_state_(state-demeaned)": 8.5264,
+   "corr_2021-22_2022-23": 0.8388
+  },
+  "pair_2020-21_to_2021-22_(pandemic_check)": {
+   "n": 1227,
+   "mean_2021-22": 30.6072,
+   "sd_2021-22": 16.574,
+   "mean_change_2020-21_to_2021-22": 8.6769,
+   "sd_change": 13.4627,
+   "label": "pandemic year pair (2020-21 is a pandemic year)"
+  }
+ },
+ "item4a_enrolment_cut": {
+  "definition": "smallest two thirds by enrolment: enrolment <= the 2/3 quantile of enrolment over the 1,258 sample districts with enrolment on file (cut defined on the sample, not on outcome coverage)",
+  "cut_enrolment": 1940.3,
+  "districts_with_enrolment": 1247,
+  "districts_in_smallest_two_thirds": 831,
+  "arm_sizes_of_smallest_two_thirds": {
+   "selected": 245,
+   "non_selected": 586,
+   "all": 831
+  },
+  "districts_without_enrolment_excluded_from_this_version": 11
+ },
+ "item3_4_halfwidths_pp_of_chronic_absenteeism": {
+  "definition": "1.96 x SD (ddof=1) across 2000 within-state permutations of selection (seed 20261205) of the state-fixed-effects coefficient (selected minus non-selected); label permuted within state in the full 1,258 sample with the real number selected per state, coefficient computed on the districts with data (and in the sub-sample); weighted versions use WLS with fixed weights, state FE by weighted demeaning",
+  "pair_2021-22_to_2022-23": {
+   "full": {
+    "arm_sizes": {
+     "selected": 360,
+     "non_selected": 877,
+     "all": 1237
+    },
+    "i_change": {
+     "n_districts": 1237,
+     "n_states": 46,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.53926,
+     "halfwidth_1.96sd": 1.0569,
+     "effective_n_(sum_w)^2/sum_w^2": 1237.0
+    },
+    "ii_level_controlling_for_lag": {
+     "n_districts": 1237,
+     "n_states": 46,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.46074,
+     "halfwidth_1.96sd": 0.903,
+     "effective_n_(sum_w)^2/sum_w^2": 1237.0
+    }
+   },
+   "smallest_two_thirds_by_enrolment": {
+    "arm_sizes": {
+     "selected": 242,
+     "non_selected": 580,
+     "all": 822
+    },
+    "i_change": {
+     "n_districts": 822,
+     "n_states": 46,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.74131,
+     "halfwidth_1.96sd": 1.453,
+     "effective_n_(sum_w)^2/sum_w^2": 822.0
+    },
+    "ii_level_controlling_for_lag": {
+     "n_districts": 822,
+     "n_states": 46,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.58451,
+     "halfwidth_1.96sd": 1.1456,
+     "effective_n_(sum_w)^2/sum_w^2": 822.0
+    }
+   },
+   "fleet_known_unweighted_(context)": {
+    "arm_sizes": {
+     "selected": 282,
+     "non_selected": 688,
+     "all": 970
+    },
+    "i_change": {
+     "n_districts": 970,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.63351,
+     "halfwidth_1.96sd": 1.2417,
+     "effective_n_(sum_w)^2/sum_w^2": 970.0
+    },
+    "ii_level_controlling_for_lag": {
+     "n_districts": 970,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.532,
+     "halfwidth_1.96sd": 1.0427,
+     "effective_n_(sum_w)^2/sum_w^2": 970.0
+    }
+   },
+   "weighted_by_share_of_fleet_replaced_(cap_1)": {
+    "arm_sizes": {
+     "selected": 282,
+     "non_selected": 688,
+     "all": 970
+    },
+    "i_change": {
+     "n_districts": 970,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 1.14002,
+     "halfwidth_1.96sd": 2.2344,
+     "effective_n_(sum_w)^2/sum_w^2": 499.8
+    },
+    "ii_level_controlling_for_lag": {
+     "n_districts": 970,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.88287,
+     "halfwidth_1.96sd": 1.7304,
+     "effective_n_(sum_w)^2/sum_w^2": 499.8
+    }
+   },
+   "weighted_by_share_of_fleet_replaced_(uncapped,_sensitivity)": {
+    "arm_sizes": {
+     "selected": 282,
+     "non_selected": 688,
+     "all": 970
+    },
+    "i_change": {
+     "n_districts": 970,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 1.67287,
+     "halfwidth_1.96sd": 3.2788,
+     "effective_n_(sum_w)^2/sum_w^2": 97.2
+    },
+    "ii_level_controlling_for_lag": {
+     "n_districts": 970,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.97934,
+     "halfwidth_1.96sd": 1.9195,
+     "effective_n_(sum_w)^2/sum_w^2": 97.2
+    }
+   },
+   "_label": "2021-22 -> 2022-23 (the plan's pair)"
+  },
+  "pair_2020-21_to_2021-22_pandemic_check": {
+   "full": {
+    "arm_sizes": {
+     "selected": 357,
+     "non_selected": 870,
+     "all": 1227
+    },
+    "i_change": {
+     "n_districts": 1227,
+     "n_states": 46,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.76214,
+     "halfwidth_1.96sd": 1.4938,
+     "effective_n_(sum_w)^2/sum_w^2": 1227.0
+    },
+    "ii_level_controlling_for_lag": {
+     "n_districts": 1227,
+     "n_states": 46,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.6886,
+     "halfwidth_1.96sd": 1.3497,
+     "effective_n_(sum_w)^2/sum_w^2": 1227.0
+    }
+   },
+   "smallest_two_thirds_by_enrolment": {
+    "arm_sizes": {
+     "selected": 239,
+     "non_selected": 573,
+     "all": 812
+    },
+    "i_change": {
+     "n_districts": 812,
+     "n_states": 46,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.92712,
+     "halfwidth_1.96sd": 1.8172,
+     "effective_n_(sum_w)^2/sum_w^2": 812.0
+    },
+    "ii_level_controlling_for_lag": {
+     "n_districts": 812,
+     "n_states": 46,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.83955,
+     "halfwidth_1.96sd": 1.6455,
+     "effective_n_(sum_w)^2/sum_w^2": 812.0
+    }
+   },
+   "fleet_known_unweighted_(context)": {
+    "arm_sizes": {
+     "selected": 281,
+     "non_selected": 687,
+     "all": 968
+    },
+    "i_change": {
+     "n_districts": 968,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.9186,
+     "halfwidth_1.96sd": 1.8005,
+     "effective_n_(sum_w)^2/sum_w^2": 968.0
+    },
+    "ii_level_controlling_for_lag": {
+     "n_districts": 968,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 0.81482,
+     "halfwidth_1.96sd": 1.5971,
+     "effective_n_(sum_w)^2/sum_w^2": 968.0
+    }
+   },
+   "weighted_by_share_of_fleet_replaced_(cap_1)": {
+    "arm_sizes": {
+     "selected": 281,
+     "non_selected": 687,
+     "all": 968
+    },
+    "i_change": {
+     "n_districts": 968,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 1.45851,
+     "halfwidth_1.96sd": 2.8587,
+     "effective_n_(sum_w)^2/sum_w^2": 498.9
+    },
+    "ii_level_controlling_for_lag": {
+     "n_districts": 968,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 1.41318,
+     "halfwidth_1.96sd": 2.7698,
+     "effective_n_(sum_w)^2/sum_w^2": 498.9
+    }
+   },
+   "weighted_by_share_of_fleet_replaced_(uncapped,_sensitivity)": {
+    "arm_sizes": {
+     "selected": 281,
+     "non_selected": 687,
+     "all": 968
+    },
+    "i_change": {
+     "n_districts": 968,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 1.55495,
+     "halfwidth_1.96sd": 3.0477,
+     "effective_n_(sum_w)^2/sum_w^2": 97.1
+    },
+    "ii_level_controlling_for_lag": {
+     "n_districts": 968,
+     "n_states": 39,
+     "draws_used": 2000,
+     "sd_of_permuted_coefficients": 1.74634,
+     "halfwidth_1.96sd": 3.4228,
+     "effective_n_(sum_w)^2/sum_w^2": 97.1
+    }
+   },
+   "_label": "2020-21 -> 2021-22 (pandemic-year check; 2020-21 is a pandemic year)"
+  }
+ },
+ "item6_bar": {
+  "bar": "half-width <= 0.5 pp of chronic absenteeism on the best pre-specified version in items 3 and 4",
+  "all_versions_2021-22_to_2022-23": {
+   "full|i_change": 1.0569,
+   "full|ii_level_controlling_for_lag": 0.903,
+   "smallest_two_thirds_by_enrolment|i_change": 1.453,
+   "smallest_two_thirds_by_enrolment|ii_level_controlling_for_lag": 1.1456,
+   "weighted_by_share_of_fleet_replaced_(cap_1)|i_change": 2.2344,
+   "weighted_by_share_of_fleet_replaced_(cap_1)|ii_level_controlling_for_lag": 1.7304
+  },
+  "best_version": "full|ii_level_controlling_for_lag",
+  "best_halfwidth": 0.903,
+  "branch_that_holds": "between 0.5 and 1.0: report the largest effect the design could rule out; a null informative only against the upper end of the benchmark",
+  "best_among_unweighted_versions": "full|ii_level_controlling_for_lag",
+  "best_unweighted_halfwidth": 0.903,
+  "branch_for_best_unweighted": "0.5-1.0",
+  "caveat": "the weighted versions estimate a share-of-fleet-weighted average effect of selection; their half-width is in the same units (pp of chronic absenteeism) but is for a different weighted population"
+ },
+ "item5_conversion": {
+  "assumption": "MINE, fixed in the plan: 1 percentage point of attendance rate = 3 to 7 percentage points of chronic absenteeism across districts. The HEI report has no statement relating attendance rate to chronic absenteeism (see benchmark section), so no better-founded figure is available and 3-7 is used.",
+  "factors": [
+   3,
+   7
+  ],
+  "benchmark_converted": [
+   {
+    "effect": "Overall effect of replacement (all selected, Table 2)",
+    "attendance_pp": 0.06,
+    "ci95": [
+     -0.01,
+     0.13
+    ],
+    "se_pp_(halfwidth/1.96)": 0.0357,
+    "ci_halfwidth_pp": 0.07,
+    "chronic_absenteeism_pp_range_(x3_to_x7)": [
+     0.18,
+     0.42
+    ],
+    "ci_halfwidth_chronic_pp_range": [
+     0.21,
+     0.49
+    ],
+    "best_design_halfwidth_pp": 0.903,
+    "converted_effect_above_design_halfwidth": [
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "pre-1990 model-year buses replaced (Table 2)",
+    "attendance_pp": 0.45,
+    "ci95": [
+     0.26,
+     0.65
+    ],
+    "se_pp_(halfwidth/1.96)": 0.0995,
+    "ci_halfwidth_pp": 0.195,
+    "chronic_absenteeism_pp_range_(x3_to_x7)": [
+     1.35,
+     3.15
+    ],
+    "ci_halfwidth_chronic_pp_range": [
+     0.585,
+     1.365
+    ],
+    "best_design_halfwidth_pp": 0.903,
+    "converted_effect_above_design_halfwidth": [
+     true,
+     true
+    ]
+   },
+   {
+    "effect": "1990-1999 model-year buses replaced (Table 2)",
+    "attendance_pp": 0.1,
+    "ci95": [
+     -0.03,
+     0.23
+    ],
+    "se_pp_(halfwidth/1.96)": 0.0663,
+    "ci_halfwidth_pp": 0.13,
+    "chronic_absenteeism_pp_range_(x3_to_x7)": [
+     0.3,
+     0.7
+    ],
+    "ci_halfwidth_chronic_pp_range": [
+     0.39,
+     0.91
+    ],
+    "best_design_halfwidth_pp": 0.903,
+    "converted_effect_above_design_halfwidth": [
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "2000 and newer buses replaced (Table 2)",
+    "attendance_pp": -0.03,
+    "ci95": [
+     -0.16,
+     0.09
+    ],
+    "se_pp_(halfwidth/1.96)": 0.0638,
+    "ci_halfwidth_pp": 0.125,
+    "chronic_absenteeism_pp_range_(x3_to_x7)": [
+     -0.09,
+     -0.21
+    ],
+    "ci_halfwidth_chronic_pp_range": [
+     0.375,
+     0.875
+    ],
+    "best_design_halfwidth_pp": 0.903,
+    "converted_effect_above_design_halfwidth": [
+     false,
+     false
+    ]
+   },
+   {
+    "effect": "Ridership quartile 4 (16.2-100% of enrolment-equivalent ridership), Table 2",
+    "attendance_pp": 0.14,
+    "ci95": [
+     -0.05,
+     0.32
+    ],
+    "se_pp_(halfwidth/1.96)": 0.0944,
+    "ci_halfwidth_pp": 0.185,
+    "chronic_absenteeism_pp_range_(x3_to_x7)": [
+     0.42,
+     0.98
+    ],
+    "ci_halfwidth_chronic_pp_range": [
+     0.555,
+     1.295
+    ],
+    "best_design_halfwidth_pp": 0.903,
+    "converted_effect_above_design_halfwidth": [
+     false,
+     true
+    ]
+   },
+   {
+    "effect": "Overall, change-in-outcome model (Table 6)",
+    "attendance_pp": 0.08,
+    "ci95": [
+     -0.01,
+     0.17
+    ],
+    "se_pp_(halfwidth/1.96)": 0.0459,
+    "ci_halfwidth_pp": 0.09,
+    "chronic_absenteeism_pp_range_(x3_to_x7)": [
+     0.24,
+     0.56
+    ],
+    "ci_halfwidth_chronic_pp_range": [
+     0.27,
+     0.63
+    ],
+    "best_design_halfwidth_pp": 0.903,
+    "converted_effect_above_design_halfwidth": [
+     false,
+     false
+    ]
+   }
+  ]
+ }
+}
