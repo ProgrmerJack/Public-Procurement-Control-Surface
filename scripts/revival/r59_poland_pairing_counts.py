@@ -184,11 +184,18 @@ def build_stations():
         p = [r for r in recs if r["file"] == "2022-2027"]
         yrs_a = sorted({r["year"] for r in a})
         yrs_p = sorted({r["year"] for r in p})
-        pick = sorted([r for r in (a or p) if r["lon"] is not None and okll(r["lat"], r["lon"])], key=lambda r: -r["year"])
-        if not pick:
-            pick = sorted([r for r in recs if r["lon"] is not None and okll(r["lat"], r["lon"])], key=lambda r: -r["year"])
-        c = pick[0] if pick else None
-        variants = {(round(r["lon"], 5), round(r["lat"], 5)) for r in recs if r["lon"] is not None and okll(r["lat"], r["lon"])}
+        valid_rows = [r for r in recs if r["lon"] is not None and okll(r["lat"], r["lon"])]
+        variants = {(round(r["lon"], 5), round(r["lat"], 5)) for r in valid_rows}
+        # chosen coordinate = the pair that occurs in most programme workbooks (ties: the most recent year)
+        cnt = collections.Counter(k for k in {((round(r["lon"], 5), round(r["lat"], 5)), r["file"]) for r in valid_rows} for k in [k[0]])
+        last = {}
+        for r in valid_rows:
+            k = (round(r["lon"], 5), round(r["lat"], 5))
+            last[k] = max(last.get(k, 0), r["year"])
+        c = None
+        if cnt:
+            best = max(cnt, key=lambda k: (cnt[k], last[k]))
+            c = dict(lon=best[0], lat=best[1], year=last[best])
         shift = 0.0
         if c:
             shift = max(float(hav_m(c["lat"], c["lon"], v[1], v[0])) for v in variants)
@@ -269,11 +276,13 @@ def coverage(st):
                           first14_not_matching_pattern=sorted(set(c14) - okp)[:12], n_not_matching=len(set(c14) - okp),
                           code_len_distribution={str(k): v for k, v in sorted(collections.Counter(len(k) for k in codes).items())},
                           first14_found_in_programme_table=len(in_prog), share_found=round(len(in_prog) / max(1, len(okp)), 4),
+                          first14_not_in_programme_table=sorted(okp - in_prog)[:10],
                           example_codes=sorted(codes)[:3])
     out["raw_2017_2018_station_code_recheck"] = recheck
     stc = st.set_index("ppk_code")
-    have_prog = set(stc.index[stc.lon.notna()])
+    have_prog_only = set(stc.index[stc.lon.notna()])
     have_16 = set(master.ppk_code[master.lon_2016.notna()])
+    have_prog = have_prog_only | have_16      # coordinates from any programme year, else from the 2016 sampling-event sheet
     sameyr = {}
     for y in range(2016, 2026):
         sameyr[y] = set(st.ppk_code[st.years_annual_programmes.map(lambda s, y=y: str(y) in s.split())])
@@ -297,9 +306,10 @@ def coverage(st):
     for y in range(2016, 2026):
         row = {}
         for nm, S in (("any_result_row", anyres[y]), ("any_of_4_parameters", four[y]), ("ammonium", nh4[y])):
-            row[nm] = dict(n_codes=len(S), with_programme_coordinates=len(S & have_prog), share=round(len(S & have_prog) / max(1, len(S)), 4),
-                           with_coordinates_from_same_year_programme=len(S & sameyr[y] & have_prog),
-                           with_2016_pobieranie_coordinates_only=len(S & have_16), without_coordinates=len(S - have_prog))
+            row[nm] = dict(n_codes=len(S), with_programme_coordinates=len(S & have_prog_only), with_coordinates_programme_or_2016_sheet=len(S & have_prog),
+                           share=round(len(S & have_prog) / max(1, len(S)), 4), share_programme_only=round(len(S & have_prog_only) / max(1, len(S)), 4),
+                           with_coordinates_from_same_year_programme=len(S & sameyr[y] & have_prog_only),
+                           with_2016_sheet_coordinates=len(S & have_16), without_coordinates=len(S - have_prog))
         tab[str(y)] = row
     out["coverage_by_year"] = tab
     # repeat-visit pattern, ammonium, stations with coordinates
@@ -483,6 +493,17 @@ def read_hydrorivers():
     return out
 
 
+def augment(st):
+    """station frame for pairing: programme stations plus monitoring points that only occur in the 2016 sampling-event sheet (coordinates from there)"""
+    master = pd.read_csv(f"{DER}/pl_river_station_master.csv")
+    ex = master[master.lon_2016.notna() & ~master.ppk_code.isin(set(st.ppk_code))]
+    add = pd.DataFrame(dict(ppk_code=ex.ppk_code.values, ppk_name=ex.ppk_name_latest.values, lon=ex.lon_2016.values, lat=ex.lat_2016.values,
+                            jcwp_code=ex.jcwp_code_latest.values, jcwp_name=None, river_names_norm=""))
+    a = pd.concat([st, add], ignore_index=True)
+    a["river_names_norm"] = a.river_names_norm.fillna("")
+    return a
+
+
 def pairing(st, byparam, have_prog):
     plants, ak = read_kposk()
     plants.to_csv(f"{PROG}/derived/pl_plant_investment_cost_rows_r59.csv", index=False)
@@ -513,7 +534,7 @@ def pairing(st, byparam, have_prog):
     out["stations_with_coordinates_and_ammonium"] = int(len(S))
     tree = cKDTree(xyz(S.lat, S.lon))
     sy = S.nh4_years.tolist()
-    snames = [set(x.split("|")) - {""} | ({norm(j)} if j else set()) for x, j in zip(S.river_names_norm, S.jcwp_name)]
+    snames = [set(x.split("|")) - {""} | ({norm(j)} if isinstance(j, str) and j else set()) for x, j in zip(S.river_names_norm, S.jcwp_name)]
     valid = ev[ev.csrc != "none"].index.tolist()
     near = {}
     for i in valid:
@@ -664,6 +685,7 @@ def pairing(st, byparam, have_prog):
         for c in cost_cols:
             r[c + "_non_missing"] = int(d[c].notna().sum())
             r[c + "_gt0"] = int((d[c].fillna(0) > 0).sum())
+            r[c + "_non_missing_distinct_plants"] = int(d.loc[d[c].notna(), "plant_id"].nunique())
         r["national_grants_nfosigw_or_wfosigw_gt0"] = int(((d.nfosigw.fillna(0) + d.wfosigw.fillna(0)) > 0).sum())
         r["foreign_name_non_empty"] = int(d.foreign_name.map(lambda s: s not in ("", "nan", "None")).sum())
         r["akposk_planned_cost_available_by_plant_id"] = int(d.plant_id.map(lambda p: p in ak and ak[p]["plan_cost_plant_sludge_all"] is not None).sum())
@@ -722,11 +744,35 @@ def ted_link(ev):
     return out
 
 
+def programme_vs_results(st, byparam):
+    """scheduled (programme) versus present (results) stations by year, ammonium; counts only"""
+    nh4 = collections.defaultdict(set)
+    for k, ys in byparam["ammonium_N"].items():
+        for y in ys:
+            nh4[y].add(k)
+    out = {}
+    for y in range(2016, 2026):
+        sched = set(st.ppk_code[st.years_annual_programmes.map(lambda x, y=y: str(y) in x.split())])
+        sn = set(st.ppk_code[st.years_NH4_scheduled.map(lambda x, y=y: str(y) in x.split())])
+        out[str(y)] = dict(scheduled_any_programme=len(sched), scheduled_with_ammonium_samples=len(sn), ammonium_result_stations=len(nh4[y]),
+                           both=len(sn & nh4[y]), results_but_not_scheduled_ammonium=len(nh4[y] - sn), scheduled_ammonium_without_result=len(sn - nh4[y]))
+    out["2026_scheduled_any"] = int(st.years_annual_programmes.map(lambda x: "2026" in x.split()).sum())
+    out["2026_scheduled_ammonium"] = int(st.years_NH4_scheduled.map(lambda x: "2026" in x.split()).sum())
+    out["2027_in_plan"] = int(st.years_plan_2022_27.map(lambda x: "2027" in x.split()).sum())
+    out["n_years_in_annual_programmes_distribution"] = {str(k): int(v) for k, v in sorted(st.years_annual_programmes.map(lambda x: len(x.split())).value_counts().items())}
+    for t in ("MD", "MO", "MB"):
+        out[f"stations_with_{t}_in_some_year"] = int((st[f"years_{t}"] != "").sum())
+    out["stations_by_category"] = st.category.value_counts(dropna=False).to_dict()
+    out["stations_by_voivodeship"] = st.voivodeship.value_counts().to_dict()
+    return out
+
+
 def main():
     st, _ = build_stations()
     cov, byparam, have_prog = coverage(st)
     RES["coverage"] = cov
-    pr, ev, ak = pairing(st, byparam, have_prog)
+    RES["programme_vs_results"] = programme_vs_results(st, byparam)
+    pr, ev, ak = pairing(augment(st), byparam, have_prog)
     RES["pairing"] = pr
     RES["ted"] = ted_link(ev)
     RES["notes"] = "presence counts only; no concentration statistic"

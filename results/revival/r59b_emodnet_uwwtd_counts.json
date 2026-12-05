@@ -1,0 +1,1551 @@
+{
+ "layers": {
+  "plants_data": {
+   "rows": 57229,
+   "fields": [
+    "Country_ID",
+    "Country",
+    "uwwCode",
+    "Year",
+    "Capacit_pe",
+    "Treatment",
+    "NRemoval",
+    "PRemoval",
+    "Other",
+    "UV",
+    "Chlorinati",
+    "Ozonation",
+    "SandFiltra",
+    "MicroFiltr",
+    "BOD5_TP",
+    "COD_TP",
+    "TSS_TP",
+    "NTot_TP",
+    "PTot_TP",
+    "Other_TP",
+    "Status",
+    "BeginLife",
+    "EndLife",
+    "Closing",
+    "CollecSyst",
+    "LoadEnt_pe",
+    "aggCode",
+    "Source"
+   ],
+   "geometry": "none (attribute table)"
+  },
+  "plants_locations": {
+   "rows": 13202,
+   "fields": [
+    "Country_ID",
+    "Country",
+    "uwwCode",
+    "uwwName",
+    "Latitude",
+    "Longitude",
+    "Source"
+   ],
+   "geometry": "Point, EPSG:4326"
+  },
+  "dcp_data": {
+   "rows": 54875,
+   "fields": [
+    "Country_ID",
+    "Country",
+    "dcpCode",
+    "dcpState",
+    "Year",
+    "BeginLife",
+    "EndLife",
+    "uwwCode",
+    "dcpWBType",
+    "dcpWBID",
+    "dcpWFDRBD",
+    "dcpTypeRCA",
+    "rcaCode",
+    "Source"
+   ],
+   "geometry": "none (attribute table)"
+  },
+  "dcp_locations": {
+   "rows": 15489,
+   "fields": [
+    "Country_ID",
+    "Country",
+    "dcpCode",
+    "Latitude",
+    "Longitude",
+    "dcpName",
+    "dcpNuts",
+    "Source"
+   ],
+   "geometry": "Point, EPSG:4326"
+  }
+ },
+ "plants": {
+  "years_present": [
+   2012,
+   2014,
+   2016,
+   2018,
+   2020,
+   2022
+  ],
+  "countries": [
+   "BE",
+   "BG",
+   "CY",
+   "DE",
+   "DK",
+   "EE",
+   "EL",
+   "ES",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "IS",
+   "IT",
+   "LT",
+   "LV",
+   "MT",
+   "NL",
+   "NO",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "UK"
+  ],
+  "n_countries": 25,
+  "rows_per_year": {
+   "2012": 10213,
+   "2014": 10421,
+   "2016": 9767,
+   "2018": 9961,
+   "2020": 8247,
+   "2022": 8620
+  },
+  "distinct_codes": 13200,
+  "duplicate_code_year_rows": 4,
+  "treatment_values_raw": {
+   "More stringent": 26027,
+   "Secondary": 18610,
+   "More Stringent": 5591,
+   "No treatment": 2612,
+   "No information available": 2420,
+   "Primary": 1969
+  },
+  "treatment_values_after_case_normalisation": {
+   "more stringent": 31618,
+   "secondary": 18610,
+   "no treatment": 2612,
+   "no information available": 2420,
+   "primary": 1969
+  },
+  "collecsyst_values": {
+   "Connected to UWWTP": 51635,
+   "Not connected to UWWTP": 5593,
+   "Not connected to UWWTP ": 1
+  },
+  "status_values": {
+   "Active": 54521,
+   "Inactive": 2309,
+   "Temporary inactive": 399
+  },
+  "capacity_non_missing": 51798,
+  "load_entering_non_missing": 51389,
+  "aggcode_non_empty": 25719,
+  "beginlife_non_missing": 17702,
+  "per_country_year_plants": {
+   "BE": {
+    "2012": 72,
+    "2014": 60,
+    "2016": 60,
+    "2018": 60,
+    "2020": 59,
+    "2022": 67
+   },
+   "BG": {
+    "2012": 43,
+    "2014": 46,
+    "2016": 52,
+    "2018": 49,
+    "2020": 48,
+    "2022": 50
+   },
+   "CY": {
+    "2012": 18,
+    "2014": 27,
+    "2016": 25,
+    "2018": 25,
+    "2020": 24,
+    "2022": 24
+   },
+   "DE": {
+    "2012": 306,
+    "2014": 306,
+    "2016": 256,
+    "2018": 250,
+    "2020": 252,
+    "2022": 254
+   },
+   "DK": {
+    "2012": 397,
+    "2014": 383,
+    "2016": 357,
+    "2018": 345,
+    "2020": 330,
+    "2022": 321
+   },
+   "EE": {
+    "2012": 48,
+    "2014": 49,
+    "2016": 41,
+    "2018": 38,
+    "2020": 38,
+    "2022": 35
+   },
+   "EL": {
+    "2012": 213,
+    "2014": 210,
+    "2016": 210,
+    "2018": 226,
+    "2020": 231,
+    "2022": 268
+   },
+   "ES": {
+    "2012": 1390,
+    "2014": 1402,
+    "2016": 1194,
+    "2018": 1180,
+    "2020": 1202,
+    "2022": 1195
+   },
+   "FI": {
+    "2012": 80,
+    "2014": 75,
+    "2016": 70,
+    "2018": 68,
+    "2020": 68,
+    "2022": 69
+   },
+   "FR": {
+    "2012": 1771,
+    "2014": 1804,
+    "2016": 1852,
+    "2018": 1904,
+    "2020": 1963,
+    "2022": 1991
+   },
+   "HR": {
+    "2012": 46,
+    "2014": 131,
+    "2016": 131,
+    "2018": 130,
+    "2020": 126,
+    "2022": 127
+   },
+   "IE": {
+    "2012": 151,
+    "2014": 160,
+    "2016": 167,
+    "2018": 171,
+    "2020": 178,
+    "2022": 181
+   },
+   "IS": {
+    "2014": 29,
+    "2016": 29,
+    "2018": 33,
+    "2020": 34,
+    "2022": 37
+   },
+   "IT": {
+    "2012": 3074,
+    "2014": 3057,
+    "2016": 3058,
+    "2018": 2855,
+    "2020": 2659,
+    "2022": 2701
+   },
+   "LT": {
+    "2012": 7,
+    "2014": 7,
+    "2016": 6,
+    "2018": 6,
+    "2020": 6,
+    "2022": 7
+   },
+   "LV": {
+    "2012": 63,
+    "2014": 58,
+    "2016": 43,
+    "2018": 37,
+    "2020": 35,
+    "2022": 53
+   },
+   "MT": {
+    "2012": 4,
+    "2014": 4,
+    "2016": 4,
+    "2018": 4,
+    "2020": 4,
+    "2022": 4
+   },
+   "NL": {
+    "2012": 192,
+    "2014": 192,
+    "2016": 150,
+    "2018": 143,
+    "2020": 139,
+    "2022": 142
+   },
+   "NO": {
+    "2012": 325,
+    "2014": 352,
+    "2018": 359,
+    "2022": 311
+   },
+   "PL": {
+    "2012": 130,
+    "2014": 134,
+    "2016": 128,
+    "2018": 131,
+    "2020": 126,
+    "2022": 136
+   },
+   "PT": {
+    "2012": 316,
+    "2014": 327,
+    "2016": 326,
+    "2018": 339,
+    "2020": 333,
+    "2022": 340
+   },
+   "RO": {
+    "2012": 38,
+    "2014": 67,
+    "2016": 69,
+    "2018": 71,
+    "2020": 75
+   },
+   "SE": {
+    "2012": 292,
+    "2014": 313,
+    "2016": 315,
+    "2018": 314,
+    "2020": 309,
+    "2022": 307
+   },
+   "SI": {
+    "2012": 7,
+    "2014": 4,
+    "2016": 3,
+    "2018": 4,
+    "2020": 8
+   },
+   "UK": {
+    "2012": 1230,
+    "2014": 1224,
+    "2016": 1221,
+    "2018": 1219
+   }
+  },
+  "performance_fields_values": {
+   "BOD5_TP": {
+    "Pass": 43478,
+    "Fail": 4543,
+    "": 3360,
+    "Data not available": 3037,
+    "NaN": 2195,
+    "Not relevant": 616
+   },
+   "COD_TP": {
+    "Pass": 43859,
+    "Fail": 3912,
+    "": 3343,
+    "Data not available": 2863,
+    "NaN": 2001,
+    "Not relevant": 1251
+   },
+   "TSS_TP": {
+    "Pass": 17230,
+    "": 14232,
+    "NaN": 11443,
+    "Not relevant": 9198,
+    "Data not available": 2803,
+    "Fail": 2317,
+    "Not televant": 6
+   },
+   "NTot_TP": {
+    "Not relevant": 33990,
+    "Pass": 13383,
+    "": 3769,
+    "NaN": 2782,
+    "Data not available": 2006,
+    "Fail": 1293,
+    "Not televant": 6
+   },
+   "PTot_TP": {
+    "Not relevant": 32743,
+    "Pass": 15020,
+    "": 3642,
+    "NaN": 2551,
+    "Data not available": 2019,
+    "Fail": 1249,
+    "Not televant": 5
+   },
+   "Other_TP": {
+    "Not relevant": 17212,
+    "": 16216,
+    "NaN": 13470,
+    "Pass": 8379,
+    "Data not available": 1569,
+    "Fail": 376,
+    "Not televant": 7
+   }
+  },
+  "source_values": {
+   "Waterbase - UWWTD: Urban Waste Water Treatment Directive – reported data (Waterbase_UWWTD_v6)": 10420,
+   "Waterbase - UWWTD: Urban Waste Water Treatment Directive – reported data (Waterbase_UWWTD_v5)": 10213,
+   "Waterbase - UWWTD: Urban Waste Water Treatment Directive – reported data (Waterbase_UWWTD_v8)": 9912,
+   "Waterbase - UWWTD: Urban Waste Water Treatment Directive – reported data (Waterbase_UWWTD_v7)": 9768,
+   "Waterbase - UWWTD: Urban Waste Water Treatment Directive – reported data": 8620,
+   "Waterbase - UWWTD: Urban Waste Water Treatment Directive - reported data (Waterbase_UWWTD_v10)": 8247,
+   "Waterbase - UWWTD: Urban Waste Water Treatment Directive (v8, publised 19 May 2022)": 49
+  },
+  "id_persistence": {
+   "rounds_per_code": {
+    "1": 1877,
+    "2": 1348,
+    "3": 729,
+    "4": 1776,
+    "5": 1457,
+    "6": 6013
+   },
+   "adjacent_round_overlap": {
+    "2012->2014": {
+     "codes_a": 10211,
+     "codes_b": 10421,
+     "in_both": 9040,
+     "share_of_a_found_in_b": 0.885
+    },
+    "2014->2016": {
+     "codes_a": 10421,
+     "codes_b": 9767,
+     "in_both": 9325,
+     "share_of_a_found_in_b": 0.895
+    },
+    "2016->2018": {
+     "codes_a": 9767,
+     "codes_b": 9961,
+     "in_both": 9287,
+     "share_of_a_found_in_b": 0.951
+    },
+    "2018->2020": {
+     "codes_a": 9961,
+     "codes_b": 8247,
+     "in_both": 8041,
+     "share_of_a_found_in_b": 0.807
+    },
+    "2020->2022": {
+     "codes_a": 8247,
+     "codes_b": 8620,
+     "in_both": 7881,
+     "share_of_a_found_in_b": 0.956
+    }
+   },
+   "note": "uwwCode is the identifier in both layers; every Data code has a Locations row (one location per code, two duplicated codes)"
+  },
+  "id_persistence_by_country": {
+   "BE": {
+    "codes": 72,
+    "in_all_rounds_present_for_country": 59,
+    "in_one_round_only": 5
+   },
+   "BG": {
+    "codes": 56,
+    "in_all_rounds_present_for_country": 36,
+    "in_one_round_only": 2
+   },
+   "CY": {
+    "codes": 28,
+    "in_all_rounds_present_for_country": 14,
+    "in_one_round_only": 1
+   },
+   "DE": {
+    "codes": 368,
+    "in_all_rounds_present_for_country": 176,
+    "in_one_round_only": 60
+   },
+   "DK": {
+    "codes": 399,
+    "in_all_rounds_present_for_country": 319,
+    "in_one_round_only": 15
+   },
+   "EE": {
+    "codes": 56,
+    "in_all_rounds_present_for_country": 28,
+    "in_one_round_only": 1
+   },
+   "EL": {
+    "codes": 271,
+    "in_all_rounds_present_for_country": 209,
+    "in_one_round_only": 40
+   },
+   "ES": {
+    "codes": 1470,
+    "in_all_rounds_present_for_country": 1085,
+    "in_one_round_only": 29
+   },
+   "FI": {
+    "codes": 85,
+    "in_all_rounds_present_for_country": 64,
+    "in_one_round_only": 6
+   },
+   "FR": {
+    "codes": 2255,
+    "in_all_rounds_present_for_country": 1522,
+    "in_one_round_only": 162
+   },
+   "HR": {
+    "codes": 136,
+    "in_all_rounds_present_for_country": 45,
+    "in_one_round_only": 0
+   },
+   "IE": {
+    "codes": 354,
+    "in_all_rounds_present_for_country": 0,
+    "in_one_round_only": 168
+   },
+   "IS": {
+    "codes": 40,
+    "in_all_rounds_present_for_country": 25,
+    "in_one_round_only": 2
+   },
+   "IT": {
+    "codes": 4274,
+    "in_all_rounds_present_for_country": 1658,
+    "in_one_round_only": 940
+   },
+   "LT": {
+    "codes": 7,
+    "in_all_rounds_present_for_country": 5,
+    "in_one_round_only": 0
+   },
+   "LV": {
+    "codes": 83,
+    "in_all_rounds_present_for_country": 33,
+    "in_one_round_only": 23
+   },
+   "MT": {
+    "codes": 4,
+    "in_all_rounds_present_for_country": 4,
+    "in_one_round_only": 0
+   },
+   "NL": {
+    "codes": 194,
+    "in_all_rounds_present_for_country": 138,
+    "in_one_round_only": 2
+   },
+   "NO": {
+    "codes": 799,
+    "in_all_rounds_present_for_country": 31,
+    "in_one_round_only": 324
+   },
+   "PL": {
+    "codes": 177,
+    "in_all_rounds_present_for_country": 89,
+    "in_one_round_only": 28
+   },
+   "PT": {
+    "codes": 394,
+    "in_all_rounds_present_for_country": 258,
+    "in_one_round_only": 26
+   },
+   "RO": {
+    "codes": 80,
+    "in_all_rounds_present_for_country": 34,
+    "in_one_round_only": 5
+   },
+   "SE": {
+    "codes": 331,
+    "in_all_rounds_present_for_country": 271,
+    "in_one_round_only": 2
+   },
+   "SI": {
+    "codes": 13,
+    "in_all_rounds_present_for_country": 3,
+    "in_one_round_only": 9
+   },
+   "UK": {
+    "codes": 1256,
+    "in_all_rounds_present_for_country": 1195,
+    "in_one_round_only": 29
+   }
+  },
+  "coordinates": {
+   "lat_range": [
+    -21.380407,
+    70.67417
+   ],
+   "lon_range": [
+    -63.152421,
+    55.823196
+   ],
+   "missing": 0
+  }
+ },
+ "transitions": {
+  "definition": "a plant (uwwCode) with a record in two consecutive reporting rounds present for it; level = No treatment 0 < Primary 1 < Secondary 2 < More stringent 3 (field Treatment, case normalised); 'No information available' and blank are unknown and excluded; the two (uwwCode, year) duplicates are dropped; increase = level in the later round higher",
+  "all_pairs": {
+   "pairs_with_known_level": 41573,
+   "level_increase": 2400,
+   "level_decrease": 991,
+   "secondary_or_less_to_more_stringent": 2214,
+   "N_removal_no_to_yes": 1795,
+   "P_removal_no_to_yes": 1765,
+   "N_or_P_no_to_yes": 2486
+  },
+  "calendar_adjacent_rounds_gap2": {
+   "pairs_with_known_level": 41156,
+   "level_increase": 2342,
+   "level_decrease": 981,
+   "secondary_or_less_to_more_stringent": 2183,
+   "N_removal_no_to_yes": 1734,
+   "P_removal_no_to_yes": 1699,
+   "N_or_P_no_to_yes": 2412
+  },
+  "skipped_round_pairs_gap_gt2": {
+   "pairs_with_known_level": 417,
+   "level_increase": 58,
+   "level_decrease": 10,
+   "secondary_or_less_to_more_stringent": 31,
+   "N_removal_no_to_yes": 61,
+   "P_removal_no_to_yes": 66,
+   "N_or_P_no_to_yes": 74
+  },
+  "pairs_connected_and_active_both_rounds_gap2": {
+   "pairs_with_known_level": 35505,
+   "level_increase": 2056,
+   "level_decrease": 769,
+   "secondary_or_less_to_more_stringent": 1954,
+   "N_removal_no_to_yes": 1559,
+   "P_removal_no_to_yes": 1556,
+   "N_or_P_no_to_yes": 2181
+  },
+  "by_year_pair_gap2": {
+   "2012->2014": {
+    "pairs_with_known_level": 8664,
+    "level_increase": 1169,
+    "level_decrease": 157,
+    "secondary_or_less_to_more_stringent": 1122,
+    "N_removal_no_to_yes": 341,
+    "P_removal_no_to_yes": 251,
+    "N_or_P_no_to_yes": 516
+   },
+   "2014->2016": {
+    "pairs_with_known_level": 8536,
+    "level_increase": 537,
+    "level_decrease": 81,
+    "secondary_or_less_to_more_stringent": 461,
+    "N_removal_no_to_yes": 222,
+    "P_removal_no_to_yes": 312,
+    "N_or_P_no_to_yes": 396
+   },
+   "2016->2018": {
+    "pairs_with_known_level": 8667,
+    "level_increase": 338,
+    "level_decrease": 135,
+    "secondary_or_less_to_more_stringent": 319,
+    "N_removal_no_to_yes": 214,
+    "P_removal_no_to_yes": 188,
+    "N_or_P_no_to_yes": 270
+   },
+   "2018->2020": {
+    "pairs_with_known_level": 7713,
+    "level_increase": 137,
+    "level_decrease": 110,
+    "secondary_or_less_to_more_stringent": 131,
+    "N_removal_no_to_yes": 815,
+    "P_removal_no_to_yes": 804,
+    "N_or_P_no_to_yes": 998
+   },
+   "2020->2022": {
+    "pairs_with_known_level": 7576,
+    "level_increase": 161,
+    "level_decrease": 498,
+    "secondary_or_less_to_more_stringent": 150,
+    "N_removal_no_to_yes": 142,
+    "P_removal_no_to_yes": 144,
+    "N_or_P_no_to_yes": 232
+   }
+  },
+  "skipped_round_pairs_by_year_pair": {
+   "2012->2016": {
+    "pairs_with_known_level": 6,
+    "level_increase": 5,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 5,
+    "N_removal_no_to_yes": 1,
+    "P_removal_no_to_yes": 0,
+    "N_or_P_no_to_yes": 1
+   },
+   "2012->2018": {
+    "pairs_with_known_level": 10,
+    "level_increase": 9,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 9,
+    "N_removal_no_to_yes": 1,
+    "P_removal_no_to_yes": 0,
+    "N_or_P_no_to_yes": 1
+   },
+   "2012->2020": {
+    "pairs_with_known_level": 5,
+    "level_increase": 3,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 2,
+    "N_removal_no_to_yes": 2,
+    "P_removal_no_to_yes": 1,
+    "N_or_P_no_to_yes": 2
+   },
+   "2012->2022": {
+    "pairs_with_known_level": 18,
+    "level_increase": 3,
+    "level_decrease": 1,
+    "secondary_or_less_to_more_stringent": 3,
+    "N_removal_no_to_yes": 0,
+    "P_removal_no_to_yes": 0,
+    "N_or_P_no_to_yes": 0
+   },
+   "2014->2018": {
+    "pairs_with_known_level": 56,
+    "level_increase": 18,
+    "level_decrease": 1,
+    "secondary_or_less_to_more_stringent": 1,
+    "N_removal_no_to_yes": 39,
+    "P_removal_no_to_yes": 38,
+    "N_or_P_no_to_yes": 40
+   },
+   "2014->2020": {
+    "pairs_with_known_level": 21,
+    "level_increase": 1,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 1,
+    "N_removal_no_to_yes": 4,
+    "P_removal_no_to_yes": 1,
+    "N_or_P_no_to_yes": 4
+   },
+   "2014->2022": {
+    "pairs_with_known_level": 9,
+    "level_increase": 3,
+    "level_decrease": 1,
+    "secondary_or_less_to_more_stringent": 2,
+    "N_removal_no_to_yes": 0,
+    "P_removal_no_to_yes": 1,
+    "N_or_P_no_to_yes": 1
+   },
+   "2016->2020": {
+    "pairs_with_known_level": 42,
+    "level_increase": 5,
+    "level_decrease": 1,
+    "secondary_or_less_to_more_stringent": 4,
+    "N_removal_no_to_yes": 3,
+    "P_removal_no_to_yes": 4,
+    "N_or_P_no_to_yes": 4
+   },
+   "2016->2022": {
+    "pairs_with_known_level": 8,
+    "level_increase": 4,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 2,
+    "N_removal_no_to_yes": 0,
+    "P_removal_no_to_yes": 1,
+    "N_or_P_no_to_yes": 1
+   },
+   "2018->2022": {
+    "pairs_with_known_level": 242,
+    "level_increase": 7,
+    "level_decrease": 6,
+    "secondary_or_less_to_more_stringent": 2,
+    "N_removal_no_to_yes": 11,
+    "P_removal_no_to_yes": 20,
+    "N_or_P_no_to_yes": 20
+   }
+  },
+  "by_country_gap2": {
+   "BE": {
+    "pairs_with_known_level": 298,
+    "level_increase": 0,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 0,
+    "N_removal_no_to_yes": 37,
+    "P_removal_no_to_yes": 49,
+    "N_or_P_no_to_yes": 51
+   },
+   "BG": {
+    "pairs_with_known_level": 158,
+    "level_increase": 28,
+    "level_decrease": 3,
+    "secondary_or_less_to_more_stringent": 24,
+    "N_removal_no_to_yes": 25,
+    "P_removal_no_to_yes": 28,
+    "N_or_P_no_to_yes": 28
+   },
+   "CY": {
+    "pairs_with_known_level": 85,
+    "level_increase": 2,
+    "level_decrease": 2,
+    "secondary_or_less_to_more_stringent": 2,
+    "N_removal_no_to_yes": 8,
+    "P_removal_no_to_yes": 8,
+    "N_or_P_no_to_yes": 9
+   },
+   "DE": {
+    "pairs_with_known_level": 1226,
+    "level_increase": 2,
+    "level_decrease": 1,
+    "secondary_or_less_to_more_stringent": 2,
+    "N_removal_no_to_yes": 151,
+    "P_removal_no_to_yes": 177,
+    "N_or_P_no_to_yes": 192
+   },
+   "DK": {
+    "pairs_with_known_level": 1734,
+    "level_increase": 2,
+    "level_decrease": 2,
+    "secondary_or_less_to_more_stringent": 2,
+    "N_removal_no_to_yes": 120,
+    "P_removal_no_to_yes": 135,
+    "N_or_P_no_to_yes": 183
+   },
+   "EE": {
+    "pairs_with_known_level": 189,
+    "level_increase": 2,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 2,
+    "N_removal_no_to_yes": 24,
+    "P_removal_no_to_yes": 21,
+    "N_or_P_no_to_yes": 26
+   },
+   "EL": {
+    "pairs_with_known_level": 1085,
+    "level_increase": 2,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 2,
+    "N_removal_no_to_yes": 1,
+    "P_removal_no_to_yes": 1,
+    "N_or_P_no_to_yes": 1
+   },
+   "ES": {
+    "pairs_with_known_level": 6050,
+    "level_increase": 280,
+    "level_decrease": 127,
+    "secondary_or_less_to_more_stringent": 248,
+    "N_removal_no_to_yes": 679,
+    "P_removal_no_to_yes": 497,
+    "N_or_P_no_to_yes": 826
+   },
+   "FI": {
+    "pairs_with_known_level": 344,
+    "level_increase": 2,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 1,
+    "N_removal_no_to_yes": 26,
+    "P_removal_no_to_yes": 37,
+    "N_or_P_no_to_yes": 46
+   },
+   "FR": {
+    "pairs_with_known_level": 8996,
+    "level_increase": 1211,
+    "level_decrease": 119,
+    "secondary_or_less_to_more_stringent": 1211,
+    "N_removal_no_to_yes": 311,
+    "P_removal_no_to_yes": 414,
+    "N_or_P_no_to_yes": 495
+   },
+   "HR": {
+    "pairs_with_known_level": 284,
+    "level_increase": 13,
+    "level_decrease": 1,
+    "secondary_or_less_to_more_stringent": 2,
+    "N_removal_no_to_yes": 2,
+    "P_removal_no_to_yes": 2,
+    "N_or_P_no_to_yes": 2
+   },
+   "IE": {
+    "pairs_with_known_level": 641,
+    "level_increase": 39,
+    "level_decrease": 2,
+    "secondary_or_less_to_more_stringent": 34,
+    "N_removal_no_to_yes": 3,
+    "P_removal_no_to_yes": 14,
+    "N_or_P_no_to_yes": 17
+   },
+   "IS": {
+    "pairs_with_known_level": 120,
+    "level_increase": 16,
+    "level_decrease": 11,
+    "secondary_or_less_to_more_stringent": 13,
+    "N_removal_no_to_yes": 0,
+    "P_removal_no_to_yes": 0,
+    "N_or_P_no_to_yes": 0
+   },
+   "IT": {
+    "pairs_with_known_level": 11073,
+    "level_increase": 478,
+    "level_decrease": 251,
+    "secondary_or_less_to_more_stringent": 454,
+    "N_removal_no_to_yes": 177,
+    "P_removal_no_to_yes": 129,
+    "N_or_P_no_to_yes": 275
+   },
+   "LT": {
+    "pairs_with_known_level": 28,
+    "level_increase": 0,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 0,
+    "N_removal_no_to_yes": 0,
+    "P_removal_no_to_yes": 0,
+    "N_or_P_no_to_yes": 0
+   },
+   "LV": {
+    "pairs_with_known_level": 201,
+    "level_increase": 50,
+    "level_decrease": 55,
+    "secondary_or_less_to_more_stringent": 22,
+    "N_removal_no_to_yes": 13,
+    "P_removal_no_to_yes": 15,
+    "N_or_P_no_to_yes": 15
+   },
+   "MT": {
+    "pairs_with_known_level": 20,
+    "level_increase": 4,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 4,
+    "N_removal_no_to_yes": 0,
+    "P_removal_no_to_yes": 0,
+    "N_or_P_no_to_yes": 0
+   },
+   "NL": {
+    "pairs_with_known_level": 762,
+    "level_increase": 1,
+    "level_decrease": 1,
+    "secondary_or_less_to_more_stringent": 1,
+    "N_removal_no_to_yes": 1,
+    "P_removal_no_to_yes": 9,
+    "N_or_P_no_to_yes": 10
+   },
+   "NO": {
+    "pairs_with_known_level": 317,
+    "level_increase": 17,
+    "level_decrease": 1,
+    "secondary_or_less_to_more_stringent": 4,
+    "N_removal_no_to_yes": 0,
+    "P_removal_no_to_yes": 4,
+    "N_or_P_no_to_yes": 4
+   },
+   "PL": {
+    "pairs_with_known_level": 590,
+    "level_increase": 69,
+    "level_decrease": 70,
+    "secondary_or_less_to_more_stringent": 60,
+    "N_removal_no_to_yes": 76,
+    "P_removal_no_to_yes": 75,
+    "N_or_P_no_to_yes": 82
+   },
+   "PT": {
+    "pairs_with_known_level": 1581,
+    "level_increase": 45,
+    "level_decrease": 24,
+    "secondary_or_less_to_more_stringent": 40,
+    "N_removal_no_to_yes": 16,
+    "P_removal_no_to_yes": 2,
+    "N_or_P_no_to_yes": 16
+   },
+   "RO": {
+    "pairs_with_known_level": 208,
+    "level_increase": 36,
+    "level_decrease": 3,
+    "secondary_or_less_to_more_stringent": 15,
+    "N_removal_no_to_yes": 10,
+    "P_removal_no_to_yes": 10,
+    "N_or_P_no_to_yes": 10
+   },
+   "SE": {
+    "pairs_with_known_level": 1516,
+    "level_increase": 0,
+    "level_decrease": 304,
+    "secondary_or_less_to_more_stringent": 0,
+    "N_removal_no_to_yes": 44,
+    "P_removal_no_to_yes": 0,
+    "N_or_P_no_to_yes": 44
+   },
+   "SI": {
+    "pairs_with_known_level": 12,
+    "level_increase": 1,
+    "level_decrease": 0,
+    "secondary_or_less_to_more_stringent": 1,
+    "N_removal_no_to_yes": 1,
+    "P_removal_no_to_yes": 1,
+    "N_or_P_no_to_yes": 1
+   },
+   "UK": {
+    "pairs_with_known_level": 3638,
+    "level_increase": 42,
+    "level_decrease": 4,
+    "secondary_or_less_to_more_stringent": 39,
+    "N_removal_no_to_yes": 9,
+    "P_removal_no_to_yes": 71,
+    "N_or_P_no_to_yes": 79
+   }
+  },
+  "by_country_and_year_pair_level_increase_gap2": {
+   "BE": {},
+   "BG": {
+    "2012->2014": 22,
+    "2014->2016": 3,
+    "2016->2018": 1,
+    "2018->2020": 2
+   },
+   "CY": {
+    "2012->2014": 1,
+    "2014->2016": 1
+   },
+   "DE": {
+    "2018->2020": 2
+   },
+   "DK": {
+    "2016->2018": 2
+   },
+   "EE": {
+    "2012->2014": 2
+   },
+   "EL": {
+    "2012->2014": 2
+   },
+   "ES": {
+    "2012->2014": 67,
+    "2014->2016": 125,
+    "2016->2018": 19,
+    "2018->2020": 10,
+    "2020->2022": 59
+   },
+   "FI": {
+    "2014->2016": 1,
+    "2016->2018": 1
+   },
+   "FR": {
+    "2012->2014": 964,
+    "2014->2016": 81,
+    "2016->2018": 88,
+    "2018->2020": 33,
+    "2020->2022": 45
+   },
+   "HR": {
+    "2014->2016": 10,
+    "2016->2018": 1,
+    "2020->2022": 2
+   },
+   "IE": {
+    "2014->2016": 9,
+    "2016->2018": 16,
+    "2018->2020": 10,
+    "2020->2022": 4
+   },
+   "IS": {
+    "2016->2018": 2,
+    "2018->2020": 3,
+    "2020->2022": 11
+   },
+   "IT": {
+    "2012->2014": 27,
+    "2014->2016": 212,
+    "2016->2018": 182,
+    "2018->2020": 24,
+    "2020->2022": 33
+   },
+   "LT": {},
+   "LV": {
+    "2012->2014": 9,
+    "2014->2016": 28,
+    "2016->2018": 10,
+    "2018->2020": 2,
+    "2020->2022": 1
+   },
+   "MT": {
+    "2014->2016": 4
+   },
+   "NL": {
+    "2016->2018": 1
+   },
+   "NO": {
+    "2012->2014": 17
+   },
+   "PL": {
+    "2012->2014": 8,
+    "2014->2016": 8,
+    "2016->2018": 3,
+    "2018->2020": 45,
+    "2020->2022": 5
+   },
+   "PT": {
+    "2012->2014": 20,
+    "2014->2016": 9,
+    "2016->2018": 9,
+    "2018->2020": 6,
+    "2020->2022": 1
+   },
+   "RO": {
+    "2012->2014": 3,
+    "2014->2016": 33
+   },
+   "SE": {},
+   "SI": {
+    "2014->2016": 1
+   },
+   "UK": {
+    "2012->2014": 27,
+    "2014->2016": 12,
+    "2016->2018": 3
+   }
+  }
+ },
+ "discharge_points": {
+  "years_present": [
+   2011,
+   2012,
+   2013,
+   2014,
+   2016,
+   2018,
+   2020,
+   2022
+  ],
+  "countries": [
+   "BE",
+   "BG",
+   "CY",
+   "DE",
+   "DK",
+   "EE",
+   "EL",
+   "ES",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "IS",
+   "IT",
+   "LT",
+   "LV",
+   "MT",
+   "NL",
+   "NO",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "UK"
+  ],
+  "rows_per_year": {
+   "2011": 361,
+   "2012": 9836,
+   "2013": 352,
+   "2014": 10490,
+   "2016": 6693,
+   "2018": 10090,
+   "2020": 8428,
+   "2022": 8623
+  },
+  "distinct_dcpCode_data": 15489,
+  "distinct_dcpCode_locations": 15489,
+  "duplicate_dcp_year_rows": 2,
+  "per_country_year_dcp": {
+   "BE": {
+    "2012": 63,
+    "2014": 63,
+    "2016": 64,
+    "2018": 64,
+    "2020": 64,
+    "2022": 64
+   },
+   "BG": {
+    "2012": 48,
+    "2014": 51,
+    "2016": 50,
+    "2018": 49,
+    "2020": 48,
+    "2022": 45
+   },
+   "CY": {
+    "2011": 30,
+    "2014": 33,
+    "2016": 33,
+    "2018": 35,
+    "2020": 35,
+    "2022": 35
+   },
+   "DE": {
+    "2012": 302,
+    "2014": 302,
+    "2016": 252,
+    "2018": 246,
+    "2020": 253,
+    "2022": 249
+   },
+   "DK": {
+    "2012": 395,
+    "2014": 383,
+    "2016": 382,
+    "2018": 382,
+    "2020": 330,
+    "2022": 321
+   },
+   "EE": {
+    "2012": 48,
+    "2014": 49,
+    "2016": 41,
+    "2018": 38,
+    "2020": 38,
+    "2022": 34
+   },
+   "EL": {
+    "2012": 213,
+    "2014": 212,
+    "2016": 209,
+    "2018": 226,
+    "2020": 230,
+    "2022": 240
+   },
+   "ES": {
+    "2012": 1486,
+    "2014": 1538,
+    "2016": 1312,
+    "2018": 1299,
+    "2020": 1308,
+    "2022": 1302
+   },
+   "FI": {
+    "2012": 95,
+    "2014": 75,
+    "2016": 70,
+    "2018": 68,
+    "2020": 68,
+    "2022": 68
+   },
+   "FR": {
+    "2012": 1758,
+    "2014": 1795,
+    "2016": 1844,
+    "2018": 1895,
+    "2020": 1925,
+    "2022": 1992
+   },
+   "HR": {
+    "2012": 46,
+    "2014": 48,
+    "2016": 58,
+    "2018": 106,
+    "2020": 107,
+    "2022": 107
+   },
+   "IE": {
+    "2012": 149,
+    "2014": 160,
+    "2016": 165,
+    "2018": 174,
+    "2020": 184,
+    "2022": 180
+   },
+   "IS": {
+    "2014": 32,
+    "2016": 24,
+    "2018": 92,
+    "2020": 87,
+    "2022": 3
+   },
+   "IT": {
+    "2012": 3035,
+    "2014": 3496,
+    "2018": 2859,
+    "2020": 2725,
+    "2022": 2702
+   },
+   "LT": {
+    "2011": 7,
+    "2014": 7,
+    "2016": 6,
+    "2018": 6,
+    "2020": 6,
+    "2022": 7
+   },
+   "LV": {
+    "2012": 55,
+    "2014": 56,
+    "2016": 40,
+    "2018": 35,
+    "2020": 35,
+    "2022": 53
+   },
+   "MT": {
+    "2012": 3,
+    "2014": 3,
+    "2016": 4,
+    "2018": 4,
+    "2020": 4,
+    "2022": 4
+   },
+   "NL": {
+    "2012": 186,
+    "2014": 186,
+    "2016": 146,
+    "2018": 139,
+    "2020": 138,
+    "2022": 137
+   },
+   "NO": {
+    "2011": 324,
+    "2013": 352,
+    "2018": 359,
+    "2022": 334
+   },
+   "PL": {
+    "2012": 115,
+    "2014": 131,
+    "2016": 126,
+    "2018": 126,
+    "2020": 125,
+    "2022": 103
+   },
+   "PT": {
+    "2012": 310,
+    "2014": 321,
+    "2016": 321,
+    "2018": 334,
+    "2020": 338,
+    "2022": 336
+   },
+   "RO": {
+    "2012": 45,
+    "2014": 50,
+    "2016": 54,
+    "2018": 58,
+    "2020": 63
+   },
+   "SE": {
+    "2012": 289,
+    "2014": 310,
+    "2016": 309,
+    "2018": 313,
+    "2020": 309,
+    "2022": 307
+   },
+   "SI": {
+    "2012": 6,
+    "2014": 5,
+    "2016": 3,
+    "2018": 5,
+    "2020": 8
+   },
+   "UK": {
+    "2012": 1189,
+    "2014": 1184,
+    "2016": 1180,
+    "2018": 1178
+   }
+  },
+  "rounds_per_dcp": {
+   "1": 4126,
+   "2": 1683,
+   "3": 558,
+   "4": 2508,
+   "5": 4010,
+   "6": 2604
+  },
+  "uwwCode_non_empty": 54873,
+  "uwwCode_found_in_plants_layer": 44184,
+  "distinct_uwwCode_in_dcp": 22367,
+  "plants_codes_with_a_dcp": 11888,
+  "dcpWBType_values": {
+   "Discharge in freshwater": 33001,
+   "Discharge in coastal water": 8144,
+   "Discharge into freshwater": 6116,
+   "Discharge on land (catchment of freshwater and/or estuary)": 2265,
+   "Discharge to estuary": 2119,
+   "Discharge into coastal water": 1604,
+   "Discharge on land (catchment of coastal water)": 788,
+   "Discharge on land (catchment of freshwater and / or estuary)": 583,
+   "Discharge into estuary": 253,
+   "NaN": 2
+  },
+  "dcpTypeRCA_values": {
+   "Normal area": 23565,
+   "Sensitive area": 8808,
+   "Catchment of sensitive area": 4106,
+   "Application of Article 5(8)": 3597,
+   "Discharge into freshwater": 2889,
+   "Art 5.(2,3) area": 2330,
+   "Catchment in the sense of Art. 5(5)": 1358,
+   "Art. 5(4) area (only possible if Article 5.4 applies before or at the reference year of the report)": 1325,
+   "Art. 5(8) and 5 (2,3) area": 1251,
+   "Application of Article 5(4)": 1242,
+   "Art. 5(4) area": 1136,
+   "Discharge into coastal water": 879,
+   "Art. 5(8) and 5(4) area (entire Member State) (only possible if Article 5.4 applies before or at the reference year of the report)": 777,
+   "Less sensitive area": 728,
+   "Discharge on land (catchment of freshwater and / or estuary)": 387,
+   "NaN": 357,
+   "Discharge into estuary": 98,
+   "Discharge on land (catchment of coastal water)": 42
+  },
+  "dcpWBID_non_empty": 41909,
+  "dcpWBID_non_empty_by_country": {
+   "BE": 174,
+   "BG": 265,
+   "CY": 25,
+   "DE": 1600,
+   "DK": 2193,
+   "EE": 232,
+   "EL": 889,
+   "ES": 6202,
+   "FR": 10639,
+   "HR": 311,
+   "IE": 1005,
+   "IS": 146,
+   "IT": 8214,
+   "LT": 16,
+   "LV": 273,
+   "MT": 22,
+   "NL": 260,
+   "NO": 603,
+   "PL": 623,
+   "PT": 1960,
+   "RO": 265,
+   "SE": 1237,
+   "SI": 26,
+   "UK": 4729
+  },
+  "dcpWFDRBD_non_empty": 45806,
+  "rcaCode_non_empty": 28746,
+  "dcpState_values": {
+   "Active": 52723,
+   "Inactive": 1905,
+   "Temporary inactive": 245,
+   "NaN": 2
+  },
+  "coordinates": {
+   "lat_range": [
+    -21.4703,
+    70.67417
+   ],
+   "lon_range": [
+    -63.161,
+    55.826094
+   ],
+   "missing": 0,
+   "dcpNuts_non_empty": 15489
+  }
+ },
+ "matching": {
+  "France": {
+   "emodnet_plants": 2255,
+   "matched_by_code": 2131,
+   "matched_by_coordinates_200m": 1962,
+   "matched_by_either": 2188,
+   "matched_by_both": 1905,
+   "of_matched_by_both_nearest_coordinate_match_has_same_code": 1869,
+   "by_coordinates_only": 57,
+   "not_matched": 67,
+   "code_style_example": [
+    "ES16200450002010E",
+    "ES9171410002010E",
+    "FR 0417003S003"
+   ],
+   "portal_codes_distinct_all_years": 25145,
+   "portal_codes_with_wgs84_plant_coordinates": 24346,
+   "emodnet_FR_plants_by_year_round_matched_by_code": {
+    "2012": [
+     1653,
+     1771
+    ],
+    "2014": [
+     1760,
+     1804
+    ],
+    "2016": [
+     1849,
+     1852
+    ],
+    "2018": [
+     1904,
+     1904
+    ],
+    "2020": [
+     1963,
+     1963
+    ],
+    "2022": [
+     1991,
+     1991
+    ]
+   }
+  },
+  "Poland": {
+   "emodnet_plants": 177,
+   "code_styles": {
+    "other": 33,
+    "PL+letters+digits": 144
+   },
+   "kposk_plant_codes_2018_2024": 2103,
+   "matched_by_code": 150,
+   "matched_by_coordinates_200m": 155,
+   "matched_by_either": 163,
+   "matched_by_both": 142,
+   "of_matched_by_both_nearest_coordinate_match_has_same_code": 131,
+   "by_coordinates_only": 13,
+   "not_matched": 14,
+   "code_style_example": [
+    "P ZA0250",
+    "PLKP0570",
+    "PLMW0390"
+   ],
+   "emodnet_PL_rounds_by_code_style": {
+    "2012": {
+     "other": 17,
+     "PL+letters+digits": 113
+    },
+    "2014": {
+     "PL+letters+digits": 119,
+     "other": 15
+    },
+    "2016": {
+     "PL+letters+digits": 117,
+     "other": 11
+    },
+    "2018": {
+     "PL+letters+digits": 116,
+     "other": 15
+    },
+    "2020": {
+     "PL+letters+digits": 110,
+     "other": 16
+    },
+    "2022": {
+     "PL+letters+digits": 122,
+     "other": 14
+    }
+   },
+   "dcp_water_body_codes_PL": {
+    "rows_with_dcpWBID": 623,
+    "distinct": 216,
+    "distinct_found_among_programme_jcwp_codes": 31,
+    "note": "dcpWBID of Polish discharge points compared to Kod jcwp of the programme stations after adding the 'PL' prefix where missing"
+   }
+  },
+  "note": "EMODnet is filtered to plants in coastal NUTS-3 regions, so only a part of each country's plants is present; match by national code (France: 'FR' + 12-digit portal code; Poland: KPOSK plant id) or by nearest coordinate within 200 m (WGS84 plant coordinates in the portal exports; KPOSK plant or discharge-point coordinates)"
+ }
+}
