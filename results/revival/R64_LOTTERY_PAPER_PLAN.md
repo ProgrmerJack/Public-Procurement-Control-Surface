@@ -281,3 +281,31 @@ The stop rule's condition is met for the 2017 fleet average (per bus, by class, 
    non-selected group's buses by class.
 6. One stated mismatch, not adjusted: the paper assumes 14,084 miles a year where the programme's own figure is
    10,000; a single sensitivity scales the benefit by 10,000 / 14,084.
+
+## R64e result (`results/revival/r64e_effect_by_quarter.json`, `.csv`; 2026-12-05; not yet independently re-created)
+* Reproduces R54b exactly at the last quarter (2025 Q4) on both readings. Stage dates are quarters only.
+* Missing dates: 22.8% of selected-arm buses and 7.3% of non-selected-arm buses lack a date for some stage they
+  reached (mostly the ordering date), under the plan's one-quarter limit; for the delivered-or-operating series no
+  selected-arm bus and 31 non-selected-arm buses are undated and count from the last quarter only. Two dating
+  choices were the executor's, not the plan's: a bus is dated by the earlier of its delivered and operating
+  quarters, and for the any-stage series by its earliest recorded stage.
+* **Share of districts with an electric bus, selected / non-selected, and the state-adjusted difference (SE):**
+
+  | Quarter | Delivered or operating | Difference | Any stage | Difference |
+  |---|---|---|---|---|
+  | 2022 Q4 (draw announced) | 3.0% / 2.6% | 0.4 (0.8) | 85.1% / 7.1% | 78.0 (3.1) |
+  | 2023 Q2 | 16.0% / 4.8% | 11.7 (2.8) | 85.3% / 7.6% | 77.8 (3.2) |
+  | 2023 Q4 | 56.5% / 6.0% | 50.3 (4.9) | 85.3% / 13.6% | 72.1 (3.4) |
+  | 2024 Q2 | 78.5% / 6.5% | 72.2 (3.6) | 85.3% / 22.5% | 63.2 (3.4) |
+  | 2024 Q4 | 83.2% / 6.8% | 76.5 (3.4) | 85.3% / 22.8% | 62.9 (3.4) |
+  | 2025 Q4 | 84.0% / 8.0% | 76.2 (3.3) | 85.3% / 22.8% | 62.9 (3.4) |
+
+* **What the series shows (my reading).**
+  * At the draw the two groups had the same share with a bus in service (3.0% against 2.6%; difference 0.4 points,
+    SE 0.8): balance on the outcome itself.
+  * Selected districts went from 3% to 79% within six quarters of the draw. Non-selected districts gained 5 points
+    in three years.
+  * The non-selected group's awards arrive in two steps (2023 Q4 and 2024 Q2, the later federal rounds). None of
+    that 15-point rise shows as delivered six quarters later, where the 2022 winners had reached 79% in the same
+    time. Either the later rounds are converting far more slowly, or the status field is behind, or both; the New
+    York check shows at least some of the second. The bracket of 63–76 points stands, and this series is why.

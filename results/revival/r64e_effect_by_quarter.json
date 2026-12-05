@@ -1,0 +1,448 @@
+{
+ "plan": "results/revival/R64_LOTTERY_PAPER_PLAN.md (section R64e)",
+ "run_date": "2026-12-05",
+ "data": "WRI v10 (June 2026) bus-level sheet",
+ "sample": {
+  "selected": 368,
+  "non_selected": 917,
+  "estimation_sample_selected": 365,
+  "estimation_sample_non_selected": 917,
+  "states_with_both_arms": 47,
+  "definition": "shares and mean buses: all prioritised districts in the WRI district sheet (368 / 917, r54b levels_all_in_sheet_prioritised); differences and SEs: r54b informative-state sample (365 / 917; 3 states with no within-state variation dropped)"
+ },
+ "last_recorded_quarter": "2025 Q4",
+ "quarters": [
+  "2022 Q4",
+  "2023 Q1",
+  "2023 Q2",
+  "2023 Q3",
+  "2023 Q4",
+  "2024 Q1",
+  "2024 Q2",
+  "2024 Q3",
+  "2024 Q4",
+  "2025 Q1",
+  "2025 Q2",
+  "2025 Q3",
+  "2025 Q4"
+ ],
+ "date_columns": {
+  "3p. Quarter awarded": {
+   "format": "text 'YYYY Qn' (quarter); no month or day-level date columns exist for stages",
+   "non_blank_all_buses": 14127,
+   "blank_all_buses": 28,
+   "min": "2012 Q1",
+   "max": "2025 Q4"
+  },
+  "3q. Quarter ordered": {
+   "format": "text 'YYYY Qn' (quarter); no month or day-level date columns exist for stages",
+   "non_blank_all_buses": 8334,
+   "blank_all_buses": 5821,
+   "min": "2012 Q2",
+   "max": "2025 Q4"
+  },
+  "3r. Quarter delivered": {
+   "format": "text 'YYYY Qn' (quarter); no month or day-level date columns exist for stages",
+   "non_blank_all_buses": 5094,
+   "blank_all_buses": 9061,
+   "min": "2014 Q1",
+   "max": "2025 Q4"
+  },
+  "3s. Quarter first operating": {
+   "format": "text 'YYYY Qn' (quarter); no month or day-level date columns exist for stages",
+   "non_blank_all_buses": 4894,
+   "blank_all_buses": 9261,
+   "min": "2014 Q1",
+   "max": "2025 Q4"
+  }
+ },
+ "missing_dates_by_arm_and_stage": {
+  "selected": {
+   "buses_in_sample_districts": 2544,
+   "by_status": {
+    "Operating": 1704,
+    "Awarded": 335,
+    "Delivered": 270,
+    "Ordered": 235
+   },
+   "stage_columns": {
+    "awarded": {
+     "buses_that_reached_stage": 2544,
+     "missing_date": 11,
+     "share_missing": 0.0043
+    },
+    "ordered": {
+     "buses_that_reached_stage": 2209,
+     "missing_date": 557,
+     "share_missing": 0.2522
+    },
+    "delivered": {
+     "buses_that_reached_stage": 1974,
+     "missing_date": 38,
+     "share_missing": 0.0193
+    },
+    "operating": {
+     "buses_that_reached_stage": 1704,
+     "missing_date": 0,
+     "share_missing": 0.0
+    }
+   },
+   "buses_with_any_reached_stage_date_missing": 581,
+   "share_with_any_reached_stage_date_missing": 0.2284
+  },
+  "non_selected": {
+   "buses_in_sample_districts": 2291,
+   "by_status": {
+    "Awarded": 1333,
+    "Ordered": 531,
+    "Operating": 422,
+    "Delivered": 5
+   },
+   "stage_columns": {
+    "awarded": {
+     "buses_that_reached_stage": 2291,
+     "missing_date": 0,
+     "share_missing": 0.0
+    },
+    "ordered": {
+     "buses_that_reached_stage": 958,
+     "missing_date": 105,
+     "share_missing": 0.1096
+    },
+    "delivered": {
+     "buses_that_reached_stage": 427,
+     "missing_date": 87,
+     "share_missing": 0.2037
+    },
+    "operating": {
+     "buses_that_reached_stage": 422,
+     "missing_date": 31,
+     "share_missing": 0.0735
+    }
+   },
+   "buses_with_any_reached_stage_date_missing": 167,
+   "share_with_any_reached_stage_date_missing": 0.0729
+  }
+ },
+ "missing_date_buses_counted_from_last_quarter_only": {
+  "selected": {
+   "series_a_buses": 1974,
+   "series_a_no_date": 0,
+   "series_a_share_no_date": 0.0,
+   "series_b_buses": 2544,
+   "series_b_no_date": 0,
+   "series_b_share_no_date": 0.0
+  },
+  "non_selected": {
+   "series_a_buses": 427,
+   "series_a_no_date": 31,
+   "series_a_share_no_date": 0.0726,
+   "series_b_buses": 2291,
+   "series_b_no_date": 0,
+   "series_b_share_no_date": 0.0
+  }
+ },
+ "unusable_series_rule": {
+  "rule": "series unusable if stage dates are missing for more than a quarter of the buses in either arm",
+  "series_a_or_b_own_date_missing_exceeds_25pct": false,
+  "any_reached_stage_date_missing_exceeds_25pct": false
+ },
+ "series_unusable": false,
+ "reproduction_check": {
+  "sample_selected": 368,
+  "sample_non_selected": 917,
+  "last_recorded_quarter": "2025 Q4",
+  "this_script_at_last_quarter": {
+   "a_share_selected": 0.8397,
+   "a_share_non_selected": 0.0796,
+   "a_diff": 0.7617,
+   "a_se": 0.0333,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.2279,
+   "b_diff": 0.6294,
+   "b_se": 0.034
+  },
+  "task_stated_values": {
+   "a_share_selected": 0.84,
+   "a_share_non_selected": 0.08,
+   "a_diff": 0.7617,
+   "a_se": 0.0333,
+   "b_share_selected": 0.853,
+   "b_share_non_selected": 0.228,
+   "b_diff": 0.6294,
+   "b_se": 0.034
+  },
+  "r54b_json_stored_values": {
+   "a_diff": 0.7617,
+   "a_se": 0.0333,
+   "b_diff": 0.6294,
+   "b_se": 0.034,
+   "a_share_selected": 0.8397,
+   "a_share_non_selected": 0.0796,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.2279
+  },
+  "matches_r54b_json_exactly": {
+   "a_share_selected": true,
+   "a_share_non_selected": true,
+   "a_diff": true,
+   "a_se": true,
+   "b_share_selected": true,
+   "b_share_non_selected": true,
+   "b_diff": true,
+   "b_se": true
+  },
+  "matches_task_stated_values_at_stated_rounding": {
+   "a_share_selected": true,
+   "a_share_non_selected": true,
+   "a_diff": true,
+   "a_se": true,
+   "b_share_selected": true,
+   "b_share_non_selected": true,
+   "b_diff": true,
+   "b_se": true
+  },
+  "all_match_r54b_json": true
+ },
+ "dating_rules": "(as specified): a bus is dated by the dataset's own stage-quarter columns\n  3p awarded, 3q ordered, 3r delivered, 3s first operating (format \"YYYY Qn\").\n  series (a) delivered-or-operating: bus status in {Delivered, Operating}; date = earliest recorded quarter among the stage dates\n             of the delivered/operating stages the bus has reached (Delivered: 3r; Operating: min of 3r, 3s).\n  series (b) any stage: every bus; date = earliest recorded quarter among the stage dates of the stages the bus has reached\n             (Awarded: 3p; Ordered: 3p,3q; Delivered: 3p,3q,3r; Operating: all four).\n  a bus with no recorded date in its series' stage dates is counted from the last recorded quarter only.",
+ "table": [
+  {
+   "quarter": "2022 Q4",
+   "a_share_selected": 0.0299,
+   "a_share_non_selected": 0.0262,
+   "a_diff": 0.0042,
+   "a_se": 0.0081,
+   "a_mean_buses_selected": 0.125,
+   "a_mean_buses_non_selected": 0.1156,
+   "b_share_selected": 0.8505,
+   "b_share_non_selected": 0.0709,
+   "b_diff": 0.7799,
+   "b_se": 0.0312,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0044,
+   "c_nonsel_any_stage_share_later_federal_round": 0.0,
+   "c_nonsel_any_stage_share_other_federal": 0.0131,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.0578,
+   "c_nonsel_any_stage_share_unknown": 0.0022
+  },
+  {
+   "quarter": "2023 Q1",
+   "a_share_selected": 0.0598,
+   "a_share_non_selected": 0.0447,
+   "a_diff": 0.0198,
+   "a_se": 0.0137,
+   "a_mean_buses_selected": 0.2201,
+   "a_mean_buses_non_selected": 0.1876,
+   "b_share_selected": 0.8505,
+   "b_share_non_selected": 0.0742,
+   "b_diff": 0.777,
+   "b_se": 0.0313,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0044,
+   "c_nonsel_any_stage_share_later_federal_round": 0.0,
+   "c_nonsel_any_stage_share_other_federal": 0.0131,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.06,
+   "c_nonsel_any_stage_share_unknown": 0.0044
+  },
+  {
+   "quarter": "2023 Q2",
+   "a_share_selected": 0.1603,
+   "a_share_non_selected": 0.048,
+   "a_diff": 0.1169,
+   "a_se": 0.0284,
+   "a_mean_buses_selected": 0.606,
+   "a_mean_buses_non_selected": 0.1919,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.0763,
+   "b_diff": 0.778,
+   "b_se": 0.0321,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0055,
+   "c_nonsel_any_stage_share_later_federal_round": 0.0,
+   "c_nonsel_any_stage_share_other_federal": 0.0131,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.06,
+   "c_nonsel_any_stage_share_unknown": 0.0065
+  },
+  {
+   "quarter": "2023 Q3",
+   "a_share_selected": 0.375,
+   "a_share_non_selected": 0.0502,
+   "a_diff": 0.3206,
+   "a_se": 0.0492,
+   "a_mean_buses_selected": 1.5625,
+   "a_mean_buses_non_selected": 0.1985,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.0774,
+   "b_diff": 0.7773,
+   "b_se": 0.0322,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0055,
+   "c_nonsel_any_stage_share_later_federal_round": 0.0011,
+   "c_nonsel_any_stage_share_other_federal": 0.0131,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.0611,
+   "c_nonsel_any_stage_share_unknown": 0.0065
+  },
+  {
+   "quarter": "2023 Q4",
+   "a_share_selected": 0.5652,
+   "a_share_non_selected": 0.06,
+   "a_diff": 0.5026,
+   "a_se": 0.0486,
+   "a_mean_buses_selected": 2.6467,
+   "a_mean_buses_non_selected": 0.2214,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.1363,
+   "b_diff": 0.721,
+   "b_se": 0.0335,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0055,
+   "c_nonsel_any_stage_share_later_federal_round": 0.0752,
+   "c_nonsel_any_stage_share_other_federal": 0.0131,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.0622,
+   "c_nonsel_any_stage_share_unknown": 0.0065
+  },
+  {
+   "quarter": "2024 Q1",
+   "a_share_selected": 0.7065,
+   "a_share_non_selected": 0.0654,
+   "a_diff": 0.6378,
+   "a_se": 0.0462,
+   "a_mean_buses_selected": 3.6413,
+   "a_mean_buses_non_selected": 0.265,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.1363,
+   "b_diff": 0.721,
+   "b_se": 0.0335,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0055,
+   "c_nonsel_any_stage_share_later_federal_round": 0.0752,
+   "c_nonsel_any_stage_share_other_federal": 0.0131,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.0622,
+   "c_nonsel_any_stage_share_unknown": 0.0076
+  },
+  {
+   "quarter": "2024 Q2",
+   "a_share_selected": 0.7853,
+   "a_share_non_selected": 0.0654,
+   "a_diff": 0.7216,
+   "a_se": 0.0362,
+   "a_mean_buses_selected": 4.3261,
+   "a_mean_buses_non_selected": 0.2748,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.2246,
+   "b_diff": 0.6319,
+   "b_se": 0.0341,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0055,
+   "c_nonsel_any_stage_share_later_federal_round": 0.1701,
+   "c_nonsel_any_stage_share_other_federal": 0.0131,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.0632,
+   "c_nonsel_any_stage_share_unknown": 0.0076
+  },
+  {
+   "quarter": "2024 Q3",
+   "a_share_selected": 0.8179,
+   "a_share_non_selected": 0.0665,
+   "a_diff": 0.7512,
+   "a_se": 0.035,
+   "a_mean_buses_selected": 5.0245,
+   "a_mean_buses_non_selected": 0.2868,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.2246,
+   "b_diff": 0.6319,
+   "b_se": 0.0341,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0055,
+   "c_nonsel_any_stage_share_later_federal_round": 0.1701,
+   "c_nonsel_any_stage_share_other_federal": 0.0131,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.0632,
+   "c_nonsel_any_stage_share_unknown": 0.0087
+  },
+  {
+   "quarter": "2024 Q4",
+   "a_share_selected": 0.8315,
+   "a_share_non_selected": 0.0676,
+   "a_diff": 0.765,
+   "a_se": 0.0338,
+   "a_mean_buses_selected": 5.1549,
+   "a_mean_buses_non_selected": 0.2879,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.2279,
+   "b_diff": 0.6294,
+   "b_se": 0.034,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0055,
+   "c_nonsel_any_stage_share_later_federal_round": 0.1701,
+   "c_nonsel_any_stage_share_other_federal": 0.0196,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.0643,
+   "c_nonsel_any_stage_share_unknown": 0.0087
+  },
+  {
+   "quarter": "2025 Q1",
+   "a_share_selected": 0.837,
+   "a_share_non_selected": 0.0676,
+   "a_diff": 0.7703,
+   "a_se": 0.0329,
+   "a_mean_buses_selected": 5.2582,
+   "a_mean_buses_non_selected": 0.2879,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.2279,
+   "b_diff": 0.6294,
+   "b_se": 0.034,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0055,
+   "c_nonsel_any_stage_share_later_federal_round": 0.1701,
+   "c_nonsel_any_stage_share_other_federal": 0.0196,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.0643,
+   "c_nonsel_any_stage_share_unknown": 0.0087
+  },
+  {
+   "quarter": "2025 Q2",
+   "a_share_selected": 0.837,
+   "a_share_non_selected": 0.0687,
+   "a_diff": 0.7693,
+   "a_se": 0.0329,
+   "a_mean_buses_selected": 5.269,
+   "a_mean_buses_non_selected": 0.3152,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.2279,
+   "b_diff": 0.6294,
+   "b_se": 0.034,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0055,
+   "c_nonsel_any_stage_share_later_federal_round": 0.1701,
+   "c_nonsel_any_stage_share_other_federal": 0.0196,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.0643,
+   "c_nonsel_any_stage_share_unknown": 0.0087
+  },
+  {
+   "quarter": "2025 Q3",
+   "a_share_selected": 0.8397,
+   "a_share_non_selected": 0.0742,
+   "a_diff": 0.7667,
+   "a_se": 0.0328,
+   "a_mean_buses_selected": 5.2962,
+   "a_mean_buses_non_selected": 0.4198,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.2279,
+   "b_diff": 0.6294,
+   "b_se": 0.034,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0055,
+   "c_nonsel_any_stage_share_later_federal_round": 0.1701,
+   "c_nonsel_any_stage_share_other_federal": 0.0196,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.0643,
+   "c_nonsel_any_stage_share_unknown": 0.0087
+  },
+  {
+   "quarter": "2025 Q4",
+   "a_share_selected": 0.8397,
+   "a_share_non_selected": 0.0796,
+   "a_diff": 0.7617,
+   "a_se": 0.0333,
+   "a_mean_buses_selected": 5.3641,
+   "a_mean_buses_non_selected": 0.4656,
+   "b_share_selected": 0.8533,
+   "b_share_non_selected": 0.2279,
+   "b_diff": 0.6294,
+   "b_se": 0.034,
+   "c_nonsel_any_stage_share_pulled_round1": 0.0055,
+   "c_nonsel_any_stage_share_later_federal_round": 0.1701,
+   "c_nonsel_any_stage_share_other_federal": 0.0196,
+   "c_nonsel_any_stage_share_strictly_nonfederal": 0.0654,
+   "c_nonsel_any_stage_share_unknown": 0.0087
+  }
+ ],
+ "notes": [
+  "Funding categories are r54b's bus-level exclusive categories (first match wins); 'pulled_round1' = non-selected districts with a bus funded by the 2022 round (the 7 pulled from the waitlist), reported as an extra column because the four requested categories do not partition all buses.",
+  "Category shares are the share of the non-selected districts (N = 917) with at least one bus of that category dated at any stage by the quarter; categories overlap across districts."
+ ]
+}

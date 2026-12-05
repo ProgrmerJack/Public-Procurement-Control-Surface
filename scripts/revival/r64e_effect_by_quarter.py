@@ -78,14 +78,18 @@ def main():
     df["win"] = (df.group == "winner").astype(int)
     main_ = df[df.prior & df.in_sheet & df.state.notna()].copy()
     samp, ct, keep = informative(main_)
-    nW, nL = int(samp.win.sum()), int((1 - samp.win).sum())
-    assert (nW, nL) == (368, 917), (nW, nL)
-    ids = samp.id.values
+    nW, nL = int(main_.win.sum()), int((1 - main_.win).sum())
+    assert (nW, nL) == (368, 917), (nW, nL)           # all prioritised in-sheet districts (levels)
+    nWi, nLi = int(samp.win.sum()), int((1 - samp.win).sum())   # informative-state estimation sample (differences), as in r54b
+    assert (nWi, nLi) == (365, 917)
+    ids = main_.id.values; sw = main_.win.values
+    insamp = main_.id.isin(set(samp.id)).values   # rows of main_ that are in the estimation sample
+    samp_ids = samp.id.values
     last = int(buses.max_q.max())
 
     # ----- step 1: date columns, format, completeness
     bb = buses[buses.key.notna() & buses.key.isin(set(ids))].copy()
-    arm = bb.key.map(samp.set_index("id").win)
+    arm = bb.key.map(main_.set_index("id").win)
     bb["arm"] = np.where(arm == 1, "selected", "non_selected")
     for s, c in QCOLS.items():
         bb[f"q_{s}"] = bb[c].map(r54.qidx)
@@ -143,19 +147,19 @@ def main():
         return s[ok].groupby("key").size().reindex(ids).fillna(0).astype(int).values
     bb["in_b"] = True
     rows = []
-    sw = samp.win.values
     for q in range(Q_FIRST, last + 1):
         row = {"quarter": qlab(q)}
         for tag, flag, dcol in [("a", "in_a", "date_a"), ("b", "in_b", "date_b")]:
             n = counts_at(q, flag, dcol)
             y = (n > 0).astype(float)
-            m, k, g = fe_ols(y, samp[["win"]], samp.state.values)
+            # shares and means: all 368 / 917 prioritised in-sheet districts (as r54b levels); difference: 365 / 917 informative-state sample (as r54b)
+            ys = pd.Series(y, index=ids).reindex(samp_ids).values
+            m, k, g = fe_ols(ys, samp[["win"]], samp.state.values)
             row[f"{tag}_share_selected"] = rnd(y[sw == 1].mean()); row[f"{tag}_share_non_selected"] = rnd(y[sw == 0].mean())
             row[f"{tag}_diff"] = rnd(m.params[1]); row[f"{tag}_se"] = rnd(m.bse[1])
             if tag == "a":
                 row["a_mean_buses_selected"] = rnd(n[sw == 1].mean()); row["a_mean_buses_non_selected"] = rnd(n[sw == 0].mean())
         # step 3: non-selected, any stage by quarter, by r54b funding category (levels only)
-        nonsel_ids = set(samp.id[samp.win == 0])
         s = bb[bb.arm == "non_selected"]
         ok = (s.date_b <= q) | ((q == last) & s.date_b.isna())
         sq = s[ok]
@@ -171,7 +175,7 @@ def main():
               "b_share_selected": 0.853, "b_share_non_selected": 0.228, "b_diff": 0.6294, "b_se": 0.0340}
     r54b_json = json.load(open(ROOT / "results" / "revival" / "r54b_school_bus_itt.json"))
     dtab_ = r54b_json["outcomes"]["differences_state_FE_informative_states"]
-    lvl = r54b_json["outcomes"]["levels_informative_states"]
+    lvl = r54b_json["outcomes"]["levels_all_in_sheet_prioritised"]
     stored = {"a_diff": dtab_["all_delivered_or_operating|share_with_ge1"]["winner_minus_loser"], "a_se": dtab_["all_delivered_or_operating|share_with_ge1"]["se_state_clustered"],
               "b_diff": dtab_["all_committed|share_with_ge1"]["winner_minus_loser"], "b_se": dtab_["all_committed|share_with_ge1"]["se_state_clustered"],
               "a_share_selected": lvl["winners"]["table"]["all_delivered_or_operating"]["share_with_ge1"], "a_share_non_selected": lvl["losers"]["table"]["all_delivered_or_operating"]["share_with_ge1"],
@@ -183,7 +187,7 @@ def main():
     repro["all_match_r54b_json"] = all(repro["matches_r54b_json_exactly"].values())
 
     R = {"plan": "results/revival/R64_LOTTERY_PAPER_PLAN.md (section R64e)", "run_date": "2026-12-05", "data": "WRI v10 (June 2026) bus-level sheet",
-         "sample": {"selected": nW, "non_selected": nL, "states_with_both_arms": int(len(keep)), "definition": "r54b informative-state sample of prioritised districts in the WRI district sheet"},
+         "sample": {"selected": nW, "non_selected": nL, "estimation_sample_selected": nWi, "estimation_sample_non_selected": nLi, "states_with_both_arms": int(len(keep)), "definition": "shares and mean buses: all prioritised districts in the WRI district sheet (368 / 917, r54b levels_all_in_sheet_prioritised); differences and SEs: r54b informative-state sample (365 / 917; 3 states with no within-state variation dropped)"},
          "last_recorded_quarter": qlab(last), "quarters": [qlab(q) for q in range(Q_FIRST, last + 1)],
          "date_columns": col_info, "missing_dates_by_arm_and_stage": miss,
          "missing_date_buses_counted_from_last_quarter_only": undated, "unusable_series_rule": unusable_detail,
