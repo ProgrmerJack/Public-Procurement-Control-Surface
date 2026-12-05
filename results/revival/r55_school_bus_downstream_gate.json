@@ -1,0 +1,1464 @@
+{
+ "plan": "results/revival/R55_SCHOOL_BUS_DOWNSTREAM_PLAN.md",
+ "run_date": "2026-12-05",
+ "seed": 45,
+ "draws": 1000,
+ "task1_crosswalk": {
+  "n_selectee_rows": 391,
+  "buses_in_pdf": 2468,
+  "dollars_in_pdf": 913132000,
+  "match_quality_counts": {
+   "exact_normalised": 385,
+   "ambiguous": 5,
+   "unmatched": 1
+  },
+  "n_matched_unambiguously": 385,
+  "n_ambiguous": 5,
+  "n_unmatched": 1,
+  "distinct_ids_among_matched": 385,
+  "rows_sharing_an_id": 0,
+  "matched_ids_on_2022_waitlist (should be 0)": 0,
+  "matched_share_all_rows": 0.9847,
+  "prioritised_matched": 382,
+  "prioritised_bar": {
+   "bar": 0.95,
+   "conservative_share (unresolved rows with unknown or prioritised price-class counted as prioritised)": 0.9845,
+   "conservative_denominator": 388,
+   "optimistic_share (only unresolved rows priced as prioritised-only counted)": 0.9845,
+   "optimistic_denominator": 388,
+   "matched_prioritised_per_list_only": 369,
+   "matched_price_says_prioritised_but_list_not": 13,
+   "matched_list_prioritised_but_price_says_non_prioritised_only": 0,
+   "matched_not_prioritised": 3
+  },
+  "unresolved_rows": [
+   {
+    "row_id": 26,
+    "state": "CA",
+    "district": "Lakeside Union Elementary",
+    "org": "LAKESIDE UNION SCHOOL DISTRICT",
+    "buses": 14,
+    "usd": 4990000,
+    "quality": "ambiguous",
+    "candidates": "0620760;0620790",
+    "cand_names": "0620760=Lakeside Union Elementary (Hanford; Open);0620790=Lakeside Union Elementary (Lakeside; Open)",
+    "price_priority": "prioritised",
+    "wri_2022round_buses_by_candidate": {
+     "0620760": 0,
+     "0620790": 14
+    },
+    "wri_entities_2022round_without_federal_id": []
+   },
+   {
+    "row_id": 31,
+    "state": "CA",
+    "district": "Morongo School",
+    "org": "MORONGO BAND OF MISSION INDIANS",
+    "buses": 4,
+    "usd": 1580000,
+    "quality": "unmatched",
+    "candidates": "",
+    "cand_names": "",
+    "price_priority": "prioritised",
+    "wri_2022round_buses_by_candidate": {},
+    "wri_entities_2022round_without_federal_id": [
+     "Morongo School"
+    ]
+   },
+   {
+    "row_id": 139,
+    "state": "ME",
+    "district": "Pleasant Point",
+    "org": "THE LION ELECTRIC CO USA INC",
+    "buses": 3,
+    "usd": 1095000,
+    "quality": "ambiguous",
+    "candidates": "2300003;2300069",
+    "cand_names": "2300003=(priority list only);2300069=Pleasant Point (Calais; Open)",
+    "price_priority": "prioritised",
+    "wri_2022round_buses_by_candidate": {
+     "2300003": 0,
+     "2300069": 0
+    },
+    "wri_entities_2022round_without_federal_id": []
+   },
+   {
+    "row_id": 205,
+    "state": "MS",
+    "district": "CHICKASAW CO SCHOOL DIST",
+    "org": "CHICKASAW COUNTY SCHOOL DISTRICT",
+    "buses": 11,
+    "usd": 4345000,
+    "quality": "ambiguous",
+    "candidates": "2800200;2800960",
+    "cand_names": "2800200=CHICKASAW CO SCHOOL DIST (Houston; New);2800960=CHICKASAW CO SCHOOL DIST (HOULKA; Closed)",
+    "price_priority": "prioritised",
+    "wri_2022round_buses_by_candidate": {
+     "2800200": 11,
+     "2800960": 0
+    },
+    "wri_entities_2022round_without_federal_id": []
+   },
+   {
+    "row_id": 263,
+    "state": "OH",
+    "district": "Eastern Local School District",
+    "org": "EASTERN LOCAL SCHOOL DISTRICT",
+    "buses": 2,
+    "usd": 790000,
+    "quality": "ambiguous",
+    "candidates": "3904603;3904912",
+    "cand_names": "3904603=Eastern Local School District (Winchester; Open);3904912=Eastern Local School District (Beaver; Open)",
+    "price_priority": "prioritised",
+    "wri_2022round_buses_by_candidate": {
+     "3904603": 0,
+     "3904912": 2
+    },
+    "wri_entities_2022round_without_federal_id": []
+   },
+   {
+    "row_id": 273,
+    "state": "OK",
+    "district": "GROVE",
+    "org": "THE LION ELECTRIC CO USA INC",
+    "buses": 13,
+    "usd": 5135000,
+    "quality": "ambiguous",
+    "candidates": "4013500;4013530",
+    "cand_names": "4013500=GROVE (Shawnee; Open);4013530=GROVE (Grove; Open)",
+    "price_priority": "prioritised",
+    "wri_2022round_buses_by_candidate": {
+     "4013500": 0,
+     "4013530": 13
+    },
+    "wri_entities_2022round_without_federal_id": []
+   }
+  ],
+  "ambiguous_candidates_not_on_waitlist (sensitivity only, not assigned)": {
+   "26": [
+    "0620760",
+    "0620790"
+   ],
+   "139": [
+    "2300003",
+    "2300069"
+   ],
+   "205": [
+    "2800200",
+    "2800960"
+   ],
+   "263": [
+    "3904603",
+    "3904912"
+   ],
+   "273": [
+    "4013500",
+    "4013530"
+   ]
+  },
+  "fuzzy_review": [
+   {
+    "row_id": 31,
+    "state": "CA",
+    "name": "Morongo School",
+    "top3": [
+     [
+      "0625860",
+      0.636,
+      "Morongo Unified"
+     ],
+     [
+      "0625770",
+      0.533,
+      "Moreland"
+     ],
+     [
+      "0600089",
+      0.5,
+      "Amador County ROP"
+     ]
+    ]
+   }
+  ],
+  "fuel_class_counts": {
+   "electric_only": 365,
+   "non_electric": 14,
+   "mixed_or_undetermined": 12
+  },
+  "price_priority_counts": {
+   "prioritised": 373,
+   "either": 16,
+   "non_prioritised": 2
+  },
+  "non_electric_or_mixed_rows": [
+   {
+    "row_id": 14,
+    "state": "AZ",
+    "district": "Mesa Unified District (4235)",
+    "buses": 25,
+    "usd": 750000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 25,
+    "state": "CA",
+    "district": "Hesperia Unified",
+    "buses": 12,
+    "usd": 3660000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 9,
+    "electric_max": 12
+   },
+   {
+    "row_id": 44,
+    "state": "CT",
+    "district": "Connecticut Technical Education and Career System",
+    "buses": 25,
+    "usd": 7625000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 19,
+    "electric_max": 25
+   },
+   {
+    "row_id": 48,
+    "state": "DC",
+    "district": "District of Columbia Public Schools",
+    "buses": 25,
+    "usd": 7625000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 19,
+    "electric_max": 25
+   },
+   {
+    "row_id": 49,
+    "state": "DE",
+    "district": "Colonial School District",
+    "buses": 4,
+    "usd": 809000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 3,
+    "electric_max": 3
+   },
+   {
+    "row_id": 57,
+    "state": "GA",
+    "district": "Clarke County",
+    "buses": 10,
+    "usd": 300000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 68,
+    "state": "GA",
+    "district": "Wilkes County",
+    "buses": 17,
+    "usd": 2335000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 5,
+    "electric_max": 10
+   },
+   {
+    "row_id": 69,
+    "state": "HI",
+    "district": "Hawaii Department of Education",
+    "buses": 25,
+    "usd": 4990000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 12,
+    "electric_max": 20
+   },
+   {
+    "row_id": 79,
+    "state": "IA",
+    "district": "North Iowa Comm School District",
+    "buses": 2,
+    "usd": 60000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 102,
+    "state": "IN",
+    "district": "Michigan City Area Schools",
+    "buses": 6,
+    "usd": 180000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 174,
+    "state": "MN",
+    "district": "NICOLLET PUBLIC SCHOOL DISTRICT",
+    "buses": 1,
+    "usd": 30000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 181,
+    "state": "MO",
+    "district": "EAST PRAIRIE R-II",
+    "buses": 1,
+    "usd": 30000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 206,
+    "state": "MS",
+    "district": "Choctaw Central High School",
+    "buses": 12,
+    "usd": 3660000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 9,
+    "electric_max": 12
+   },
+   {
+    "row_id": 240,
+    "state": "NY",
+    "district": "ALEXANDRIA CENTRAL SCHOOL DISTRICT",
+    "buses": 12,
+    "usd": 3660000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 9,
+    "electric_max": 12
+   },
+   {
+    "row_id": 256,
+    "state": "NY",
+    "district": "NYC CHANCELLOR'S OFFICE",
+    "buses": 25,
+    "usd": 8075000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 20,
+    "electric_max": 25
+   },
+   {
+    "row_id": 265,
+    "state": "OH",
+    "district": "Toledo City",
+    "buses": 25,
+    "usd": 750000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 294,
+    "state": "PA",
+    "district": "Southern Tioga SD",
+    "buses": 1,
+    "usd": 30000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 322,
+    "state": "SD",
+    "district": "Viborg-Hurley School District 60-6",
+    "buses": 2,
+    "usd": 440000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 1,
+    "electric_max": 1
+   },
+   {
+    "row_id": 325,
+    "state": "TN",
+    "district": "Dickson County",
+    "buses": 3,
+    "usd": 90000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 333,
+    "state": "TN",
+    "district": "Weakley County",
+    "buses": 4,
+    "usd": 120000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 335,
+    "state": "TX",
+    "district": "DALLAS ISD",
+    "buses": 25,
+    "usd": 7625000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 19,
+    "electric_max": 25
+   },
+   {
+    "row_id": 336,
+    "state": "TX",
+    "district": "HOUSTON ISD",
+    "buses": 25,
+    "usd": 6225000,
+    "fuel": "mixed_or_undetermined",
+    "electric_min": 15,
+    "electric_max": 20
+   },
+   {
+    "row_id": 371,
+    "state": "WI",
+    "district": "Colfax School District",
+    "buses": 1,
+    "usd": 30000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 374,
+    "state": "WI",
+    "district": "Highland School District",
+    "buses": 1,
+    "usd": 30000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 382,
+    "state": "WI",
+    "district": "Parkview School District",
+    "buses": 5,
+    "usd": 150000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   },
+   {
+    "row_id": 385,
+    "state": "WI",
+    "district": "Tri-County Area School District",
+    "buses": 1,
+    "usd": 30000,
+    "fuel": "non_electric",
+    "electric_min": 0,
+    "electric_max": 0
+   }
+  ],
+  "applicant_type_counts": {
+   "vendor_or_dealer": 186,
+   "school_body": 173,
+   "government_or_tribal": 32
+  },
+  "non_district_or_special_rows": [
+   {
+    "row_id": 10,
+    "state": "AS",
+    "district": "American Samoa Department of Education",
+    "id": "6000030",
+    "note": "name pattern"
+   },
+   {
+    "row_id": 27,
+    "state": "CA",
+    "district": "Los Angeles County Office of Education",
+    "id": "0691078",
+    "note": "name pattern"
+   },
+   {
+    "row_id": 33,
+    "state": "CA",
+    "district": "Palisades Charter High District",
+    "id": "0601488",
+    "note": "charter district; name pattern"
+   },
+   {
+    "row_id": 44,
+    "state": "CT",
+    "district": "Connecticut Technical Education and Career System",
+    "id": "0900002",
+    "note": "NCES type: State agency; name pattern"
+   },
+   {
+    "row_id": 65,
+    "state": "GA",
+    "district": "State Charter Schools II- Pataula Charter Academy",
+    "id": "1300218",
+    "note": "charter district; name pattern"
+   },
+   {
+    "row_id": 69,
+    "state": "HI",
+    "district": "Hawaii Department of Education",
+    "id": "1500030",
+    "note": "name pattern"
+   },
+   {
+    "row_id": 125,
+    "state": "LA",
+    "district": "Harriet Tubman Charter School",
+    "id": "2200220",
+    "note": "charter district; name pattern"
+   },
+   {
+    "row_id": 131,
+    "state": "MA",
+    "district": "Lower Pioneer Valley Educational Collaborative",
+    "id": "2500584",
+    "note": "NCES type: Service agency"
+   },
+   {
+    "row_id": 164,
+    "state": "MI",
+    "district": "Ojibwe Charter School",
+    "id": "2600285",
+    "note": "charter district; name pattern"
+   },
+   {
+    "row_id": 217,
+    "state": "NC",
+    "district": "Discovery Charter School",
+    "id": "3700418",
+    "note": "charter district; name pattern"
+   },
+   {
+    "row_id": 219,
+    "state": "NC",
+    "district": "MINA Charter School of Lee County",
+    "id": "3700466",
+    "note": "charter district; name pattern"
+   },
+   {
+    "row_id": 229,
+    "state": "NH",
+    "district": "Henniker SAU Office",
+    "id": "3300007",
+    "note": "NCES type: Supervisory union administrative center"
+   },
+   {
+    "row_id": 243,
+    "state": "NY",
+    "district": "COMMUNITY PARTNERSHIP CHARTER SCHOOL",
+    "id": "3600046",
+    "note": "charter district; name pattern"
+   },
+   {
+    "row_id": 256,
+    "state": "NY",
+    "district": "NYC CHANCELLOR'S OFFICE",
+    "id": "3620580",
+    "note": "NCES type: Supervisory union administrative center"
+   },
+   {
+    "row_id": 266,
+    "state": "OH",
+    "district": "Zenith Academy West",
+    "id": "3901576",
+    "note": "charter district; name pattern"
+   },
+   {
+    "row_id": 274,
+    "state": "OK",
+    "district": "KIAMICHI TECH. CENTER- TALIHINA",
+    "id": "4000069",
+    "note": "NCES type: Other education agency"
+   },
+   {
+    "row_id": 286,
+    "state": "OR",
+    "district": "Prospect SD 59",
+    "id": "4110200",
+    "note": "charter district"
+   },
+   {
+    "row_id": 298,
+    "state": "PR",
+    "district": "PUERTO RICO DEPARTMENT OF EDUCATION",
+    "id": "7200030",
+    "note": "name pattern"
+   },
+   {
+    "row_id": 299,
+    "state": "RI",
+    "district": "Blackstone Valley Prep A RI Mayoral Academy",
+    "id": "4400015",
+    "note": "charter district; name pattern"
+   },
+   {
+    "row_id": 361,
+    "state": "VT",
+    "district": "Caledonia Central Supervisory Union",
+    "id": "5099909",
+    "note": "NCES type: Supervisory union administrative center"
+   },
+   {
+    "row_id": 363,
+    "state": "VT",
+    "district": "White River Valley Supervisory Union",
+    "id": "5099930",
+    "note": "NCES type: Supervisory union administrative center"
+   },
+   {
+    "row_id": 364,
+    "state": "VT",
+    "district": "Windsor Central Supervisory Union",
+    "id": "5099951",
+    "note": "NCES type: Supervisory union administrative center"
+   }
+  ],
+  "multi_district_applicants_non_vendor_same_state": {
+   "SOUTH CAROLINA DEPARTMENT OF EDUCATION": 16
+  },
+  "entity_may_span_several_districts_rows": [
+   {
+    "row_id": 10,
+    "state": "AS",
+    "district": "American Samoa Department of Education",
+    "id": "6000030"
+   },
+   {
+    "row_id": 27,
+    "state": "CA",
+    "district": "Los Angeles County Office of Education",
+    "id": "0691078"
+   },
+   {
+    "row_id": 44,
+    "state": "CT",
+    "district": "Connecticut Technical Education and Career System",
+    "id": "0900002"
+   },
+   {
+    "row_id": 46,
+    "state": "CT",
+    "district": "Regional School District 01",
+    "id": "0903600"
+   },
+   {
+    "row_id": 69,
+    "state": "HI",
+    "district": "Hawaii Department of Education",
+    "id": "1500030"
+   },
+   {
+    "row_id": 131,
+    "state": "MA",
+    "district": "Lower Pioneer Valley Educational Collaborative",
+    "id": "2500584"
+   },
+   {
+    "row_id": 133,
+    "state": "MA",
+    "district": "Upper Cape Cod Regional Vocational Technical",
+    "id": "2511800"
+   },
+   {
+    "row_id": 140,
+    "state": "ME",
+    "district": "RSU 12",
+    "id": "2314780"
+   },
+   {
+    "row_id": 141,
+    "state": "ME",
+    "district": "RSU 20",
+    "id": "2314791"
+   },
+   {
+    "row_id": 142,
+    "state": "ME",
+    "district": "RSU 57/MSAD 57",
+    "id": "2314670"
+   },
+   {
+    "row_id": 143,
+    "state": "ME",
+    "district": "RSU 83/MSAD 13",
+    "id": "2310650"
+   },
+   {
+    "row_id": 229,
+    "state": "NH",
+    "district": "Henniker SAU Office",
+    "id": "3300007"
+   },
+   {
+    "row_id": 256,
+    "state": "NY",
+    "district": "NYC CHANCELLOR'S OFFICE",
+    "id": "3620580"
+   },
+   {
+    "row_id": 298,
+    "state": "PR",
+    "district": "PUERTO RICO DEPARTMENT OF EDUCATION",
+    "id": "7200030"
+   },
+   {
+    "row_id": 361,
+    "state": "VT",
+    "district": "Caledonia Central Supervisory Union",
+    "id": "5099909"
+   },
+   {
+    "row_id": 362,
+    "state": "VT",
+    "district": "Taconic and Green Regional School District",
+    "id": "5000417"
+   },
+   {
+    "row_id": 363,
+    "state": "VT",
+    "district": "White River Valley Supervisory Union",
+    "id": "5099930"
+   },
+   {
+    "row_id": 364,
+    "state": "VT",
+    "district": "Windsor Central Supervisory Union",
+    "id": "5099951"
+   }
+  ],
+  "no_2022round_bus_in_wri_by_fuel_class": {
+   "electric_only": 44,
+   "non_electric": 14,
+   "mixed_or_undetermined": 1
+  },
+  "no_2022round_bus_in_wri_rows_electric_only": 44,
+  "electric_only_matched_rows": 359,
+  "ccd_lea_type_of_matched": {
+   "Regular public school district that is not a component of a supervisory union": 363,
+   "Independent charter district": 10,
+   "Supervisory union administrative center": 5,
+   "Regular public school district that is a component of a supervisory union": 4,
+   "State agency": 1,
+   "Service agency": 1,
+   "Other education agency": 1
+  },
+  "ccd_status_of_matched": {
+   "Open": 384,
+   "New": 1
+  },
+  "wri_check": {
+   "matched_with_no_2022round_bus_any_stage": 59,
+   "matched_with_no_2022round_bus_delivered_or_operating": 63,
+   "matched_prioritised_with_no_2022round_bus_any_stage": 57,
+   "matched_prioritised_total": 382,
+   "wri_bus_count_equals_award": 313,
+   "wri_bus_count_differs_award_with_some_bus": 13
+  },
+  "waitlist": {
+   "rows": 1546,
+   "prioritised": 928,
+   "ids_also_in_matched_selectees": 0
+  },
+  "crosswalk_csv": "/home/user/zdata/school_bus/epa/selectee_id_crosswalk.csv"
+ },
+ "applicant_sample": {
+  "n_districts_pooled": 1931,
+  "n_prioritised": 1310,
+  "ids_in_both_selectee_and_waitlist": 0,
+  "n_bie_ids": 2,
+  "n_states": 53
+ },
+ "task2_coverage": {
+  "sample_size_all_applicants": 1931,
+  "sample_size_prioritised": 1310,
+  "counts_pooled_only": true,
+  "sources": {
+   "ED Data Express chronic absenteeism % (LEA, all students)": {
+    "2020-21": {
+     "file_rows": 17526,
+     "file_non_missing": 17512,
+     "sample_all": 1882,
+     "sample_prioritised": 1270
+    },
+    "2021-22": {
+     "file_rows": 17802,
+     "file_non_missing": 17783,
+     "sample_all": 1895,
+     "sample_prioritised": 1282
+    },
+    "2022-23": {
+     "file_rows": 17996,
+     "file_non_missing": 17982,
+     "sample_all": 1902,
+     "sample_prioritised": 1284
+    },
+    "2023-24": {
+     "note": "no file posted (page lists only SY2020-21 to SY2022-23, checked 2026-12-05)",
+     "sample_all": 0,
+     "sample_prioritised": 0
+    },
+    "2024-25": {
+     "note": "no file posted",
+     "sample_all": 0,
+     "sample_prioritised": 0
+    },
+    "2018-19": {
+     "note": "not in the three posted zips; only via ED's JavaScript download tool (not used)",
+     "sample_all": null,
+     "sample_prioritised": null
+    }
+   },
+   "SEDA 2025.2 administrative-district cohort-standardised score (EB)": {
+    "math": {
+     "2018": {
+      "file_districts_non_missing": 13186,
+      "sample_all": 1582,
+      "sample_prioritised": 1075
+     },
+     "2019": {
+      "file_districts_non_missing": 13358,
+      "sample_all": 1600,
+      "sample_prioritised": 1083
+     },
+     "2022": {
+      "file_districts_non_missing": 11265,
+      "sample_all": 1438,
+      "sample_prioritised": 970
+     },
+     "2023": {
+      "file_districts_non_missing": 11363,
+      "sample_all": 1450,
+      "sample_prioritised": 979
+     },
+     "2024": {
+      "file_districts_non_missing": 11037,
+      "sample_all": 1423,
+      "sample_prioritised": 954
+     },
+     "2025": {
+      "file_districts_non_missing": 9516,
+      "sample_all": 1264,
+      "sample_prioritised": 824
+     }
+    },
+    "reading_language_arts": {
+     "2018": {
+      "file_districts_non_missing": 13278,
+      "sample_all": 1631,
+      "sample_prioritised": 1102
+     },
+     "2019": {
+      "file_districts_non_missing": 13487,
+      "sample_all": 1643,
+      "sample_prioritised": 1114
+     },
+     "2022": {
+      "file_districts_non_missing": 10731,
+      "sample_all": 1402,
+      "sample_prioritised": 954
+     },
+     "2023": {
+      "file_districts_non_missing": 11272,
+      "sample_all": 1477,
+      "sample_prioritised": 985
+     },
+     "2024": {
+      "file_districts_non_missing": 10997,
+      "sample_all": 1447,
+      "sample_prioritised": 960
+     },
+     "2025": {
+      "file_districts_non_missing": 9286,
+      "sample_all": 1235,
+      "sample_prioritised": 784
+     }
+    }
+   }
+  }
+ },
+ "task2_usable_for_bar": {
+  "SEDA math: 2019 and 2022 and 2024, all": {
+   "n": 1365,
+   "share": 0.7069
+  },
+  "SEDA math: 2019 and 2022 and 2024, prioritised": {
+   "n": 905,
+   "share": 0.6908
+  },
+  "SEDA math: 2019 and 2022 and 2025, all": {
+   "n": 1204,
+   "share": 0.6235
+  },
+  "SEDA math: 2019 and 2022 and 2025, prioritised": {
+   "n": 774,
+   "share": 0.5908
+  },
+  "SEDA reading_language_arts: 2019 and 2022 and 2024, all": {
+   "n": 1308,
+   "share": 0.6774
+  },
+  "SEDA reading_language_arts: 2019 and 2022 and 2024, prioritised": {
+   "n": 878,
+   "share": 0.6702
+  },
+  "SEDA reading_language_arts: 2019 and 2022 and 2025, all": {
+   "n": 1096,
+   "share": 0.5676
+  },
+  "SEDA reading_language_arts: 2019 and 2022 and 2025, prioritised": {
+   "n": 703,
+   "share": 0.5366
+  },
+  "ED chronic absenteeism: 2020-21 and 2021-22 and any post year, all": {
+   "n": 0,
+   "share": 0.0,
+   "note": "no post-year file exists in ED Data Express"
+  },
+  "ED chronic absenteeism: 2020-21 and 2021-22 and any post year, prioritised": {
+   "n": 0,
+   "share": 0.0,
+   "note": "no post-year file exists in ED Data Express"
+  }
+ },
+ "task3_power": [
+  {
+   "label": "chronic_absenteeism_pct_pts: 2021-22 minus 2020-21 (pre-lottery; plan year 2018-19 not obtainable)",
+   "restricted_to_prioritised": false,
+   "n_districts": 1882,
+   "n_states": 51,
+   "n_fake_winners_total": 374,
+   "share_fake": 0.1987,
+   "mean_change": 8.6335,
+   "sd_change_pooled": 12.9311,
+   "sd_change_within_state": 11.3832,
+   "n_draws_used": 1000,
+   "q025": -1.26377,
+   "q975": 1.36367,
+   "halfwidth": 1.31372,
+   "sd_of_fake_estimates": 0.66619
+  },
+  {
+   "label": "chronic_absenteeism_pct_pts: 2022-23 minus 2021-22 (2022-23 began before the Oct-2022 lottery; sensitivity)",
+   "restricted_to_prioritised": false,
+   "n_districts": 1889,
+   "n_states": 51,
+   "n_fake_winners_total": 375,
+   "share_fake": 0.1985,
+   "mean_change": -3.0656,
+   "sd_change_pooled": 8.6368,
+   "sd_change_within_state": 7.776,
+   "n_draws_used": 1000,
+   "q025": -0.90964,
+   "q975": 0.92199,
+   "halfwidth": 0.91582,
+   "sd_of_fake_estimates": 0.46308
+  },
+  {
+   "label": "chronic_absenteeism_pct_pts: 2021-22 minus 2020-21 (pre-lottery; plan year 2018-19 not obtainable)",
+   "restricted_to_prioritised": true,
+   "n_districts": 1270,
+   "n_states": 48,
+   "n_fake_winners_total": 371,
+   "share_fake": 0.2921,
+   "mean_change": 8.6615,
+   "sd_change_pooled": 13.4791,
+   "sd_change_within_state": 11.8235,
+   "n_draws_used": 1000,
+   "q025": -1.50503,
+   "q975": 1.60789,
+   "halfwidth": 1.55646,
+   "sd_of_fake_estimates": 0.78608
+  },
+  {
+   "label": "chronic_absenteeism_pct_pts: 2022-23 minus 2021-22 (2022-23 began before the Oct-2022 lottery; sensitivity)",
+   "restricted_to_prioritised": true,
+   "n_districts": 1276,
+   "n_states": 48,
+   "n_fake_winners_total": 372,
+   "share_fake": 0.2915,
+   "mean_change": -3.6902,
+   "sd_change_pooled": 9.2478,
+   "sd_change_within_state": 8.5903,
+   "n_draws_used": 1000,
+   "q025": -1.04222,
+   "q975": 0.94861,
+   "halfwidth": 0.99542,
+   "sd_of_fake_estimates": 0.52325
+  },
+  {
+   "label": "SEDA math EB cohort-standardised SD: 2022 minus 2019 (pre-lottery)",
+   "restricted_to_prioritised": false,
+   "n_districts": 1408,
+   "n_states": 41,
+   "n_fake_winners_total": 282,
+   "share_fake": 0.2003,
+   "mean_change": -0.1468,
+   "sd_change_pooled": 0.1852,
+   "sd_change_within_state": 0.1694,
+   "n_draws_used": 1000,
+   "q025": -0.02248,
+   "q975": 0.02299,
+   "halfwidth": 0.02274,
+   "sd_of_fake_estimates": 0.01184
+  },
+  {
+   "label": "SEDA math EB cohort-standardised SD: 2022 minus 2019 (pre-lottery)",
+   "restricted_to_prioritised": true,
+   "n_districts": 943,
+   "n_states": 38,
+   "n_fake_winners_total": 271,
+   "share_fake": 0.2874,
+   "mean_change": -0.1417,
+   "sd_change_pooled": 0.1965,
+   "sd_change_within_state": 0.18,
+   "n_draws_used": 1000,
+   "q025": -0.02562,
+   "q975": 0.02656,
+   "halfwidth": 0.02609,
+   "sd_of_fake_estimates": 0.01367
+  },
+  {
+   "label": "SEDA math OLS (unshrunk) SD: 2022 minus 2019 (pre-lottery; robustness)",
+   "restricted_to_prioritised": false,
+   "n_districts": 1408,
+   "n_states": 41,
+   "n_fake_winners_total": 282,
+   "share_fake": 0.2003,
+   "mean_change": -0.1436,
+   "sd_change_pooled": 0.1945,
+   "sd_change_within_state": 0.1779,
+   "n_draws_used": 1000,
+   "q025": -0.02301,
+   "q975": 0.02563,
+   "halfwidth": 0.02432,
+   "sd_of_fake_estimates": 0.01258
+  },
+  {
+   "label": "SEDA math OLS (unshrunk) SD: 2022 minus 2019 (pre-lottery; robustness)",
+   "restricted_to_prioritised": true,
+   "n_districts": 943,
+   "n_states": 38,
+   "n_fake_winners_total": 271,
+   "share_fake": 0.2874,
+   "mean_change": -0.1373,
+   "sd_change_pooled": 0.2073,
+   "sd_change_within_state": 0.191,
+   "n_draws_used": 1000,
+   "q025": -0.02733,
+   "q975": 0.02808,
+   "halfwidth": 0.02771,
+   "sd_of_fake_estimates": 0.01421
+  },
+  {
+   "label": "SEDA reading_language_arts EB cohort-standardised SD: 2022 minus 2019 (pre-lottery)",
+   "restricted_to_prioritised": false,
+   "n_districts": 1351,
+   "n_states": 40,
+   "n_fake_winners_total": 278,
+   "share_fake": 0.2058,
+   "mean_change": -0.0993,
+   "sd_change_pooled": 0.1474,
+   "sd_change_within_state": 0.1348,
+   "n_draws_used": 1000,
+   "q025": -0.01854,
+   "q975": 0.0197,
+   "halfwidth": 0.01912,
+   "sd_of_fake_estimates": 0.00992
+  },
+  {
+   "label": "SEDA reading_language_arts EB cohort-standardised SD: 2022 minus 2019 (pre-lottery)",
+   "restricted_to_prioritised": true,
+   "n_districts": 915,
+   "n_states": 37,
+   "n_fake_winners_total": 268,
+   "share_fake": 0.2929,
+   "mean_change": -0.1054,
+   "sd_change_pooled": 0.1578,
+   "sd_change_within_state": 0.1449,
+   "n_draws_used": 1000,
+   "q025": -0.02055,
+   "q975": 0.02091,
+   "halfwidth": 0.02073,
+   "sd_of_fake_estimates": 0.01069
+  },
+  {
+   "label": "SEDA reading_language_arts OLS (unshrunk) SD: 2022 minus 2019 (pre-lottery; robustness)",
+   "restricted_to_prioritised": false,
+   "n_districts": 1351,
+   "n_states": 40,
+   "n_fake_winners_total": 278,
+   "share_fake": 0.2058,
+   "mean_change": -0.0995,
+   "sd_change_pooled": 0.154,
+   "sd_change_within_state": 0.1393,
+   "n_draws_used": 1000,
+   "q025": -0.01803,
+   "q975": 0.02025,
+   "halfwidth": 0.01914,
+   "sd_of_fake_estimates": 0.00998
+  },
+  {
+   "label": "SEDA reading_language_arts OLS (unshrunk) SD: 2022 minus 2019 (pre-lottery; robustness)",
+   "restricted_to_prioritised": true,
+   "n_districts": 915,
+   "n_states": 37,
+   "n_fake_winners_total": 268,
+   "share_fake": 0.2929,
+   "mean_change": -0.1039,
+   "sd_change_pooled": 0.1659,
+   "sd_change_within_state": 0.1505,
+   "n_draws_used": 1000,
+   "q025": -0.02132,
+   "q975": 0.02281,
+   "halfwidth": 0.02207,
+   "sd_of_fake_estimates": 0.01129
+  }
+ ],
+ "task4_fleet_share": {
+  "source": "WRI v10 district sheet field 2a 'Total number of buses' (mostly from WRI Dataset of U.S. School Bus Fleets, Lazer et al. 2023; Table A1). NCES does not publish fleet size.",
+  "matched_electric_or_mixed_awards": 371,
+  "with_fleet_size_known": 280,
+  "share_with_fleet_known": 0.7547,
+  "award_buses_per_district": {
+   "mean": 6.29,
+   "median": 3.0,
+   "p25_p75": [
+    2.0,
+    7.5
+   ]
+  },
+  "fleet_size_known_districts": {
+   "mean": 94.2,
+   "median": 17.0
+  },
+  "share_of_fleet_replaced_all": {
+   "mean": 0.2497,
+   "quantiles_10_25_50_75_90": {
+    "0.1": 0.0433,
+    "0.25": 0.0847,
+    "0.5": 0.1667,
+    "0.75": 0.3333,
+    "0.9": 0.5726
+   },
+   "share_of_districts_award_ge_fleet": 0.0357
+  },
+  "share_of_fleet_replaced_prioritised": {
+   "n": 277,
+   "median": 0.1667,
+   "mean": 0.2521
+  },
+  "caveat": "Fleet figures are from 2021-2023 fleet datasets (not 2022 exactly); award size is the PDF's awarded buses (electric-only rows, or the maximum electric count for mixed rows); some awards were later withdrawn or reduced."
+ },
+ "task4_median_share_used": 0.1667,
+ "task4_benchmark_quotes": [
+  {
+   "source": "Pedde et al., JAMA Netw Open 2024 (PMC10955349), test scores, overall ITT",
+   "file": "PMC10955349.txt",
+   "verbatim": "Districts randomly selected for School Bus Rebate Program funding had comparable changes in educational test scores for RLA and math in the year after the lottery to districts not selected for funding (mean SD change in scores, 0.005 [95% CI, -0.007 to 0.018] higher for RLA and -0.001 [95% CI, -0.011 to 0.010] lower for math)",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "Pedde et al., JAMA Netw Open 2024, oldest buses",
+   "file": "PMC10955349.txt",
+   "verbatim": "we observed significantly larger SD improvements in mean RLA test scores of 0.062 (95% CI, 0.050-0.074) and math test scores of 0.025 (95% CI, 0.011-0.039)",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "Pedde et al., JAMA Netw Open 2024, buses per applicant and power",
+   "file": "PMC10955349.txt",
+   "verbatim": "3.5 [2.6] vs 3.8 [3.0]",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "Pedde et al., JAMA Netw Open 2024, power",
+   "file": "PMC10955349.txt",
+   "verbatim": "We estimated more than 80% power to detect a difference in educational performance in RLA of 0.15 SDs.",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "Pedde et al., JAMA Netw Open 2024, quoting Austin et al. at 19% of fleet",
+   "file": "PMC10955349.txt",
+   "verbatim": "districts retrofitting 19% of their fleet (the mean in their sample) had mean increases in English language arts and math scores of 0.017 SDs (95% CI, 0.006-0.028 SDs) and 0.009 SDs (95% CI, -0.002 to 0.020 SDs), respectively",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "Austin, Heutel, Kreisman NBER WP 25641, ELA, whole fleet",
+   "file": "nber_w25641.txt",
+   "verbatim": "The coefficient in column 1 implies that retrofitting an entire fleet would raise ELA scores by 0.09 standard deviations.",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "Austin, Heutel, Kreisman NBER WP 25641, 19% of fleet",
+   "file": "nber_w25641.txt",
+   "verbatim": "The average retrofitting district retrofitted 19% of the fleet, suggesting an average increase in ELA scores of 0.017 standard deviations per retrofit cycle.",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "Austin, Heutel, Kreisman NBER WP 25641, typical retrofit size",
+   "file": "nber_w25641.txt",
+   "verbatim": "a typical retrofitting district improved 66 buses, or close to 19% of the bus fleet, in each retrofit cycle",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "Austin, Heutel, Kreisman NBER WP 25641, math",
+   "file": "nber_w25641.txt",
+   "verbatim": "The results on math test scores (columns 4-6) are also positive but only about one-half as large",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "HEI Research Report 221 (Adar et al., 2024; same lotteries and analysis as Pedde et al. 2023), attendance, overall ITT",
+   "file": "hei_rr221_raw.txt",
+   "verbatim": "(0.06 pp; 95% CI: -0.01 to 0.13)",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "HEI Research Report 221, attendance, pre-1990 buses",
+   "file": "hei_rr221_raw.txt",
+   "verbatim": "0.45 pp (0.26 to 0.65)",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "HEI Research Report 221, Austin et al. attendance at 19% of fleet",
+   "file": "hei_rr221_raw.txt",
+   "verbatim": "they reported an estimated 0.03-pp increase in attendance for districts with the average level of fleet retrofits (19%)",
+   "found_in_saved_text": true
+  },
+  {
+   "source": "HEI Research Report 221, buses requested per applicant (Table 4)",
+   "file": "hei_rr221_raw.txt",
+   "verbatim": "3.6 (2.7)",
+   "found_in_saved_text": true
+  }
+ ],
+ "task4_nature_sustainability": {
+  "status": "ABSTRACT ONLY. nature.com and link.springer.com redirect to an identity-provider cookie/login endpoint; no PMC copy found (Europe PMC search by DOI and title returned nothing); Deep Blue returned 403 earlier. Abstract read via Crossref API and IDEAS/RePEc.",
+  "abstract_verbatim_headline": "Districts randomly selected for funding had greater attendance improvements after the lottery than unselected districts, resulting in over 350,000 estimated additional student days of attendance each year (95% confidence interval = -70,678 to 772,865) due to the use of EPA funds.",
+  "pp_estimate_source": "0.06 pp (95% CI -0.01 to 0.13) is from HEI Research Report 221 (the funder-report version of the same analysis), read from the PDF; it is not read from the Nature article text.",
+  "second_paper_2024_followup": "Pedde et al. JAMA Netw Open 2024 (test scores) read in full text from the Europe PMC XML (PMC10955349, CC BY).",
+  "austin_published_version": "Economics of Education Review 70:109-126 (2019): NOT OPENED (publisher paywall); NBER working paper w25641 (March 2019) read in full."
+ },
+ "task5_benchmark_vs_halfwidth": {
+  "assumptions": [
+   "A1. Scale: SEDA cohort-standardised (cs) scores are in national student-level SD units; Austin et al. z-scores are normalised to the student-level SD; Pedde et al. use SEDA SD units. Treated as the same unit.",
+   "A2. Austin et al. is linear in the fleet share retrofitted (their column 1: 0.09 SD ELA per 100% of fleet; math about half). Applied to the 2022 awards with the median fleet share shown above. Whole-fleet scale-up is an extrapolation: Austin's observed shares average 19% (SD 14%).",
+   "A3. An electric bus is assumed to cut diesel exposure at least as much as a retrofit of the same share of fleet (no tailpipe emissions); the pre-2022 evidence is for diesel retrofits and diesel replacements.",
+   "A4. Intention-to-treat: awards that were withdrawn or never delivered are included in the sample but not in the share; the benchmark uses the award share, so true ITT effects would be smaller if withdrawals are not counted (about 13% of selectees withdrew, EPA Fourth Report).",
+   "A5. Pedde et al.'s published ITT estimates are used unscaled because they report no fleet share (no fleet data); they are the lottery-based benchmark.",
+   "A6. Half-width = (97.5th - 2.5th percentile)/2 of the fake winner-minus-loser difference in pre-period changes with state fixed effects, on the same SD (test) or percentage-point (absenteeism) scale as the outcome; it is a null-distribution width for a district-level two-group comparison, ignoring the real lottery's step structure.",
+   "A7. Chronic absenteeism has no published benchmark on its own scale (earlier lotteries report attendance rate in pp, not the share chronically absent). Instead of assuming a conversion, the break-even is shown: pp of chronic absenteeism per pp of attendance rate that would make benchmark >= 2 x half-width.",
+   "A8. The primary benchmark (declared before the half-widths were computed): test scores = Austin et al. slope x median 2022 fleet share; second = Pedde et al. headline ITT unscaled. Bar 5 passes if the primary clears 2 x half-width for at least one outcome; all variants are shown."
+  ],
+  "median_fleet_share_2022_award": 0.1667,
+  "rows": [
+   {
+    "outcome": "math",
+    "restricted_to_prioritised": false,
+    "benchmark": "PRIMARY Austin slope x median fleet share",
+    "benchmark_effect_SD": 0.00789,
+    "halfwidth_SD": 0.02274,
+    "twice_halfwidth": 0.04548,
+    "ratio_benchmark_over_halfwidth": 0.347,
+    "passes_2x": false,
+    "is_primary": true,
+    "arithmetic": "0.00789 >= 2 x 0.02274 = 0.04548"
+   },
+   {
+    "outcome": "math",
+    "restricted_to_prioritised": false,
+    "benchmark": "Pedde ITT headline unscaled",
+    "benchmark_effect_SD": -0.001,
+    "halfwidth_SD": 0.02274,
+    "twice_halfwidth": 0.04548,
+    "ratio_benchmark_over_halfwidth": -0.044,
+    "passes_2x": false,
+    "is_primary": false,
+    "arithmetic": "0.00100 >= 2 x 0.02274 = 0.04548"
+   },
+   {
+    "outcome": "math",
+    "restricted_to_prioritised": false,
+    "benchmark": "Pedde pre-1990 buses subgroup (NOT the primary: 2022 round replaced diesel buses of model year 2010 or older, program guide section 4, so most replaced buses are far younger than pre-1990)",
+    "benchmark_effect_SD": 0.025,
+    "halfwidth_SD": 0.02274,
+    "twice_halfwidth": 0.04548,
+    "ratio_benchmark_over_halfwidth": 1.099,
+    "passes_2x": false,
+    "is_primary": false,
+    "arithmetic": "0.02500 >= 2 x 0.02274 = 0.04548"
+   },
+   {
+    "outcome": "reading_language_arts",
+    "restricted_to_prioritised": false,
+    "benchmark": "PRIMARY Austin slope x median fleet share",
+    "benchmark_effect_SD": 0.015,
+    "halfwidth_SD": 0.01912,
+    "twice_halfwidth": 0.03824,
+    "ratio_benchmark_over_halfwidth": 0.785,
+    "passes_2x": false,
+    "is_primary": true,
+    "arithmetic": "0.01500 >= 2 x 0.01912 = 0.03824"
+   },
+   {
+    "outcome": "reading_language_arts",
+    "restricted_to_prioritised": false,
+    "benchmark": "Pedde ITT headline unscaled",
+    "benchmark_effect_SD": 0.005,
+    "halfwidth_SD": 0.01912,
+    "twice_halfwidth": 0.03824,
+    "ratio_benchmark_over_halfwidth": 0.262,
+    "passes_2x": false,
+    "is_primary": false,
+    "arithmetic": "0.00500 >= 2 x 0.01912 = 0.03824"
+   },
+   {
+    "outcome": "reading_language_arts",
+    "restricted_to_prioritised": false,
+    "benchmark": "Pedde pre-1990 buses subgroup (NOT the primary: 2022 round replaced diesel buses of model year 2010 or older, program guide section 4, so most replaced buses are far younger than pre-1990)",
+    "benchmark_effect_SD": 0.062,
+    "halfwidth_SD": 0.01912,
+    "twice_halfwidth": 0.03824,
+    "ratio_benchmark_over_halfwidth": 3.243,
+    "passes_2x": true,
+    "is_primary": false,
+    "arithmetic": "0.06200 >= 2 x 0.01912 = 0.03824"
+   },
+   {
+    "outcome": "chronic_absenteeism (percentage points)",
+    "restricted_to_prioritised": false,
+    "benchmark": "Pedde ITT 0.06 pp attendance",
+    "attendance_effect_pp": 0.06,
+    "halfwidth_pp": 1.31372,
+    "twice_halfwidth": 2.6274,
+    "breakeven_pp_chronic_absence_per_pp_attendance": 43.8,
+    "arithmetic": "needs 0.0600 pp attendance x k >= 2 x 1.3137 => k >= 43.8"
+   },
+   {
+    "outcome": "chronic_absenteeism (percentage points)",
+    "restricted_to_prioritised": false,
+    "benchmark": "Austin 0.03 pp attendance at 19% of fleet, scaled to median share",
+    "attendance_effect_pp": 0.02632,
+    "halfwidth_pp": 1.31372,
+    "twice_halfwidth": 2.6274,
+    "breakeven_pp_chronic_absence_per_pp_attendance": 99.8,
+    "arithmetic": "needs 0.0263 pp attendance x k >= 2 x 1.3137 => k >= 99.8"
+   },
+   {
+    "outcome": "math",
+    "restricted_to_prioritised": true,
+    "benchmark": "PRIMARY Austin slope x median fleet share",
+    "benchmark_effect_SD": 0.00789,
+    "halfwidth_SD": 0.02609,
+    "twice_halfwidth": 0.05218,
+    "ratio_benchmark_over_halfwidth": 0.303,
+    "passes_2x": false,
+    "is_primary": true,
+    "arithmetic": "0.00789 >= 2 x 0.02609 = 0.05218"
+   },
+   {
+    "outcome": "math",
+    "restricted_to_prioritised": true,
+    "benchmark": "Pedde ITT headline unscaled",
+    "benchmark_effect_SD": -0.001,
+    "halfwidth_SD": 0.02609,
+    "twice_halfwidth": 0.05218,
+    "ratio_benchmark_over_halfwidth": -0.038,
+    "passes_2x": false,
+    "is_primary": false,
+    "arithmetic": "0.00100 >= 2 x 0.02609 = 0.05218"
+   },
+   {
+    "outcome": "math",
+    "restricted_to_prioritised": true,
+    "benchmark": "Pedde pre-1990 buses subgroup (NOT the primary: 2022 round replaced diesel buses of model year 2010 or older, program guide section 4, so most replaced buses are far younger than pre-1990)",
+    "benchmark_effect_SD": 0.025,
+    "halfwidth_SD": 0.02609,
+    "twice_halfwidth": 0.05218,
+    "ratio_benchmark_over_halfwidth": 0.958,
+    "passes_2x": false,
+    "is_primary": false,
+    "arithmetic": "0.02500 >= 2 x 0.02609 = 0.05218"
+   },
+   {
+    "outcome": "reading_language_arts",
+    "restricted_to_prioritised": true,
+    "benchmark": "PRIMARY Austin slope x median fleet share",
+    "benchmark_effect_SD": 0.015,
+    "halfwidth_SD": 0.02073,
+    "twice_halfwidth": 0.04146,
+    "ratio_benchmark_over_halfwidth": 0.724,
+    "passes_2x": false,
+    "is_primary": true,
+    "arithmetic": "0.01500 >= 2 x 0.02073 = 0.04146"
+   },
+   {
+    "outcome": "reading_language_arts",
+    "restricted_to_prioritised": true,
+    "benchmark": "Pedde ITT headline unscaled",
+    "benchmark_effect_SD": 0.005,
+    "halfwidth_SD": 0.02073,
+    "twice_halfwidth": 0.04146,
+    "ratio_benchmark_over_halfwidth": 0.241,
+    "passes_2x": false,
+    "is_primary": false,
+    "arithmetic": "0.00500 >= 2 x 0.02073 = 0.04146"
+   },
+   {
+    "outcome": "reading_language_arts",
+    "restricted_to_prioritised": true,
+    "benchmark": "Pedde pre-1990 buses subgroup (NOT the primary: 2022 round replaced diesel buses of model year 2010 or older, program guide section 4, so most replaced buses are far younger than pre-1990)",
+    "benchmark_effect_SD": 0.062,
+    "halfwidth_SD": 0.02073,
+    "twice_halfwidth": 0.04146,
+    "ratio_benchmark_over_halfwidth": 2.991,
+    "passes_2x": true,
+    "is_primary": false,
+    "arithmetic": "0.06200 >= 2 x 0.02073 = 0.04146"
+   },
+   {
+    "outcome": "chronic_absenteeism (percentage points)",
+    "restricted_to_prioritised": true,
+    "benchmark": "Pedde ITT 0.06 pp attendance",
+    "attendance_effect_pp": 0.06,
+    "halfwidth_pp": 1.55646,
+    "twice_halfwidth": 3.1129,
+    "breakeven_pp_chronic_absence_per_pp_attendance": 51.9,
+    "arithmetic": "needs 0.0600 pp attendance x k >= 2 x 1.5565 => k >= 51.9"
+   },
+   {
+    "outcome": "chronic_absenteeism (percentage points)",
+    "restricted_to_prioritised": true,
+    "benchmark": "Austin 0.03 pp attendance at 19% of fleet, scaled to median share",
+    "attendance_effect_pp": 0.02632,
+    "halfwidth_pp": 1.55646,
+    "twice_halfwidth": 3.1129,
+    "breakeven_pp_chronic_absence_per_pp_attendance": 118.3,
+    "arithmetic": "needs 0.0263 pp attendance x k >= 2 x 1.5565 => k >= 118.3"
+   }
+  ]
+ },
+ "gate_table": [
+  {
+   "bar": 1,
+   "rule": "at least 95% of prioritised selectees matched unambiguously to a federal district ID",
+   "numbers": "conservative 0.9845 (382/388); optimistic 0.9845",
+   "result": "PASS"
+  },
+  {
+   "bar": 2,
+   "rule": "outcome usable (pre years and a post year) for at least 70% of the applicant sample in a post year",
+   "numbers": "SEDA test scores, usable = 2019 and 2022 and post-year present: math 2024 1365/1931 = 0.7069; reading 2024 0.6774; math 2025 0.6235; reading 2025 0.5676; prioritised only: math 2024 0.6908. Chronic absenteeism: no post-year district file (0)",
+   "result": "PASS only for math in 2024, all applicants (margin 0.69 pp); FAIL for reading, for 2025, for the prioritised subsample and for chronic absenteeism"
+  },
+  {
+   "bar": 5,
+   "rule": "benchmark effect >= 2 x half-width for at least one outcome",
+   "numbers": "math 0.00789 >= 2 x 0.02274 = 0.04548; reading_language_arts 0.01500 >= 2 x 0.01912 = 0.03824 | prioritised: math 0.00789 >= 2 x 0.02609 = 0.05218; reading_language_arts 0.01500 >= 2 x 0.02073 = 0.04146",
+   "variants_clearing_2x": [
+    "reading_language_arts | prioritised=False | Pedde pre-1990 buses subgroup (NOT the primary: 2022 round replaced diesel buses of model year 2010 or older, program guide section 4, so most replaced buses are far younger than pre-1990): 0.06200 >= 2 x 0.01912 = 0.03824",
+    "reading_language_arts | prioritised=True | Pedde pre-1990 buses subgroup (NOT the primary: 2022 round replaced diesel buses of model year 2010 or older, program guide section 4, so most replaced buses are far younger than pre-1990): 0.06200 >= 2 x 0.02073 = 0.04146"
+   ],
+   "result": "FAIL"
+  }
+ ],
+ "guard": "attach_outcome() asserted no winner-like column on either side for every outcome merge; no winner label was used in task 2-5; FORBIDDEN=is_winner,lottery_selected,selected,treated,win,winner"
+}

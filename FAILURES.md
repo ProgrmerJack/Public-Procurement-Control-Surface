@@ -249,3 +249,8 @@ Rule: three designs (R49–R51) hit the same wall: commune-level electricity pri
 Tried: R53 then R53b; national accident file 2014–2024 × satellite switch-off dates; placebo with dates shifted back four years.
 Failed: first gate's bar (shuffling dates within the treated group) hid a +0.15 placebo; redesign removed the bias but the half-width is 0.22 log points (bar 0.10): 0.045 night injury accidents per commune-year.
 Rule: a randomisation bar must permute treatment status, not dates within the treated group; and count events per unit before designing a rare-event test.
+
+## 2026-12-05 — School-bus lottery → attendance and test scores: cannot be decided yet (question open)
+Tried: R55 gate, pre-lottery years and random fake labels only; SEDA district scores, ED Data Express absenteeism.
+Failed: detectable effect ±0.02 SD against a benchmark of 0.008–0.015 SD (awards replaced a median 16.7% of a fleet); no absenteeism file after 2022-23.
+Rule: district averages cannot see a few buses; wait for 2023-24+ attendance, pool later lottery rounds, or use pupil- or route-level data.

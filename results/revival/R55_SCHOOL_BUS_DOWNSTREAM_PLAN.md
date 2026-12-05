@@ -36,3 +36,17 @@ study in this journal (diesel replacements, 2012–2017) reported attendance gai
 * Awards replaced a few buses per district; any effect on district-wide averages is diluted.
 * Post-pandemic attendance is volatile.
 * The team behind the earlier lottery papers may be doing this with better (pupil- or route-level) data.
+
+## Gate result (2026-12-05; no winner-versus-loser comparison of any outcome was made)
+* Bar 1 passes: 385 of 391 selectees matched to a federal district ID by exact normalised name within state
+  (98.45% of prioritised selectees); 5 ambiguous and 1 without an ID are listed, not assigned. 59 matched selectees
+  have no 2022-round bus in the adoption dataset (44 electric-only awards, 14 non-electric, 1 mixed).
+* Bar 2: district chronic absenteeism is published only to 2022-23, so there is no year with buses in service. Test
+  scores (SEDA 2025.2) cover 2019 and 2022–2025; math 2024 is available for 70.7% of applicants.
+* Bar 5 fails. Precision from pre-lottery years: ±0.023 SD (math) and ±0.019 SD (reading). Benchmark from the
+  earlier studies, scaled to the median 16.7% of a fleet replaced: 0.008 SD (math) and 0.015 SD (reading). The
+  benchmark would need to be about three to six times larger to be detectable.
+* Diagnosis: the data cannot decide a downstream effect yet. Not a failure of the question. What would lift it:
+  attendance data for 2023-24 onward, pupil- or route-level records, or pooling the 2023 and 2024 rounds.
+* Use of the gate's by-product: the exact crosswalk allows the delivery comparison (R54) to be re-run as a true
+  intention-to-treat estimate including withdrawn selectees.
