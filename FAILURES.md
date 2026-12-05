@@ -244,3 +244,8 @@ Rule: needs a data request to ARERA or ANAC (or a browser download of ANAC's ent
 Tried: R51; price = commune electricity spending ÷ metered use (grid operators' open data, activity code 84).
 Failed: code 84 covers only supply points above 36 kVA and public lighting is not a published category, so the ratio is not a price (median EUR 381/MWh vs tariff 128).
 Rule: three designs (R49–R51) hit the same wall: commune-level electricity price or tariff status is not in open data. Do not try a fourth without supplier, syndicate or grid-operator data.
+
+## 2026-12-05 — Street-light switch-off → night road casualties: closed after one redesign (precision)
+Tried: R53 then R53b; national accident file 2014–2024 × satellite switch-off dates; placebo with dates shifted back four years.
+Failed: first gate's bar (shuffling dates within the treated group) hid a +0.15 placebo; redesign removed the bias but the half-width is 0.22 log points (bar 0.10): 0.045 night injury accidents per commune-year.
+Rule: a randomisation bar must permute treatment status, not dates within the treated group; and count events per unit before designing a rare-event test.

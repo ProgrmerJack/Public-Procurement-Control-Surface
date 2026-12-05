@@ -73,3 +73,13 @@ If any bar fails: recorded, diagnosed (fatal to the question, design flaw, or ne
   pseudo-treated band also inside its interval.
 * One redesign only. If the half-width bar fails again, the limit is the number of night accidents in small
   communes and the direction is closed for these data.
+
+## R53b result (2026-12-05; `results/revival/r53b_switch_off_safety_gate.json`): bias fixed, precision fails; closed
+* With comparison communes in the switchers' size range and a pre-2020 window, the placebo is unbiased: interval
+  centred on +0.009, placebo +0.119 inside it, evening band inside its own.
+* Half-width 0.224 log points against the 0.10 bar (0.196 when earlier switchers are added). The treated communes
+  had 1,654 night accidents inside built-up areas in six years, 0.045 per commune-year.
+* As stated before the run, this is the limit: too few night injury accidents in the communes that switched off.
+  A real estimate could only say "no change larger than about ±22%", weaker than the existing English study.
+  Closed for these data. What would lift it: a much larger accident record (for example insurers' damage-only
+  claims), which is not public.
