@@ -59,3 +59,57 @@ reduced-form coefficient is not computed or printed in either stage.
 Countries that hold prices down differ in income, growth and pandemic recovery; currency crises move both the
 local oil price and economic activity; exposure may drift after 2019; nitrogen dioxide also comes from power and
 industry; weather.
+
+## Amendment after review by a second analyst (2026-12-05, before Stage A). This section governs where it differs from the text above.
+**The reviewer's verdict, recorded as given:** run Stage A, which is cheap and uses prices only; Stage B will
+probably fail on precision (its rough calculation puts the half-width near 0.14 against a threshold near 0.04);
+and even a pass would leave a thin causal reading, because there is essentially one global shock, the 2021–22 oil
+rise, which coincided with the pandemic recovery, multiplied by a country trait that sorts with development and
+market orientation. I accept that assessment. Stage A is run because it can close the design without opening any
+satellite data, not because I expect a pass.
+
+**What the review found wrong.** The lag regression cannot estimate pass-through from 45 monthly observations when
+prices move in a few steps (27 countries have six or fewer price changes in the pre-period); oil priced in local
+currency turns a devaluation into an oil shock; bar 1 could not fail; the first stage and the exposure come from
+the same file, so unmarked flat series manufacture both; the permutation null understates confounded noise (the
+same flaw as an earlier gate here) and can leak the real coefficient in small regions; the injection bar mixed
+units; "importer", "realised pass-through" and "1 point" were undefined.
+
+**Exposure (replaces).** For each country, one frozen gasoline series (regular; premium where regular is absent).
+Exposure is the change in the log US-dollar pump price between the three months centred on February 2016 and the
+three centred on October 2018, divided by the change in the log US-dollar Brent price over the same window. No
+bounding or clipping; a country missing either endpoint is dropped. A second, coarse exposure: the share of months
+with exactly no change in the local-currency price, December 2015 to December 2019 (an administered-price
+indicator when one half or more).
+
+**Importers (defines).** A country is an oil exporter when fuels are 20% or more of its merchandise exports on the
+2015–2019 mean of the World Bank's indicator; countries without the indicator are left out of the main sample.
+Income groups and regions are the World Bank's 2019 classification.
+
+**Stage A bars (replace bars 1 and 2). Prices and country classifications only.**
+A1. At least 70 importing countries with an exposure.
+A2. **Reliability:** the same ratio computed separately over the two halves of the window (February 2016 to June
+    2017; June 2017 to October 2018) must correlate at 0.6 or more across countries.
+A3. **Not just development and region:** regress exposure on region, 2019 income group, 2016–2019 currency
+    depreciation and consumer-price inflation. The residual standard deviation must be at least 0.1, and the
+    R-squared is reported. **If the R-squared is 0.7 or more the design closes here:** the exposure would be a
+    relabelling of region and income.
+A4. **It predicts the 2021–22 response:** realised pass-through is the same ratio between the three months centred
+    on January 2021 and the three centred on June 2022. Its correlation with the pre-period exposure must be 0.4 or
+    more, and a country-level regression of the 2021–22 change in the log dollar pump price on exposure, with
+    region and income-group effects, must give an F statistic of 20 or more. Also reported: the same after
+    dropping countries whose pre-period series has six or fewer price changes.
+If any of A1 to A4 fails, the design closes and no satellite file is opened.
+
+**Stage B is not specified here.** If Stage A passes, the Stage B specification (precision from a country-clustered
+wild bootstrap with the null imposed, pass when 2.8 standard errors are at or below 0.1 times the first-stage
+slope; a multi-draw injection test in consistent units; the handling of the pandemic and of the July 2021
+processing change) is written then and reviewed before any satellite file is opened.
+
+**What a failure would mean.** It would close this design. With the event design already closed, the fuel-price
+lead would then close for this project: the question is sound, but in this period it offers either too few clean
+events or one global shock that cannot be separated from the pandemic recovery.
+
+**The sentence.** Its second half ("left urban nitrogen dioxide Y% higher than…") needs the further assumptions
+that the oil price acts on cities only through the pump price and that the response is the same in countries that
+hold prices and those that do not. If the design is ever run, that half is stated as conditional on them.
