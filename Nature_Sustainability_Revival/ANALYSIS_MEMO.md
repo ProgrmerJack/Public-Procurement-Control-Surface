@@ -950,7 +950,7 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
     to a main-text second leg. Suggested title: "Climate rules cover most public procurement emissions on paper
     but bind little of them".
 
-## R45 — Statute-text recoding (answers the R44 desk review; supersedes the R44 survey-checkbox layers)
+## R45 — Statute-text recoding (answers the R44 desk review; supersedes the R44 survey-checkbox layers; China and the last layer are superseded by R46 below)
 * **Diagnosis** (one-at-a-time swing, ICIO central; `KNOBS` in r44d): the R44 range came from the valuation of the
   "broad" product scope (numeric 13.8–42.9%, required 15.5–67.1%). The firm-majority threshold pulled numeric down
   to 8.5%. Every other choice moved results ≤ ±3 pt.
@@ -1057,3 +1057,101 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   * **Figure:** carries the paper. Best change: tracker-coded coverage as ghost bars beside the statute bars, with
     the last bar split into binds / partly / slack / unknown.
   * **Title suggested:** "Climate procurement rules bind a small fraction of public-procurement emissions".
+
+## R46 — Protocol amendment 1: independent coder, China inside the protocol, last layer as a range, monitored compliance (2026-12-05)
+Supersedes the R45 numbers for China, for the "numeric" layer including China, and for the last layer. Layers
+excluding China are unchanged to three decimals. Every step below was written into the protocol and committed
+before it ran (commits bc3b7be, e35b72b, 0ae866a, e527439). All are post hoc relative to R45 and say so.
+
+### Funnel (OECD ICIO 2022, central codes; world public-procurement emissions 7.40 Gt)
+| Layer | Gt incl. China | % of world | Gt excl. China | China alone |
+|---|---|---|---|---|
+| Rule listed and in force | 5.14 | 69.4 | 1.65 | 3.49 |
+| Rule binds public buyers | 5.11 | 69.1 | 1.62 | 3.49 |
+| Rule requires environmental content | 1.39 | 18.8 | 0.84 | 0.56 |
+| Requirement is numeric | 0.93 | 12.6 | 0.37 | 0.56 |
+| Numeric and above pre-rule practice ("binds") | 0.12 | 1.6 | 0.12 | 0 |
+| … plus "partly" | 0.61 | 8.2 | 0.23 | 0.38 |
+| … plus "no baseline found" | 0.79 | 10.7 | 0.37 | 0.42 |
+
+* Slack (outside all three): 0.14 Gt, all of it China's 30% new-energy-vehicle floor (market 31.6% in 2023).
+* Coder A/B interval, incl. China: environmental 1.39–1.47; numeric 0.93–0.97.
+* EXIOBASE, last layer: 0.14 / 0.38 / 0.57 Gt.
+* Verdict thresholds 0.5 and 0.9 in place of 0.75: "binds" 0.119 and 0.127 Gt.
+* The 14 tools with no text found (the frame has 14, not 13), coded as the law-firm majority coded them:
+  environmental 1.45, numeric 0.96.
+* Every layer is an upper bound: a rule naming a few products is credited with its whole product group.
+
+### What changed for China (9 instruments, two coders, 2 adjudicated fields)
+* Binding: 3.49 Gt (was 0.59). The general procurement laws bind buyers, and the protocol's binding layer has no
+  product scope. The old supplement counted only groups with an environmental rule.
+* Numeric: 0.56 Gt (was 0.21). Both coders read the mandatory energy-saving list (17 starred items, Grade-2
+  efficiency) as a numeric requirement on equipment.
+* Both coders coded the vehicle notice 1/1/1 although its floors are "in principle" (原则上); the stricter reading
+  gives 0 and removes 0.14 Gt from the environmental and numeric layers.
+* Green building materials: 101 pilot areas; counted at 4% of sub-national construction (2.1–7.6%).
+
+### Independent-retrieval coder C (25 tools; found and read the texts itself)
+| Set | binding (% / κ) | environmental (% / κ) | numeric (% / κ) |
+|---|---|---|---|
+| 15 random | 86.7 / 0.73 | 93.3 / 0.82 | 93.3 / 0.63 |
+| 10 top numeric | 100 / undefined | 90 / 0.00 | 80 / 0.00 |
+| all 25 | 92.0 / 0.80 | 92.0 / 0.84 | 88.0 / 0.76 |
+
+* Coders A and B, who shared excerpts, had κ 0.95–1.0. Agreement falls when retrieval is independent.
+* Code differences on india#1, germany#2 and france#2 share one cause: whether an implementing or referenced text
+  (GFR rule 173, AVV Klima, Energy Code L. 234-1) is part of the listed tool. The protocol does not settle this.
+  Adjudicated codes were not changed, as committed.
+* Substituting coder C's codes for those 25 tools: environmental 1.44, numeric 0.95 Gt (incl. China).
+* **Pre-specified propagation: not usable as an interval.** Numeric 0.00–0.33 Gt excl. China (0.00–0.83 incl.),
+  which excludes the central value (0.37; 0.93). The "missed 1" rate rests on 1 of 2 numeric tools in the random
+  sample. A post hoc variant on all 25 tools also excludes the central value (upper 0.36; 0.90). Reported as is.
+* Coder C could not reach chile#5 (official site blocked).
+
+### Baselines re-sourced, verdict rule applied (41 research rows; checker re-opened every source)
+* Checker: 51 of 73 checks confirmed, 13 mismatches (dates; two baselines not before their rule; one misquote),
+  9 could not be opened.
+* Only 12 of 41 rows have a pre-rule figure from an accepted primary source.
+* By the pre-stated rule, these left "binds" for "no baseline found": US ENERGY STAR/FEMP (earliest figure is
+  2008, after the 2005 rule), India (no accepted source), Colombia, Canada, Germany (figure on another metric),
+  Japan's Green Purchasing policy (first figures are FY2001, after adoption).
+* "Binds" now holds: the Clean Vehicles Directive (public purchases 2009–15: 4.7% cars, 0.4% vans, 1.7% buses,
+  0.07% trucks, against 17.6–45% targets); EU public-building renovation at sub-national level (0.2% a year against
+  3%, market proxy); Italy's CAM for vehicles and food (19 of 34 and 50 of 85 capitals applied all criteria in
+  2015); Japan's government-building standard (16.2% of designs met it, market proxy).
+
+### Monitored compliance of rules that bind or partly bind (descriptive; official monitoring only)
+| Status | "binds" Gt | "partly" Gt |
+|---|---|---|
+| met | 0.004 | 0 |
+| part-met | 0.038 | 0.032 |
+| not moved | 0 | 0.383 |
+| unmonitored | 0.031 | 0 |
+| too recent (< 12 months) | 0.048 | 0.073 |
+
+* Met: Germany's federal administration under the Clean Vehicles Directive (Drucksache 21/6828; no shares given).
+* Part-met: Italy's CAM (77.5% of cases applied criteria at least in part, 2023); Japan's building standard
+  (18 of 24 classifiable buildings; 62 not classifiable); Baden-Württemberg (buses 44.7% against 45%).
+* Not moved: China's energy-saving list (90.1% certified in 2018, 85.7% in 2020).
+* Unmonitored: the Clean Vehicles Directive outside Germany; the Commission's compilation is due 18 April 2027.
+* Reading: official monitoring documents full compliance for 0.004 Gt, 0.05% of public-procurement emissions.
+  This is what monitoring shows, not what was delivered: most bound emissions have no published monitoring yet.
+
+### Independent re-creation
+The checker recomputed every layer, class and status from the exported cell table and the code files with its own
+script, without reading r45b. No difference above 0.0005 Gt; κ values match; every number on the figure matches.
+Its one assumption: the first layer counts in-force tools only (all listed tools would give 5.47 Gt).
+
+### Causal test: none ran
+* Public versus private buyers under the Clean Vehicles Directive: no open source in 17 countries splits
+  registrations by public owner and fuel before 2021. Closed at the data gate.
+* Norway's zero-emission vehicle requirement on municipal fleets (R46 gate, pre-rule years only): leased vehicles
+  excluded, cars and vans not separable, 2023 carried forward, definition break in 2024; placebo slope SE 0.32.
+  Closed at the gate.
+* What would lift the limit: paid custom tables by holder sector and fuel (KBA, Trafikanalys, SSB, DST, CBS); the
+  Commission's 2027 compilation; DFØ purchase reports under FOR-2022-12-20-2384.
+
+### Still open
+* Human validation (40-tool sheet) and a legally trained second coder. All three coders are models.
+* The tool-boundary rule (is an implementing text part of the tool?) needs a decision before human coding.
+* Figure: `results/revival/figures/fig_funnel_gt.png` (two panels; tracker values as outlined bars).

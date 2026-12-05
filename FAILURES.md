@@ -204,3 +204,13 @@ Rule: this design needs paid custom tables from statistical offices (KBA, Trafik
 Tried: R46 gate on pre-rule years only (SSB 13227/14725, 339 municipalities; placebo slope of 2018–21 change on local headroom).
 Failed: leased vehicles excluded, cars and vans not separable, 2023 carried forward, definition break in 2024 (+25% vehicles), median fleet 15; placebo SE 0.32, ratio ≈ 2 at best and a null could not be read.
 Rule: do not test this rule on KOSTRA own-fleet counts; it needs DFØ's purchase reports under FOR-2022-12-20-2384 (not yet published).
+
+## 2026-12-05 — Error propagation from a 15-tool sample excluded its own central value
+Tried: pre-specified Jeffreys error rates from 15 random tools re-coded by an independent coder, flipped across all tools.
+Failed: only 2 random tools had numeric = 1 and one differed, so the rate was 0.5; the range (0–0.33 Gt) excludes the central 0.37.
+Rule: size a validation sample by the rarest code (aim for 20+ positives) before committing to propagate its error rates.
+
+## 2026-12-05 — First-round baselines were not checked against rule dates
+Tried: R45 verdicts took the earliest available compliance figure as the baseline (US 2008, Japan FY2001, UK 2007–09).
+Failed: a source check showed these post-date the rules; under the pre-stated rule six instruments moved from "binds" to "no baseline".
+Rule: record rule adoption and effective dates beside every baseline and reject any figure dated after adoption.
