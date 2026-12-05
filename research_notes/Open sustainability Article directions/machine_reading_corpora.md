@@ -16,11 +16,11 @@ Working assumptions for size and cost (mine, not from any source): 1 page ≈ 3,
 ## Key Question 1: Which large public corpora exist and are downloadable in bulk or through open APIs?
 
 ### Takeaway
-Seventeen corpora or registers answered an anonymous bulk or API request in this session; the strongest are the World Bank document API (625,415 documents with plain-text endpoints), the CBD clearing-house API, ResourceContracts, the WTO Environmental Database, ECOLEX, ParlaMint, BIS speeches and the ungated Climate Policy Radar stocktake dataset. Five headline corpora in the brief did not open for me (UNFCCC, FAOLEX, SEC EDGAR, the EEA industrial registry, the ESEF filings index), and Climate Policy Radar's full corpus sits behind a Hugging Face login, so by the brief's rule it does not count as open.
+Seventeen corpora or registers opened for me with a size or an access route readable on the page, and nine of them answered an anonymous API call directly (World Bank, Climate Policy Radar stocktake data, ResourceContracts, CBD, OpenAlex, GCF, NSF, UKRI, CDP); the strongest are the World Bank document API (625,415 documents with plain-text endpoints), the CBD clearing-house API, ResourceContracts, the WTO Environmental Database, ECOLEX, ParlaMint, BIS speeches and the ungated Climate Policy Radar stocktake dataset. Five headline corpora in the brief did not open for me (UNFCCC, FAOLEX, SEC EDGAR, the EEA industrial registry, the ESEF filings index), and Climate Policy Radar's full corpus sits behind a Hugging Face login, so by the brief's rule it does not count as open.
 
 ### Cited Findings
 
-**A. Opened, with bulk or API access confirmed**
+**A. Opened, with a size or an access route read**
 
 | Corpus | Publisher | Size read | Languages read | Bulk route read | Licence read |
 |---|---|---|---|---|---|
@@ -158,13 +158,13 @@ Published work is concentrated on classifying and searching text (targets, topic
 - A multilingual transformer fine-tuned on national policy documents from the CCLW database reports 0.90 F1. [SEARCH] — [arXiv 2510.17425](https://www.arxiv.org/pdf/2510.17425)
 - A 2024 Lille working paper proposes a text-based Multi-dimensional Environmental Legislation Stringency Index using topic models; whether it uses FAOLEX was not confirmed. [SEARCH] — [Lille DT2024-02](https://lem.univ-lille.fr/fileadmin/user_upload/laboratoires/lem/DocTravail2024/DT2024-02.pdf)
 - FAO's Data Lab built a machine-learning tool to classify new FAOLEX documents. [SEARCH] — [FAO Data Lab](https://www.fao.org/datalab/analysis-of-documents/policies-and-legislation-analysis/classifying-policies-and-legislation/en)
-- The search found no single global corpus scored for policy stringency by a language model. [SEARCH] — same search as the three items above
+- The search found no single global corpus scored for policy stringency by a language model; the nearest general review is a 2025 paper on limits and opportunities of language models in climate policy. [SEARCH] — [arXiv 2502.02191](https://arxiv.org/pdf/2502.02191)
 
 **UNFCCC submissions**
 - An Oxford-hosted study ran Gemini 1.0 over the NDCs of 158 countries to map climate–SDG synergies and trade-offs. [SEARCH] — [Oxford ORA](https://ora.ox.ac.uk/objects/uuid:2357c4c7-4d0f-4b2c-8a1d-bc11f6e576ac/files/rn583xx496)
 - A 2026 German Environment Agency study used a language model to extract 14 Global Stocktake mitigation outcomes from 2025-round NDCs; 92% of the sample mention the stocktake. [SEARCH] — [UBA 38/2026](https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-06/38_2026_CC.pdf)
 - The UNFCCC's own 2026 synthesis found 61 Parties had made progress towards NDC targets, 27 had moved further away, and 23 could not be assessed. [SEARCH] — [UNFCCC 2026 BTR synthesis](https://unfccc.int/2026-Synthesis-Report-of-Biennial-Transparency-Reports)
-- The search found no language-model analysis of biennial transparency reports and no ex-post assessment of sectoral NDC targets. [SEARCH] — same source; [UNDP NDC Insights 9](https://climatepromise.undp.org/sites/default/files/2026-02/NDC%20Insights%209_Final%20Issue_Feb%202.pdf) reports that 63% of new NDCs include quantified renewable targets.
+- The search found no language-model analysis of biennial transparency reports and no ex-post assessment of sectoral NDC targets. The nearest hit reports that 63% of new NDCs include quantified renewable targets. [SEARCH] — [UNDP NDC Insights 9](https://climatepromise.undp.org/sites/default/files/2026-02/NDC%20Insights%209_Final%20Issue_Feb%202.pdf)
 
 **Impact assessments and development-bank documents**
 - Work on impact assessment is confined to US NEPA question-answering benchmarks and screening. [SEARCH] — [arXiv 2407.07321](https://arxiv.org/abs/2407.07321); [Cilliers et al. 2025](https://ueaeprints.uea.ac.uk/id/eprint/100627)
@@ -278,7 +278,7 @@ Size estimates use my assumptions (3,000 characters or 700 tokens per page) and 
 - Closest prior work: the Climate Policy Radar target classifier finds targets but does not score delivery; the UNFCCC synthesis scores only headline NDC targets (61 progressing, 27 regressing, 23 not assessable).
 - Why new: sectoral and non-headline targets have no ex-post record that I could find.
 - Main risk: few targets may have both an absolute level and a past deadline; baseline-relative targets cannot be scored. The share that cannot be scored is itself reportable. Validation risk: Climate Watch covers NDCs only, so accuracy on laws rests on the smaller annotated set.
-- Why it matters: it turns the debate on ambition into evidence on delivery, in time for the second Global Stocktake.
+- Why it matters: it turns the debate on ambition into evidence on delivery, across all countries and target types at once.
 - First gate: count targets with deadline ≤ 2025 and an absolute level in Climate Watch and the stocktake dataset.
 
 **2. Did the appraisal see it coming? World Bank assessments against outcomes**
@@ -289,7 +289,7 @@ Size estimates use my assumptions (3,000 characters or 700 tokens per page) and 
 - Closest prior work: manual counts by ICIJ and the Bank; statistical prediction of ratings.
 - Why new: no reading of the whole assessment archive against outcomes was found.
 - Main risk: "actual" figures come from the Bank's own completion reports, and most do not include a census (per ICIJ). Validation risk: the ICIJ file was not downloaded; its format is unknown.
-- Why it matters: impact assessment is the main safeguard for trillions in infrastructure lending, and its predictive record is unmeasured.
+- Why it matters: impact assessment is the main safeguard on development-bank infrastructure lending, and its predictive record is unmeasured.
 
 **3. Do auditors see what satellites see?**
 - Claim: "In ___% of certified forestry or palm-oil units where satellites recorded more than ___ ha of forest loss or fire in a year, that year's audit report recorded no related non-conformity."
