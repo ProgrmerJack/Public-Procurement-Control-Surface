@@ -585,5 +585,106 @@
     ]
    }
   ]
+ },
+ "item5_benchmark_extraction": {
+  "files": [
+   "hei_rr221.pdf (printed page = PDF page - 20; text also in hei_rr221.txt)",
+   "PMC10955349.txt"
+  ],
+  "hei_research_report_221_attendance": [
+   {
+    "what": "Overall attendance effect (Table 2: estimate 0.06 pp, 95% CI -0.01 to 0.13; SE about 0.036 from CI half-width 0.07/1.96)",
+    "printed_page": 17,
+    "quote": "Nationwide, we found that districts linked to applications selected for the School Bus Rebate funding had suggestively, although not statistically different, higher attendance rates in the year after the lottery compared with districts linked to applications not selected for funding (0.06 pp; 95% CI: -0.01 to 0.13) (Table 2).",
+    "found_verbatim_on_that_pdf_page": true
+   },
+   {
+    "what": "Effect by bus age, pre-1990 (Table 2: 0.45 pp, 95% CI 0.26 to 0.65; SE about 0.097)",
+    "printed_page": 17,
+    "quote": "For example, districts replacing a pre-1990 model year bus had the largest improvements in attendance at 0.45 pp (0.26 to 0.65), translating to 45 additional students attending school each day in an average size district of 10,000 students.",
+    "found_verbatim_on_that_pdf_page": true
+   },
+   {
+    "what": "Effect by bus age, 1990-1999 (0.10 pp, CI -0.03 to 0.23; SE about 0.066) and 2000 and newer (-0.03 pp, CI -0.16 to 0.09; SE about 0.064)",
+    "printed_page": 17,
+    "quote": "Districts that replaced 1990-1999 model year buses had a 0.10 pp improvement in attendance (-0.03 to 0.23) whereas there was little improvement for districts that replaced model year 2000 and newer buses (-0.03 pp; -0.16 to 0.09).",
+    "found_verbatim_on_that_pdf_page": true
+   },
+   {
+    "what": "Effect by share of ridership on buses requested (the report's nearest measure to share of fleet replaced): top quartile 0.14 pp, CI -0.05 to 0.32 (SE about 0.094); other quartiles in Table 2 (p.13): Q1 -0.01 (-0.15, 0.14), Q2 0.05 (-0.05, 0.16), Q3 0.05 (-0.10, 0.19); interaction P = 0.69",
+    "printed_page": 17,
+    "quote": "with estimates reaching as high as 0.14 pp (-0.05 to 0.32) for the highest estimated ridership group, translating to 14 additional students attending school each day in an average size district of 10,000 students",
+    "found_verbatim_on_that_pdf_page": true
+   },
+   {
+    "what": "Definition of ridership fraction; quartile thresholds (Table 2 note g, p.13): Q1 0.05-3.8%, Q2 3.8-8.1%, Q3 8.1-16.2%, Q4 16.2-100%. The report gives no fleet-share measure",
+    "printed_page": 11,
+    "quote": "we estimated this fraction by multiplying the number of buses requested for replacement by 72 (the capacity for a standard school bus) and dividing by the total student enrollment for a district at baseline.",
+    "found_verbatim_on_that_pdf_page": true
+   },
+   {
+    "what": "Outcome definition and units: district annual attendance rate, in percentage points; changes of 5 pp or more between the before and after years were voided (p.9)",
+    "printed_page": 8,
+    "quote": "Annual attendance rates reflect the average number of students present at all schools in a district across all days of a school year divided by the number of students serviced by that district.",
+    "found_verbatim_on_that_pdf_page": true
+   },
+   {
+    "what": "Sample: attendance analysis 2,816 applications of 3,153 received (p.8), 383 selected (winners); Table 4 (p.16): attendance cohort n = 2,433 unselected, 383 selected; baseline district attendance rate mean (SD) 94.90 (1.38) unselected, 94.75 (1.39) selected; buses requested mean (SD) 3.6 (2.7) vs 3.7 (3.1)",
+    "printed_page": 17,
+    "quote": "we were able to evaluate associations using attendance data from 2,816 (93%) of the eligible US EPA applications (Figure 3), of which 383 were selected for funding (Table 4).",
+    "found_verbatim_on_that_pdf_page": true
+   },
+   {
+    "what": "Table 6 note b (p.19): change-in-outcome model, overall 0.08 pp (-0.01, 0.17), pre-1990 0.41 (0.17, 0.66), 1990-1999 0.14 (-0.01, 0.28), 2000 and newer -0.02 (-0.17, 0.12), n = 2,816; multiple imputation overall 0.02 (-0.07, 0.12), pre-1990 0.47 (0.05, 0.90), n = 3,010",
+    "printed_page": 19,
+    "quote": "Dependent variable is the difference in the attendance rate in the years before and after the lottery.",
+    "found_verbatim_on_that_pdf_page": true
+   },
+   {
+    "what": "Share-of-fleet figure in the report: Austin et al. (observational Georgia retrofit study, cited), 0.03 pp at 19% of fleet retrofitted; no CI given in the sentence",
+    "printed_page": 25,
+    "quote": "they reported an estimated 0.03-pp increase in attendance for districts with the average level of fleet retrofits (19%).",
+    "found_verbatim_on_that_pdf_page": true
+   },
+   {
+    "what": "The only sentence in the report body that mentions chronic absenteeism (a New York City study of ride length); it does not relate the attendance rate to the chronic absenteeism rate. 'chronic' otherwise occurs only in reference titles (p.30) and in unrelated health terms",
+    "printed_page": 35,
+    "quote": "bus rides longer than 45 minutes were associated with decreased school attendance and higher probability of chronic absenteeism relative to shorter bus rides.",
+    "found_verbatim_on_that_pdf_page": true
+   },
+   {
+    "what": "The Commentary calls the outcome 'absenteeism data'; the outcome is the annual attendance rate defined on p.8",
+    "printed_page": 36,
+    "quote": "District-level absenteeism data were obtained from the state-level departments of education",
+    "found_verbatim_on_that_pdf_page": true
+   }
+  ],
+  "pages_of_hei_report_where_the_phrase_'chronic absenteeism'_occurs_(printed)": [
+   30,
+   35
+  ],
+  "statement_relating_attendance_rate_to_chronic_absenteeism": "NONE FOUND in hei_rr221 (searched the whole PDF text for 'chronic'); the only sentences are the ride-length sentence above (p.35) and reference titles. So no better-founded conversion exists on disk and the plan's 3-7 assumption is used.",
+  "standard_errors_note": "The report gives 95% CIs, not standard errors; SE = (upper - lower) / (2 x 1.96).",
+  "pmc10955349_test_score_article": [
+   {
+    "what": "Test-score article: no attendance estimate; refers to the attendance study as its reference 34 (Pedde et al., Nat Sustain 2023, not on disk)",
+    "quote": "Our earlier work documented attendance benefits of the EPA's School Bus Rebate Program, 34 using a randomized controlled trial design, especially when replacing the oldest buses, but data were previously unavailable to assess the educational performance that may have benefited from the program.",
+    "section": "Introduction",
+    "found_verbatim": true
+   },
+   {
+    "what": "Test-score article, Table 1 total row (2012-2016 lotteries): selected applicants 287, not selected 2,320, funding awarded $19,100,000 (test-score sample, not attendance)",
+    "quote": "Total NA NA NA NA NA 287 2320 19 100 000",
+    "section": "Table 1",
+    "found_verbatim": true
+   },
+   {
+    "what": "Fleet share, test scores only (Austin et al.)",
+    "quote": "districts retrofitting 19% of their fleet (the mean in their sample) had mean increases in English language arts and math scores of 0.017 SDs",
+    "section": "Discussion",
+    "found_verbatim": true
+   }
+  ],
+  "nber_w25641_on_disk_but_not_part_of_this_extraction": true
  }
 }

@@ -38,3 +38,26 @@ not close it:
 
 ## What this cannot do
 It cannot say whether an effect exists. It says only whether collecting the later years is worth the effort.
+
+## Gate result (`results/revival/r72_attendance_power_gate.json`; 2026-12-05; no attendance difference computed with real labels)
+* Coverage: 360 of 369 selected and 877 of 889 non-selected districts have chronic absenteeism in both 2021–22 and
+  2022–23. Pooled 2022–23 rate: mean 27.2%, SD 14.5; change from 2021–22: mean −3.6 points, SD 9.2.
+* **Half-width of a selected-minus-non-selected difference (points of chronic absenteeism):**
+
+  | Version | Change 2021–22 to 2022–23 | 2022–23 level given 2021–22 |
+  |---|---|---|
+  | Full sample | 1.06 | **0.90** |
+  | Smallest two thirds by enrolment | 1.45 | 1.15 |
+  | Weighted by share of fleet replaced | 2.23 | 1.73 |
+
+* Benchmark from the earlier lottery study (attendance rate, points): overall 0.06 (−0.01 to 0.13); districts
+  replacing pre-1990 buses 0.45 (0.26 to 0.65); 1990–1999 buses 0.10; 2000 and newer −0.03. The study gives no
+  relation between attendance rate and chronic absenteeism, so my 3-to-7 conversion applies: overall 0.18–0.42
+  points of chronic absenteeism; pre-1990 buses 1.35–3.15.
+* **Branch: the middle one (0.5 to 1.0).** The design could rule out an effect of about 0.9 points or more. The
+  earlier study's overall effect, converted, is two to five times smaller than that; only its effect for the oldest
+  buses would be visible, and the 2022 programme replaced buses of 2010 or older, mostly far newer than 1990.
+* **Reading.** Attendance is not decidable at the size the only prior evidence suggests. Collecting 2023–24 and
+  2024–25 would most likely produce a null that says "no effect larger than about one point", which is a footnote,
+  not a paper. It is recorded as not worth the collection effort now. It reopens if a second round's selection list
+  appears (the 2023 round would roughly double the sample) or pupil-level data become available.
