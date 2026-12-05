@@ -143,3 +143,43 @@ Every code of 1 carries the following:
   preregistration of a hypothesis test. Its purpose is to fix the coding rules and the reported bounds before
   the statute texts are read.
 * **Description in the paper:** a descriptive audit (Analysis), with the dated design and amendments disclosed.
+
+## Amendment 1 (2026-12-05; written after the R45 results and a desk review, before any step below was run)
+Post hoc. It answers the review points that coder B read excerpts chosen by coder A, and that China sat outside
+this protocol. Nothing below changes the R45 codes already reported.
+
+### Coder C: independent retrieval
+* **Who:** a third model coder. It finds and reads the primary text itself and follows the coder A rules. It sees
+  only this protocol and `frame.csv`. It never opens the excerpt files, the coder A or B files, the adjudicated
+  codes, the baselines or the memo.
+* **Sample (25 tools), fixed here:** the 10 "top numeric" tools on `R45_HUMAN_VALIDATION_SHEET.csv`, plus the
+  1st, 3rd, 5th, … 29th of that sheet's 30 "random" rows in sheet order.
+* **Files:** `research_notes/R45 statute coding/coderC_independent.csv` and `excerptsC/`.
+* **Reporting:** percentage agreement and Cohen's κ between coder C and the adjudicated codes, per code, for the
+  15 random tools and the 10 top tools separately, whatever they show. Adjudicated codes are not changed on the
+  strength of coder C; any tool where C differs is listed with both readings.
+* **Propagation into the funnel:** from the 15 random tools, the two error rates of each code (C = 1 where the
+  adjudicated code is 0, and C = 0 where it is 1) get Jeffreys Beta posteriors. In 2,000 draws, every tool's
+  adjudicated codes are flipped with those probabilities, keeping the nesting binding ≥ environmental ≥ numeric,
+  and coverage is recomputed (ICIO, central settings). The 2.5–97.5 percentile range is reported beside the
+  coder A/B interval. When the human sheet is filled, the same calculation is repeated with the human codes.
+
+### China under this protocol
+* **Frame:** the instruments identified in the R44 China supplement
+  (`research_notes/China green public procurement statutes/`), one tool per instrument, listed in
+  `research_notes/R45 statute coding/frame_china.csv` before coding.
+* **Coding:** coder A (retrieval from official sites, excerpts saved) and coder B (from the excerpts), as above;
+  adjudication by the same rule; files `coderA_CN.csv`, `coderB_B_CN.csv`.
+* **Coverage:** China enters `r45b` through the same cell rule as every other jurisdiction. One adjustment stays
+  and is stated: an instrument that applies only in named pilot cities covers the pilot cities' share of
+  sub-national spending (R44g fraction), not all of sub-national China.
+* **Reporting:** every funnel layer is reported with and without China.
+
+### Last layer as a range
+The "numeric threshold above pre-rule practice" layer is reported as three nested values, not one: rules with a
+"binds" verdict; plus "partly"; plus rules with no baseline found ("unknown"). Rules judged slack are outside
+all three.
+
+### The 13 tools with no text found
+Bounded, not imputed: the funnel is recomputed with all 13 coded 0 at every layer (the reported case) and with
+all 13 coded as the law-firm majority coded them in the surveys.
