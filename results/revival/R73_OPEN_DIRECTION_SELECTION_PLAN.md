@@ -97,3 +97,17 @@ Verdict of the search: partly taken.
   it. The already-controlled ports, which were to be the comparison group, are reported as poor controls.
 * Kept in reserve: the Mediterranean step is clean and dated, and would suit a shorter paper if the leads fail.
 * Search limits: about 60 index queries; most items read at abstract level; several publishers blocked.
+
+### Building in floodplains: closed as a lead (2026-12-05)
+Verdict of the search: partly taken; the core is taken.
+* Done: an anonymous data-and-code deposit dated October 2026 compares the 2016 building stock with 2016–2023 growth
+  inside the 100-year river floodplain, with the same two datasets, over 8,047 urban centres in 85 countries:
+  16.6% of growth exposed against 12.8% of the stock (+3.7 points, interval +1.3 to +6.1); larger in South and
+  Southeast Asia, not significant in Africa. An anonymous deposit of this kind usually accompanies a manuscript
+  under review. The benchmark Nature paper covers 1985–2015.
+* Left: volume and height; rural areas and small towns; country numbers.
+* Why what is left is not pursued: the height layer was validated mainly in rich countries and fails outside them
+  (correlation with lidar 0.02 in Lima, 0.20 in Lagos); about half of 100 m cells fluctuate by 5% or more between
+  years; and the effect already reported is modest.
+* Diagnosis: the question is sound and someone has answered its main form. Closed for this project.
+* Search limits: about 45 searches and 45 index queries; some preprint servers not searched directly.
