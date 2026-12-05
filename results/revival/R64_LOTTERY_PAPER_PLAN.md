@@ -43,3 +43,21 @@ and how much diesel and carbon it displaces?
 * Step 5 showing that the gap between arms is largely an artefact of the outcome data.
 * Step 1 or 2 overturning the 2022 result.
 * A published study of the same lotteries appearing in the meantime (none found by search on 2026-12-05).
+
+## Step 1 result (R54c): the 2022 result holds within application type (+77.0 points, SE 3.4; +4.70 buses, SE 0.52).
+
+## Step 3 result (R64b; `results/revival/r64b_school_bus_conversion.json`)
+* **The effect on having any electric bus is the same everywhere.** Winner-minus-loser difference in the share of
+  districts with a bus delivered or operating: 76 to 79 points across enrolment thirds, 74 to 83 across poverty
+  thirds, 68 (city) to 93 (suburb) by locale. Equality tests: p = 0.90, 0.46, 0.36.
+* **Buses per district differ with size, as awards do** (1.8, 3.9, 8.8 by enrolment third; p = 0.001).
+* **Without an award, larger and urban districts find other money; small and rural ones mostly do not.** Losers
+  with a bus delivered or operating / with any commitment: smallest third 6.5% / 19.7%, largest third
+  12.5% / 35.1%; city 18.4% / 56.1%; rural 5.8% / 16.9%.
+* **Among winners (descriptive), non-conversion is concentrated in small districts:** no bus from the round in
+  16.8% of the smallest third against 6.2% of the largest; rural 14.9%, suburb 0 of 21. Median 12 months to first
+  delivery (9 for the smallest districts).
+* **Reasons on record** (agency reports to Congress): 76% of withdrawn applicants cited a school-board vote
+  against the project; boards cited prices above the rebate, utility coordination and infrastructure cost, and
+  concerns about maintenance and range. The inspector general found no significant supply-chain delay.
+* Six equality tests were run with no multiplicity correction; only the bus-count ones reject, which is mechanical.

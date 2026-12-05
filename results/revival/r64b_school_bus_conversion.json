@@ -1,0 +1,1390 @@
+{
+ "plan": "results/revival/R64_LOTTERY_PAPER_PLAN.md (step 3, R64b)",
+ "run_date": "2026-12-05",
+ "seed": 45,
+ "draws": 1000,
+ "sample_definitions": {
+  "groups_defined_on": "r54c main_: prioritised applicants (selectees matched exactly + waitlisted), in the WRI district sheet, with a state; winners and losers pooled",
+  "N_pooled_sample": 1285,
+  "winners": 368,
+  "losers": 917,
+  "part1_estimation_sample": "r54c: pool-determined prioritised applicants in state x application-type cells holding both winners and losers",
+  "part1_N": 1248,
+  "part1_winners": 357,
+  "part1_losers": 891,
+  "cut_points": {
+   "enrolment": {
+    "cut_points_t1_t2": [
+     567.0,
+     1919.0
+    ],
+    "range": [
+     0.0,
+     320245.0
+    ],
+    "n_nonmissing": 1276,
+    "source": "CCD 2021-22 enrolment"
+   },
+   "child_poverty": {
+    "cut_points_t1_t2": [
+     0.1497,
+     0.2284
+    ],
+    "range": [
+     0.0204,
+     0.5147
+    ],
+    "n_nonmissing": 1229,
+    "source": "SAIPE 2020 child-poverty rate (district)"
+   },
+   "locale": {
+    "definition": "NCES EDGE 2021-22 locale code // 10: 1 city, 2 suburb, 3 town, 4 rural (all sub-codes pooled)"
+   },
+   "tercile_rule": "low: value <= 1/3 quantile; middle: between; high: value > 2/3 quantile; quantiles of the non-missing values in the pooled prioritised applicant sample (winners and losers)"
+  }
+ },
+ "group_sizes": {
+  "enrolment": {
+   "low": {
+    "pooled_sample": {
+     "winners": 123,
+     "losers": 304,
+     "total": 427
+    },
+    "part1_estimation_sample": {
+     "winners": 121,
+     "losers": 294,
+     "total": 415
+    }
+   },
+   "middle": {
+    "pooled_sample": {
+     "winners": 121,
+     "losers": 303,
+     "total": 424
+    },
+    "part1_estimation_sample": {
+     "winners": 119,
+     "losers": 298,
+     "total": 417
+    }
+   },
+   "high": {
+    "pooled_sample": {
+     "winners": 119,
+     "losers": 306,
+     "total": 425
+    },
+    "part1_estimation_sample": {
+     "winners": 113,
+     "losers": 296,
+     "total": 409
+    }
+   },
+   "missing": {
+    "pooled_sample": {
+     "winners": 5,
+     "losers": 4,
+     "total": 9
+    },
+    "part1_estimation_sample": {
+     "winners": 4,
+     "losers": 3,
+     "total": 7
+    }
+   }
+  },
+  "child_poverty": {
+   "low": {
+    "pooled_sample": {
+     "winners": 129,
+     "losers": 281,
+     "total": 410
+    },
+    "part1_estimation_sample": {
+     "winners": 127,
+     "losers": 272,
+     "total": 399
+    }
+   },
+   "middle": {
+    "pooled_sample": {
+     "winners": 107,
+     "losers": 302,
+     "total": 409
+    },
+    "part1_estimation_sample": {
+     "winners": 103,
+     "losers": 294,
+     "total": 397
+    }
+   },
+   "high": {
+    "pooled_sample": {
+     "winners": 123,
+     "losers": 287,
+     "total": 410
+    },
+    "part1_estimation_sample": {
+     "winners": 121,
+     "losers": 279,
+     "total": 400
+    }
+   },
+   "missing": {
+    "pooled_sample": {
+     "winners": 9,
+     "losers": 47,
+     "total": 56
+    },
+    "part1_estimation_sample": {
+     "winners": 6,
+     "losers": 46,
+     "total": 52
+    }
+   }
+  },
+  "locale": {
+   "city": {
+    "pooled_sample": {
+     "winners": 38,
+     "losers": 101,
+     "total": 139
+    },
+    "part1_estimation_sample": {
+     "winners": 33,
+     "losers": 98,
+     "total": 131
+    }
+   },
+   "suburb": {
+    "pooled_sample": {
+     "winners": 21,
+     "losers": 76,
+     "total": 97
+    },
+    "part1_estimation_sample": {
+     "winners": 19,
+     "losers": 76,
+     "total": 95
+    }
+   },
+   "town": {
+    "pooled_sample": {
+     "winners": 51,
+     "losers": 115,
+     "total": 166
+    },
+    "part1_estimation_sample": {
+     "winners": 49,
+     "losers": 109,
+     "total": 158
+    }
+   },
+   "rural": {
+    "pooled_sample": {
+     "winners": 258,
+     "losers": 625,
+     "total": 883
+    },
+    "part1_estimation_sample": {
+     "winners": 256,
+     "losers": 608,
+     "total": 864
+    }
+   },
+   "missing": {
+    "pooled_sample": {
+     "winners": 0,
+     "losers": 0,
+     "total": 0
+    },
+    "part1_estimation_sample": {
+     "winners": 0,
+     "losers": 0,
+     "total": 0
+    }
+   }
+  }
+ },
+ "part1_randomised": {
+  "outcome_source": "WRI v10, electric buses delivered or operating (statuses Delivered + Operating), any funding source, per district",
+  "fixed_effects": "state x application type (r54c 'pool'); SE clustered by state",
+  "by_split": {
+   "enrolment": {
+    "groups": {
+     "low": {
+      "N_part1": 415,
+      "winners": 121,
+      "losers": 294,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": 0.7605,
+       "se_state_clustered": 0.0638,
+       "p_cluster": 0.0,
+       "N_used": 385,
+       "winners_used": 117,
+       "losers_used": 268,
+       "cells_used": 30,
+       "states_used": 28,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": 1.8146,
+       "se_state_clustered": 0.2063,
+       "p_cluster": 0.0,
+       "N_used": 385,
+       "winners_used": 117,
+       "losers_used": 268,
+       "cells_used": 30,
+       "states_used": 28,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.0646,
+       "share_with_ge1_bus_committed_any_source": 0.1973,
+       "mean_buses_delivered_or_operating": 0.0782,
+       "N": 294
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.8099,
+       "mean_buses_delivered_or_operating": 1.8678,
+       "N": 121
+      }
+     },
+     "middle": {
+      "N_part1": 417,
+      "winners": 119,
+      "losers": 298,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": 0.7929,
+       "se_state_clustered": 0.0459,
+       "p_cluster": 0.0,
+       "N_used": 388,
+       "winners_used": 116,
+       "losers_used": 272,
+       "cells_used": 35,
+       "states_used": 33,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": 3.8619,
+       "se_state_clustered": 0.4683,
+       "p_cluster": 0.0,
+       "N_used": 388,
+       "winners_used": 116,
+       "losers_used": 272,
+       "cells_used": 35,
+       "states_used": 33,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.0436,
+       "share_with_ge1_bus_committed_any_source": 0.1443,
+       "mean_buses_delivered_or_operating": 0.1007,
+       "N": 298
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.8319,
+       "mean_buses_delivered_or_operating": 3.8151,
+       "N": 119
+      }
+     },
+     "high": {
+      "N_part1": 409,
+      "winners": 113,
+      "losers": 296,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": 0.7773,
+       "se_state_clustered": 0.0448,
+       "p_cluster": 0.0,
+       "N_used": 372,
+       "winners_used": 110,
+       "losers_used": 262,
+       "cells_used": 30,
+       "states_used": 27,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": 8.7484,
+       "se_state_clustered": 1.0324,
+       "p_cluster": 0.0,
+       "N_used": 372,
+       "winners_used": 110,
+       "losers_used": 262,
+       "cells_used": 30,
+       "states_used": 27,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.125,
+       "share_with_ge1_bus_committed_any_source": 0.3514,
+       "mean_buses_delivered_or_operating": 1.1791,
+       "N": 296
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.9027,
+       "mean_buses_delivered_or_operating": 10.2124,
+       "N": 113
+      }
+     },
+     "missing": {
+      "N_part1": 7,
+      "winners": 4,
+      "losers": 3,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": null,
+       "se_state_clustered": null,
+       "p_cluster": null,
+       "N_used": 5,
+       "winners_used": 3,
+       "losers_used": 2,
+       "cells_used": 1,
+       "states_used": 1,
+       "note": "no residual degrees of freedom (cells >= observations); difference not estimable with FE",
+       "fwl_equals_ols": false
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": null,
+       "se_state_clustered": null,
+       "p_cluster": null,
+       "N_used": 5,
+       "winners_used": 3,
+       "losers_used": 2,
+       "cells_used": 1,
+       "states_used": 1,
+       "note": "no residual degrees of freedom (cells >= observations); difference not estimable with FE",
+       "fwl_equals_ols": false
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.3333,
+       "share_with_ge1_bus_committed_any_source": 0.3333,
+       "mean_buses_delivered_or_operating": 5.3333,
+       "N": 3
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.5,
+       "mean_buses_delivered_or_operating": 0.75,
+       "N": 4
+      }
+     }
+    },
+    "equality_test": {
+     "groups_in_test": [
+      "low",
+      "middle",
+      "high"
+     ],
+     "statistic": "variance (ddof=1) of the group-specific winner-minus-loser differences; one-sided permutation p = (1 + #{perm >= observed}) / (draws + 1)",
+     "permutation": "winner status permuted within state x application-type cell over the whole part-1 estimation sample; 1000 draws, seed 45; same permutation matrix as r54c",
+     "share_with_ge1_electric_bus_delivered_or_operating": {
+      "observed_variance_of_group_differences": 0.000262,
+      "perm_mean_variance": 0.002813,
+      "randomisation_p": 0.8991,
+      "draws_used": 1000,
+      "draws_with_undefined_group_difference": 0
+     },
+     "buses_per_district_delivered_or_operating": {
+      "observed_variance_of_group_differences": 12.691195,
+      "perm_mean_variance": 0.3443,
+      "randomisation_p": 0.001,
+      "draws_used": 1000,
+      "draws_with_undefined_group_difference": 0
+     }
+    }
+   },
+   "child_poverty": {
+    "groups": {
+     "low": {
+      "N_part1": 399,
+      "winners": 127,
+      "losers": 272,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": 0.7363,
+       "se_state_clustered": 0.0662,
+       "p_cluster": 0.0,
+       "N_used": 366,
+       "winners_used": 124,
+       "losers_used": 242,
+       "cells_used": 33,
+       "states_used": 30,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": 2.7421,
+       "se_state_clustered": 0.4304,
+       "p_cluster": 0.0,
+       "N_used": 366,
+       "winners_used": 124,
+       "losers_used": 242,
+       "cells_used": 33,
+       "states_used": 30,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.0441,
+       "share_with_ge1_bus_committed_any_source": 0.1544,
+       "mean_buses_delivered_or_operating": 0.1618,
+       "N": 272
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.7717,
+       "mean_buses_delivered_or_operating": 2.8425,
+       "N": 127
+      }
+     },
+     "middle": {
+      "N_part1": 397,
+      "winners": 103,
+      "losers": 294,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": 0.8317,
+       "se_state_clustered": 0.0416,
+       "p_cluster": 0.0,
+       "N_used": 346,
+       "winners_used": 102,
+       "losers_used": 244,
+       "cells_used": 30,
+       "states_used": 28,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": 5.4238,
+       "se_state_clustered": 0.9117,
+       "p_cluster": 0.0,
+       "N_used": 346,
+       "winners_used": 102,
+       "losers_used": 244,
+       "cells_used": 30,
+       "states_used": 28,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.0748,
+       "share_with_ge1_bus_committed_any_source": 0.2211,
+       "mean_buses_delivered_or_operating": 0.5408,
+       "N": 294
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.8932,
+       "mean_buses_delivered_or_operating": 6.3981,
+       "N": 103
+      }
+     },
+     "high": {
+      "N_part1": 400,
+      "winners": 121,
+      "losers": 279,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": 0.7785,
+       "se_state_clustered": 0.0463,
+       "p_cluster": 0.0,
+       "N_used": 369,
+       "winners_used": 116,
+       "losers_used": 253,
+       "cells_used": 30,
+       "states_used": 29,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": 5.8328,
+       "se_state_clustered": 0.8037,
+       "p_cluster": 0.0,
+       "N_used": 369,
+       "winners_used": 116,
+       "losers_used": 253,
+       "cells_used": 30,
+       "states_used": 29,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.1004,
+       "share_with_ge1_bus_committed_any_source": 0.2939,
+       "mean_buses_delivered_or_operating": 0.6738,
+       "N": 279
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.8678,
+       "mean_buses_delivered_or_operating": 6.6529,
+       "N": 121
+      }
+     },
+     "missing": {
+      "N_part1": 52,
+      "winners": 6,
+      "losers": 46,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": 0.4436,
+       "se_state_clustered": 0.0657,
+       "p_cluster": 0.0,
+       "N_used": 12,
+       "winners_used": 3,
+       "losers_used": 9,
+       "cells_used": 3,
+       "states_used": 3,
+       "fwl_equals_ols": true
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": 1.8045,
+       "se_state_clustered": 0.4468,
+       "p_cluster": 0.0001,
+       "N_used": 12,
+       "winners_used": 3,
+       "losers_used": 9,
+       "cells_used": 3,
+       "states_used": 3,
+       "fwl_equals_ols": true
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.1739,
+       "share_with_ge1_bus_committed_any_source": 0.3696,
+       "mean_buses_delivered_or_operating": 0.587,
+       "N": 46
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 1.0,
+       "mean_buses_delivered_or_operating": 2.0,
+       "N": 6
+      }
+     }
+    },
+    "equality_test": {
+     "groups_in_test": [
+      "low",
+      "middle",
+      "high"
+     ],
+     "statistic": "variance (ddof=1) of the group-specific winner-minus-loser differences; one-sided permutation p = (1 + #{perm >= observed}) / (draws + 1)",
+     "permutation": "winner status permuted within state x application-type cell over the whole part-1 estimation sample; 1000 draws, seed 45; same permutation matrix as r54c",
+     "share_with_ge1_electric_bus_delivered_or_operating": {
+      "observed_variance_of_group_differences": 0.002286,
+      "perm_mean_variance": 0.002976,
+      "randomisation_p": 0.4585,
+      "draws_used": 1000,
+      "draws_with_undefined_group_difference": 0
+     },
+     "buses_per_district_delivered_or_operating": {
+      "observed_variance_of_group_differences": 2.81848,
+      "perm_mean_variance": 0.38141,
+      "randomisation_p": 0.003,
+      "draws_used": 1000,
+      "draws_with_undefined_group_difference": 0
+     }
+    }
+   },
+   "locale": {
+    "groups": {
+     "city": {
+      "N_part1": 131,
+      "winners": 33,
+      "losers": 98,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": 0.6795,
+       "se_state_clustered": 0.1221,
+       "p_cluster": 0.0,
+       "N_used": 89,
+       "winners_used": 29,
+       "losers_used": 60,
+       "cells_used": 18,
+       "states_used": 16,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": 13.8924,
+       "se_state_clustered": 2.5193,
+       "p_cluster": 0.0,
+       "N_used": 89,
+       "winners_used": 29,
+       "losers_used": 60,
+       "cells_used": 18,
+       "states_used": 16,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.1837,
+       "share_with_ge1_bus_committed_any_source": 0.5612,
+       "mean_buses_delivered_or_operating": 1.6327,
+       "N": 98
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.8182,
+       "mean_buses_delivered_or_operating": 14.8182,
+       "N": 33
+      }
+     },
+     "suburb": {
+      "N_part1": 95,
+      "winners": 19,
+      "losers": 76,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": 0.9277,
+       "se_state_clustered": 0.0508,
+       "p_cluster": 0.0,
+       "N_used": 59,
+       "winners_used": 18,
+       "losers_used": 41,
+       "cells_used": 9,
+       "states_used": 9,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": 12.9539,
+       "se_state_clustered": 2.4873,
+       "p_cluster": 0.0,
+       "N_used": 59,
+       "winners_used": 18,
+       "losers_used": 41,
+       "cells_used": 9,
+       "states_used": 9,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.1184,
+       "share_with_ge1_bus_committed_any_source": 0.3421,
+       "mean_buses_delivered_or_operating": 1.8289,
+       "N": 76
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 1.0,
+       "mean_buses_delivered_or_operating": 13.1579,
+       "N": 19
+      }
+     },
+     "town": {
+      "N_part1": 158,
+      "winners": 49,
+      "losers": 109,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": 0.8127,
+       "se_state_clustered": 0.049,
+       "p_cluster": 0.0,
+       "N_used": 132,
+       "winners_used": 46,
+       "losers_used": 86,
+       "cells_used": 19,
+       "states_used": 19,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": 5.0966,
+       "se_state_clustered": 0.7009,
+       "p_cluster": 0.0,
+       "N_used": 132,
+       "winners_used": 46,
+       "losers_used": 86,
+       "cells_used": 19,
+       "states_used": 19,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.0734,
+       "share_with_ge1_bus_committed_any_source": 0.2018,
+       "mean_buses_delivered_or_operating": 0.2202,
+       "N": 109
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.8776,
+       "mean_buses_delivered_or_operating": 5.3061,
+       "N": 49
+      }
+     },
+     "rural": {
+      "N_part1": 864,
+      "winners": 256,
+      "losers": 608,
+      "share_with_ge1_electric_bus_delivered_or_operating": {
+       "winner_minus_loser": 0.7698,
+       "se_state_clustered": 0.0425,
+       "p_cluster": 0.0,
+       "N_used": 838,
+       "winners_used": 256,
+       "losers_used": 582,
+       "cells_used": 47,
+       "states_used": 41,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "buses_per_district_delivered_or_operating": {
+       "winner_minus_loser": 3.129,
+       "se_state_clustered": 0.357,
+       "p_cluster": 0.0,
+       "N_used": 838,
+       "winners_used": 256,
+       "losers_used": 582,
+       "cells_used": 47,
+       "states_used": 41,
+       "fwl_equals_ols": true,
+       "randomisation_p_group_difference_zero": 0.001
+      },
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.0576,
+       "share_with_ge1_bus_committed_any_source": 0.1694,
+       "mean_buses_delivered_or_operating": 0.1562,
+       "N": 608
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": 0.8281,
+       "mean_buses_delivered_or_operating": 3.2734,
+       "N": 256
+      }
+     },
+     "missing": {
+      "N_part1": 0,
+      "winners": 0,
+      "losers": 0,
+      "share_with_ge1_electric_bus_delivered_or_operating": null,
+      "buses_per_district_delivered_or_operating": null,
+      "losers_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": null,
+       "share_with_ge1_bus_committed_any_source": null,
+       "mean_buses_delivered_or_operating": null,
+       "N": 0
+      },
+      "winners_levels": {
+       "share_with_ge1_bus_delivered_or_operating_any_source": null,
+       "mean_buses_delivered_or_operating": null,
+       "N": 0
+      }
+     }
+    },
+    "equality_test": {
+     "groups_in_test": [
+      "city",
+      "suburb",
+      "town",
+      "rural"
+     ],
+     "statistic": "variance (ddof=1) of the group-specific winner-minus-loser differences; one-sided permutation p = (1 + #{perm >= observed}) / (draws + 1)",
+     "permutation": "winner status permuted within state x application-type cell over the whole part-1 estimation sample; 1000 draws, seed 45; same permutation matrix as r54c",
+     "share_with_ge1_electric_bus_delivered_or_operating": {
+      "observed_variance_of_group_differences": 0.010628,
+      "perm_mean_variance": 0.009845,
+      "randomisation_p": 0.3556,
+      "draws_used": 1000,
+      "draws_with_undefined_group_difference": 0
+     },
+     "buses_per_district_delivered_or_operating": {
+      "observed_variance_of_group_differences": 29.686218,
+      "perm_mean_variance": 3.716993,
+      "randomisation_p": 0.002,
+      "draws_used": 1000,
+      "draws_with_undefined_group_difference": 0
+     }
+    }
+   }
+  }
+ },
+ "part2_descriptive_winners_only": {
+  "sample": "prioritised selectees (exact crosswalk match) in the WRI district sheet whose award is electric_only or mixed_or_undetermined (as r54b conversion table); all winners in the pooled sample, not restricted to part-1 estimation sample",
+  "definitions": {
+   "no_bus_from_2022_round_delivered_or_operating": "no WRI bus funded by CSB Rebate Round 1 with status Delivered or Operating",
+   "no_bus_at_any_stage": "no WRI bus funded by CSB Rebate Round 1 with status Awarded, Ordered, Delivered or Operating (WRI has no 'withdrawn' status: such districts have no row)",
+   "months": "per district, 3 x (quarter of earliest recorded '3r. Quarter delivered' among its 2022-round buses minus 2022 Q4, quarter of the 2022-10-26 selection); quarter resolution; districts without a recorded delivery quarter are not in the median/quartiles",
+   "awarded_buses": "selectee file (crosswalk 'buses') at selection, as awarded (withdrawals counted)"
+  },
+  "inference": "counts and shares with binomial SE sqrt(p(1-p)/n) only",
+  "overall": {
+   "N_winners_electric_or_mixed_awards": 354,
+   "no_bus_from_2022_round_delivered_or_operating": {
+    "n": 354,
+    "k": 46,
+    "share": 0.1299,
+    "se_binomial": 0.0179
+   },
+   "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+    "n": 354,
+    "k": 42,
+    "share": 0.1186,
+    "se_binomial": 0.0172
+   },
+   "months_selection_to_first_delivery": {
+    "districts_with_delivery_date": 307,
+    "median": 12.0,
+    "q25": 9.0,
+    "q75": 15.0
+   },
+   "awarded_buses_per_district": {
+    "mean": 6.0763,
+    "median": 3.0,
+    "q25": 2.0,
+    "q75": 7.0
+   }
+  },
+  "by_split": {
+   "enrolment": {
+    "low": {
+     "N_winners_electric_or_mixed_awards": 119,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 119,
+      "k": 20,
+      "share": 0.1681,
+      "se_binomial": 0.0343
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 119,
+      "k": 19,
+      "share": 0.1597,
+      "se_binomial": 0.0336
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 99,
+      "median": 9.0,
+      "q25": 9.0,
+      "q75": 12.0
+     },
+     "awarded_buses_per_district": {
+      "mean": 2.6555,
+      "median": 2.0,
+      "q25": 1.0,
+      "q75": 3.0
+     }
+    },
+    "middle": {
+     "N_winners_electric_or_mixed_awards": 117,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 117,
+      "k": 17,
+      "share": 0.1453,
+      "se_binomial": 0.0326
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 117,
+      "k": 16,
+      "share": 0.1368,
+      "se_binomial": 0.0318
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 99,
+      "median": 12.0,
+      "q25": 9.0,
+      "q75": 15.0
+     },
+     "awarded_buses_per_district": {
+      "mean": 4.8803,
+      "median": 3.0,
+      "q25": 2.0,
+      "q75": 6.0
+     }
+    },
+    "high": {
+     "N_winners_electric_or_mixed_awards": 113,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 113,
+      "k": 7,
+      "share": 0.0619,
+      "se_binomial": 0.0227
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 113,
+      "k": 6,
+      "share": 0.0531,
+      "se_binomial": 0.0211
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 106,
+      "median": 12.0,
+      "q25": 9.0,
+      "q75": 15.0
+     },
+     "awarded_buses_per_district": {
+      "mean": 11.0973,
+      "median": 8.0,
+      "q25": 3.0,
+      "q75": 20.0
+     }
+    },
+    "missing": {
+     "N_winners_electric_or_mixed_awards": 5,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 5,
+      "k": 2,
+      "share": 0.4,
+      "se_binomial": 0.2191
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 5,
+      "k": 1,
+      "share": 0.2,
+      "se_binomial": 0.1789
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 3,
+      "median": 15.0,
+      "q25": 13.5,
+      "q75": 15.0
+     },
+     "awarded_buses_per_district": {
+      "mean": 2.0,
+      "median": 2.0,
+      "q25": 1.0,
+      "q75": 3.0
+     }
+    }
+   },
+   "child_poverty": {
+    "low": {
+     "N_winners_electric_or_mixed_awards": 121,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 121,
+      "k": 23,
+      "share": 0.1901,
+      "se_binomial": 0.0357
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 121,
+      "k": 21,
+      "share": 0.1736,
+      "se_binomial": 0.0344
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 98,
+      "median": 9.0,
+      "q25": 9.0,
+      "q75": 15.0
+     },
+     "awarded_buses_per_district": {
+      "mean": 3.5455,
+      "median": 2.0,
+      "q25": 1.0,
+      "q75": 4.0
+     }
+    },
+    "middle": {
+     "N_winners_electric_or_mixed_awards": 103,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 103,
+      "k": 9,
+      "share": 0.0874,
+      "se_binomial": 0.0278
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 103,
+      "k": 8,
+      "share": 0.0777,
+      "se_binomial": 0.0264
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 94,
+      "median": 10.5,
+      "q25": 9.0,
+      "q75": 15.0
+     },
+     "awarded_buses_per_district": {
+      "mean": 7.0194,
+      "median": 3.0,
+      "q25": 2.0,
+      "q75": 8.0
+     }
+    },
+    "high": {
+     "N_winners_electric_or_mixed_awards": 121,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 121,
+      "k": 14,
+      "share": 0.1157,
+      "se_binomial": 0.0291
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 121,
+      "k": 13,
+      "share": 0.1074,
+      "se_binomial": 0.0282
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 106,
+      "median": 12.0,
+      "q25": 9.0,
+      "q75": 15.0
+     },
+     "awarded_buses_per_district": {
+      "mean": 7.843,
+      "median": 4.0,
+      "q25": 2.0,
+      "q75": 12.0
+     }
+    },
+    "missing": {
+     "N_winners_electric_or_mixed_awards": 9,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 9,
+      "k": 0,
+      "share": 0.0,
+      "se_binomial": 0.0
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 9,
+      "k": 0,
+      "share": 0.0,
+      "se_binomial": 0.0
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 9,
+      "median": 12.0,
+      "q25": 12.0,
+      "q75": 15.0
+     },
+     "awarded_buses_per_district": {
+      "mean": 5.5556,
+      "median": 2.0,
+      "q25": 1.0,
+      "q75": 4.0
+     }
+    }
+   },
+   "locale": {
+    "city": {
+     "N_winners_electric_or_mixed_awards": 34,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 34,
+      "k": 4,
+      "share": 0.1176,
+      "se_binomial": 0.0553
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 34,
+      "k": 4,
+      "share": 0.1176,
+      "se_binomial": 0.0553
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 30,
+      "median": 13.5,
+      "q25": 9.75,
+      "q75": 17.25
+     },
+     "awarded_buses_per_district": {
+      "mean": 17.5588,
+      "median": 20.5,
+      "q25": 10.5,
+      "q75": 25.0
+     }
+    },
+    "suburb": {
+     "N_winners_electric_or_mixed_awards": 21,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 21,
+      "k": 0,
+      "share": 0.0,
+      "se_binomial": 0.0
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 21,
+      "k": 0,
+      "share": 0.0,
+      "se_binomial": 0.0
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 21,
+      "median": 15.0,
+      "q25": 9.0,
+      "q75": 18.0
+     },
+     "awarded_buses_per_district": {
+      "mean": 13.0,
+      "median": 12.0,
+      "q25": 7.0,
+      "q75": 25.0
+     }
+    },
+    "town": {
+     "N_winners_electric_or_mixed_awards": 50,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 50,
+      "k": 5,
+      "share": 0.1,
+      "se_binomial": 0.0424
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 50,
+      "k": 5,
+      "share": 0.1,
+      "se_binomial": 0.0424
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 44,
+      "median": 12.0,
+      "q25": 9.0,
+      "q75": 15.0
+     },
+     "awarded_buses_per_district": {
+      "mean": 6.04,
+      "median": 4.0,
+      "q25": 2.25,
+      "q75": 6.0
+     }
+    },
+    "rural": {
+     "N_winners_electric_or_mixed_awards": 249,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 249,
+      "k": 37,
+      "share": 0.1486,
+      "se_binomial": 0.0225
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 249,
+      "k": 33,
+      "share": 0.1325,
+      "se_binomial": 0.0215
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 212,
+      "median": 12.0,
+      "q25": 9.0,
+      "q75": 15.0
+     },
+     "awarded_buses_per_district": {
+      "mean": 3.9317,
+      "median": 2.0,
+      "q25": 1.0,
+      "q75": 4.0
+     }
+    },
+    "missing": {
+     "N_winners_electric_or_mixed_awards": 0,
+     "no_bus_from_2022_round_delivered_or_operating": {
+      "n": 0,
+      "k": 0,
+      "share": null,
+      "se_binomial": null
+     },
+     "no_bus_from_2022_round_at_any_stage_(withdrawn_or_never_ordered)": {
+      "n": 0,
+      "k": 0,
+      "share": null,
+      "se_binomial": null
+     },
+     "months_selection_to_first_delivery": {
+      "districts_with_delivery_date": 0,
+      "median": null,
+      "q25": null,
+      "q75": null
+     },
+     "awarded_buses_per_district": {
+      "mean": null,
+      "median": null,
+      "q25": null,
+      "q75": null
+     }
+    }
+   }
+  }
+ },
+ "part3_context_quotes": {
+  "quotes": [
+   {
+    "document": "EPA Clean School Bus Program Third Report to Congress (FY2023, EPA-420-R-24-001, Feb 2024), agency report",
+    "file": "/home/user/zdata/school_bus/epa/reports/P1019JFZ.pdf",
+    "pdf_page": 18,
+    "text": "The most frequently cited reasons for withdrawal were school boards voting against projects for various reasons, including challenges coordinating with electric utilities, sometimes lengthy and costly electric infrastructure upgrades required to install EVSE, or concerns around the maintenance and range of electric buses.",
+    "verified_verbatim_on_pdf_page_by_pdftotext": true
+   },
+   {
+    "document": "EPA Clean School Bus Program Third Report to Congress (FY2023, EPA-420-R-24-001, Feb 2024), agency report",
+    "file": "/home/user/zdata/school_bus/epa/reports/P1019JFZ.pdf",
+    "pdf_page": 18,
+    "text": "In other cases, school boards voted against projects because bus and infrastructure prices greatly exceeded rebate funds and the selectee was not able to cover remaining bus and infrastructure costs.",
+    "verified_verbatim_on_pdf_page_by_pdftotext": true
+   },
+   {
+    "document": "EPA Clean School Bus Program Third Report to Congress (FY2023, EPA-420-R-24-001, Feb 2024), agency report",
+    "file": "/home/user/zdata/school_bus/epa/reports/P1019JFZ.pdf",
+    "pdf_page": 17,
+    "text": "Reasons for extension requests included review needed from a school board or other entity to proceed with the rebate award, manufacturer or supplier issues and delays, utility-related issues and delays, a change in point of contact, and a change in buses to be replaced",
+    "verified_verbatim_on_pdf_page_by_pdftotext": true
+   },
+   {
+    "document": "EPA Clean School Bus Program Fourth Report to Congress (FY2024, EPA-420-R-25-004, Jan 2025), agency report",
+    "file": "/home/user/zdata/school_bus/epa/reports/420r25004.pdf",
+    "pdf_page": 13,
+    "text": "The majority of withdrawn applications (76 percent or 41 applicants) cited school boards had declined or schools had voted against CSB projects.",
+    "verified_verbatim_on_pdf_page_by_pdftotext": true
+   },
+   {
+    "document": "EPA Office of Inspector General, Report 25-P-0007 (4 Dec 2024), restating its Report 24-P-0012",
+    "file": "/home/user/zdata/school_bus/epa/reports/full_report_-_25-p-0007.pdf",
+    "pdf_page": 12,
+    "text": "In EPA OIG Report No. 24-P-0012, The EPA Clean School Bus Program Could Be Impacted by Utility Delays, issued on December 27, 2023, we found that there were no significant supply chain issues or production delays that impacted the EPA's efforts to disburse funds through the first round of the CSB Program's funding, pursuant to section 71101 of the IIJA.",
+    "verified_verbatim_on_pdf_page_by_pdftotext": true
+   }
+  ],
+  "limits": [
+   "The quote from 25-P-0007 states that no supply or production delays were found (a finding about supply), not a reason for a withdrawal.",
+   "The extension-request sentence in the Third Report has no final full stop in the PDF text; none added.",
+   "No sentence on matching funds as such or on agency staff capacity as a reason for district withdrawals or delays was found by keyword search (withdr, interconnect, utilit, supply chain, matching, staff, capacity, delay, extension) in the saved reports; the price-exceeds-rebate sentence is the nearest on district co-funding.",
+   "Saved under /home/user/zdata/school_bus/epa/reports/ and searched: Second, Third, Fourth Reports to Congress; OIG 24-E-0050 (selection controls) and 25-P-0007. OIG 24-P-0012, 24-N-0013 and GAO-25-106887 are not saved there and were not read; no web access used.",
+   "Page numbers are PDF page indices (pdftotext -f/-l), not necessarily the printed folios."
+  ]
+ },
+ "verification": {
+  "single_group_reproduces_r54c_headline": {
+   "N": [
+    1248,
+    1248
+   ],
+   "winners": [
+    357,
+    357
+   ],
+   "comparisons": {
+    "all_delivered_or_operating|share_with_ge1": {
+     "this_script_single_group": {
+      "winner_minus_loser": 0.7697,
+      "se_state_clustered": 0.0344,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001
+     },
+     "r54c_json": {
+      "winner_minus_loser": 0.7697,
+      "se_state_clustered": 0.0344,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001
+     }
+    },
+    "all_delivered_or_operating|mean_buses": {
+     "this_script_single_group": {
+      "winner_minus_loser": 4.6951,
+      "se_state_clustered": 0.5152,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001
+     },
+     "r54c_json": {
+      "winner_minus_loser": 4.6951,
+      "se_state_clustered": 0.5152,
+      "p_cluster": 0.0,
+      "randomisation_p": 0.001
+     }
+    }
+   },
+   "mismatches": [],
+   "reproduces_exactly": true
+  },
+  "group_sizes_sum_to_sample": {
+   "enrolment": {
+    "pooled_sum_vs_sample": [
+     1285,
+     1285
+    ],
+    "pooled_winners_sum_vs_sample": [
+     368,
+     368
+    ],
+    "part1_sum_vs_sample": [
+     1248,
+     1248
+    ],
+    "part1_winners_sum_vs_sample": [
+     357,
+     357
+    ]
+   },
+   "child_poverty": {
+    "pooled_sum_vs_sample": [
+     1285,
+     1285
+    ],
+    "pooled_winners_sum_vs_sample": [
+     368,
+     368
+    ],
+    "part1_sum_vs_sample": [
+     1248,
+     1248
+    ],
+    "part1_winners_sum_vs_sample": [
+     357,
+     357
+    ]
+   },
+   "locale": {
+    "pooled_sum_vs_sample": [
+     1285,
+     1285
+    ],
+    "pooled_winners_sum_vs_sample": [
+     368,
+     368
+    ],
+    "part1_sum_vs_sample": [
+     1248,
+     1248
+    ],
+    "part1_winners_sum_vs_sample": [
+     357,
+     357
+    ]
+   }
+  },
+  "hand_computed_group_difference_raw": {
+   "split_group": "locale = rural",
+   "winners": 256,
+   "losers": 608,
+   "sum_buses_winners": 838.0,
+   "sum_buses_losers": 95.0,
+   "winners_with_bus": 212,
+   "losers_with_bus": 35,
+   "raw_difference_buses_per_district": 3.1172,
+   "raw_difference_share_with_bus": 0.7706,
+   "fixed_effects_difference_buses_per_district": 3.129,
+   "fixed_effects_difference_share_with_bus": 0.7698,
+   "note": "raw = mean(winners) - mean(losers) over all part-1 districts of the group, ignoring state x application-type cells; the FE figure compares within cells (cells without both winners and losers dropped)"
+  },
+  "part2_pooled_vs_r54b_conversion_table": {
+   "N": [
+    354,
+    354
+   ],
+   "N_none": [
+    46,
+    46
+   ],
+   "share_none": [
+    0.1299,
+    0.1299
+   ],
+   "districts_with_delivery_date": [
+    307,
+    307
+   ],
+   "median_q25_q75_months": [
+    [
+     12.0,
+     9.0,
+     15.0
+    ],
+    [
+     12.0,
+     9.0,
+     15.0
+    ]
+   ],
+   "format": "[this script, R54b json]"
+  }
+ },
+ "not_computed_as_specified_or_caveats": [
+  "Part 1 estimation sample is r54c's (pool-determined, state x application-type cells with both winners and losers; 357 winners, 891 losers), so the single-group result equals r54c; groups are defined on the wider pooled prioritised sample (r54c main_), as the brief requires, so group sizes in the two samples differ.",
+  "Within each group, only state x application-type cells that still hold both winners and losers inform the difference; the group-level numbers of states and cells used are reported.",
+  "Equality test: permutation of winner status over the whole estimation sample, group differences recomputed in every draw; statistic is the (unweighted) variance of the group-specific differences, not the F statistic of an interaction. One test per outcome per split (6 tests); no correction for multiplicity.",
+  "'Missing' groups (district with no enrolment, locale or poverty value) are reported but not in the equality tests.",
+  "Part 2 uses all prioritised winners in the WRI sheet with electric or mixed awards (354), not only those in the part-1 estimation sample; its terciles use the pooled-sample cut points, so they differ from r54b's winner-only terciles.",
+  "Poverty: SAIPE 2020; locale: NCES EDGE 2021-22; enrolment: CCD 2021-22 (as in R54).",
+  "Part 3: no GAO or OIG 24-P-0012 text is saved locally; quotes come from the saved reports only."
+ ]
+}
