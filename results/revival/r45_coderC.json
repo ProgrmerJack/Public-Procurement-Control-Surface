@@ -1833,14 +1833,14 @@
    },
    "numeric_binds_beyond_practice": {
     "excl_china": {
-     "Gt": 0.188,
-     "pct_world": 2.5,
-     "pct_assessed": 6.2
+     "Gt": 0.155,
+     "pct_world": 2.1,
+     "pct_assessed": 5.1
     },
     "incl_china": {
-     "Gt": 0.188,
-     "pct_world": 2.5,
-     "pct_assessed": 2.9
+     "Gt": 0.155,
+     "pct_world": 2.1,
+     "pct_assessed": 2.4
     },
     "china_alone": {
      "Gt": 0.0,
@@ -1850,19 +1850,19 @@
    },
    "numeric_binds_or_partly": {
     "excl_china": {
-     "Gt": 0.316,
-     "pct_world": 4.3,
-     "pct_assessed": 10.4
+     "Gt": 0.226,
+     "pct_world": 3.1,
+     "pct_assessed": 7.4
     },
     "incl_china": {
-     "Gt": 0.316,
-     "pct_world": 4.3,
-     "pct_assessed": 4.8
+     "Gt": 0.609,
+     "pct_world": 8.2,
+     "pct_assessed": 9.3
     },
     "china_alone": {
-     "Gt": 0.0,
-     "pct_world": 0.0,
-     "pct_assessed": 0.0
+     "Gt": 0.383,
+     "pct_world": 5.2,
+     "pct_assessed": 11.0
     }
    }
   },
@@ -1939,14 +1939,14 @@
     },
     "numeric_binds_beyond_practice": {
      "excl_china": {
-      "Gt": 0.167,
-      "pct_world": 2.3,
-      "pct_assessed": 5.5
+      "Gt": 0.153,
+      "pct_world": 2.1,
+      "pct_assessed": 5.0
      },
      "incl_china": {
-      "Gt": 0.167,
-      "pct_world": 2.3,
-      "pct_assessed": 2.6
+      "Gt": 0.153,
+      "pct_world": 2.1,
+      "pct_assessed": 2.3
      },
      "china_alone": {
       "Gt": 0.0,
@@ -1956,19 +1956,19 @@
     },
     "numeric_binds_or_partly": {
      "excl_china": {
-      "Gt": 0.26,
-      "pct_world": 3.5,
-      "pct_assessed": 8.5
+      "Gt": 0.198,
+      "pct_world": 2.7,
+      "pct_assessed": 6.5
      },
      "incl_china": {
-      "Gt": 0.26,
-      "pct_world": 3.5,
-      "pct_assessed": 4.0
+      "Gt": 0.58,
+      "pct_world": 7.8,
+      "pct_assessed": 8.9
      },
      "china_alone": {
-      "Gt": 0.0,
-      "pct_world": 0.0,
-      "pct_assessed": 0.0
+      "Gt": 0.383,
+      "pct_world": 5.2,
+      "pct_assessed": 11.0
      }
     }
    },
@@ -1994,13 +1994,13 @@
      "china_alone": 0.0
     },
     "numeric_binds_beyond_practice": {
-     "excl_china": -0.021,
-     "incl_china": -0.021,
+     "excl_china": -0.002,
+     "incl_china": -0.002,
      "china_alone": 0.0
     },
     "numeric_binds_or_partly": {
-     "excl_china": -0.056,
-     "incl_china": -0.056,
+     "excl_china": -0.028,
+     "incl_china": -0.029,
      "china_alone": 0.0
     }
    }
@@ -2078,14 +2078,14 @@
     },
     "numeric_binds_beyond_practice": {
      "excl_china": {
-      "Gt": 0.175,
-      "pct_world": 2.4,
-      "pct_assessed": 5.7
+      "Gt": 0.155,
+      "pct_world": 2.1,
+      "pct_assessed": 5.1
      },
      "incl_china": {
-      "Gt": 0.175,
-      "pct_world": 2.4,
-      "pct_assessed": 2.7
+      "Gt": 0.155,
+      "pct_world": 2.1,
+      "pct_assessed": 2.4
      },
      "china_alone": {
       "Gt": 0.0,
@@ -2095,19 +2095,19 @@
     },
     "numeric_binds_or_partly": {
      "excl_china": {
-      "Gt": 0.304,
-      "pct_world": 4.1,
-      "pct_assessed": 10.0
+      "Gt": 0.226,
+      "pct_world": 3.1,
+      "pct_assessed": 7.4
      },
      "incl_china": {
-      "Gt": 0.304,
-      "pct_world": 4.1,
-      "pct_assessed": 4.6
+      "Gt": 0.609,
+      "pct_world": 8.2,
+      "pct_assessed": 9.3
      },
      "china_alone": {
-      "Gt": 0.0,
-      "pct_world": 0.0,
-      "pct_assessed": 0.0
+      "Gt": 0.383,
+      "pct_world": 5.2,
+      "pct_assessed": 11.0
      }
     }
    },
@@ -2133,13 +2133,13 @@
      "china_alone": 0.0
     },
     "numeric_binds_beyond_practice": {
-     "excl_china": -0.013,
-     "incl_china": -0.013,
+     "excl_china": 0.0,
+     "incl_china": 0.0,
      "china_alone": 0.0
     },
     "numeric_binds_or_partly": {
-     "excl_china": -0.012,
-     "incl_china": -0.012,
+     "excl_china": 0.0,
+     "incl_china": 0.0,
      "china_alone": 0.0
     }
    }
@@ -2217,14 +2217,14 @@
     },
     "numeric_binds_beyond_practice": {
      "excl_china": {
-      "Gt": 0.18,
-      "pct_world": 2.4,
-      "pct_assessed": 5.9
+      "Gt": 0.153,
+      "pct_world": 2.1,
+      "pct_assessed": 5.0
      },
      "incl_china": {
-      "Gt": 0.18,
-      "pct_world": 2.4,
-      "pct_assessed": 2.7
+      "Gt": 0.153,
+      "pct_world": 2.1,
+      "pct_assessed": 2.3
      },
      "china_alone": {
       "Gt": 0.0,
@@ -2234,19 +2234,19 @@
     },
     "numeric_binds_or_partly": {
      "excl_china": {
-      "Gt": 0.272,
-      "pct_world": 3.7,
-      "pct_assessed": 8.9
+      "Gt": 0.198,
+      "pct_world": 2.7,
+      "pct_assessed": 6.5
      },
      "incl_china": {
-      "Gt": 0.272,
-      "pct_world": 3.7,
-      "pct_assessed": 4.2
+      "Gt": 0.58,
+      "pct_world": 7.8,
+      "pct_assessed": 8.9
      },
      "china_alone": {
-      "Gt": 0.0,
-      "pct_world": 0.0,
-      "pct_assessed": 0.0
+      "Gt": 0.383,
+      "pct_world": 5.2,
+      "pct_assessed": 11.0
      }
     }
    },
@@ -2272,13 +2272,13 @@
      "china_alone": 0.0
     },
     "numeric_binds_beyond_practice": {
-     "excl_china": -0.008,
-     "incl_china": -0.008,
+     "excl_china": -0.002,
+     "incl_china": -0.002,
      "china_alone": 0.0
     },
     "numeric_binds_or_partly": {
-     "excl_china": -0.044,
-     "incl_china": -0.044,
+     "excl_china": -0.028,
+     "incl_china": -0.029,
      "china_alone": 0.0
     }
    }
@@ -2356,14 +2356,14 @@
     },
     "numeric_binds_beyond_practice": {
      "excl_china": {
-      "Gt": 0.167,
-      "pct_world": 2.3,
-      "pct_assessed": 5.5
+      "Gt": 0.153,
+      "pct_world": 2.1,
+      "pct_assessed": 5.0
      },
      "incl_china": {
-      "Gt": 0.167,
-      "pct_world": 2.3,
-      "pct_assessed": 2.6
+      "Gt": 0.153,
+      "pct_world": 2.1,
+      "pct_assessed": 2.3
      },
      "china_alone": {
       "Gt": 0.0,
@@ -2373,19 +2373,19 @@
     },
     "numeric_binds_or_partly": {
      "excl_china": {
-      "Gt": 0.26,
-      "pct_world": 3.5,
-      "pct_assessed": 8.5
+      "Gt": 0.198,
+      "pct_world": 2.7,
+      "pct_assessed": 6.5
      },
      "incl_china": {
-      "Gt": 0.26,
-      "pct_world": 3.5,
-      "pct_assessed": 4.0
+      "Gt": 0.58,
+      "pct_world": 7.8,
+      "pct_assessed": 8.9
      },
      "china_alone": {
-      "Gt": 0.0,
-      "pct_world": 0.0,
-      "pct_assessed": 0.0
+      "Gt": 0.383,
+      "pct_world": 5.2,
+      "pct_assessed": 11.0
      }
     }
    },
@@ -2411,13 +2411,13 @@
      "china_alone": 0.0
     },
     "numeric_binds_beyond_practice": {
-     "excl_china": -0.021,
-     "incl_china": -0.021,
+     "excl_china": -0.002,
+     "incl_china": -0.002,
      "china_alone": 0.0
     },
     "numeric_binds_or_partly": {
-     "excl_china": -0.056,
-     "incl_china": -0.056,
+     "excl_china": -0.028,
+     "incl_china": -0.029,
      "china_alone": 0.0
     }
    }
@@ -2571,15 +2571,15 @@
     "numeric_binds_beyond_practice": {
      "excl_china": {
       "p2.5": 0.0,
-      "p50": 0.046,
-      "p97.5": 0.177,
-      "mean": 0.06
+      "p50": 0.03,
+      "p97.5": 0.155,
+      "mean": 0.046
      },
      "incl_china": {
       "p2.5": 0.0,
-      "p50": 0.046,
-      "p97.5": 0.177,
-      "mean": 0.06
+      "p50": 0.03,
+      "p97.5": 0.155,
+      "mean": 0.046
      },
      "china_alone": {
       "p2.5": 0.0,
@@ -2591,21 +2591,21 @@
     "numeric_binds_or_partly": {
      "excl_china": {
       "p2.5": 0.0,
-      "p50": 0.086,
-      "p97.5": 0.283,
-      "mean": 0.104
+      "p50": 0.048,
+      "p97.5": 0.224,
+      "mean": 0.069
      },
      "incl_china": {
       "p2.5": 0.0,
-      "p50": 0.086,
-      "p97.5": 0.283,
-      "mean": 0.104
+      "p50": 0.079,
+      "p97.5": 0.582,
+      "mean": 0.177
      },
      "china_alone": {
       "p2.5": 0.0,
       "p50": 0.0,
-      "p97.5": 0.0,
-      "mean": 0.0
+      "p97.5": 0.383,
+      "mean": 0.108
      }
     }
    }
@@ -2757,15 +2757,15 @@
     "numeric_binds_beyond_practice": {
      "excl_china": {
       "p2.5": 0.0,
-      "p50": 0.048,
-      "p97.5": 0.177,
-      "mean": 0.061
+      "p50": 0.03,
+      "p97.5": 0.155,
+      "mean": 0.047
      },
      "incl_china": {
       "p2.5": 0.0,
-      "p50": 0.048,
-      "p97.5": 0.177,
-      "mean": 0.061
+      "p50": 0.03,
+      "p97.5": 0.155,
+      "mean": 0.047
      },
      "china_alone": {
       "p2.5": 0.0,
@@ -2777,21 +2777,21 @@
     "numeric_binds_or_partly": {
      "excl_china": {
       "p2.5": 0.0,
-      "p50": 0.086,
-      "p97.5": 0.283,
-      "mean": 0.105
+      "p50": 0.048,
+      "p97.5": 0.224,
+      "mean": 0.071
      },
      "incl_china": {
       "p2.5": 0.0,
-      "p50": 0.086,
-      "p97.5": 0.283,
-      "mean": 0.105
+      "p50": 0.082,
+      "p97.5": 0.586,
+      "mean": 0.188
      },
      "china_alone": {
       "p2.5": 0.0,
       "p50": 0.0,
-      "p97.5": 0.0,
-      "mean": 0.0
+      "p97.5": 0.383,
+      "mean": 0.117
      }
     }
    }
@@ -2856,12 +2856,12 @@
   },
   "numeric_binds_beyond_practice": {
    "Gt": [
-    0.188,
-    0.188
+    0.155,
+    0.155
    ],
    "incl_china_Gt": [
-    0.188,
-    0.188
+    0.155,
+    0.155
    ],
    "china_alone_Gt": [
     0.0,
@@ -2870,16 +2870,16 @@
   },
   "numeric_binds_or_partly": {
    "Gt": [
-    0.316,
-    0.316
+    0.226,
+    0.226
    ],
    "incl_china_Gt": [
-    0.316,
-    0.316
+    0.609,
+    0.609
    ],
    "china_alone_Gt": [
-    0.0,
-    0.0
+    0.383,
+    0.383
    ]
   }
  }
