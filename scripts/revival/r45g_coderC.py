@@ -14,7 +14,12 @@ Output: results/revival/r45_coderC.json
       (tools with text found, China included) are flipped independently with the drawn probabilities, then nesting is enforced
       (env needs binding; numeric needs env). A flip to 1 for a tool with no scope for that code takes the scope of a random donor
       tool whose adjudicated code is 1 and which has a scope (same draw's RNG); a flip to 0 drops the scope.
-      Reported: 2.5 / 50 / 97.5 percentiles of each layer's Gt (ICIO, central settings), excluding / including China / China alone."""
+      Reported: 2.5 / 50 / 97.5 percentiles of each layer's Gt (ICIO, central settings), excluding / including China / China alone; next to each
+      percentile block, the central (adjudicated) Gt and whether it lies inside the 2.5-97.5 range (both compared at 3 decimals).
+      Each error rate carries the number of tools it rests on (n_adjudicated_0 for the false-1 rate, n_adjudicated_1 for the false-0 rate).
+      The pre-specified propagation (15 random tools; and its text-found-only sensitivity) is unchanged. Added 2026-12-05, labelled post hoc: a second
+      propagation with the error rates taken from all 25 coder-C tools (15 random + 10 top-numeric; the top tools are not a random sample, so the rates
+      are not unbiased estimates for the frame: they are reported as a stress test, not as the pre-specified uncertainty)."""
 import os, sys, json
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -106,7 +111,7 @@ R["differences"] = diffs
 R["coderC_found_no_text"] = [{"tool_id": t, "part": PART[t], "adjudicated": {f: (None if pd.isna(C.at[t, f]) else int(C.at[t, f])) for f in FIELDS}} for t in parts["all"] if K.at[t, "text_found"] != 1]
 
 # ---- (b) substitution run
-BL = RES/"r45_binds_beyond_practice.csv"; beyond = pd.read_csv(BL) if BL.exists() else None
+BL = RES/"r45_binds_beyond_practice.csv"; beyond = cv.load_verdicts(BL, C.reset_index()) if BL.exists() else None
 P = cv.load_P("icio")
 def substitute(tools, keep_tiers=False):
     d = C.reset_index().copy(); use = [t for t in tools if K.at[t, "text_found"] == 1]
@@ -129,12 +134,12 @@ def rates(tools, way):
     for c in CODE3:
         n0, n1 = int((a[c] == 0).sum()), int((a[c] == 1).sum())
         k01, k10 = int(((a[c] == 0) & (k[c] == 1)).sum()), int(((a[c] == 1) & (k[c] == 0)).sum())
-        out[c] = {"n_adjudicated_0": n0, "coderC_1_where_adjudicated_0": k01, "n_adjudicated_1": n1, "coderC_0_where_adjudicated_1": k10,
+        out[c] = {"n_tools_false_1_rate": n0, "n_tools_false_0_rate": n1, "n_adjudicated_0": n0, "coderC_1_where_adjudicated_0": k01, "n_adjudicated_1": n1, "coderC_0_where_adjudicated_1": k10,
                   "a01": 0.5 + k01, "b01": 0.5 + n0 - k01, "a10": 0.5 + k10, "b10": 0.5 + n1 - k10,
                   "posterior_mean_false_1": round((0.5 + k01)/(1 + n0), 4), "posterior_mean_false_0": round((0.5 + k10)/(1 + n1), 4)}
     return out
 
-def propagate(way, tools=None):
+def propagate(way, tools=None, label=None):
     tools = parts["random"] if tools is None else tools
     rt = rates(tools, way)
     base = C.reset_index().copy(); elig = base.index[base.text_found == 1].to_numpy()    # tools with codes (no-text tools stay 0 at every layer)
@@ -163,10 +168,17 @@ def propagate(way, tools=None):
             for k in ("excl_china", "incl_china", "china_alone"): draws[l][k].append(res[l][k]["Gt"])
     pct = {l: {k: {"p2.5": round(float(np.percentile(v, 2.5)), 3), "p50": round(float(np.percentile(v, 50)), 3), "p97.5": round(float(np.percentile(v, 97.5)), 3), "mean": round(float(np.mean(v)), 3)}
                for k, v in draws[l].items()} for l in LAYS}
-    return {"way": way, "tools_basis": tools, "n_draws": N_DRAWS, "seed": SEED, "error_rates": rt, "n_donor_tools": {c: int(len(v)) for c, v in donors.items()},
-            "Gt_percentiles": pct}
-R["propagation"] = {"primary_15_random_tools_missing_code_as_0": propagate("missing_as_0"),
-                    "sensitivity_random_tools_with_text_found_only": propagate("text_found_only")}
+    for l in LAYS:
+        for k in ("excl_china", "incl_china", "china_alone"):
+            c_ = central[l][k]["Gt"]; q = pct[l][k]
+            q["central_Gt"] = c_; q["central_inside_2.5_97.5"] = bool(q["p2.5"] <= c_ <= q["p97.5"])
+    out = {"way": way, "tools_basis": tools, "n_tools_basis": len(tools), "n_draws": N_DRAWS, "seed": SEED, "error_rates": rt, "n_donor_tools": {c: int(len(v)) for c, v in donors.items()},
+           "Gt_percentiles": pct, "n_layers_central_outside": {k: int(sum(not pct[l][k]["central_inside_2.5_97.5"] for l in LAYS)) for k in ("excl_china", "incl_china", "china_alone")}}
+    if label: out["label"] = label
+    return out
+R["propagation"] = {"primary_15_random_tools_missing_code_as_0": propagate("missing_as_0", label="pre-specified (protocol Amendment 1): error rates from the 15 random tools"),
+                    "sensitivity_random_tools_with_text_found_only": propagate("text_found_only", label="pre-specified sensitivity: 15 random tools, only tools where coder C found text"),
+                    "post_hoc_all_25_tools_missing_code_as_0": propagate("missing_as_0", parts["all"], label="POST HOC (added 2026-12-05, not in the protocol): error rates from all 25 coder-C tools (15 random + 10 top-numeric), missing code counted as 0")}
 iv = json.load(open(RES/"r45_statute_coverage.json"))["icio"]["interval"]
 R["coder_AB_interval_icio_for_comparison"] = {l: {k: iv[l][k] for k in ("Gt", "incl_china_Gt", "china_alone_Gt")} for l in cv.LAYERS}
 json.dump(R, open(RES/"r45_coderC.json", "w"), indent=1)
@@ -182,4 +194,4 @@ for lab in ("all_25", "random_only", "top_only", "all_25_keep_adjudicated_tiers"
 print("central", {l: (central[l]["Gt"], central[l]["incl_china_Gt"]) for l in cv.LAYERS[:4]})
 for k, v in R["propagation"].items():
     print(k, {c: (r["coderC_1_where_adjudicated_0"], r["n_adjudicated_0"], r["posterior_mean_false_1"], r["coderC_0_where_adjudicated_1"], r["n_adjudicated_1"], r["posterior_mean_false_0"]) for c, r in v["error_rates"].items()})
-    for l in cv.LAYERS[:4]: print("  ", l, "excl", v["Gt_percentiles"][l]["excl_china"], "incl", v["Gt_percentiles"][l]["incl_china"])
+    for l in cv.LAYERS: print("  ", l, "excl", v["Gt_percentiles"][l]["excl_china"], "incl", v["Gt_percentiles"][l]["incl_china"], "china", v["Gt_percentiles"][l]["china_alone"]["central_inside_2.5_97.5"])

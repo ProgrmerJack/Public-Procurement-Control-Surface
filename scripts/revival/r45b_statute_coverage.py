@@ -4,7 +4,8 @@ Replaces the R44 survey-checkbox layers and the analyst-valued 'broad' product s
 
 Cell = (region, tier, product group). Covered at a layer if >= 1 tool is in force on 2025-12-31, has the layer's code
 = 1 and names the group (binding layer: all groups). Layers: paper (listed in tracker, in force) > binding on buyers >
-environmental requirement > numeric requirement > numeric with threshold above pre-rule practice (baselines.csv).
+environmental requirement > numeric requirement; the numeric layer is then split by the verdict on "numeric threshold above pre-rule practice"
+(r45_binds_beyond_practice.csv) and by monitored compliance (r45_monitored_compliance.csv), see "Last layer as a range" below.
 Groups -> MRIO groups: vehicles -> vehicles_fuel + fleet share of public-sector direct emissions; energy -> elec_heat;
 buildings_ops -> elec_heat + building share of public-sector direct emissions; construction, equipment, food, other ->
 same; all -> every group. Fleet/building split of public-sector direct emissions: 0.5/0.5 (sensitivity 0.3/0.7,
@@ -21,7 +22,19 @@ for china_alone the denominator is China's own procurement emissions). Legacy ke
 incl_china_Gt, ...) are kept.
 Alternative runs: unverified_as_tracker (tools with no statute text take the law-firm majority codes of the R44 survey);
 tracker_layers (law-firm majority codes for all tools on the same denominator and cell rule; China = statute codes).
-Outputs: results/revival/r45_statute_coverage.json"""
+Last layer as a range (protocol Amendment 1). Every piece of emissions covered at the numeric layer, (region, tier, MRIO sub-piece), gets one verdict
+class from the numeric tools covering it: each tool's verdict rows are intersected with its numeric scope and tier (a row with a tier value applies to that
+tier only; a tool x group with no row is "unknown"); across tools precedence binds > partly > unknown > slack. Sub-pieces: vehicles_fuel, elec_heat,
+construction, equipment, food, other, and public-sector direct emissions split into a fleet part (vehicles) and a building part (buildings_ops), so the
+fleet/building split stays consistent; the weight of a sub-piece is 1 (a tool without the pilot restriction covers it) or the pilot fraction (only pilot
+tools cover it; where both kinds cover it, the pilot fraction takes the best class over all tools and the rest the best class over non-pilot tools). Classes are
+a partition of the numeric layer (residual is printed/stored); nested values: binds; binds+partly; binds+partly+unknown (slack excluded). Reported for the three
+verdict columns (verdict = central, verdict_thr05, verdict_thr09). Legacy layer keys numeric_binds_beyond_practice (= binds) and numeric_binds_or_partly
+(= binds+partly) are kept; numeric_binds_partly_unknown is added.
+Monitored compliance (protocol Amendment 1): for the pieces in class binds, and separately in class partly, the status comes from the compliance rows of the
+tools that give the piece its verdict (a region- and/or tier-specific row overrides a blank row; precedence met > part-met > not moved > unmonitored > too recent;
+no row = unmonitored). Statuses are a partition of the class (residual stored).
+Outputs: results/revival/r45_statute_coverage.json, r45_cell_emissions_icio.csv (region, tier, mrio_group, Gt, region_class), r45_tool_regions.csv"""
 import os, json
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -97,9 +110,137 @@ def group_weights(groups, fleet=0.5):
         if k in g: w[k] = 1.0
     w["public_direct"] = min(1.0, w["public_direct"]); return w
 
-LAYERS = ["paper", "binding", "env", "numeric", "numeric_binds_beyond_practice", "numeric_binds_or_partly"]
+LAYERS = ["paper", "binding", "env", "numeric", "numeric_binds_beyond_practice", "numeric_binds_or_partly", "numeric_binds_partly_unknown"]
 LAYERS4 = LAYERS[:4]
+VERDICT_LAYERS = {"numeric_binds_beyond_practice": ("binds",), "numeric_binds_or_partly": ("binds", "partly"), "numeric_binds_partly_unknown": ("binds", "partly", "unknown")}
 CODE_COLS = ["tool_id", "jurisdiction", "in_force_ref", "binding_on_buyers", "env_requirement", "numeric", "scope_env", "scope_numeric", "tiers"]
+
+# ---------- verdict classes and monitored compliance ----------
+VERDICT_ORDER = ["binds", "partly", "unknown", "slack"]            # precedence, strongest first
+VERDICT_WORDS = set(VERDICT_ORDER)
+VCOLS = {"central": "verdict", "thr05": "verdict_thr05", "thr09": "verdict_thr09"}
+STATUS_ORDER = ["met", "part-met", "not moved", "unmonitored", "too recent"]   # precedence, strongest first
+SUBP = ["vehicles_fuel", "elec_heat", "construction", "equipment", "food", "other", "pd_fleet", "pd_build"]
+SUBMAP = {"vehicles": ["vehicles_fuel", "pd_fleet"], "energy": ["elec_heat"], "buildings_ops": ["elec_heat", "pd_build"], "construction": ["construction"],
+          "equipment": ["equipment"], "food": ["food"], "other": ["other"]}
+TIERCELL = {"central": {"central"}, "subnational": {"sub"}, "both": {"central", "sub"}}
+
+def _blank(x): return x is None or (isinstance(x, float) and np.isnan(x)) or str(x).strip().lower() in ("", "nan")
+def _tierset(x, where):
+    x = "both" if _blank(x) else str(x).strip().lower()
+    if x not in TIERCELL: raise ValueError(f"unknown tier {x!r} {where}; allowed {sorted(TIERCELL)} or blank")
+    return frozenset(TIERCELL[x])
+def _gexp(x, where):
+    g = parse_groups(x, where)
+    if not g: raise ValueError(f"empty product-group list {where}")
+    return frozenset(ALLG) if "all" in g else frozenset(g)
+
+def load_verdicts(src, codes=None):
+    """Validate the verdict file (path or DataFrame) and return a clean DataFrame. Columns: tool_id, groups, tier (optional; blank = all tiers),
+    verdict (binds | partly | slack | unknown), verdict_thr05, verdict_thr09 (optional). An unknown verdict word, tier or group, a blank verdict, or a
+    tool_id not in the codes raises."""
+    d = pd.read_csv(src) if isinstance(src, (str, Path)) else src.copy()
+    for c in ("tool_id", "groups", "verdict"):
+        if c not in d.columns: raise ValueError(f"verdict file lacks column {c!r}")
+    if "tier" not in d.columns: d["tier"] = ""
+    d = d[d.tool_id.notna()].reset_index(drop=True)
+    cols = [c for c in VCOLS.values() if c in d.columns]
+    for i, r in d.iterrows():
+        w = f"(verdict row {i + 2}, {r.tool_id})"
+        _gexp(r.groups, w); _tierset(r.tier, w)
+        for c in cols:
+            v = "" if _blank(r[c]) else str(r[c]).strip().lower()
+            if v not in VERDICT_WORDS: raise ValueError(f"unknown verdict {r[c]!r} in column {c} {w}; allowed {sorted(VERDICT_WORDS)}")
+            d.at[i, c] = v
+    if codes is not None:
+        bad = sorted(set(d.tool_id) - set(codes.tool_id))
+        if bad: raise ValueError(f"verdict file: tool_id not in the statute codes: {bad}")
+    return d
+
+COMPLIANCE_COLS = {"tool_id", "groups", "region", "tier", "status"}
+def tool_regions_map(codes):
+    """tool_id -> set of region codes the tool applies to (EU tools: every member state; california -> US)"""
+    return {t.tool_id: set(regions_of(t.jurisdiction)) for t in codes.itertuples()}
+
+def load_compliance(src, codes):
+    """Validate the monitored-compliance file and return a clean DataFrame. region blank = every region the tool applies to, otherwise a 2-letter
+    country code that must be a region of that tool; tier blank = all; status in STATUS_ORDER. Anything else raises."""
+    d = pd.read_csv(src) if isinstance(src, (str, Path)) else src.copy()
+    miss = COMPLIANCE_COLS - set(d.columns)
+    if miss: raise ValueError(f"compliance file lacks columns {sorted(miss)}")
+    d = d[d.tool_id.notna()].reset_index(drop=True); TR = tool_regions_map(codes); known = set(EU) | set(ISO2)
+    for i, r in d.iterrows():
+        w = f"(compliance row {i + 2}, {r.tool_id})"
+        if r.tool_id not in TR: raise ValueError(f"compliance file: tool_id {r.tool_id!r} not in the statute codes {w}")
+        _gexp(r.groups, w); _tierset(r.tier, w)
+        st = "" if _blank(r.status) else str(r.status).strip().lower()
+        if st not in STATUS_ORDER: raise ValueError(f"unknown compliance status {r.status!r} {w}; allowed {STATUS_ORDER}")
+        d.at[i, "status"] = st
+        if not _blank(r.region):
+            rg = str(r.region).strip().upper()
+            if rg not in known: raise ValueError(f"unknown region code {r.region!r} {w}")
+            if rg not in TR[r.tool_id]: raise ValueError(f"region {rg!r} is not a region of tool {r.tool_id} (regions: {sorted(TR[r.tool_id])}) {w}")
+            d.at[i, "region"] = rg
+        else: d.at[i, "region"] = ""
+    return d
+
+class _VerdictTable:
+    def __init__(self, d):
+        self.rows = {k: {} for k, c in VCOLS.items() if c in d.columns}
+        for r in d.itertuples():
+            for k, c in VCOLS.items():
+                if c in d.columns:
+                    self.rows[k].setdefault(r.tool_id, []).append((_gexp(r.groups, ""), _tierset(r.tier, ""), getattr(r, c)))
+        self.keys = list(self.rows)
+        self._c = {}
+    def lookup(self, vkey, tool, g, tau):
+        k = (vkey, tool, g, tau)
+        if k not in self._c:
+            vs = [v for gs, ts, v in self.rows[vkey].get(tool, []) if g in gs and tau in ts]
+            self._c[k] = min(vs, key=VERDICT_ORDER.index) if vs else "unknown"       # no row = unknown
+        return self._c[k]
+class _ComplianceTable:
+    def __init__(self, d):
+        self.rows = {}
+        for r in d.itertuples():
+            self.rows.setdefault(r.tool_id, []).append((_gexp(r.groups, ""), r.region or None, None if _blank(r.tier) or str(r.tier).strip().lower() == "both" else _tierset(r.tier, ""), r.status))
+        self._c = {}
+    def lookup(self, tool, g, region, tau):
+        k = (tool, g, region, tau)
+        if k not in self._c:
+            m = [(int(rg is not None) + int(ts is not None), st) for gs, rg, ts, st in self.rows.get(tool, []) if g in gs and (rg is None or rg == region) and (ts is None or tau in ts)]
+            if not m: self._c[k] = "unmonitored"                                    # no row = unmonitored
+            else:
+                top = max(sp for sp, _ in m); sts = {st for sp, st in m if sp == top}
+                if len(sts) > 1: raise ValueError(f"compliance rows of {tool} / {g} / {region} / {tau} conflict at the same specificity: {sorted(sts)}")
+                self._c[k] = sts.pop()                                              # most specific row wins
+        return self._c[k]
+_VT, _CT = {}, {}
+def _vt(d):
+    if id(d) not in _VT: _VT[id(d)] = (d, _VerdictTable(d))
+    return _VT[id(d)][1]
+def _ct(d):
+    if id(d) not in _CT: _CT[id(d)] = (d, _ComplianceTable(d))
+    return _CT[id(d)][1]
+
+def _pieces(entries, tau, vt, vkey):
+    """entries: [(tool_id, frozenset(groups), pilot_fraction | None)] covering one (region, tier) cell at the numeric layer.
+    Returns [(sub_piece, weight, class, [(tool, group) giving the class])]. Weight is 1 for a piece a non-pilot tool covers, the pilot fraction for a
+    piece only pilot tools cover; where both cover it, the pilot fraction takes the best class over all tools and the remainder the best over non-pilot tools."""
+    out = []
+    for s in SUBP:
+        con = [(t, g, pf) for t, gs, pf in entries for g in gs if s in SUBMAP[g]]
+        if not con: continue
+        full = [c for c in con if c[2] is None]; pil = [c for c in con if c[2] is not None]
+        fr = {c[2] for c in pil}
+        if len(fr) > 1: raise ValueError(f"cell mixes pilot fractions {sorted(fr)}: not defined")
+        def best(cs):
+            cl = {(t, g): vt.lookup(vkey, t, g, tau) for t, g, _ in cs}; b = min(cl.values(), key=VERDICT_ORDER.index)
+            return b, sorted(k for k, v in cl.items() if v == b)
+        if full and pil: f = next(iter(fr)); out += [(s, f, *best(full + pil)), (s, 1 - f, *best(full))]
+        elif full: out.append((s, 1.0, *best(full)))
+        else: out.append((s, next(iter(fr)), *best(pil)))
+    return out
 
 # Pilot instruments: apply only in named pilot cities, so they cover the pilot cities' share of sub-national spending.
 # Fraction = share of China's sub-national public construction purchases that are green-building-materials purchases
@@ -129,16 +270,67 @@ def cell_weights(ent, fleet):
     w_all = group_weights(ent["full"] | pg, fleet)
     return {k: w_full[k] + f*(w_all[k] - w_full[k]) for k in GR}
 
-def coverage(codes, P, col="proc_lo_Mt", fleet=0.5, sng_fallback=0.5, beyond=None, pilot=None):
+def classify(ntools, numkeys, E, SHR, ASSESSED, CN, fleet, beyond, compliance):
+    """Split the numeric layer (Mt) into verdict classes, and the binds / partly classes into compliance statuses; per verdict column."""
+    vt = _vt(beyond); ct = _ct(compliance) if compliance is not None else None
+    z = lambda: {"assessed": 0.0, "china": 0.0}
+    acc = {vk: {"cls": {c: z() for c in VERDICT_ORDER}, "grp": {c: {"assessed": dict.fromkeys(GR, 0.0), "china": dict.fromkeys(GR, 0.0)} for c in VERDICT_ORDER},
+                "st": {c: {s_: z() for s_ in STATUS_ORDER} for c in ("binds", "partly")}} for vk in vt.keys}
+    for rc, regs in (("assessed", ASSESSED), ("china", CN)):
+        for r in regs:
+            for tier in ("central", "sub"):
+                key, f = (r, tier), 1.0
+                if r == "US" and tier == "sub" and key not in numkeys and (r, "sub_CA") in numkeys: key, f = (r, "sub_CA"), CA_SHARE   # same rule as covered()
+                if key not in numkeys or not ntools.get(key): continue
+                for vk in vt.keys:
+                    for sp, w, cls, giving in _pieces(ntools[key], tier, vt, vk):
+                        k_ = "public_direct" if sp.startswith("pd_") else sp
+                        v = f*E[r][tier]*SHR[r][k_]*w*(fleet if sp == "pd_fleet" else (1 - fleet) if sp == "pd_build" else 1.0)
+                        a = acc[vk]; a["cls"][cls][rc] += v; a["grp"][cls][rc][k_] += v
+                        if cls in ("binds", "partly") and ct is not None:
+                            st = min((ct.lookup(t, g, r, tier) for t, g in giving), key=STATUS_ORDER.index)     # precedence met > part-met > ... > too recent
+                            a["st"][cls][st][rc] += v
+    nested = {}
+    for layer, cl in VERDICT_LAYERS.items():
+        a = acc["central"]
+        nested[layer] = (sum(a["cls"][c]["assessed"] for c in cl), {k: sum(a["grp"][c]["assessed"][k] for c in cl) for k in GR},
+                         sum(a["cls"][c]["china"] for c in cl), {k: sum(a["grp"][c]["china"][k] for c in cl) for k in GR})
+    return {"by_vkey": acc, "nested_layer_mt": nested}
+
+def format_classes(v, num_ex, num_cn, world, assessed, ass_cn, cn_tot, with_comp=False):
+    """JSON view of classify() output for one verdict column (Gt; residuals are numeric layer minus the sum of the parts)."""
+    blk = lambda c, den: {"Gt": round(c/1e3, 4), "pct_world": round(100*c/world, 2), "pct_assessed": round(100*c/den, 2) if den else None}
+    b3 = lambda ex, cn: {"excl_china": blk(ex, assessed), "incl_china": blk(ex + cn, ass_cn), "china_alone": blk(cn, cn_tot)}
+    resid = lambda tot_ex, tot_cn, ex, cn: {"excl_china": (tot_ex - ex)/1e3, "incl_china": (tot_ex + tot_cn - ex - cn)/1e3, "china_alone": (tot_cn - cn)/1e3}
+    cl = {c: b3(v["cls"][c]["assessed"], v["cls"][c]["china"]) for c in VERDICT_ORDER}
+    sx, sc = sum(v["cls"][c]["assessed"] for c in VERDICT_ORDER), sum(v["cls"][c]["china"] for c in VERDICT_ORDER)
+    out = {"numeric_layer": b3(num_ex, num_cn), "classes": cl, "classes_sum_residual_Gt": resid(num_ex, num_cn, sx, sc),
+           "classes_by_group_Gt": {c: {rc: {k: round(x/1e3, 4) for k, x in v["grp"][c][rc].items()} for rc in ("assessed", "china")} for c in VERDICT_ORDER}, "nested": {}}
+    for name, cs in [("binds", ("binds",)), ("binds_partly", ("binds", "partly")), ("binds_partly_unknown", ("binds", "partly", "unknown"))]:
+        out["nested"][name] = b3(sum(v["cls"][c]["assessed"] for c in cs), sum(v["cls"][c]["china"] for c in cs))
+    if with_comp:
+        comp = {}
+        for c in ("binds", "partly"):
+            tot_ex, tot_cn = v["cls"][c]["assessed"], v["cls"][c]["china"]
+            ex_, cn_ = sum(v["st"][c][s_]["assessed"] for s_ in STATUS_ORDER), sum(v["st"][c][s_]["china"] for s_ in STATUS_ORDER)
+            comp[c] = {"class_total": b3(tot_ex, tot_cn), "statuses": {s_: b3(v["st"][c][s_]["assessed"], v["st"][c][s_]["china"]) for s_ in STATUS_ORDER},
+                       "statuses_sum_residual_Gt": resid(tot_ex, tot_cn, ex_, cn_)}
+        out["compliance"] = comp
+    return out
+
+def coverage(codes, P, col="proc_lo_Mt", fleet=0.5, sng_fallback=0.5, beyond=None, pilot=None, compliance=None):
     """codes: one row per tool with jurisdiction, in_force_ref, binding_on_buyers, env_requirement, numeric, scope_env,
-    scope_numeric, tiers. beyond: DataFrame (tool_id, groups, verdict) of 'above pre-rule practice' verdicts (rows only for
-    tool x group pairs with a sourced verdict; a tool x group with no row is 'unknown' and is not counted).
+    scope_numeric, tiers. beyond: verdict DataFrame from load_verdicts (tool_id, groups, tier, verdict[, verdict_thr05, verdict_thr09]); a tool x group
+    with no row is 'unknown'. compliance: DataFrame from load_compliance (monitored-compliance rows) or None.
+    With beyond given, the result also carries 'verdict_classes' (per verdict column: classes, nested values, compliance statuses) and the layers
+    numeric_binds_beyond_practice / numeric_binds_or_partly / numeric_binds_partly_unknown are the nested values of the central verdict column.
     pilot: {tool_id: fraction} for pilot-city instruments (default PILOT_FRACTION).
     Every layer is returned excluding China (legacy keys), including China, and for China alone."""
     pilot = PILOT_FRACTION if pilot is None else pilot
     for k, v in pilot.items():
         if not (0.0 <= float(v) <= 1.0): raise ValueError(f"pilot fraction for {k} must lie in [0, 1], got {v}")
     cells, unmapped = {}, set()   # (region, tier, layer) -> {'full': set, 'pilot': {fraction: set}}
+    ntools = {}                   # (region, tier) -> [(tool_id, groups, pilot fraction | None)] of the tools covering the numeric layer
     for _, t in codes.iterrows():
         if t.in_force_ref != 1: continue
         ts = str(t.tiers).strip().lower()
@@ -149,13 +341,6 @@ def coverage(codes, P, col="proc_lo_Mt", fleet=0.5, sng_fallback=0.5, beyond=Non
             if t.env_requirement == 1: spec.append(("env", t.scope_env))
             if t.env_requirement == 1 and t.numeric == 1:
                 spec.append(("numeric", t.scope_numeric))
-                if beyond is not None:
-                    # only groups that are both in the numeric scope and carry a sourced baseline verdict
-                    num_g = parse_groups(t.scope_numeric, f"({t.tool_id} scope_numeric)"); num_g = ALLG if "all" in num_g else num_g
-                    for lay, verd in [("numeric_binds_beyond_practice", ("binds",)), ("numeric_binds_or_partly", ("binds", "partly"))]:
-                        bg = set().union(*[parse_groups(r.groups, f"({r.tool_id} baseline groups)") for r in beyond.itertuples() if r.tool_id == t.tool_id and r.verdict in verd] or [set()])
-                        g_ = sorted((ALLG if "all" in bg else bg) & num_g)
-                        if g_: spec.append((lay, ";".join(g_)))
         regs = regions_of(t.jurisdiction)
         if not regs: unmapped.add(t.jurisdiction)
         pf = pilot.get(t.tool_id)
@@ -168,6 +353,7 @@ def coverage(codes, P, col="proc_lo_Mt", fleet=0.5, sng_fallback=0.5, beyond=Non
                     gs = parse_groups(grp, f"({t.tool_id} {layer})"); gs = ALLG if "all" in gs else gs   # expand 'all' before any set operation
                     if pf is None: ent["full"] |= gs
                     else: ent["pilot"].setdefault(float(pf), set()).update(gs)
+                    if layer == "numeric" and gs: ntools.setdefault((r, tk), []).append((t.tool_id, frozenset(gs), None if pf is None else float(pf)))
     cells = {k: cell_weights(v, fleet) for k, v in cells.items()}
     ASSESSED = sorted(r for r in (set(EU) | set(JR.values())) if r in P.index and r not in UNASSESSED)
     CN = ["CN"] if "CN" in P.index else []
@@ -187,12 +373,18 @@ def coverage(codes, P, col="proc_lo_Mt", fleet=0.5, sng_fallback=0.5, beyond=Non
     def block(c, bg, den): return {"Gt": round(c/1e3, 3), "pct_world": round(100*c/world, 1), "pct_assessed": round(100*c/den, 1) if den else None,
                                    "by_group_Gt": {k: round(v/1e3, 3) for k, v in bg.items()}}
     out = {}
+    numkeys = {(r_, t_) for (r_, t_, l_) in cells if l_ == "numeric"}
+    VC = classify(ntools, numkeys, E, SHR, ASSESSED, CN, fleet, beyond, compliance) if beyond is not None else None
     for layer in LAYERS:
-        c, bg = covered(ASSESSED, layer); cc, cbg = covered(CN, layer)
+        if VC is not None and layer in VERDICT_LAYERS: c, bg, cc, cbg = VC["nested_layer_mt"][layer]
+        else: c, bg = covered(ASSESSED, layer); cc, cbg = covered(CN, layer)
         ex, inc, ch = block(c, bg, assessed), block(c + cc, {k: bg[k] + cbg[k] for k in GR}, ass_cn), block(cc, cbg, cn_tot)
         out[layer] = {"Gt": ex["Gt"], "pct_assessed": ex["pct_assessed"], "pct_world": ex["pct_world"], "by_group_Gt": ex["by_group_Gt"],
                       "incl_china_Gt": inc["Gt"], "pct_assessed_incl_china": inc["pct_assessed"], "pct_world_incl_china": inc["pct_world"], "china_alone_Gt": ch["Gt"],
                       "excl_china": ex, "incl_china": inc, "china_alone": ch}
+    if VC is not None:
+        num_ex, _ = covered(ASSESSED, "numeric"); num_cn, _ = covered(CN, "numeric")
+        out["verdict_classes"] = {vk: format_classes(v, num_ex, num_cn, world, assessed, ass_cn, cn_tot, compliance is not None) for vk, v in VC["by_vkey"].items()}
     out["denominators_Gt"] = {"world": round(world/1e3, 2), "assessed": round(assessed/1e3, 2), "assessed_incl_china": round(ass_cn/1e3, 2), "china": round(cn_tot/1e3, 3)}
     out["denominators_pct_world"] = {"assessed": round(100*assessed/world, 1), "assessed_incl_china": round(100*ass_cn/world, 1)}
     out["china_Gt"] = round(cn_tot/1e3, 3); out["assessed_plus_china_pct_world"] = round(100*ass_cn/world, 1)
@@ -294,16 +486,17 @@ def tracker_layer_runs(C, T, SC, P, br="central", missing_scope="none", **kw):
 
 if __name__ == "__main__":
     C = pd.read_csv(RES/"r45_statute_codes_adjudicated.csv")
-    BL = RES/"r45_binds_beyond_practice.csv"
-    beyond = pd.read_csv(BL) if BL.exists() else None
+    BL, CL = RES/"r45_binds_beyond_practice.csv", RES/"r45_monitored_compliance.csv"
+    beyond = load_verdicts(BL, C) if BL.exists() else None
+    comp = load_compliance(CL, C) if CL.exists() else None
     T, SC = survey_tool_table(), r44_scopes()
     no_text = sorted(C.tool_id[C.text_found != 1])
-    R = {"protocol": "R45_STATUTE_CODING_PROTOCOL.md", "n_tools": int(len(C)), "n_tools_original_frame": int((C.batch != "CN").sum()), "n_tools_china": int((C.batch == "CN").sum()),
+    R = {"protocol": "R45_STATUTE_CODING_PROTOCOL.md", "n_tools": int(len(C)), "n_tools_original_frame": int((C.batch != "CN").sum()), "n_tools_china": int((C.batch == "CN").sum()), "verdict_file": BL.name, "compliance_file": CL.name,
          "reference_date": "2025-12-31", "pilot_fraction": PILOT_FRACTION, "pilot_fraction_sensitivity": PILOT_FRACTION_SENS, "tools_no_text_found": no_text}
     for mrio in ["icio", "exiobase"]:
         P = load_P(mrio); R[mrio] = {}
         for name, codes in [("central", C), ("coder_lower", coder_bound(C, "lower")), ("coder_upper", coder_bound(C, "upper"))]:
-            res, E, SHR = coverage(codes, P, beyond=beyond); R[mrio][name] = res
+            res, E, SHR = coverage(codes, P, beyond=beyond, compliance=comp); R[mrio][name] = res
         # reported coder interval: the pre-specified bounds, widened to include the adjudicated central value where an
         # adjudication departs from both coders (france#1: both coders' scope, not credited)
         IVK = ["Gt", "incl_china_Gt", "china_alone_Gt", "pct_assessed", "pct_assessed_incl_china", "pct_world_incl_china"]
@@ -326,7 +519,7 @@ if __name__ == "__main__":
         unv = {}
         for br in ["central", "none", "all"]:
             codes = pd.concat([C[C.text_found == 1][CODE_COLS], tracker_rows(C, T, SC, "nested", br, only=set(no_text), log=(lg := {}))], ignore_index=True)
-            res, _, _ = coverage(codes, P, beyond=beyond); unv[br] = (res, lg)
+            res, _, _ = coverage(codes, P, beyond=beyond, compliance=comp); unv[br] = (res, lg)
         R[mrio]["unverified_as_tracker"] = {**unv["central"][0], "tools": unv["central"][1]["tools"], "tools_no_scope_code_env_or_numeric_not_covered": sorted(set(unv["central"][1]["no_scope_code"])),
             "tools_not_in_force_per_survey": unv["central"][1]["not_in_force"], "tools_empty_tier_set": unv["central"][1]["empty_tier_set"],
             "scope_valuation": "R44 scope codes mapped to R45 groups (V vehicles; C construction; E energy; B buildings_ops+equipment; CV vehicles+construction); 'BR' (broad) valued equipment+food as in R44 A2 central",
@@ -340,7 +533,29 @@ if __name__ == "__main__":
             "sens_missing_scope_code_as_BR_(r44d_convention)": {"nested": summ(nested_mBR, LAYERS4), "unnested_each_layer_own_majority": summ(un_mBR, LAYERS4)},
             "tools_no_scope_code_env_or_numeric_not_covered": sorted(set(lg["no_scope_code"])), "tools_not_in_force_per_survey": lg["not_in_force"], "tools_empty_tier_set": lg["empty_tier_set"],
             "scope_valuation": R[mrio]["unverified_as_tracker"]["scope_valuation"]}
+    # ---- exports: the cell table of the central ICIO run (so the funnel can be recomputed without r45b) and the regions each tool applies to
+    P = load_P("icio"); E, SHR, _ = _emis(P, "proc_lo_Mt", 0.5)
+    ASS = set(r for r in (set(EU) | set(JR.values())) if r in P.index and r not in UNASSESSED)
+    rows = [{"region": r, "tier": tier, "mrio_group": k, "Gt": E[r][tier]*SHR[r][k]/1e3, "region_class": "china" if r == "CN" else ("assessed" if r in ASS else "not_assessed")}
+            for r in P.index for tier in ("central", "sub") for k in GR]
+    pd.DataFrame(rows).to_csv(RES/"r45_cell_emissions_icio.csv", index=False, float_format="%.10g")
+    TRm = tool_regions_map(C)
+    pd.DataFrame([{"tool_id": t, "region": r} for t in C.tool_id for r in sorted(TRm[t]) if r in P.index]).to_csv(RES/"r45_tool_regions.csv", index=False)
+    R["exports"] = {"cell_table": "r45_cell_emissions_icio.csv (ICIO, proc_lo_Mt, sng_fallback 0.5; Gt before the fleet/building split of public_direct and before the California share CA_SHARE=%s of US sub-national)" % CA_SHARE,
+                    "tool_regions": "r45_tool_regions.csv", "tool_regions_not_in_icio": {t: sorted(r for r in TRm[t] if r not in P.index) for t in C.tool_id if any(r not in P.index for r in TRm[t])}}
+    # tool x group verdict rows with a binds/partly verdict but no compliance row (they enter as 'unmonitored')
+    if beyond is not None and comp is not None:
+        ct = _ct(comp); miss = []
+        for r_ in beyond.itertuples():
+            if r_.verdict in ("binds", "partly"):
+                for g in sorted(_gexp(r_.groups, "")):
+                    if not any(g in gs for gs, *_ in ct.rows.get(r_.tool_id, [])): miss.append([r_.tool_id, g])
+        R["verdict_rows_binds_or_partly_without_compliance_row"] = miss
     json.dump(R, open(RES/"r45_statute_coverage.json", "w"), indent=1)
     for mrio in ["icio", "exiobase"]:
         for n in ["central", "coder_lower", "coder_upper"]:
-            print(mrio, n, {l: (R[mrio][n][l]["Gt"], R[mrio][n][l]["incl_china_Gt"], R[mrio][n][l]["china_alone_Gt"]) for l in LAYERS})
+            print(mrio, n, {l: (float(R[mrio][n][l]["Gt"]), float(R[mrio][n][l]["incl_china_Gt"]), float(R[mrio][n][l]["china_alone_Gt"])) for l in LAYERS})
+        for vk, v in R[mrio]["central"]["verdict_classes"].items():
+            print(mrio, "verdict", vk, "classes incl China Gt", {c: v["classes"][c]["incl_china"]["Gt"] for c in VERDICT_ORDER}, "residual", v["classes_sum_residual_Gt"])
+            print("   nested incl/excl/CN", {k: (b["incl_china"]["Gt"], b["excl_china"]["Gt"], b["china_alone"]["Gt"]) for k, b in v["nested"].items()})
+            for c in ("binds", "partly"): print("   compliance", c, {s_: b["incl_china"]["Gt"] for s_, b in v["compliance"][c]["statuses"].items()}, "residual", v["compliance"][c]["statuses_sum_residual_Gt"])
