@@ -199,3 +199,41 @@ headline numbers in this plan, which is a limit on independence).
   breakdown is claimed.
 * **What this is not.** It is one study's valuation applied to lottery quantities; it is not an estimate of health
   effects from this programme.
+
+## Independent re-creation of R64c and R64d, and what the row-level look found (2026-12-05)
+* **R64c reproduces.** 130 cells compared (three cases and two grid cases, both service lengths, primary set and
+  the 1.35 variant): largest difference 3.5e-7. Dollars per additional bus identical. Parameter file: 25 of 26 rows
+  carry a quote that is in the notes; the exception is the 1.35 row already dropped. One location error in the
+  notes (the 15-year service-life quote is attributed to the wrong item) and three values that are simple
+  conversions of the quoted number.
+* **R64d reproduces cell for cell** under the recorded matching rules. One sensitivity: two district names carry a
+  place in brackets in the federal directory (Evans-Brant, Pine Valley). Matching them moves the non-selected
+  prioritised arm from 4 to 6 districts with an approved voucher and from 1 to 3 with a completed one. Three
+  further voucher names plainly belong to applicant districts and stay unassigned (Burnt Hills, Tarrytown, New
+  York City with 125 approved buses).
+* **Row-level look at the 9 applicant districts with a completed state voucher (wider matching):**
+  * 3 have no bus of any kind in the adoption dataset and no row under another name, city or operator
+    (Chenango Valley, Johnson City, Shenendehowa). These are true omissions.
+  * 4 have buses recorded as "ordered" under the 2023 federal rebate round (Canajoharie, Ithaca, Sweet Home, Pine
+    Valley), although the state lists their vouchers as completed by the end of 2025. The state voucher was stacked
+    on a federal award, so the funding label is right, but **the status field lags: buses the state treats as
+    completed are still "ordered" in the June 2026 edition.**
+  * Evans-Brant counts as non-federal only through one bus with a generic funding label; Bethlehem's non-federal
+    buses come from a different state programme.
+  * 586 bus rows nationally have no valid district ID (327 awarded, 258 operating); 146 are in New York, 133 of
+    them one New York City operator. None belongs to the three omitted districts.
+* **Consequence for the headline, using numbers R54b already holds (no new estimate).** The recorded status
+  understates deliveries most for later-round buses, which are mainly in the non-selected group. Two readings of
+  the same data bracket the effect:
+  * recorded as delivered or operating: 84.0% against 8.0%, **+76.2 points** (SE 3.3), +4.82 buses (SE 0.52);
+  * every bus awarded, ordered, delivered or operating counted: 85.3% against 22.8%, **+62.9 points** (SE 3.4),
+    +4.23 buses (SE 0.79).
+  The effect on having an electric bus three years after the draw lies between about 63 and 76 points before
+  allowing for omitted state-funded buses (about 2 points in New York's prioritised group). Dollars per additional
+  bus are USD 462,000 on the first reading and 812.72 million / (365 × 4.232) = USD 526,000 on the second.
+* **What the non-selected group shows (levels, not a lottery contrast):** 17.0% hold an award from a later federal
+  round; 6.5% have a bus at any stage with no federal source on record. Districts that lost the draw obtained
+  buses mainly by winning federal money later, not from state or local funds. Selected districts were 5.3 points
+  less likely to hold a later-round award (SE 1.9; randomisation p = 0.03).
+* **Wording that follows.** The comparison is winning the 2022 draw against losing it while later rounds stayed
+  open. It is not a comparison with no federal programme. Both readings of the outcome go in the main table.
