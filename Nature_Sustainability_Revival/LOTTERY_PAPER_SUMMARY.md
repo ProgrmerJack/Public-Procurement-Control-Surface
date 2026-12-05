@@ -93,8 +93,14 @@ applicant quantities. Not an estimate of health effects.
   | Proportional among priority applicants | 15.0% | 22.6% | 36,700 | 0.96 |
   | Proportional among all applicants | 22.2% | 15.5% | 43,000 | 1.12 |
   | Priority applicants, largest cities first | 44.1% | 0% | 61,100 | 1.60 |
-  | All applicants, largest cities first | 100% | 0% | 85,800 | 2.24 |
 
+  * **Levels, not only ratios.** Even under the ranked rule that keeps every bus in priority districts, published
+    health plus climate benefit is about USD 101,500 per bus (61,100 + 40,400), below the published extra cost of an
+    electric bus (156,000) and a quarter of the federal award per additional bus (425,000). As run it is about
+    78,700.
+  * Ranking all applicants with no priority rule (every bus to large central metro counties, 43% to priority
+    districts) would give 2.24 times; it is in the result file as an outer limit and is not a rule any agency would
+    run.
   * The allocation as run is consistent with a random draw among priority applicants: in 2,000 simulated draws
     95% give a per-bus benefit between 33,700 and 39,700, and 14.5% are at or above the realised 38,300.
   * Ranking within priority applicants gives 1.60 times the as-run health benefit; 1.60–1.79 across bus vintages,
@@ -136,10 +142,18 @@ applicant quantities. Not an estimate of health effects.
   effect of the expected size (`R55_SCHOOL_BUS_DOWNSTREAM_PLAN.md`).
 * **Scope.** One country, one programme, one vehicle type. All sources public; no confidential data.
 
-## Desk reviews (fresh reviewers, 2026-12-05, both before the allocation analysis and this regenerated summary)
-First: Article about 10%, Analysis about 30%, Brief Communication about 20%. Second: 5%, 15%, 25%, with a field
-journal named as the realistic home on public data alone. Both: a clean randomised result on a delivery count with
-no measured consequence is not an Article here.
+## Desk reviews (three fresh reviewers, 2026-12-05)
+| Review | Article | Analysis | Brief Communication |
+|---|---|---|---|
+| First (before the award table) | about 10% | about 30% | about 20% |
+| Second (with the award table) | about 5% | about 15% | about 25% |
+| Third (this package, with the allocation analysis) | about 5% | about 20% | about 20% |
+
+All three: a clean randomised result on a delivery count with no measured consequence is not an Article here. The
+third rates the allocation analysis as worth about five points for an Analysis and as a liability if it leads,
+because its 1.6 rests on six county-class averages from one outside study. It names Environmental Research
+Letters, Transportation Research Part D and Energy Policy as journals where the package as it stands would more
+likely than not be sent to review.
 
 ## Samples behind the figures
 The by-quarter figure and the award per additional bus are on the main sample. The shares of additional buses by
