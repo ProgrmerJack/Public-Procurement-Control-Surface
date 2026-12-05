@@ -80,3 +80,38 @@ Result: nothing opened publishes road-accident outcomes against satellite-detect
 | Commune code mappable across the 2019 change | Paris/Lyon/Marseille and five-commune tests | PASS |
 | Prior work has not published the same national design | nothing found in what I opened | PASS |
 Bars are applied as written. Readers should weigh section 5: the pre-specified interval is not centred on zero.
+
+## 8. R53b gate run (2026-12-05; plan section "R53b: redesigned gate" applied as written; bars unchanged)
+Script `scripts/revival/r53b_switch_off_safety_gate.py` (imports the first gate's loaders; the first script and JSON are untouched); numbers `results/revival/r53b_switch_off_safety_gate.json`. Labels: FILE. Data rule kept: accident-level records come from one function that filters on each commune's own cutoff before any aggregation (2014-2019 for the treated and comparison communes; for the information-only variant, pre-2022 switchers are cut at the start of the quarter containing their own true detected month), with assertions; years 2020-2024 are not read.
+
+**Sets.** Treated: 6,153 classifiable communes with a detected total switch-off 2022-01..2023-12 (96 départements; all have a 2021 population from OFGL `ptot`). Placebo date = own detected month minus 48 months (2018-01..2019-12). Treated 2021 population: p5 163, p25 487, median 1,085, p75 2,748, p95 10,387, max 175,057, mean 2,887. Comparison: never-switched classifiable communes with 2021 population in [163, 10,386.8] (the treated 5th-95th percentile range): 8,518 communes (100 départements; 4 never-switched communes lack a population and are out); population p5 201, p25 377, median 731, p75 1,580, p95 5,254, max 10,343, mean 1,392. Pooled terciles: cut at 529 and 1,439 (treated 1,706 / 1,911 / 2,536; comparison 3,189 / 2,976 / 2,353).
+
+| Built-up injury accidents 2014-2019 | 0-5 h | evening 18-22 h | day 6-18 h | communes with a 0-5 h accident |
+|---|---|---|---|---|
+| Treated (6,153) | 1,654 | 7,946 | 23,760 | 752 |
+| Comparison (8,518) | 808 | 3,084 | 9,447 | 598 |
+Killed-or-hospitalised victims, 0-5 h / evening / day: treated 1,005 / 3,872 / 11,243; comparison 591 / 1,871 / 5,491.
+Arithmetic for the later estimate (treated, no post data): 752 of 6,153 communes (12.2%) have at least one 0-5 h accident in 2014-2019; mean 0.0448 accidents per treated commune-year (1,654 / (6,153 x 6)); 0.0272 killed-or-hospitalised victims per commune-year. Per commune with at least one, 0.367 per year.
+
+**Model.** Poisson pseudo-likelihood, commune-by-band effects, band x quarter x population-tercile effects AND band x quarter x département effects (both sets feasible, so the band x year x département fallback was not used), 24 quarters, bands 0-5 h / evening / day (shoulder excluded), built-up only. Exposure: share of the quarter on/after the placebo month, 0-5 h band, treated communes. Own solver (commune effects profiled out by collapsing identical classes) equals pyfixest `fepois` to 1e-9 in all seven fits; SE = pyfixest CRV1 by département (100 clusters). Randomisation: 1,000 draws, seed 45; within each of 286 département x tercile cells (271 with at least one treated commune; 2 cells have every commune treated), the same number of treated communes is re-drawn and the cell's own placebo dates are re-assigned at random to them.
+
+| Outcome (pseudo-treated band) | Coef (log pts) | SE (dép.) | Randomisation p2.5 / p97.5 | centre (midpoint; mean) | half-width | estimate inside |
+|---|---|---|---|---|---|---|
+| Accidents, 0-5 h (main) | +0.119 | 0.112 | -0.215 / +0.233 | +0.009; +0.010 | 0.224 | yes |
+| Accidents, evening pseudo-treated | -0.097 | 0.059 | -0.119 / +0.118 | -0.001; -0.003 | 0.119 | yes (-0.097 vs -0.119) |
+| Info: killed or hospitalised, 0-5 h | +0.209 | 0.149 | -0.293 / +0.341 | +0.024; +0.020 | 0.317 | yes |
+| Info: killed or hospitalised, evening | -0.069 | 0.078 | -0.174 / +0.135 | -0.019; -0.016 | 0.155 | yes |
+| Info: variant (adds 5,487 pre-2022 switchers with fake dates 4 years before own date), accidents 0-5 h | +0.089 | 0.102 | -0.188 / +0.204 | +0.008; +0.005 | 0.196 | yes |
+| Info: variant, evening | -0.089 | 0.054 | -0.094 / +0.094 | +0.000; 0.000 | 0.094 | yes (-0.089 vs -0.094) |
+| Info: variant, killed or hospitalised, 0-5 h | +0.105 | 0.124 | -0.242 / +0.285 | +0.021; +0.011 | 0.264 | yes |
+
+**Gate bars (as written).**
+| Bar | Judged on | Result |
+|---|---|---|
+| (i) randomisation interval centred within +/-0.03 of zero | midpoint +0.009 | PASS |
+| (ii) placebo estimate inside the interval (0-5 h accidents) | +0.119 in [-0.215, +0.233] | PASS |
+| (iii) half-width at most 0.10 log points, 0-5 h accidents | 0.224 | FAIL |
+| (iv) evening pseudo-treated band inside its own interval | -0.097 in [-0.119, +0.118] | PASS |
+Per the plan's last bullet, the half-width bar failing means the limit is the number of night accidents in small communes (1,654 treated and 808 comparison 0-5 h accidents over six years in 14,671 communes) and the direction is closed for these data; the plan allows no further redesign. This note records the result and does not recommend.
+
+**Caveats.** (a) The evening placebo is close to the edge of its interval (-0.097 vs -0.119; -0.089 vs -0.094 in the variant) and its clustered 95% interval for the main run is -0.213 to +0.019. (b) The randomisation half-width (0.224) is close to the clustered 1.96 x SE (0.219), so the two inference routes agree on the width. (c) Variant: pre-2022 communes keep their own data windows; 4,278 of 5,487 have windows shorter than 24 quarters and only 2,741 have both unexposed and exposed quarters; in the permutations they receive dates from the cell's pool regardless of window; terciles keep the main cutpoints. (d) The treated set is not restricted to the comparison's population range (treated max 175,057 against comparison max 10,343); the tercile x département effects absorb the difference in level only. (e) Hospitalised definition change in 2018 (section 5) applies to the information-only victims results. (f) Mirror of the national file, not the raw tables (section 1).
