@@ -1031,3 +1031,29 @@ Environment variables: `DEPOSIT`, `EFORMS_DIR`, `TEDCSV_DIR`, `CVD_DIR`, `REGIST
   r45e_tracker_vs_statute, r45f_funnel_figure.
 * **Bug fixed in r45b:** product groups across tools in a cell were combined by max of weights. That made the
   fleet/building split non-monotone. They are now combined as a union of groups before weighting.
+* **R45 desk review (fresh-context reviewer; package = R45 memo section, R43 tender-text leg, protocol with review
+  history removed, Gt funnel; results assumed true).**
+  * **Verdict: borderline, leaning decline as it stands.**
+    * About 30% chance of being sent out as an Analysis now; 55–60% with fixes.
+    * 5–10% as an Article: no causal or delivery result.
+    * Judged a conditionally genuine NS result: public procurement is 16% of the global footprint, and only ~2.5% of
+      it sits under binding, numeric, above-practice rules.
+    * The tracker-vs-statute gap (52–72% confirmed) has reach beyond procurement.
+  * **Biggest decline reason:** the headline is not citable on our own account. The codes are model-coded and human
+    validation is pending. Coder B read coder A's excerpts. The final layer rests on baselines that are partly market
+    proxies or search summaries, with no interval. Close second: China (47% of the denominator) is coded outside the
+    protocol and drives the drop from 5.14 to 2.22 Gt.
+  * **Fixes ranked:**
+    1. Human validation by legally competent coders, including at least one coder beyond the author who retrieves
+       the texts independently. Bring China under the protocol. Propagate human κ into the funnel. (2–4 weeks)
+    2. Harden the above-practice layer: primary-sourced pre-rule baselines, a pre-stated verdict rule, and the layer
+       reported as an interval (binds only to binds+partly+unknown, about 0.19–0.45 Gt). Drop search-summary
+       sources. (3–6 weeks)
+    3. Close the frame and the claims:
+       * resolve or bound the 13 unverified tools;
+       * report with and without China;
+       * integrate the EU tender-text leg or cut it to a box;
+       * call it an "upper bound on what rules can force", never "delivery". (1–3 weeks)
+  * **Figure:** carries the paper. Best change: tracker-coded coverage as ghost bars beside the statute bars, with
+    the last bar split into binds / partly / slack / unknown.
+  * **Title suggested:** "Climate procurement rules bind a small fraction of public-procurement emissions".
