@@ -8,14 +8,14 @@ given beside each number). Modelled quantities are marked. Record of plans, chec
 ## Summary (about 150 words)
 Governments pay public bodies to replace diesel fleets, but whether the money changes what they buy is rarely
 known. In 2022 the US Environmental Protection Agency allocated close to USD 1 billion for school buses by lottery
-among about 1,900 applications. Comparing 369 selected with 889 non-selected priority districts three years on,
+among about 2,000 applications (1,937 on the two published lists). Comparing 369 selected with 889 non-selected priority districts three years on,
 84% of selected districts had an electric bus recorded as delivered against 8% of non-selected districts: 76
 points, or 74 on the agency's own completion records. The two groups were alike at the draw (3.0% and 2.5%). One
-in nine winners left the programme, more often small districts. Each additional bus cost about USD 425,000 in
-federal awards, and awards cluster at the programme's per-bus cap. Where the buses went was in effect random with
-respect to published health benefit: filling the same priority applicants' requests from the largest cities
-downward would carry about 1.6 times the published health benefit, and would serve fewer districts, none of them
-rural.
+in nine winners is no longer in the agency's award table, more often small districts. Each additional bus cost about USD 425,000 in
+federal awards, and many awards sit exactly at the programme's per-bus cap. Where the buses went is consistent with
+a random draw among priority applicants: filling the same applicants' requests from the largest cities downward
+would carry about 1.6 times the published health benefit, and would serve fewer districts, none in the most rural
+counties.
 
 ## Design
 * Random assignment by the agency within state, priority status and application type. Main sample: districts on the
@@ -30,9 +30,11 @@ rural.
 * Plans were committed before each step, by minutes, on one day. Fixed after seeing results, and labelled: the
   readings beyond the first two, the wording on locale, the bus-vintage rule, and the allocation-rule analysis
   (proposed by a reviewer who had tabulated a first version).
-* Independent re-creation by a second analyst: every estimate below except the randomisation p-values of the
-  award-table readings and the match to federal spending records. The matching of selectee names to district IDs
-  was re-created once, then confirmed against official IDs.
+* Independent re-creation by a second analyst: the first two readings of result 1 on this sample; the other
+  estimates on the earlier sample definition (368 selected, 917 non-selected), from which they differ by under one
+  point. The consolidated table itself was produced by one analyst. Not re-created: the randomisation p-values of
+  the award-table readings and the match to federal spending records. The matching of selectee names to district
+  IDs was re-created once, then confirmed against official IDs.
 
 ## Results
 1. **Effect on having an electric bus** (item 1). Selected / non-selected; difference in points (SE):
@@ -45,10 +47,10 @@ rural.
    | Any agency rebate project counted | 315 (85.4%) | 121 (13.6%) | 71.6 (3.2) |
    | Any stage under any programme | 314 (85.1%) | 198 (22.3%) | 63.0 (3.4) |
 
-   Buses per district: +4.78 (SE 0.51) on the first reading, +4.30 (0.81) on the last. Randomisation p = 0.001
-   throughout. On an earlier sample definition the effect within application type was 77.0 (3.4).
+   Buses per district: +4.78 (SE 0.51) on the first reading, +4.30 (0.81) on the last. Randomisation p ≤ 0.001
+   throughout (1,000 draws). On an earlier sample definition the effect within application type was 77.0 (3.4).
 2. **At the draw** (item 6). Delivered: 11 of 369 (3.0%) against 22 of 889 (2.5%); difference 0.4 points (SE 0.8).
-   Buses requested: 6.01 against 5.59 (p = 0.28). Joint covariate test: p = 0.08, randomisation p = 0.49, 34
+   Buses requested: 6.01 against 5.59 (clustered p = 0.28, randomisation p = 0.26). Joint covariate test: p = 0.08, randomisation p = 0.49, 34
    districts dropped for a missing covariate.
 3. **Timing** (item 2). Selected districts with a delivered bus: 3.0% at the draw, 56.4% a year later, 78.3% after
    six quarters, 83.7% after three years. Non-selected: 2.5%, 5.9%, 6.4%, 7.9%.
@@ -62,8 +64,8 @@ rural.
    city. Of all 391 districts selected in 2022, 347 (88.7%) still hold an award; of the 555 the agency counted as
    selected in the 2023 round, 416 (75.0%) do (descriptive; the 2023 count includes later selections).
 6. **Heterogeneity** (item 5). The effect on having a bus does not differ detectably by enrolment third (p = 0.81)
-   or locale (p = 0.18): city 58 (SE 13), suburb 90 (7), town 78 (6), rural 77 (4). Buses per district differ, as
-   district size does (p = 0.001 and 0.006).
+   or locale (p = 0.18): city 58 (SE 13), suburb 90 (7), town 78 (6), rural 77 (4). Buses per district do differ (p = 0.001 by
+   enrolment third, 0.006 by locale), as district size does.
 7. **Cost** (items 7, 8). Federal award per additional delivered bus, on the agency's current awards: **USD 425,000
    (351,000–538,000)**. Upper figures: award at selection 468,000; net obligations in federal spending records
    463,000 (97.8% of winners matched; amounts paid out are not published in usable form). In the agency's table the
@@ -77,7 +79,9 @@ applicant quantities. Not an estimate of health effects.
 * Published health-plus-climate benefit per additional bus, weighted by where the lottery's additional buses went:
   USD 51,000 if the bus replaced was a 2010 model, 116,000 if a 2005 model, against a published extra lifetime cost
   of USD 156,000 (`r65_published_benefit.json`; computed on the earlier 368 / 917 sample). The vintage of the buses
-  scrapped could not be established (model year on file for 44% of selected districts; bar 50%).
+  scrapped could not be established on the field named in advance (model year on file for 44% of selected
+  districts; bar 50%); a broader year field found afterwards covers 61% and would give about USD 78,000–82,000,
+  recorded as exploratory and not adopted.
 * Tailpipe-and-grid CO2 avoided: 7.0 t per bus-year in the central case (3.9–15.2) (`r64c_carbon_cost.json`).
 * **Allocation** (`r70_allocation_rule.json`; re-created independently). 1,930 applications asked for 10,820
   electric buses; 2,333 were awarded. The same 2,333 buses under other rules, published health benefit per bus for
@@ -88,17 +92,19 @@ applicant quantities. Not an estimate of health effects.
   | As run | 17.9% | 21.8% | 38,300 | 1 |
   | Proportional among priority applicants | 15.0% | 22.6% | 36,700 | 0.96 |
   | Proportional among all applicants | 22.2% | 15.5% | 43,000 | 1.12 |
-  | Priority applicants, largest cities first | 44.2% | 0% | 61,100 | 1.60 |
+  | Priority applicants, largest cities first | 44.1% | 0% | 61,100 | 1.60 |
   | All applicants, largest cities first | 100% | 0% | 85,800 | 2.24 |
 
-  * The allocation as run is what a random draw among priority applicants gives: in 2,000 simulated draws the
-    per-bus benefit ranges 33,700–39,700 and 14.5% of draws are at or above the realised one.
-  * Ranking within priority applicants gives 1.60 times the as-run benefit; 1.60–1.79 across bus vintages, the
-    treatment of mixed awards and the source of the priority flag; 1.68 (1.58–1.77) after adjusting for the
-    lottery's additional delivered buses per bus awarded, which does not differ clearly by county class (0.73–1.05).
+  * The allocation as run is consistent with a random draw among priority applicants: in 2,000 simulated draws
+    95% give a per-bus benefit between 33,700 and 39,700, and 14.5% are at or above the realised 38,300.
+  * Ranking within priority applicants gives 1.60 times the as-run health benefit; 1.60–1.79 across bus vintages,
+    the treatment of mixed awards and the source of the priority flag; 1.83 on the valuation's higher-toxicity
+    values; 1.29 when the climate benefit, which is the same for every bus, is added. Adjusted for the lottery's
+    additional delivered buses per bus awarded it is 1.67 on the main sample (1.68, interval 1.58–1.77, on the
+    earlier sample); that adjustment does not differ clearly by county class (0.73–1.05).
   * Its cost: about 259 priority districts served instead of 358; 263 of the priority districts selected as run, all
-    in small-metro, micropolitan and rural counties, would receive nothing. 79% of its buses go to districts
-    flagged high-need and 15% to districts flagged rural.
+    in small-metro, micropolitan and the most rural counties, would receive nothing. 79% of its buses go to
+    districts flagged high-need and 15% to districts flagged rural (flags overlap).
   * Dropping the priority rule altogether gains 12% and lowers the priority share from 93% to 63% (99% and about 66%
     if self-certified districts are counted as priority).
   * Limits: the other rules are expectations with the number of buses held fixed, not dollars, and without the
@@ -112,12 +118,12 @@ applicant quantities. Not an estimate of health effects.
   later federal rounds stayed open; who left the programme; federal awards per additional bus.
 * Modelled and labelled: tonnes, benefit per bus, the allocation comparison.
 * Not claimed: any measured health, attendance or air-quality effect; the effect relative to no federal programme;
-  that funding was full (most awards sit at the cap, and price above the rebate is a stated reason for
+  that funding was full (many awards sit exactly at the cap, and price above the rebate is a stated reason for
   withdrawal); that winning did or did not displace state or local purchases.
 
 ## Threats, with sizes
-* **Outcome measured from two kinds of source.** Winners' buses are well recorded (the agency's table and the
-  adoption data agree for all but 4 districts). Non-selected districts' rebate-round buses are bounded by the
+* **Outcome measured from two kinds of source.** Winners' buses are well recorded (among 365 selected districts on
+  the earlier sample, the agency's table and the adoption data disagree on delivery for 4). Non-selected districts' rebate-round buses are bounded by the
   agency's table (71.6–74.3 points). Their buses under the 2023 grant round, other federal programmes and state
   programmes rest on the adoption data, which lag and omit some (New York: three applicant districts with completed
   state-funded buses and no record). If every bus at any stage were delivered the effect is 63.0.
@@ -134,6 +140,10 @@ applicant quantities. Not an estimate of health effects.
 First: Article about 10%, Analysis about 30%, Brief Communication about 20%. Second: 5%, 15%, 25%, with a field
 journal named as the realistic home on public data alone. Both: a clean randomised result on a delivery count with
 no measured consequence is not an Article here.
+
+## Samples behind the figures
+The by-quarter figure and the award per additional bus are on the main sample. The shares of additional buses by
+county class and the benefit values in the second figure are on the earlier sample (368 / 917).
 
 ## Prior work
 Lotteries under a predecessor programme (2012–2017, no electric buses) were used to study attendance and test

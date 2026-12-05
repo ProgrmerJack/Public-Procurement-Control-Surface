@@ -132,3 +132,8 @@ cap, 51 of them in large central metro counties.
   applicants", because the as-run allocation is within noise of a random draw. That is the point of the sentence,
   not a reason to cut it: the allocation as run is what a random draw yields, and a ranked rule would yield 1.6
   times as much. I keep the claim, reworded that way in the summary.
+* Also computed by the second analyst (in no result file; recorded here): under rule 4, 79% of buses go to
+  districts flagged high-need on the May 2022 list (77% high-need only), 15% to districts flagged rural (13% rural
+  only) and 8% to districts flagged tribal; the agency table's criteria agree with the May-list flags for all 344
+  selectees present in it. With the valuation's higher-toxicity values the rule 4 ratio is 1.83; with climate added
+  (average 2017 bus) it is 1.29.
