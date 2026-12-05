@@ -344,8 +344,9 @@ The stop rule's condition is met for the 2017 fleet average (per bus, by class, 
 * **What it shows (my reading; one study's valuation applied to lottery quantities).** On the published base-case
   values, each additional bus returns 11 to 25 cents of health and climate benefit per federal dollar, and less
   than the published extra cost of an electric bus in every county class except old buses in the largest cities.
-  Three-fifths of the additional buses went to small-metro, micropolitan and rural counties, where the published
-  health benefit per bus is a fifth to a third of the large-city value. The valuation covers ambient fine particles
+  About half (52.6%) of the additional buses went to small-metro, micropolitan and rural counties (39.1% to the
+  last two), where the published health benefit per bus is a fifth to a third of the large-city value.
+  (Corrected 2026-12-05: this line first said "three-fifths", which was my arithmetic slip.) The valuation covers ambient fine particles
   only and leaves out children's exposure on the bus, so it is a floor on health benefit in that respect; the
   replaced buses' true vintage (2010 or older) lies between the two derived cases or older.
 * The federal figure is an outlay for the whole bus and charger, most of which is a transfer to districts; the
@@ -363,3 +364,69 @@ The stop rule's condition is met for the 2017 fleet average (per bus, by class, 
   digits; the eight ratios range 152,727–158,400).
 * Figures: `figures/fig_lottery_by_quarter.png`, `figures/fig_lottery_benefit_by_county.png`
   (`scripts/revival/r64f_lottery_figures.py`).
+
+
+## Desk review of the lottery package (fresh reviewer, 2026-12-05) and what I accept
+**Verdict:** Article decline, about 10% chance of review; Analysis borderline, about 30%; Brief Communication about
+20%. Reason given: a clean first stage on a delivery count, no sustainability outcome measured, benefits borrowed
+from one modelling study.
+
+**Errors and overstatements it found, checked against the files and accepted:**
+1. "Three-fifths" of additional buses in small-town and rural counties is wrong: 52.6% (small metro, micropolitan,
+   non-core) or 39.1% (last two). Corrected above and in the summary.
+2. Priority status is assigned from different sources in the two arms (the May 2022 priority list for selected
+   districts, the waitlist flag for non-selected). The reviewer's symmetric rerun gives 76.0–76.5 points. To be
+   re-run under R66.
+3. "Federal outlay per additional bus" is the award at selection, and includes about USD 75 million awarded to 43
+   selected districts with no bus on record. It is not an outlay. The USD 526,000 figure nets out the non-selected
+   group's later buses but not the federal money that paid for them; it is withdrawn.
+4. "Non-selected districts obtained buses mainly through later federal rounds" is true only of buses on order. Of
+   73 non-selected districts with a bus delivered, 48 have a bus with no federal source on record and 12 a
+   later-round bus.
+5. The 63-point reading is not a floor: in New York, 4 non-selected priority districts hold approved state vouchers
+   and the adoption data show a bus at any stage for 1, which is about 6 points on that reading in that state.
+6. "Alike at the draw" overstates a pre-specified balance test of p = 0.09 with 61 districts dropped for missing
+   covariates.
+7. "Winning did not displace state or local purchases" is a null on the worst-measured variable.
+8. "Every result re-created" is wrong for R54c (no re-creation on record); one checker had seen headline numbers
+   and one reused the waitlist parser.
+9. "Plans committed before each step" is true by minutes on the same day; the bracket, the corrected locale wording
+   and the vintage rule were written after seeing results and must be labelled so.
+10. "In service" should read "recorded as delivered": the adoption data impute operation from delivery and estimate
+    some stage dates; the inspector general counted 6% of recipients closed out by June 2024 and 71% by October 2025.
+11. Benefits per federal dollar divide external benefits by a gross transfer; the mileage-consistent range
+    (0.08–0.18) was in the plan and not in the summary.
+
+**Design gaps it found, accepted:** the selectee list is after the agency's eligibility review and the waitlist is
+before it; roughly 60 applications appear on neither list; the number of buses requested was never
+balance-tested (reviewer's run: 5.99 against 5.65, p = 0.32); county shares have no uncertainty.
+
+**Where I do not simply follow it.** It ranks the benefit calculation as the weakest leg and would drop it from the
+headline. I agree it must not lead, but I keep it as a labelled second-order result: without it the paper says
+nothing about whether the buses are worth having, and the reviewer's own first weakness is that no consequence is
+shown. Its proposed framing (full subsidy, near-total additionality, incomplete take-up) is the stronger honest
+one and I adopt it.
+
+## R66, specified 2026-12-05 before running: repairs that need only files on disk
+1. **Symmetric priority rule.** Re-estimate the two headline differences (delivered or operating; any stage; shares
+   and buses) with priority assigned to both arms from (i) the May 2022 priority list and (ii) the agency's own flag
+   on each list. Report N by arm under each.
+2. **Balance on buses requested**, same estimator, with randomisation p.
+3. **Applications on neither list.** Count them from the public totals in the notes; bound the delivered-or-operating
+   effect assuming all were selected priority applicants with no bus.
+4. **Cost, relabelled.** (a) award at selection per additional bus (as now, labelled); (b) the same with awards to
+   selected districts that have no 2022-round bus at any stage removed from the numerator (labelled a proxy for
+   funds not spent); (c) the inspector general's programme totals quoted beside them. The any-stage dollar figure is
+   dropped.
+5. **Uncertainty on the county shares and on benefit per additional bus**: 2,000 bootstrap draws of districts within
+   state and arm; 2.5th and 97.5th percentiles.
+6. **Vintage of the buses eligible for replacement** from the bus-level fleet file on disk: among diesel buses of
+   model year 2010 or older in selected districts, the share of model year 2006 or older. Rule fixed now: a bus of
+   2006 or older takes the published 2005 value, 2007–2010 the 2010 value (particulate filters became standard with
+   the 2007 rule). If the file does not give model year by district for at least half of selected districts, report
+   coverage only and keep the bracket.
+7. **Outcome data against state records, by arm, counts only, in the New York format**, for each state file on disk
+   that names districts (Massachusetts, Florida, California).
+8. **R54c re-created** by the checker from raw files.
+Nothing here changes the estimand. No result in this list can add a claim; each can only narrow, widen or relabel
+an existing one.

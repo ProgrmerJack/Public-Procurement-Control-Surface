@@ -1,6 +1,7 @@
 # A national lottery shows what full public funding of electric school buses delivers
 
-Working summary for desk review, 2026-12-05. Every number is in `results/revival/` (files named below). Modelled
+Working summary for desk review, 2026-12-05. **Under repair after desk review (see the end of
+`results/revival/R64_LOTTERY_PAPER_PLAN.md`); several statements below are being corrected.** Every number is in `results/revival/` (files named below). Modelled
 quantities are marked. Plans were committed before each step (`results/revival/R54_SCHOOL_BUS_LOTTERY_PLAN.md`,
 `R64_LOTTERY_PAPER_PLAN.md`).
 
@@ -12,8 +13,8 @@ districts. Three years on, 84% of selected districts had an electric bus in serv
 districts; counting buses still on order, 85% against 23%. Selected and non-selected districts were alike at the
 draw. Non-selected districts that obtained buses did so mainly through later federal rounds, not state or local
 money. Each additional bus cost the federal government about USD 460,000–530,000. Using published valuations, the
-additional buses return 11–25 cents of health and climate benefit per federal dollar, because three-fifths of them
-went to small-town and rural counties where few people breathe the exhaust. One in six of the smallest winning
+additional buses return 11–25 cents of health and climate benefit per federal dollar, because about half of them
+went to small-city and rural counties where few people breathe the exhaust. One in six of the smallest winning
 districts had no bus from the round three years on.
 
 ## Design
