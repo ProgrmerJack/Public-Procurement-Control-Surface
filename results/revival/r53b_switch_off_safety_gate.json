@@ -1,0 +1,554 @@
+{
+ "script": "scripts/revival/r53b_switch_off_safety_gate.py",
+ "seed": 45,
+ "n_permutations": 8,
+ "labels": "all numbers are FILE (computed from files on disk in this run)",
+ "bands": {
+  "night": "0:00-4:59",
+  "evening": "18:00-21:59",
+  "day": "6:00-17:59"
+ },
+ "window": "2014Q1-2019Q4 (24 quarters)",
+ "placebo_date": "own detected month minus 48 months (2018-01..2019-12 for treated)",
+ "frame_info": {
+  "pop_range_5_95_of_treated": [
+   163.0,
+   10386.799999999997
+  ],
+  "tercile_cutpoints_pooled_T_and_C": [
+   529.0,
+   1439.0
+  ],
+  "treated_without_population": 0,
+  "never_without_population": 4,
+  "never_classifiable_all": 10234,
+  "pre2022_classifiable_all": 6022,
+  "pre2022_in_pop_range": 5487,
+  "pre2022_with_usable_window": 5487
+ },
+ "samples": {
+  "treated": {
+   "n_communes": 6153,
+   "n_departements": 96,
+   "population_2021": {
+    "n": 6153,
+    "min": 24.0,
+    "p5": 163.0,
+    "p25": 487.0,
+    "median": 1085.0,
+    "p75": 2748.0,
+    "p95": 10386.799999999997,
+    "max": 175057.0,
+    "mean": 2887.4661140906874,
+    "total": 17766579.0,
+    "n_by_tercile": {
+     "0": 1706,
+     "1": 1911,
+     "2": 2536
+    }
+   },
+   "builtup_injury_accidents_2014_2019": {
+    "night": 1654,
+    "evening": 7946,
+    "day": 23760
+   },
+   "builtup_killed_or_hospitalised_victims_2014_2019": {
+    "night": 1005,
+    "evening": 3872,
+    "day": 11243
+   },
+   "n_communes_with_any_accident_in_three_bands": 3180,
+   "n_communes_with_night_accident": 752,
+   "n_communes_with_evening_accident": 1706,
+   "n_communes_with_day_accident": 2765
+  },
+  "comparison": {
+   "n_communes": 8518,
+   "n_departements": 100,
+   "population_2021": {
+    "n": 8518,
+    "min": 163.0,
+    "p5": 201.0,
+    "p25": 377.25,
+    "median": 731.0,
+    "p75": 1579.75,
+    "p95": 5253.899999999998,
+    "max": 10343.0,
+    "mean": 1391.5456679971824,
+    "total": 11853186.0,
+    "n_by_tercile": {
+     "0": 3189,
+     "1": 2976,
+     "2": 2353
+    }
+   },
+   "builtup_injury_accidents_2014_2019": {
+    "night": 808,
+    "evening": 3084,
+    "day": 9447
+   },
+   "builtup_killed_or_hospitalised_victims_2014_2019": {
+    "night": 591,
+    "evening": 1871,
+    "day": 5491
+   },
+   "n_communes_with_any_accident_in_three_bands": 3440,
+   "n_communes_with_night_accident": 598,
+   "n_communes_with_evening_accident": 1525,
+   "n_communes_with_day_accident": 2849
+  },
+  "comparison_by_class": {
+   "X": 6128,
+   "R": 1896,
+   "D": 468,
+   "DR": 26
+  },
+  "treated_by_class": {
+   "E": 4958,
+   "ER": 804,
+   "AE": 206,
+   "DE": 124,
+   "AER": 37,
+   "DER": 17,
+   "ADE": 6,
+   "ADER": 1
+  },
+  "treated_placebo_month_distribution": {
+   "2018-01": 26,
+   "2018-02": 51,
+   "2018-03": 33,
+   "2018-04": 63,
+   "2018-05": 56,
+   "2018-06": 156,
+   "2018-07": 207,
+   "2018-08": 201,
+   "2018-09": 281,
+   "2018-10": 780,
+   "2018-11": 1511,
+   "2018-12": 712,
+   "2019-01": 497,
+   "2019-02": 342,
+   "2019-03": 197,
+   "2019-04": 187,
+   "2019-05": 103,
+   "2019-06": 61,
+   "2019-07": 111,
+   "2019-08": 82,
+   "2019-09": 134,
+   "2019-10": 123,
+   "2019-11": 165,
+   "2019-12": 74
+  },
+  "arithmetic_for_later_estimate": {
+   "n_treated_communes": 6153,
+   "n_treated_with_ge1_night_accident_2014_2019": 752,
+   "night_accidents_2014_2019_treated": 1654.0,
+   "mean_night_accidents_per_treated_commune_year": 0.044801993607454356,
+   "mean_night_accidents_per_treated_commune_year_among_communes_with_ge1": 0.36657801418439717,
+   "mean_night_kh_victims_per_treated_commune_year": 0.02722249309280026
+  },
+  "variant_added_pre2022_switchers": {
+   "n_communes_in_pop_range": 5487,
+   "n_with_usable_window": 5487,
+   "n_with_window_shorter_than_24_quarters": 4278,
+   "n_with_both_unexposed_and_exposed_quarters_in_window": 2741,
+   "builtup_accidents_in_own_window": {
+    "night": 292,
+    "evening": 1075,
+    "day": 3292
+   },
+   "population_2021": {
+    "n": 5487,
+    "min": 163.0,
+    "p5": 214.0,
+    "p25": 418.0,
+    "median": 773.0,
+    "p75": 1591.0,
+    "p95": 4684.2999999999965,
+    "max": 10266.0,
+    "mean": 1360.0282485875707,
+    "total": 7462475.0,
+    "n_by_tercile": {
+     "0": 1865,
+     "1": 2113,
+     "2": 1509
+    }
+   }
+  }
+ },
+ "randomisation_cells": {
+  "main": {
+   "n_cells_with_treated": 271,
+   "n_cells_total": 286,
+   "treated_per_cell": {
+    "min": 1,
+    "median": 17.0,
+    "max": 150
+   },
+   "cell_size": {
+    "min": 3,
+    "median": 44.0,
+    "max": 223
+   },
+   "cells_where_all_communes_treated": 2
+  },
+  "variant_with_pre2022": {
+   "n_cells_with_treated": 279,
+   "n_cells_total": 287,
+   "treated_per_cell": {
+    "min": 1,
+    "median": 35.0,
+    "max": 200
+   },
+   "cell_size": {
+    "min": 1,
+    "median": 59.0,
+    "max": 273
+   },
+   "cells_where_all_communes_treated": 3
+  },
+  "method": "within departement x tercile cell: same number of treated; treated placebo dates of the cell re-assigned at random to the newly drawn treated communes; communes keep their own data windows"
+ },
+ "specs": {
+  "night_accidents": {
+   "sample": "main",
+   "treated_band": "night",
+   "outcome": "injury_accidents",
+   "n_communes": 14671,
+   "n_treated": 6153,
+   "n_rows_commune_band": 10195,
+   "n_obs_pyfixest": 244680,
+   "n_classes_collapsed": 1138,
+   "outcome_total_in_estimation_rows": 46699.0,
+   "outcome_total_in_treated_band_treated_communes": 1654.0,
+   "coef_log_points": 0.11914057031750751,
+   "own_solver_coef": 0.1191405703925987,
+   "se_clustered_departement": 0.11164637162259788,
+   "n_clusters": 100,
+   "ci95_clustered_normal": [
+    -0.09968631806278434,
+    0.33796745869779937
+   ],
+   "pct_change_equivalent": 12.652826359446184,
+   "solver_iterations": 109,
+   "randomisation": {
+    "n_draws": 8,
+    "p2.5": -0.023435062474189566,
+    "p97.5": 0.14680129416888785,
+    "centre_midpoint_of_interval": 0.06168311584734914,
+    "mean": 0.03634201508208553,
+    "median": 0.02884201656894321,
+    "sd": 0.06003827355344885,
+    "half_width": 0.0851181783215387,
+    "placebo_estimate_inside_interval": true,
+    "two_sided_rand_p_about_mean": 0.2222222222222222
+   },
+   "randomisation_draws_first_20": [
+    0.04987025496865114,
+    0.007565898603174218,
+    0.1667149879615603,
+    0.05292245200343178,
+    -0.024201998340055587,
+    0.0317458746575643,
+    -0.019819507677964043,
+    0.02593815848032212
+   ]
+  },
+  "evening_accidents_pseudo_treated": {
+   "sample": "main",
+   "treated_band": "evening",
+   "outcome": "injury_accidents",
+   "n_communes": 14671,
+   "n_treated": 6153,
+   "n_rows_commune_band": 10195,
+   "n_obs_pyfixest": 244680,
+   "n_classes_collapsed": 1548,
+   "outcome_total_in_estimation_rows": 46699.0,
+   "outcome_total_in_treated_band_treated_communes": 7946.0,
+   "coef_log_points": -0.096614969828623,
+   "own_solver_coef": -0.0966149698232226,
+   "se_clustered_departement": 0.059312418382920395,
+   "n_clusters": 100,
+   "ci95_clustered_normal": [
+    -0.21286730985914698,
+    0.01963737020190097
+   ],
+   "pct_change_equivalent": -9.209449014172984,
+   "solver_iterations": 98,
+   "randomisation": {
+    "n_draws": 8,
+    "p2.5": -0.11161439776246967,
+    "p97.5": 0.01835500354996132,
+    "centre_midpoint_of_interval": -0.04662969710625418,
+    "mean": -0.03445672590379002,
+    "median": -0.021628547760371975,
+    "sd": 0.04780307149382205,
+    "half_width": 0.0649847006562155,
+    "placebo_estimate_inside_interval": true,
+    "two_sided_rand_p_about_mean": 0.2222222222222222
+   },
+   "randomisation_draws_first_20": [
+    -0.09514300385623935,
+    -0.020657650154312764,
+    0.019327985666506127,
+    -0.018523178949181332,
+    0.013768087857678659,
+    -0.022599445366431187,
+    -0.1151083298031852,
+    -0.03671827262515516
+   ]
+  },
+  "info_night_killed_or_hospitalised": {
+   "sample": "main",
+   "treated_band": "night",
+   "outcome": "killed_or_hospitalised_victims",
+   "n_communes": 14671,
+   "n_treated": 6153,
+   "n_rows_commune_band": 8650,
+   "n_obs_pyfixest": 207600,
+   "n_classes_collapsed": 1057,
+   "outcome_total_in_estimation_rows": 24073.0,
+   "outcome_total_in_treated_band_treated_communes": 1005.0,
+   "coef_log_points": 0.20883471784580415,
+   "own_solver_coef": 0.20883471784389343,
+   "se_clustered_departement": 0.14917018452292485,
+   "n_clusters": 100,
+   "ci95_clustered_normal": [
+    -0.08353884381912857,
+    0.5012082795107369
+   ],
+   "pct_change_equivalent": 23.22413141991261,
+   "solver_iterations": 104,
+   "randomisation": {
+    "n_draws": 8,
+    "p2.5": -0.02669970431227911,
+    "p97.5": 0.2457137455902393,
+    "centre_midpoint_of_interval": 0.1095070206389801,
+    "mean": 0.12525234917032532,
+    "median": 0.11487730879940558,
+    "sd": 0.09995763383561122,
+    "half_width": 0.1362067249512592,
+    "placebo_estimate_inside_interval": true,
+    "two_sided_rand_p_about_mean": 0.6666666666666666
+   },
+   "randomisation_draws_first_20": [
+    0.11951380509504231,
+    -0.04108029333127926,
+    0.2515355092492808,
+    0.21824909409833376,
+    0.21826828834047224,
+    0.08419707634397658,
+    0.04109450106300729,
+    0.11024081250376885
+   ]
+  },
+  "info_evening_killed_or_hospitalised_pseudo_treated": {
+   "sample": "main",
+   "treated_band": "evening",
+   "outcome": "killed_or_hospitalised_victims",
+   "n_communes": 14671,
+   "n_treated": 6153,
+   "n_rows_commune_band": 8650,
+   "n_obs_pyfixest": 207600,
+   "n_classes_collapsed": 1419,
+   "outcome_total_in_estimation_rows": 24073.0,
+   "outcome_total_in_treated_band_treated_communes": 3872.0,
+   "coef_log_points": -0.06946362729435812,
+   "own_solver_coef": -0.0694636272931124,
+   "se_clustered_departement": 0.07816197902802655,
+   "n_clusters": 100,
+   "ci95_clustered_normal": [
+    -0.22266110618929014,
+    0.0837338516005739
+   ],
+   "pct_change_equivalent": -6.710593535132517,
+   "solver_iterations": 80,
+   "randomisation": {
+    "n_draws": 8,
+    "p2.5": -0.1313633570657573,
+    "p97.5": 0.08028761537447358,
+    "centre_midpoint_of_interval": -0.02553787084564186,
+    "mean": -0.020521084658019682,
+    "median": -0.021869161359403623,
+    "sd": 0.08196704510286443,
+    "half_width": 0.10582548622011545,
+    "placebo_estimate_inside_interval": true,
+    "two_sided_rand_p_about_mean": 0.5555555555555556
+   },
+   "randomisation_draws_first_20": [
+    -0.0402645527924679,
+    -0.12644524261469978,
+    0.08062743492878383,
+    0.07868560890415385,
+    0.023726217938163357,
+    -0.003473769926339346,
+    -0.13240659346446648,
+    -0.044617780237285
+   ]
+  },
+  "info_variant_night_accidents": {
+   "sample": "variant",
+   "treated_band": "night",
+   "outcome": "injury_accidents",
+   "n_communes": 20158,
+   "n_treated": 11640,
+   "n_rows_commune_band": 12496,
+   "n_obs_pyfixest": 285890,
+   "n_classes_collapsed": 2538,
+   "outcome_total_in_estimation_rows": 51358.0,
+   "outcome_total_in_treated_band_treated_communes": 1946.0,
+   "coef_log_points": 0.08891622396117661,
+   "own_solver_coef": 0.08891622427893496,
+   "se_clustered_departement": 0.102070615679139,
+   "n_clusters": 100,
+   "ci95_clustered_normal": [
+    -0.11114218276993583,
+    0.28897463069228907
+   ],
+   "pct_change_equivalent": 9.298908619457373,
+   "solver_iterations": 131,
+   "randomisation": {
+    "n_draws": 8,
+    "p2.5": -0.2468988249226099,
+    "p97.5": 0.16223262972470395,
+    "centre_midpoint_of_interval": -0.04233309759895297,
+    "mean": -0.024303639086626763,
+    "median": -0.04446048680271105,
+    "sd": 0.14010750855452603,
+    "half_width": 0.2045657273236569,
+    "placebo_estimate_inside_interval": true,
+    "two_sided_rand_p_about_mean": 0.4444444444444444
+   },
+   "randomisation_draws_first_20": [
+    -0.09983874062055595,
+    -0.05507810000278081,
+    -0.2780933882594092,
+    0.1725864626966855,
+    0.1134217028567909,
+    0.056099302785339276,
+    -0.06968347854644254,
+    -0.033842873602641294
+   ]
+  },
+  "info_variant_evening_accidents_pseudo_treated": {
+   "sample": "variant",
+   "treated_band": "evening",
+   "outcome": "injury_accidents",
+   "n_communes": 20158,
+   "n_treated": 11640,
+   "n_rows_commune_band": 12496,
+   "n_obs_pyfixest": 285890,
+   "n_classes_collapsed": 3100,
+   "outcome_total_in_estimation_rows": 51358.0,
+   "outcome_total_in_treated_band_treated_communes": 9021.0,
+   "coef_log_points": -0.08845280561687205,
+   "own_solver_coef": -0.08845280561415231,
+   "se_clustered_departement": 0.0536776475595294,
+   "n_clusters": 100,
+   "ci95_clustered_normal": [
+    -0.19366099483354965,
+    0.016755383599805565
+   ],
+   "pct_change_equivalent": -8.46536910789683,
+   "solver_iterations": 115,
+   "randomisation": {
+    "n_draws": 8,
+    "p2.5": -0.10118461953173244,
+    "p97.5": 0.08379819569204565,
+    "centre_midpoint_of_interval": -0.008693211919843395,
+    "mean": 0.006666962432596827,
+    "median": 0.01913718924748469,
+    "sd": 0.06242433060324923,
+    "half_width": 0.09249140761188904,
+    "placebo_estimate_inside_interval": true,
+    "two_sided_rand_p_about_mean": 0.2222222222222222
+   },
+   "randomisation_draws_first_20": [
+    -0.11137984293691737,
+    0.03995599329597242,
+    -0.05312142347871776,
+    0.03545242777873851,
+    0.023042673836001625,
+    0.015231704658967758,
+    0.01105610950036525,
+    0.0930980568063642
+   ]
+  },
+  "info_variant_night_killed_or_hospitalised": {
+   "sample": "variant",
+   "treated_band": "night",
+   "outcome": "killed_or_hospitalised_victims",
+   "n_communes": 20158,
+   "n_treated": 11640,
+   "n_rows_commune_band": 10595,
+   "n_obs_pyfixest": 242542,
+   "n_classes_collapsed": 2267,
+   "outcome_total_in_estimation_rows": 27268.0,
+   "outcome_total_in_treated_band_treated_communes": 1251.0,
+   "coef_log_points": 0.10506393766688484,
+   "own_solver_coef": 0.1050639376641931,
+   "se_clustered_departement": 0.12346142702192123,
+   "n_clusters": 100,
+   "ci95_clustered_normal": [
+    -0.13692045929608077,
+    0.34704833462985046
+   ],
+   "pct_change_equivalent": 11.07816288710705,
+   "solver_iterations": 129,
+   "randomisation": {
+    "n_draws": 8,
+    "p2.5": -0.23671763597925105,
+    "p97.5": 0.18037397772998606,
+    "centre_midpoint_of_interval": -0.028171829124632494,
+    "mean": -0.018443848378565282,
+    "median": -0.04588367790597119,
+    "sd": 0.14867808455631257,
+    "half_width": 0.20854580685461854,
+    "placebo_estimate_inside_interval": true,
+    "two_sided_rand_p_about_mean": 0.5555555555555556
+   },
+   "randomisation_draws_first_20": [
+    -0.051040674227631457,
+    -0.04072668158431093,
+    -0.25569518780043826,
+    0.18756792309031894,
+    0.1464596638884167,
+    0.07516901871613872,
+    -0.14725203453651128,
+    -0.0620328145745047
+   ]
+  }
+ },
+ "gate": {
+  "bar_i_randomisation_interval_centred_within_0.03_of_zero": {
+   "judged_on": {
+    "centre_midpoint": 0.06168311584734914,
+    "mean": 0.03634201508208553,
+    "median": 0.02884201656894321
+   },
+   "result": "FAIL"
+  },
+  "bar_ii_placebo_estimate_inside_interval_night": {
+   "judged_on": {
+    "estimate": 0.11914057031750751,
+    "p2.5": -0.023435062474189566,
+    "p97.5": 0.14680129416888785
+   },
+   "result": "PASS"
+  },
+  "bar_iii_half_width_le_0.10_night_accidents": {
+   "judged_on": 0.0851181783215387,
+   "result": "PASS"
+  },
+  "bar_iv_evening_pseudo_treated_inside_own_interval": {
+   "judged_on": {
+    "estimate": -0.096614969828623,
+    "p2.5": -0.11161439776246967,
+    "p97.5": 0.01835500354996132
+   },
+   "result": "PASS"
+  },
+  "all_four_pass": false
+ },
+ "runtime_seconds": 20.69256329536438
+}

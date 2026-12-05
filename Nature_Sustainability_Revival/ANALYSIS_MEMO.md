@@ -1184,3 +1184,22 @@ Its one assumption: the first layer counts in-force tools only (all listed tools
   * protocol and amendments are one day apart, so "pre-specified" means hours.
 * Note on the three reviews so far (35–40%, 30%, 15%): different reviewers, and each package disclosed more
   weaknesses than the last. Read them as a 15–30% band, not a trend.
+
+## R47–R54 — Direction search for an outcome result (2026-12-05)
+Report: `reports/Directions for a procurement Article.md` (five unseeded researchers; 16 ranked directions). Each
+direction below was gated on pre-rule or outcome-masked data before any estimate. Plans and results are in
+`results/revival/R49…R54_*.md`; every failure is in `FAILURES.md` with what would lift it.
+| Direction | Outcome |
+|---|---|
+| R47 Italian waste re-tendering → recycling | Gate failed (695 municipalities matched; biased placebo). Parked: needs the regulator's operator registry. |
+| R48 France's pesticide ban for public bodies → streams | Parked: public use was 0.4% of tonnage; expected effect near the detection limit. |
+| R49 Street-light switch-off × tariff eligibility | Gate passed; estimate refuted by its placebo line (+7.1 vs +6.8 points) and local test (+0.4, SE 2.5). |
+| R50 Same question, contract-renewal timing | Outcome-blind phase failed all four stop rules (contract date for 2.9% of communes). |
+| R51 Same question, realised price | Outcome-blind phase failed (metered data exclude street lighting). Limit now treated as real. |
+| R52 EU wastewater upgrades → river quality | Phase 1 incomplete: EEA servers down; retry scheduled. Prior-work search found no European comparison design. |
+| R53 Switch-off → night road casualties | First gate failed in substance (placebo +0.15; badly worded bar). Redesigned gate R53b running. |
+| R54 US electric school-bus lottery (2022) | **Clean result**, independently re-created: about 80% of selected districts have electric buses in service against 8% of losers; no crowding out of other funds. Delivery only. |
+Pattern across failures (about 40 in the log): the link from a purchase to the physical thing bought is not public;
+public buyers are a small share of the pressure; binding rules above practice are rare and uniform; few treated
+units survive matching. The two designs that worked (Norwegian ferries, the bus lottery) have a sole public buyer,
+an asset tracked by an outside system, and timing set by contract expiry or by lottery.

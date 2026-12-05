@@ -41,3 +41,35 @@ for winners and for losers, and through which funds did losers obtain theirs?
   overstate the gap. Reported with that caveat; no correction is attempted.
 * Buses in service are a delivery measure. No claim is made about emissions, health or attendance.
 * The earlier lottery paper in this journal was published as an Analysis.
+
+## Result (2026-12-05; `results/revival/r54_school_bus_lottery.json`), with the checker's independent re-creation
+* Run as specified. Balance within state not rejected (joint p = 0.25; randomisation p = 0.66). An independent agent
+  re-created every number from the raw files with its own code: all match to four decimals.
+* Prioritised applicants, end of 2025:
+
+| | Winners that proceeded (326) | Losers (917) |
+|---|---|---|
+| Share with an electric bus delivered or operating | 99% | 8.0% |
+| Buses delivered or operating per district | 6.26 | 0.47 |
+| Share with any bus committed, any source | 100% (by construction) | 22.8% |
+
+* Difference in buses delivered or operating: 5.76 per district (SE 0.59). Buses not funded by the 2022 round:
+  no difference (−0.07 delivered or operating; −0.34 committed, SE 0.46).
+* Losers: 708 of 917 have no electric bus committed from any source. 16.9% hold a commitment from a later federal
+  round. Strictly non-federal buses are operating in 5.2% of losing districts.
+* **Corrections from the checker, all accepted:**
+  * Winners here are those who went through with the purchase. Adding the withdrawn selectees (about 54 prioritised
+    districts found by approximate name match, since the agency's selectee list has no IDs) lowers the difference in
+    operating buses from 4.97 to about 4.2 per selected district, and the share of selected districts with a bus in
+    service from 93% to about 80%. The intention-to-treat figures are therefore about 4.2 buses and 80%.
+  * "Operating" is imputed from delivery for this programme's buses in the dataset, so "delivered or operating" is
+    the measure to quote.
+  * The dataset is compiled from news searches and announcements and says it may omit buses; non-federal buses are
+    probably undercounted in both groups.
+  * The earlier "state, local or other" bucket included other federal programmes.
+  * Eight districts hold 2022-round buses but appear on neither list, and bus counts disagree with the selectee list
+    for 14 of 319 matched districts. The balance test is sensitive to one district with 69 earlier buses.
+* What can be said: three years after the lottery, about four in five selected districts had electric buses in
+  service and about nine in ten losing districts had none; winners did not reduce purchases from other funds.
+* What cannot be said: anything about emissions, health or attendance; and the exact intention-to-treat effect
+  until the selectee list is matched to district IDs exactly.
