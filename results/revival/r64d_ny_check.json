@@ -1,0 +1,846 @@
+{
+ "plan": "results/revival/R64_LOTTERY_PAPER_PLAN.md (section R64d)",
+ "run_date": "2026-12-05",
+ "label": "counts only; bounds the outcome-data undercount for one state; no estimate or test",
+ "name_normalisation_rules": [
+  "1. Unicode NFKD, drop non-ASCII marks, lower case.",
+  "2. '&' -> 'and'; delete '.' and apostrophes without leaving a space; every other non-alphanumeric character (hyphen, comma, slash, parentheses) -> one space; collapse whitespace.",
+  "3. Repeatedly delete from the END of the name any of these word sequences (longest first): union free school district; central school district; city school district; free school district; school district; public schools; central school; union free; enlarged; schools; school; district; central; city; csd; ufsd; cusd; cs; sd. Stop when none applies or only one word would remain.",
+  "4. Delete from the START the same sequences when immediately followed by 'of' (e.g. 'csd of X', 'enlarged csd of X'), and a leading 'enlarged' or 'town of'.",
+  "5. Compare the resulting strings for exact equality. No fuzzy matching, no abbreviation expansion (e.g. 'S.GLENS FALLS' stays 'sglens falls'), no containment matching."
+ ],
+ "applicants_new_york": {
+  "waitlisted_not_selected": 91,
+  "selected_matched_exact": 22,
+  "selected_rows_not_assigned_to_an_id": 0,
+  "selected_rows_not_assigned_detail": [],
+  "note": "Selectees with an ambiguous or missing ID (6 nationally) are not placed in an arm; New York rows among them are listed. Waitlisted districts later pulled from the waitlist stay 'not selected' (lottery-time status, as in r54b)."
+ },
+ "ccd_name_universe": {
+  "ny_lea_rows": 1100,
+  "applicant_ids_not_in_ccd_ny_directory": []
+ },
+ "voucher_list": {
+  "file": "NYSBIP School Bus Projects: Beginning 2023 (NYSERDA, data.ny.gov 7nqt-yksu); reporting period 11/30/2026",
+  "rows_buses": 461,
+  "closed_rows_without_closing_date": 10,
+  "distinct_names": 84,
+  "approved_by_2025-12-31_definition": "bus row with Date Project Approved <= 2025-12-31 (status Approved or Closed)",
+  "completed_by_2025-12-31_definition": "bus row with Status = Closed and Date Closed <= 2025-12-31",
+  "buses_approved_by_cutoff": 409,
+  "names_approved_by_cutoff": 67,
+  "buses_completed_by_cutoff": 45,
+  "names_completed_by_cutoff": 18,
+  "check_against_notes_(409 buses/67 names approved; 45 buses/18 names completed)": [
+   409,
+   67,
+   45,
+   18
+  ]
+ },
+ "name_matching": {
+  "voucher_names_total": 84,
+  "matched_to_exactly_one_ny_lea": 73,
+  "matched_and_2022_applicant": 25,
+  "matched_but_not_a_2022_applicant": 48,
+  "ambiguous_more_than_one_ny_lea": 0,
+  "unmatched_no_ny_lea_with_same_normalised_name": 11,
+  "ambiguous_names_NOT_ASSIGNED": [],
+  "unmatched_names_NOT_ASSIGNED": [
+   {
+    "voucher_name": "BURNT HILLS School District",
+    "normalised": "burnt hills",
+    "buses_all_dates": 2,
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "EVANS-BRANT School District",
+    "normalised": "evans brant",
+    "buses_all_dates": 14,
+    "buses_approved_by_cutoff": 14,
+    "buses_completed_by_cutoff": 1
+   },
+   {
+    "voucher_name": "GEORGETOWN-S.OTSELIC School District",
+    "normalised": "georgetown sotselic",
+    "buses_all_dates": 1,
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "Jefferson-Lewis BOCES School District",
+    "normalised": "jefferson lewis boces",
+    "buses_all_dates": 1,
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 1
+   },
+   {
+    "voucher_name": "KENMORE School District",
+    "normalised": "kenmore",
+    "buses_all_dates": 2,
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "NYC School District",
+    "normalised": "nyc",
+    "buses_all_dates": 126,
+    "buses_approved_by_cutoff": 125,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "Nassau County BOCES School District",
+    "normalised": "nassau county boces",
+    "buses_all_dates": 1,
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "PINE VALLEY School District",
+    "normalised": "pine valley",
+    "buses_all_dates": 9,
+    "buses_approved_by_cutoff": 9,
+    "buses_completed_by_cutoff": 9
+   },
+   {
+    "voucher_name": "S.GLENS FALLS School District",
+    "normalised": "sglens falls",
+    "buses_all_dates": 6,
+    "buses_approved_by_cutoff": 6,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "SPRINGVILLE-GRIFFITH School District",
+    "normalised": "springville griffith",
+    "buses_all_dates": 2,
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "TARRYTOWN School District",
+    "normalised": "tarrytown",
+    "buses_all_dates": 5,
+    "buses_approved_by_cutoff": 5,
+    "buses_completed_by_cutoff": 0
+   }
+  ],
+  "unmatched_or_ambiguous_names_count": 11,
+  "unmatched_or_ambiguous_names_with_approved_bus_by_cutoff": 10,
+  "unmatched_or_ambiguous_names_with_completed_bus_by_cutoff": 3,
+  "matched_not_applicant_names": [
+   {
+    "voucher_name": "ARLINGTON School District",
+    "leaid": "3603270",
+    "ccd_name": "ARLINGTON CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 1
+   },
+   {
+    "voucher_name": "BALLSTON SPA School District",
+    "leaid": "3603930",
+    "ccd_name": "BALLSTON SPA CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "BEACON School District",
+    "leaid": "3604140",
+    "ccd_name": "BEACON CITY SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "Buffalo School District",
+    "leaid": "3605850",
+    "ccd_name": "BUFFALO CITY SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 25,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "CANANDAIGUA CITY School District",
+    "leaid": "3606330",
+    "ccd_name": "CANANDAIGUA CITY SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "CASSADAGA VALLEY School District",
+    "leaid": "3606660",
+    "ccd_name": "CASSADAGA VALLEY CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 6,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "COOPERSTOWN School District",
+    "leaid": "3608250",
+    "ccd_name": "COOPERSTOWN CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "COPIAGUE School District",
+    "leaid": "3608310",
+    "ccd_name": "COPIAGUE UNION FREE SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 10,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "CORNWALL School District",
+    "leaid": "3608430",
+    "ccd_name": "CORNWALL CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 10,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "Canandaigua School District",
+    "leaid": "3606330",
+    "ccd_name": "CANANDAIGUA CITY SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "DANSVILLE School District",
+    "leaid": "3608790",
+    "ccd_name": "DANSVILLE CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "EAST GREENBUSH School District",
+    "leaid": "3609630",
+    "ccd_name": "EAST GREENBUSH CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "ELMIRA CITY School District",
+    "leaid": "3610560",
+    "ccd_name": "ELMIRA CITY SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "Enlarged CSD of Middletown",
+    "leaid": "3619320",
+    "ccd_name": "MIDDLETOWN CITY SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 10,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "FAIRPORT School District",
+    "leaid": "3610890",
+    "ccd_name": "FAIRPORT CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "FONDA-FULTONVILLE School District",
+    "leaid": "3611190",
+    "ccd_name": "FONDA-FULTONVILLE CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 3,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "FRONTIER School District",
+    "leaid": "3611670",
+    "ccd_name": "FRONTIER CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "GALWAY CENTRAL SCHOOL DISTRICT",
+    "leaid": "3611730",
+    "ccd_name": "GALWAY CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "GATES-CHILI School District",
+    "leaid": "3611880",
+    "ccd_name": "GATES CHILI CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 10,
+    "buses_completed_by_cutoff": 1
+   },
+   {
+    "voucher_name": "GOSHEN School District",
+    "leaid": "3612330",
+    "ccd_name": "GOSHEN CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 2
+   },
+   {
+    "voucher_name": "GOUVERNEUR School District",
+    "leaid": "3612360",
+    "ccd_name": "GOUVERNEUR CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "GUILDERLAND School District",
+    "leaid": "3613080",
+    "ccd_name": "GUILDERLAND CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 7,
+    "buses_completed_by_cutoff": 2
+   },
+   {
+    "voucher_name": "Gouverneur Central School District",
+    "leaid": "3612360",
+    "ccd_name": "GOUVERNEUR CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "HENDRICK HUDSON School District",
+    "leaid": "3614190",
+    "ccd_name": "HENDRICK HUDSON CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "HYDE PARK School District",
+    "leaid": "3615180",
+    "ccd_name": "HYDE PARK CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 2
+   },
+   {
+    "voucher_name": "JAMESTOWN School District",
+    "leaid": "3615630",
+    "ccd_name": "JAMESTOWN CITY SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 2
+   },
+   {
+    "voucher_name": "JERICHO School District",
+    "leaid": "3615810",
+    "ccd_name": "JERICHO UNION FREE SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 6,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "JOHNSTOWN School District",
+    "leaid": "3615980",
+    "ccd_name": "JOHNSTOWN CITY SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 3,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "KATONAH LEWISBORO School District",
+    "leaid": "3616080",
+    "ccd_name": "KATONAH-LEWISBORO UNION FREE SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 6,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "KINGS PARK School District",
+    "leaid": "3616260",
+    "ccd_name": "KINGS PARK CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 4,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "LAKE GEORGE School District",
+    "leaid": "3616470",
+    "ccd_name": "LAKE GEORGE CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 1
+   },
+   {
+    "voucher_name": "LITTLE FALLS School District",
+    "leaid": "3617460",
+    "ccd_name": "LITTLE FALLS CITY SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "MARGARETVILLE School District",
+    "leaid": "3618510",
+    "ccd_name": "MARGARETVILLE CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "Marcellus School District",
+    "leaid": "3618480",
+    "ccd_name": "MARCELLUS CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "NEW PALTZ School District",
+    "leaid": "3620460",
+    "ccd_name": "NEW PALTZ CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "NORTH COLONIE CENTRAL School District",
+    "leaid": "3621000",
+    "ccd_name": "NORTH COLONIE CSD",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 2
+   },
+   {
+    "voucher_name": "RED HOOK School District",
+    "leaid": "3624240",
+    "ccd_name": "RED HOOK CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 6,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "SCARSDALE School District",
+    "leaid": "3625950",
+    "ccd_name": "SCARSDALE UNION FREE SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 4,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "SCARSDALE UNION FREE SCHOOL DISTRICT",
+    "leaid": "3625950",
+    "ccd_name": "SCARSDALE UNION FREE SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "SIDNEY School District",
+    "leaid": "3626850",
+    "ccd_name": "SIDNEY CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "SILVER CREEK School District",
+    "leaid": "3626880",
+    "ccd_name": "SILVER CREEK CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "SOUTH COLONIE School District",
+    "leaid": "3627210",
+    "ccd_name": "SOUTH COLONIE CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "SYRACUSE School District",
+    "leaid": "3628590",
+    "ccd_name": "SYRACUSE CITY SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 22,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "Voorheesville Central School District",
+    "leaid": "3629670",
+    "ccd_name": "VOORHEESVILLE CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "WARWICK VALLEY School District",
+    "leaid": "3629970",
+    "ccd_name": "WARWICK VALLEY CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "WATERLOO School District",
+    "leaid": "3600014",
+    "ccd_name": "WATERLOO CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "WEBSTER School District",
+    "leaid": "3630360",
+    "ccd_name": "WEBSTER CENTRAL SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "WESTBURY School District",
+    "leaid": "3630960",
+    "ccd_name": "WESTBURY UNION FREE SCHOOL DISTRICT",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   }
+  ],
+  "matched_applicant_names": [
+   {
+    "voucher_name": "ALBANY School District",
+    "leaid": "3602460",
+    "ccd_name": "ALBANY CITY SCHOOL DISTRICT",
+    "arm": "not_selected, prioritised",
+    "buses_approved_by_cutoff": 11,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "ALEXANDRIA CSD School District",
+    "leaid": "3602670",
+    "ccd_name": "ALEXANDRIA CENTRAL SCHOOL DISTRICT",
+    "arm": "selected, prioritised",
+    "buses_approved_by_cutoff": 4,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "ALLEGANY-LIMESTONE School District",
+    "leaid": "3600015",
+    "ccd_name": "ALLEGANY-LIMESTONE CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "BEMUS POINT School District",
+    "leaid": "3604530",
+    "ccd_name": "BEMUS POINT CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "BETHLEHEM School District",
+    "leaid": "3604710",
+    "ccd_name": "BETHLEHEM CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 3,
+    "buses_completed_by_cutoff": 3
+   },
+   {
+    "voucher_name": "BINGHAMTON School District",
+    "leaid": "3604870",
+    "ccd_name": "BINGHAMTON CITY SCHOOL DISTRICT",
+    "arm": "not_selected, prioritised",
+    "buses_approved_by_cutoff": 10,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "BROCKPORT School District",
+    "leaid": "3605580",
+    "ccd_name": "BROCKPORT CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "Beaver River Central School District",
+    "leaid": "3604200",
+    "ccd_name": "BEAVER RIVER CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, prioritised",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "Burnt Hills-Ballston Lake Central School District",
+    "leaid": "3605940",
+    "ccd_name": "BURNT HILLS-BALLSTON LAKE CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "CANAJOHARIE School District",
+    "leaid": "3606300",
+    "ccd_name": "CANAJOHARIE CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 1
+   },
+   {
+    "voucher_name": "CHENANGO VALLEY School District",
+    "leaid": "3607290",
+    "ccd_name": "CHENANGO VALLEY CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 1
+   },
+   {
+    "voucher_name": "CROTON HARMON School District",
+    "leaid": "3608580",
+    "ccd_name": "CROTON-HARMON UNION FREE SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "HILTON School District",
+    "leaid": "3614460",
+    "ccd_name": "HILTON CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "ITHACA CITY SCHOOL DISTRICT",
+    "leaid": "3615570",
+    "ccd_name": "ITHACA CITY SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "ITHACA School District",
+    "leaid": "3615570",
+    "ccd_name": "ITHACA CITY SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 5,
+    "buses_completed_by_cutoff": 5
+   },
+   {
+    "voucher_name": "JOHNSON CITY School District",
+    "leaid": "3615900",
+    "ccd_name": "JOHNSON CITY CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, prioritised",
+    "buses_approved_by_cutoff": 4,
+    "buses_completed_by_cutoff": 4
+   },
+   {
+    "voucher_name": "MONTICELLO School District",
+    "leaid": "3619740",
+    "ccd_name": "MONTICELLO CENTRAL SCHOOL DISTRICT",
+    "arm": "selected, prioritised",
+    "buses_approved_by_cutoff": 0,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "MORIAH School District",
+    "leaid": "3619830",
+    "ccd_name": "MORIAH CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, prioritised",
+    "buses_approved_by_cutoff": 2,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "NEWFIELD School District",
+    "leaid": "3620790",
+    "ccd_name": "NEWFIELD CENTRAL SCHOOL DISTRICT",
+    "arm": "selected, prioritised",
+    "buses_approved_by_cutoff": 4,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "PENFIELD School District",
+    "leaid": "3622710",
+    "ccd_name": "PENFIELD CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 6,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "PLATTSBURGH School District",
+    "leaid": "3623280",
+    "ccd_name": "PLATTSBURGH CITY SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 1,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "QUEENSBURY School District",
+    "leaid": "3624030",
+    "ccd_name": "QUEENSBURY UNION FREE SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 4,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "RONDOUT VALLEY School District",
+    "leaid": "3624960",
+    "ccd_name": "RONDOUT VALLEY CENTRAL SCHOOL DISTRICT",
+    "arm": "selected, prioritised",
+    "buses_approved_by_cutoff": 6,
+    "buses_completed_by_cutoff": 0
+   },
+   {
+    "voucher_name": "SHENENDEHOWA School District",
+    "leaid": "3626670",
+    "ccd_name": "SHENENDEHOWA CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 6,
+    "buses_completed_by_cutoff": 4
+   },
+   {
+    "voucher_name": "SWEET HOME School District",
+    "leaid": "3628500",
+    "ccd_name": "SWEET HOME CENTRAL SCHOOL DISTRICT",
+    "arm": "not_selected, not prioritised",
+    "buses_approved_by_cutoff": 3,
+    "buses_completed_by_cutoff": 3
+   }
+  ],
+  "leaids_reached_by_more_than_one_voucher_name_(counted_once)": {
+   "3606330": [
+    "CANANDAIGUA CITY School District",
+    "Canandaigua School District"
+   ],
+   "3612360": [
+    "GOUVERNEUR School District",
+    "Gouverneur Central School District"
+   ],
+   "3615570": [
+    "ITHACA CITY SCHOOL DISTRICT",
+    "ITHACA School District"
+   ],
+   "3625950": [
+    "SCARSDALE School District",
+    "SCARSDALE UNION FREE SCHOOL DISTRICT"
+   ]
+  }
+ },
+ "adoption_dataset": {
+  "version": "WRI Electric School Bus Adoption Dataset v10 (June 2026)",
+  "join": "federal district ID (LEA ID) of the bus row; rows with an invalid ID cannot be joined",
+  "any_bus_at_any_stage": "at least one bus row for the district ID, status Awarded, Ordered, Delivered or Operating",
+  "non_federal_bus_at_any_stage": "at least one bus row whose category is strict_nonfederal (r54b definition: no Clean School Bus programme source, no source matching R54's federal pattern [Clean Heavy-Duty, DERA/Diesel Emissions Reduction, American Rescue/ARP, CMAQ], and at least one non-blank funding source)",
+  "bus_rows_total": 14155,
+  "bus_rows_without_valid_district_id": 586,
+  "status_values": {
+   "Operating": 5025,
+   "Awarded": 4971,
+   "Ordered": 3753,
+   "Delivered": 406
+  }
+ },
+ "table_by_arm": {
+  "selected|prioritised": {
+   "districts": 20,
+   "on_voucher_list_approved_by_2025-12-31": {
+    "districts": 3,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 0,
+     "adoption_any_bus_any_stage": 3
+    }
+   },
+   "on_voucher_list_completed_by_2025-12-31": {
+    "districts": 0,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 0,
+     "adoption_any_bus_any_stage": 0
+    }
+   }
+  },
+  "selected|not_prioritised": {
+   "districts": 2,
+   "on_voucher_list_approved_by_2025-12-31": {
+    "districts": 0,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 0,
+     "adoption_any_bus_any_stage": 0
+    }
+   },
+   "on_voucher_list_completed_by_2025-12-31": {
+    "districts": 0,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 0,
+     "adoption_any_bus_any_stage": 0
+    }
+   }
+  },
+  "not_selected|prioritised": {
+   "districts": 48,
+   "on_voucher_list_approved_by_2025-12-31": {
+    "districts": 4,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 0,
+     "adoption_any_bus_any_stage": 1
+    }
+   },
+   "on_voucher_list_completed_by_2025-12-31": {
+    "districts": 1,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 0,
+     "adoption_any_bus_any_stage": 0
+    }
+   }
+  },
+  "not_selected|not_prioritised": {
+   "districts": 43,
+   "on_voucher_list_approved_by_2025-12-31": {
+    "districts": 13,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 2,
+     "adoption_any_bus_any_stage": 8
+    }
+   },
+   "on_voucher_list_completed_by_2025-12-31": {
+    "districts": 6,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 1,
+     "adoption_any_bus_any_stage": 4
+    }
+   }
+  },
+  "selected|all": {
+   "districts": 22,
+   "on_voucher_list_approved_by_2025-12-31": {
+    "districts": 3,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 0,
+     "adoption_any_bus_any_stage": 3
+    }
+   },
+   "on_voucher_list_completed_by_2025-12-31": {
+    "districts": 0,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 0,
+     "adoption_any_bus_any_stage": 0
+    }
+   }
+  },
+  "not_selected|all": {
+   "districts": 91,
+   "on_voucher_list_approved_by_2025-12-31": {
+    "districts": 17,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 2,
+     "adoption_any_bus_any_stage": 9
+    }
+   },
+   "on_voucher_list_completed_by_2025-12-31": {
+    "districts": 7,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 1,
+     "adoption_any_bus_any_stage": 4
+    }
+   }
+  },
+  "all_applicants|all": {
+   "districts": 113,
+   "on_voucher_list_approved_by_2025-12-31": {
+    "districts": 20,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 2,
+     "adoption_any_bus_any_stage": 12
+    }
+   },
+   "on_voucher_list_completed_by_2025-12-31": {
+    "districts": 7,
+    "of_which": {
+     "adoption_non_federal_bus_any_stage": 1,
+     "adoption_any_bus_any_stage": 4
+    }
+   }
+  }
+ },
+ "voucher_districts_matched_to_a_ny_lea": {
+  "approved_by_cutoff": 57,
+  "completed_by_cutoff": 15,
+  "of_which_applicants_approved": 20,
+  "of_which_applicants_completed": 7,
+  "adoption_non_federal_bus_any_stage_among_non_applicant_voucher_districts_approved": 2,
+  "adoption_any_bus_any_stage_among_non_applicant_voucher_districts_approved": 13,
+  "note": "context for the unmatched list: voucher districts that are not 2022 applicants are outside the arms"
+ },
+ "checks": {
+  "arm_cells_sum_to_ny_applicants": true,
+  "ny_applicants_total": 113
+ },
+ "not_computed_as_specified_or_caveats": [
+  "10 voucher rows have Status = Closed but no Date Closed; they cannot be dated and are not counted as completed by 2025-12-31 (they are counted as approved if their approval date is on or before the cut-off).",
+  "Voucher-list names are matched only by exact equality after the normalisation rules above; state-style abbreviations and truncations (e.g. 'S.GLENS FALLS', 'GEORGETOWN-S.OTSELIC', 'NYC') do not match and are listed, not assigned. Counts are therefore lower bounds on districts present on the voucher list.",
+  "The voucher list holds only buses funded by the NY School Bus Incentive Program; it is not a count of all New York electric school buses.",
+  "'Non-federal bus' = r54b's strict_nonfederal category; buses whose funding fields are all blank (category unknown) are counted in 'any bus' only.",
+  "'Any bus at any stage' includes the 2022-round buses of selected districts by construction.",
+  "No rates, comparisons between arms, or interpretation are given."
+ ]
+}

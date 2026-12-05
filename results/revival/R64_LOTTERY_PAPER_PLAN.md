@@ -93,3 +93,61 @@ New York has the largest state programme with a district list. Among New York's 
 how many districts appear on the state voucher list (approved; completed), and how many of those the adoption
 dataset records with a non-federal bus at any stage. Name matching within the state, exact after normalisation,
 ambiguous names listed and not assigned. Reported as counts; it bounds the undercount for one state only.
+
+## Step 4 result (R64c; MODELLED; `results/revival/r64c_carbon_cost.json`, `r64c_parameters.csv`; 2026-12-05)
+* **Deviation from the list above, by the rule in the executor's brief (fixed before running): a value is used only
+  if the notes hold it with a source quote.** The 1.35 kWh per mile in my list was my own midpoint of a sourced
+  range ("1.3 to 1.4") and is not a sourced value. It is dropped from the primary calculation: the energy-use
+  values are 1.54, 2.2 and 2.38, so the central case uses 2.2 and the high-savings case 1.54. A variant that keeps
+  1.35 is stored beside it (central 8.13 t per bus-year; high savings 16.14 t).
+* **Federal dollars per additional bus in service** (R54b, estimation sample of 365 winners in states with both
+  arms): USD 462,369 (interval 381,901–585,800 from the standard error of the difference in buses).
+* **Net CO2 avoided and federal dollars per tonne, tailpipe and grid only, no discounting:**
+
+  | Case (US-average grid unless stated) | t CO2 per bus-year | over 5 years | over 15 years | USD per t, 5 years | USD per t, 15 years |
+  |---|---|---|---|---|---|
+  | Central (10,000 miles; 6.975 mpg; 2.2 kWh/mile) | 6.98 | 34.9 | 104.7 | 13,244 (10,940–16,780) | 4,415 (3,646–5,593) |
+  | Low savings (7,069; 7.4; 2.38) | 3.90 | 19.5 | 58.5 | 23,720 (19,592–30,052) | 7,907 (6,531–10,017) |
+  | High savings (14,084; 6.32; 1.54) | 15.21 | 76.0 | 228.1 | 6,082 (5,023–7,705) | 2,027 (1,675–2,569) |
+  | Central, cleanest grid subregion (242 lb/MWh) | 12.22 | 61.1 | 183.3 | 7,566 (6,249–9,586) | 2,522 (2,083–3,195) |
+  | Central, dirtiest grid subregion (1,543 lb/MWh) | −0.76 | −3.8 | −11.4 | none (emissions rise) | none |
+
+* Central case per bus-year: 1,434 gallons of diesel (14.64 t CO2) replaced by 22,000 kWh (7.66 t CO2).
+* **Programme level:** 4.82 additional buses per selected district × 365 districts = 1,758 additional buses in
+  service (1,387–2,128); 12,273 t CO2 per year in the central case (6,853 low; 26,726 high).
+* A published life-cycle estimate (181 t CO2e less per bus) is stored beside the result and not used in it.
+* Checked: the central case by hand to nine decimal places; every quote in the parameters file against the notes;
+  six deliberately wrong unit inputs each raise an error. I re-derived all five rows and the dollar interval by
+  hand; they match.
+* **What it shows (my reading):** across every pre-fixed case the federal cost is USD 2,000–24,000 per tonne of
+  CO2, and at the metered energy use the saving disappears on the most carbon-intensive grid. The interval on
+  dollars carries only the sampling error of the lottery difference; the spread across cases is far wider and is
+  modelled, not estimated. The figure counts federal dollars for the whole bus and charger, not the cost above a
+  diesel bus, and it leaves out diesel exhaust and health, which the programme also targets. A comparison with a
+  published social cost of carbon needs a sourced value before it is written.
+
+## R64d result (`results/revival/r64d_ny_check.json`; 2026-12-05; counts only)
+The voucher file reproduces the notes' totals (409 buses in 67 names approved by 2025-12-31; 45 buses in 18 names
+completed). Of 84 names on the list, 73 match exactly one New York district (25 of them 2022 applicants), 11 do
+not match and are not assigned (among them New York City), none is ambiguous. The adoption dataset is the June 2026
+edition, so it post-dates the cut-off by five months.
+
+| Arm | Districts | Approved voucher | of which adoption data: non-federal bus / any bus | Completed voucher | of which: non-federal bus / any bus |
+|---|---|---|---|---|---|
+| Selected, prioritised | 20 | 3 | 0 / 3 | 0 | 0 / 0 |
+| Selected, not prioritised | 2 | 0 | 0 / 0 | 0 | 0 / 0 |
+| Not selected, prioritised | 48 | 4 | 0 / 1 | 1 | 0 / 0 |
+| Not selected, not prioritised | 43 | 13 | 2 / 8 | 6 | 1 / 4 |
+
+* **The adoption dataset misses state-funded buses in New York.** Of 7 non-selected applicant districts with a
+  completed state voucher, it records a bus at any stage for 4 and a non-federal bus for 1. In the estimation
+  group (prioritised applicants) that is 1 district of 48 non-selected with a completed state-funded bus and no
+  record.
+* **Size of the problem for the main result (my arithmetic, one state, small counts):** if the same share of
+  non-selected districts were missed everywhere (1 in 48, about 2 points), the 76-point effect would fall to about
+  74. New York has the largest state programme, so this is more likely above than below the national rate, but one
+  state cannot establish that. The claim that few non-selected districts obtained a non-federal bus (5.2%) is the
+  more exposed number: the dataset both misses such buses and records some under a federal source.
+* 10 voucher rows are closed with no closing date and are not counted as completed. Counts of districts on the
+  list are lower bounds because abbreviated names do not match.
+* An independent re-creation and a row-level look at the missed districts are running; appended below when done.

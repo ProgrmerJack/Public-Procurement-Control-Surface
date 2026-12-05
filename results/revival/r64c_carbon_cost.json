@@ -1,0 +1,418 @@
+{
+ "plan": "results/revival/R64_LOTTERY_PAPER_PLAN.md (step 4, 'Cases'; R64c)",
+ "run_date": "2026-12-05",
+ "LABEL": "MODELLED, NOT MEASURED. Every number below follows from the cited published parameters and the r54b randomised difference; none is an observed emission or an observed fuel saving.",
+ "model": [
+  "One additional electric bus in service replaces one diesel bus that would otherwise have run the same annual miles (no scrappage, resale or non-replacement scenarios).",
+  "Diesel tailpipe CO2 = miles / mpg x kg CO2 per gallon. Electricity CO2 = miles x kWh/mile x grid kg CO2/kWh; no transmission or charging loss added (the energy-use values are used as sourced).",
+  "No discounting. Tailpipe and grid CO2 only; no battery, fuel-supply or other upstream terms; no non-CO2 pollutants (no sourced factors in the notes).",
+  "Grid: US average (eGRID2023 rev 2, data year 2023; no 2024 or 2025 edition exists) in all three cases; subregion extremes as a separate sensitivity on the central case.",
+  "Service length: 5 years (programme requirement) and 15 years (agency's assumed life), both reported; net tonnes over the length = annual net x years."
+ ],
+ "parameters_file": "results/revival/r64c_parameters.csv",
+ "parameter_rows": 26,
+ "quotes_checked_verbatim_in_notes": 25,
+ "flag": "Plan list names 1.35 kWh/mile (on-board) but the notes contain only the range 1.3 to 1.4 with no 1.35 value; 1.35 is not used in the primary cases. A variant that adds 1.35 to the energy-use set is reported separately and labelled.",
+ "case_rule_as_applied": {
+  "central": "10,000 miles; median of sourced diesel mpg (6.32, 6.59, 7.36, 7.4); median of sourced energy use; US-average grid",
+  "low_savings": "7,069 miles (lowest); 7.4 mpg (highest fuel economy); highest energy use (2.38); US-average grid",
+  "high_savings": "14,084 miles (highest); 6.32 mpg (lowest fuel economy); lowest energy use (1.54 primary; 1.35 variant); US-average grid"
+ },
+ "federal_dollars_per_additional_bus": {
+  "source": "results/revival/r54b_school_bus_itt.json, cost_arithmetic (outcome all sources delivered or operating, mean buses; state-FE winner-minus-loser difference, state-clustered SE)",
+  "winners_in_estimation_sample": 365,
+  "total_award_usd": 812720000,
+  "difference_buses_per_district": 4.8157,
+  "se": 0.5177,
+  "point_usd": 462369.0,
+  "interval_basis": "difference -/+ 1.96 SE, as reported by r54b (SE of the difference only; the award total is held fixed)",
+  "interval_usd_low_(difference_plus_1.96se)": 381901.0,
+  "interval_usd_high_(difference_minus_1.96se)": 585800.0,
+  "reproduces_r54b_values": [
+   462369.0,
+   585800.0,
+   381901.0
+  ]
+ },
+ "programme_level": {
+  "additional_buses_in_service_attributable_to_2022_round_among_prioritised_applicants": {
+   "point": 1757.7,
+   "low_(difference_minus_1.96se)": 1387.4,
+   "high_(difference_plus_1.96se)": 2128.1,
+   "definition": "winner-minus-loser difference (4.8157) x selected prioritised districts in the estimation sample (365); delivered or operating by 2025 Q4 in WRI v10"
+  },
+  "tonnes_per_year_by_case_see_each_case_field": "programme_t_co2_per_year"
+ },
+ "results_primary": {
+  "rule": "PRIMARY: only values in the notes with a source and quote (energy use set 1.54, 2.2, 2.38 kWh/mile)",
+  "median_diesel_mpg": 6.975,
+  "median_kwh_per_mile": 2.2,
+  "energy_use_values_in_set": [
+   1.54,
+   2.2,
+   2.38
+  ],
+  "cases": {
+   "central": {
+    "annual_miles": 10000.0,
+    "diesel_mpg": 6.975,
+    "electric_kWh_per_mile": 2.2,
+    "grid_lb_per_MWh": 767.2,
+    "diesel_kg_co2_per_gallon": 10.21,
+    "diesel_gallons_per_bus_year": 1433.6917562724016,
+    "diesel_tailpipe_t_co2_per_bus_year": 14.637992831541222,
+    "electricity_kWh_per_bus_year": 22000.0,
+    "electricity_grid_t_co2_per_bus_year": 7.655913457808001,
+    "net_t_co2_avoided_per_bus_year": 6.982079373733221,
+    "net_t_co2_avoided_per_bus_over_5_years": 34.910396868666105,
+    "federal_usd_per_t_co2_avoided_5_years": {
+     "point": 13244.448309048063,
+     "interval_low_dollars": 10939.451364828084,
+     "interval_high_dollars": 16780.098784817805
+    },
+    "net_t_co2_avoided_per_bus_over_15_years": 104.73119060599831,
+    "federal_usd_per_t_co2_avoided_15_years": {
+     "point": 4414.816103016022,
+     "interval_low_dollars": 3646.483788276029,
+     "interval_high_dollars": 5593.3662616059355
+    },
+    "programme_t_co2_per_year": {
+     "point": 12272.61386863178,
+     "low": 9686.71293801116,
+     "high": 14858.514799252402
+    }
+   },
+   "low_savings": {
+    "annual_miles": 7069.0,
+    "diesel_mpg": 7.4,
+    "electric_kWh_per_mile": 2.38,
+    "grid_lb_per_MWh": 767.2,
+    "diesel_kg_co2_per_gallon": 10.21,
+    "diesel_gallons_per_bus_year": 955.2702702702702,
+    "diesel_tailpipe_t_co2_per_bus_year": 9.75330945945946,
+    "electricity_kWh_per_bus_year": 16824.219999999998,
+    "electricity_grid_t_co2_per_bus_year": 5.854762377960114,
+    "net_t_co2_avoided_per_bus_year": 3.8985470814993466,
+    "net_t_co2_avoided_per_bus_over_5_years": 19.49273540749673,
+    "federal_usd_per_t_co2_avoided_5_years": {
+     "point": 23720.064788730404,
+     "interval_low_dollars": 19591.944418675277,
+     "interval_high_dollars": 30052.216675968324
+    },
+    "net_t_co2_avoided_per_bus_over_15_years": 58.4782062224902,
+    "federal_usd_per_t_co2_avoided_15_years": {
+     "point": 7906.688262910134,
+     "interval_low_dollars": 6530.648139558425,
+     "interval_high_dollars": 10017.405558656106
+    },
+    "programme_t_co2_per_year": {
+     "point": 6852.5951108373865,
+     "low": 5408.719155481818,
+     "high": 8296.471066192957
+    }
+   },
+   "high_savings": {
+    "annual_miles": 14084.0,
+    "diesel_mpg": 6.32,
+    "electric_kWh_per_mile": 1.54,
+    "grid_lb_per_MWh": 767.2,
+    "diesel_kg_co2_per_gallon": 10.21,
+    "diesel_gallons_per_bus_year": 2228.481012658228,
+    "diesel_tailpipe_t_co2_per_bus_year": 22.752791139240507,
+    "electricity_kWh_per_bus_year": 21689.36,
+    "electricity_grid_t_co2_per_bus_year": 7.547811959783752,
+    "net_t_co2_avoided_per_bus_year": 15.204979179456755,
+    "net_t_co2_avoided_per_bus_over_5_years": 76.02489589728377,
+    "federal_usd_per_t_co2_avoided_5_years": {
+     "point": 6081.809666666327,
+     "interval_low_dollars": 5023.362204765139,
+     "interval_high_dollars": 7705.369420891781
+    },
+    "net_t_co2_avoided_per_bus_over_15_years": 228.07468769185132,
+    "federal_usd_per_t_co2_avoided_15_years": {
+     "point": 2027.2698888887755,
+     "interval_low_dollars": 1674.4540682550462,
+     "interval_high_dollars": 2568.456473630594
+    },
+    "programme_t_co2_per_year": {
+     "point": 26726.25565559611,
+     "low": 21094.900337846222,
+     "high": 32357.610973346
+    }
+   }
+  },
+  "grid_sensitivity_on_central_case": {
+   "central_grid_lowest_subregion_NYUP_242.1": {
+    "annual_miles": 10000.0,
+    "diesel_mpg": 6.975,
+    "electric_kWh_per_mile": 2.2,
+    "grid_lb_per_MWh": 242.1,
+    "diesel_kg_co2_per_gallon": 10.21,
+    "diesel_gallons_per_bus_year": 1433.6917562724016,
+    "diesel_tailpipe_t_co2_per_bus_year": 14.637992831541222,
+    "electricity_kWh_per_bus_year": 22000.0,
+    "electricity_grid_t_co2_per_bus_year": 2.415923681094,
+    "net_t_co2_avoided_per_bus_year": 12.222069150447222,
+    "net_t_co2_avoided_per_bus_over_5_years": 61.110345752236114,
+    "federal_usd_per_t_co2_avoided_5_years": {
+     "point": 7566.132069519224,
+     "interval_low_dollars": 6249.360627412998,
+     "interval_high_dollars": 9585.93673235724
+    },
+    "net_t_co2_avoided_per_bus_over_15_years": 183.33103725670833,
+    "federal_usd_per_t_co2_avoided_15_years": {
+     "point": 2522.044023173075,
+     "interval_low_dollars": 2083.1202091376663,
+     "interval_high_dollars": 3195.3122441190803
+    },
+    "programme_t_co2_per_year": {
+     "point": 21483.10371885017,
+     "low": 16956.50665535213,
+     "high": 26009.700782348213
+    }
+   },
+   "central_grid_highest_subregion_PRMS_1543.1": {
+    "annual_miles": 10000.0,
+    "diesel_mpg": 6.975,
+    "electric_kWh_per_mile": 2.2,
+    "grid_lb_per_MWh": 1543.1,
+    "diesel_kg_co2_per_gallon": 10.21,
+    "diesel_gallons_per_bus_year": 1433.6917562724016,
+    "diesel_tailpipe_t_co2_per_bus_year": 14.637992831541222,
+    "electricity_kWh_per_bus_year": 22000.0,
+    "electricity_grid_t_co2_per_bus_year": 15.398644495234,
+    "net_t_co2_avoided_per_bus_year": -0.7606516636927783,
+    "net_t_co2_avoided_per_bus_over_5_years": -3.8032583184638913,
+    "federal_usd_per_t_co2_avoided_5_years": {
+     "point": null,
+     "interval_low_dollars": null,
+     "interval_high_dollars": null
+    },
+    "net_t_co2_avoided_per_bus_over_15_years": -11.409774955391674,
+    "federal_usd_per_t_co2_avoided_15_years": {
+     "point": null,
+     "interval_low_dollars": null,
+     "interval_high_dollars": null
+    },
+    "programme_t_co2_per_year": {
+     "point": -1337.020629148539,
+     "low": -1055.3037165019891,
+     "high": -1618.7375417950886
+    }
+   }
+  }
+ },
+ "results_variant_with_1.35": {
+  "rule": "VARIANT, not primary: the plan's literal list including 1.35 kWh/mile (value not in the notes with a quote; flagged)",
+  "median_diesel_mpg": 6.975,
+  "median_kwh_per_mile": 1.87,
+  "energy_use_values_in_set": [
+   1.35,
+   1.54,
+   2.2,
+   2.38
+  ],
+  "cases": {
+   "central": {
+    "annual_miles": 10000.0,
+    "diesel_mpg": 6.975,
+    "electric_kWh_per_mile": 1.87,
+    "grid_lb_per_MWh": 767.2,
+    "diesel_kg_co2_per_gallon": 10.21,
+    "diesel_gallons_per_bus_year": 1433.6917562724016,
+    "diesel_tailpipe_t_co2_per_bus_year": 14.637992831541222,
+    "electricity_kWh_per_bus_year": 18700.0,
+    "electricity_grid_t_co2_per_bus_year": 6.507526439136801,
+    "net_t_co2_avoided_per_bus_year": 8.130466392404422,
+    "net_t_co2_avoided_per_bus_over_5_years": 40.65233196202211,
+    "federal_usd_per_t_co2_avoided_5_years": {
+     "point": 11373.737359208622,
+     "interval_low_dollars": 9394.309507961207,
+     "interval_high_dollars": 14409.995190944339
+    },
+    "net_t_co2_avoided_per_bus_over_15_years": 121.95699588606632,
+    "federal_usd_per_t_co2_avoided_15_years": {
+     "point": 3791.245786402874,
+     "interval_low_dollars": 3131.4365026537357,
+     "interval_high_dollars": 4803.33173031478
+    },
+    "programme_t_co2_per_year": {
+     "point": 14291.16875715422,
+     "low": 11279.948247460026,
+     "high": 17302.389266848415
+    }
+   },
+   "low_savings": {
+    "annual_miles": 7069.0,
+    "diesel_mpg": 7.4,
+    "electric_kWh_per_mile": 2.38,
+    "grid_lb_per_MWh": 767.2,
+    "diesel_kg_co2_per_gallon": 10.21,
+    "diesel_gallons_per_bus_year": 955.2702702702702,
+    "diesel_tailpipe_t_co2_per_bus_year": 9.75330945945946,
+    "electricity_kWh_per_bus_year": 16824.219999999998,
+    "electricity_grid_t_co2_per_bus_year": 5.854762377960114,
+    "net_t_co2_avoided_per_bus_year": 3.8985470814993466,
+    "net_t_co2_avoided_per_bus_over_5_years": 19.49273540749673,
+    "federal_usd_per_t_co2_avoided_5_years": {
+     "point": 23720.064788730404,
+     "interval_low_dollars": 19591.944418675277,
+     "interval_high_dollars": 30052.216675968324
+    },
+    "net_t_co2_avoided_per_bus_over_15_years": 58.4782062224902,
+    "federal_usd_per_t_co2_avoided_15_years": {
+     "point": 7906.688262910134,
+     "interval_low_dollars": 6530.648139558425,
+     "interval_high_dollars": 10017.405558656106
+    },
+    "programme_t_co2_per_year": {
+     "point": 6852.5951108373865,
+     "low": 5408.719155481818,
+     "high": 8296.471066192957
+    }
+   },
+   "high_savings": {
+    "annual_miles": 14084.0,
+    "diesel_mpg": 6.32,
+    "electric_kWh_per_mile": 1.35,
+    "grid_lb_per_MWh": 767.2,
+    "diesel_kg_co2_per_gallon": 10.21,
+    "diesel_gallons_per_bus_year": 2228.481012658228,
+    "diesel_tailpipe_t_co2_per_bus_year": 22.752791139240507,
+    "electricity_kWh_per_bus_year": 19013.4,
+    "electricity_grid_t_co2_per_bus_year": 6.616588406303938,
+    "net_t_co2_avoided_per_bus_year": 16.136202732936567,
+    "net_t_co2_avoided_per_bus_over_5_years": 80.68101366468284,
+    "federal_usd_per_t_co2_avoided_5_years": {
+     "point": 5730.827189368819,
+     "interval_low_dollars": 4733.462946546891,
+     "interval_high_dollars": 7260.690978772846
+    },
+    "net_t_co2_avoided_per_bus_over_15_years": 242.0430409940485,
+    "federal_usd_per_t_co2_avoided_15_years": {
+     "point": 1910.2757297896062,
+     "interval_low_dollars": 1577.8209821822968,
+     "interval_high_dollars": 2420.2303262576156
+    },
+    "programme_t_co2_per_year": {
+     "point": 28363.095697865956,
+     "low": 22386.85002229252,
+     "high": 34339.3413734394
+    }
+   }
+  },
+  "grid_sensitivity_on_central_case": {
+   "central_grid_lowest_subregion_NYUP_242.1": {
+    "annual_miles": 10000.0,
+    "diesel_mpg": 6.975,
+    "electric_kWh_per_mile": 1.87,
+    "grid_lb_per_MWh": 242.1,
+    "diesel_kg_co2_per_gallon": 10.21,
+    "diesel_gallons_per_bus_year": 1433.6917562724016,
+    "diesel_tailpipe_t_co2_per_bus_year": 14.637992831541222,
+    "electricity_kWh_per_bus_year": 18700.0,
+    "electricity_grid_t_co2_per_bus_year": 2.0535351289299,
+    "net_t_co2_avoided_per_bus_year": 12.584457702611322,
+    "net_t_co2_avoided_per_bus_over_5_years": 62.922288513056614,
+    "federal_usd_per_t_co2_avoided_5_years": {
+     "point": 7348.253817555576,
+     "interval_low_dollars": 6069.400806875829,
+     "interval_high_dollars": 9309.895140763289
+    },
+    "net_t_co2_avoided_per_bus_over_15_years": 188.76686553916983,
+    "federal_usd_per_t_co2_avoided_15_years": {
+     "point": 2449.417939185192,
+     "interval_low_dollars": 2023.1336022919434,
+     "interval_high_dollars": 3103.2983802544295
+    },
+    "programme_t_co2_per_year": {
+     "point": 22120.08512983985,
+     "low": 17459.272907199847,
+     "high": 26780.897352479853
+    }
+   },
+   "central_grid_highest_subregion_PRMS_1543.1": {
+    "annual_miles": 10000.0,
+    "diesel_mpg": 6.975,
+    "electric_kWh_per_mile": 1.87,
+    "grid_lb_per_MWh": 1543.1,
+    "diesel_kg_co2_per_gallon": 10.21,
+    "diesel_gallons_per_bus_year": 1433.6917562724016,
+    "diesel_tailpipe_t_co2_per_bus_year": 14.637992831541222,
+    "electricity_kWh_per_bus_year": 18700.0,
+    "electricity_grid_t_co2_per_bus_year": 13.088847820948901,
+    "net_t_co2_avoided_per_bus_year": 1.549145010592321,
+    "net_t_co2_avoided_per_bus_over_5_years": 7.745725052961605,
+    "federal_usd_per_t_co2_avoided_5_years": {
+     "point": 59693.4365232359,
+     "interval_low_dollars": 49304.69207987166,
+     "interval_high_dollars": 75628.80221902904
+    },
+    "net_t_co2_avoided_per_bus_over_15_years": 23.237175158884817,
+    "federal_usd_per_t_co2_avoided_15_years": {
+     "point": 19897.812174411963,
+     "interval_low_dollars": 16434.89735995722,
+     "interval_high_dollars": 25209.600739676345
+    },
+    "programme_t_co2_per_year": {
+     "point": 2722.9794340409458,
+     "low": 2149.234091123846,
+     "high": 3296.7247769580454
+    }
+   }
+  }
+ },
+ "published_lifecycle_figure_quoted_not_used": {
+  "value": "181 t CO2e less per bus (electric vs average diesel bus)",
+  "quote": "a reduction in GHG emissions of 181 t of CO2-eq. per bus",
+  "source": "Choma, Robinson, Nadeau, PNAS 121(22), 2024, PDF p.10; includes battery production, 13.5-year life, 492 lb/MWh projected grid; not comparable with the tailpipe-and-grid figures here"
+ },
+ "verification": {
+  "central_case_by_hand": [
+   "median mpg = (6.59 + 7.36) / 2 = 6.975",
+   "diesel gallons = 10,000 / 6.975 = 1433.69",
+   "diesel CO2 = 1433.69 gal x 10.21 kg/gal = 14638.0 kg = 14.638 t",
+   "electricity = 10,000 miles x 2.2 kWh/mile = 22,000 kWh",
+   "grid factor = 767.2 lb/MWh x 0.45359237 kg/lb / 1,000 kWh/MWh = 0.34800 kg/kWh",
+   "electric CO2 = 22,000 kWh x 0.34800 = 7655.9 kg = 7.656 t",
+   "net = 14.638 - 7.656 = 6.982 t per bus-year; x5 = 34.91 t; x15 = 104.73 t",
+   "dollars per tonne = 462,369 / 34.91 = 13244 (5 y); 462,369 / 104.73 = 4415 (15 y)"
+  ],
+  "hand_values": {
+   "median_mpg": 6.975,
+   "gallons": 1433.691756,
+   "diesel_t": 14.637993,
+   "kWh": 22000.0,
+   "grid_kg_per_kWh": 0.347996,
+   "electric_t": 7.655913,
+   "net_t_per_year": 6.982079,
+   "net_t_5y": 34.910397,
+   "net_t_15y": 104.731191,
+   "usd_per_t_5y": 13244.449834,
+   "usd_per_t_15y": 4414.816611
+  },
+  "hand_matches_function_output": {
+   "gallons": true,
+   "diesel_t": true,
+   "kWh": true,
+   "electric_t": true,
+   "net": true
+  },
+  "unit_checks": {
+   "lb_to_kg_1_lb_equals": 0.45359237,
+   "100_lb_in_kg": 45.359237,
+   "767.2_lb_per_MWh_in_kg_per_kWh": 0.34799606626400004,
+   "equals_0.348_kg_per_kWh_to_3dp": true,
+   "1_MWh_equals_kWh": 1000.0,
+   "diesel_10.21_kg_per_gal_cross_check_10180_g_per_gal_within_0.3pct": true
+  },
+  "deliberately_wrong_unit_inputs": {
+   "grid factor labelled 'lb CO2/kWh' (MWh/kWh mix-up)": "raised ValueError: grid factor: unit 'lb CO2/kWh' not accepted (expected one of ('lb CO2/MWh',))",
+   "grid factor labelled 'kg CO2/MWh' (pound/kilogram mix-up)": "raised ValueError: grid factor: unit 'kg CO2/MWh' not accepted (expected one of ('lb CO2/MWh',))",
+   "grid factor in kg/MWh magnitude passed as lb/MWh outside plausible range (0.3480)": "raised ValueError: grid factor: value 0.348 outside plausible range [100, 3000]",
+   "energy use labelled 'MWh/mile'": "raised ValueError: electric energy use: unit 'MWh/mile' not accepted (expected one of ('kWh/mile',))",
+   "diesel CO2 labelled 'lb CO2/gallon'": "raised ValueError: diesel CO2: unit 'lb CO2/gallon' not accepted (expected one of ('kg CO2/gallon',))",
+   "diesel CO2 22.45 lb passed as kg/gallon (out of range)": "raised ValueError: diesel CO2: value 22.45 outside plausible range [9, 11.5]"
+  }
+ }
+}
