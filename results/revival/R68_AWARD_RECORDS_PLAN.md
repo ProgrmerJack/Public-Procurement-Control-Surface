@@ -139,3 +139,46 @@ the counts support, and only this, is specified below as R68b.
    claimed as a lottery estimate, because priority status affected selection odds and cannot be conditioned on for
    the absent districts. Labelled "bound, not a replication".
 3. Nothing else from the 2023 round.
+
+## Independent re-creation of Part A and review of R68b (second analyst, 2026-12-05)
+* **Part A reproduces cell for cell**: sample, A1 (341 IDs agree, none disagree; five of six resolved), A2 (44
+  absent; the two-way table), A3 (USD 736.6 million; 419,068 and 424,115 per additional bus), A4 (85.2% against
+  10.7%; +74.45 points, SE 3.13). Not re-run: randomisation p-values and the spending-record matching.
+* **Post hoc sensitivities (computed by the second analyst only; labelled):** counting "Funds Awarded" as delivered
+  as well, 85.2% against 12.6%, **+72.4 points (SE 3.2)**; counting every rebate project with an electric bus
+  whatever its status, 85.2% against 13.6%, **+71.4 points (SE 3.2)**.
+* **So the rebate-round part of the status lag is bounded by the agency's own table at 71–74 points.** What remains
+  outside the table is the non-selected group's buses from the 2023 grant round and other programmes; if every one
+  of those awarded or ordered buses were delivered the figure is 63.
+* **Review of R68b.**
+  * Item 2 (the 2023 "bound") is dropped. The reviewer showed it is mechanical: every export district has an award
+    by definition and the absent ones are set to zero by assumption, so the selected share is just 378 / N; the
+    arms differ in priority status (39% against 62% on the listed sheet); 38 waitlisted districts were selected
+    later; and the two rounds overlap (170 of the 416 were on the 2022 waitlist, 23 were 2022 selectees). It bounds
+    nothing causal. I agree and withdraw it, including the word "bound".
+  * Item 1 corrected. "341 of 391 closed out" was wrong: 19 of the 341 completed projects belong to districts not on
+    the original selectee list (selected later from the waitlist). **Retention and close-out, counts only, not a
+    lottery contrast:**
+
+    | Round | Selected | Still holding an award | Closed out |
+    |---|---|---|---|
+    | 2022 (October 2022 list) | 391 | 347 (88.7%) | 322 (82.4%) |
+    | 2023 (agency count, September 2024, including districts taken from the waitlist) | 555 | 416 (75.0%) | 225 (40.5%) |
+
+    The 2023 denominator is the agency's own count and its definition is not fully stated; 49 of the 416 are not yet
+    funded. The comparison is descriptive.
+  * Data errors found in the export and left as they are: one Nebraska district carries a Massachusetts ID; one row
+    has no state; one 2022 ID is not a federal ID.
+* **Correction to my interim message:** I said "about 69% of 2023 winners still hold an award". On the agency's
+  count that includes later selections the figure is 75%; 69% divides original selections by a count that includes
+  later ones.
+
+## What R68 changes in the paper
+1. District IDs are confirmed against the agency's official IDs.
+2. Withdrawals are exact: 44 of 391 (11.3%).
+3. Dollars per additional bus: USD 419,000 (346,000–531,000) on the agency's current awards. Award at selection
+   (462,000) and net obligations (458,000) are reported as upper figures. Outlays are not published in usable form.
+4. The effect: 76.0 points as recorded in the adoption data; 74.5 on the agency's completion records; 71–72 if
+   rebates funded but not closed out are counted as delivered; 63 only if every bus awarded under any later
+   programme is counted.
+5. No second round. The 2023 lottery cannot be analysed as drawn, because the original selections are not public.
