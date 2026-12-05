@@ -362,7 +362,7 @@ def main():
     win = pd.DataFrame({"id": winners_A})
     win["prior_list"] = win.id.map(pmap)
     win["prior"] = win.prior_list.fillna(False).astype(bool)
-    R["step3_winners"] = {"districts_with_2022_rebate_buses_valid_id": len(r1_ids), "expected_distinct_ids_from_notes": 351,
+    R["step3_winners"] = {"districts_with_2022_rebate_buses_valid_id": len(r1_ids), "expected_distinct_ids_from_notes": "351 (= 350 valid IDs + 1 entity without a federal ID holding 4 of the 2,241 buses)",
                           "of_which_on_oct2022_waitlist_B": len(pulled_B), "of_which_not_on_waitlist_A": len(winners_A),
                           "A_prioritised_per_EPA_2022_list": int(win.prior.sum()), "A_not_prioritised_or_not_in_list": int((~win.prior).sum()),
                           "A_not_in_list_at_all": int(win.prior_list.isna().sum()),
@@ -461,7 +461,7 @@ def main():
         Xd = np.column_stack([demean(sc[c].values, st) for c in covs]); yd = demean(sc.win.values, st)
         n_fe = len(keep) - 1
         chi2, bb, V = crv1_wald(Xd, yd, g, k_full=len(covs) + 1 + n_fe)
-        out["joint_test"]["numpy_twin_chi2_over_q"] = rnd(chi2 / len(covs)); out["joint_test"]["numpy_matches_statsmodels"] = bool(abs(chi2 / len(covs) - float(wt.statistic)) < 1e-6 * max(1, abs(float(wt.statistic))) * 1e3)
+        out["joint_test"]["numpy_twin_chi2_over_q"] = rnd(chi2 / len(covs)); out["joint_test"]["numpy_matches_statsmodels"] = bool(abs(chi2 / len(covs) - float(wt.statistic)) < 1e-6)
         P = make_perms(st, NDRAW, SEED)
         Wp = sc.win.values.astype(float)[P]
         stat = []
@@ -545,30 +545,37 @@ def main():
                                     "non_prioritised_2022_losers_on_2023_list": ids23_in(w22[~w22.prior].id),
                                     "winners_A_on_2023_list": ids23_in(win.id)}
 
-    # ---------------- alternative reading of the plan (secondary): pulled-from-waitlist districts counted as winners
+    # ---------------- secondary readings of the plan (reported, never used for the verdict)
+    keyouts = ["all_operating", "all_delivered_or_operating", "all_committed", "not2022_operating", "not2022_committed", "later_csb_federal_committed", "state_local_other_committed"]
+
+    def variant(group_of, prior_of, note, label_):
+        d2 = pd.DataFrame({"id": list(group_of), "group": list(group_of.values())})
+        d2["prior"] = [prior_of[i] for i in d2.id]
+        d2["win"] = (d2.group == "winner").astype(int)
+        d2 = d2.join(allf[["state", "in_sheet", "enrol", "locale", "pov_rate"]], on="id")
+        d2["log_enrol"] = np.log(d2.enrol.where(d2.enrol > 0))
+        d2["loc_broad"] = (d2.locale // 10).astype("Int64")
+        for k, nm in [(2, "suburb"), (3, "town"), (4, "rural")]:
+            d2[f"loc_{nm}"] = np.where(d2.locale.notna(), (d2.loc_broad == k).astype(float), np.nan)
+        d2["pre_oct22"] = d2.id.map(dtab["pre_oct2022_committed"]).fillna(0).where(d2.in_sheet)
+        for c in dtab.columns:
+            d2[c] = d2.id.map(dtab[c]).fillna(0).where(d2.in_sheet)
+        s2 = d2[d2.prior & d2.in_sheet & d2.state.notna()]
+        c2 = s2.groupby("state").win.agg(["sum", "count"])
+        sp = s2[s2.state.isin(c2[(c2["sum"] > 0) & (c2["sum"] < c2["count"])].index)].reset_index(drop=True)
+        P2 = make_perms(sp.state.values, NDRAW, SEED)
+        b2 = balance(sp, label_)
+        dt2 = diff_table(sp, P2)
+        return {"note": note, "N": int(len(sp)), "winners": int(sp.win.sum()), "balance_joint_p_cluster": b2["joint_test"]["p_cluster_wald"],
+                "balance_joint_p_randomisation": b2["joint_test"]["randomisation_p_wald_chi2_within_state_perm"],
+                "differences_mean_buses": {k: dt2[f"{k}|mean_buses"] for k in keyouts}}
+
     gm2 = dict(gm)
     for i in pulled_B:
         gm2[i] = "winner"
-    df2 = pd.DataFrame({"id": list(gm2), "group": list(gm2.values())})
-    df2["prior"] = [prio_of[i] for i in df2.id]      # pulled districts keep their waitlist priority flag
-    df2["win"] = (df2.group == "winner").astype(int)
-    df2 = df2.join(allf[["state", "in_sheet", "enrol", "locale", "pov_rate"]], on="id")
-    df2["log_enrol"] = np.log(df2.enrol.where(df2.enrol > 0))
-    df2["loc_broad"] = (df2.locale // 10).astype("Int64")
-    for k, nm in [(2, "suburb"), (3, "town"), (4, "rural")]:
-        df2[f"loc_{nm}"] = np.where(df2.locale.notna(), (df2.loc_broad == k).astype(float), np.nan)
-    df2["pre_oct22"] = df2.id.map(dtab["pre_oct2022_committed"]).fillna(0).where(df2.in_sheet)
-    for c in dtab.columns:
-        df2[c] = df2.id.map(dtab[c]).fillna(0).where(df2.in_sheet)
-    s2 = df2[df2.prior & df2.in_sheet & df2.state.notna()]
-    c2 = s2.groupby("state").win.agg(["sum", "count"]); samp2 = s2[s2.state.isin(c2[(c2["sum"] > 0) & (c2["sum"] < c2["count"])].index)].reset_index(drop=True)
-    P2 = make_perms(samp2.state.values, NDRAW, SEED)
-    bal2 = balance(samp2, "B. alternative reading: pulled-from-waitlist districts counted as winners")
-    keyouts = ["all_operating", "all_delivered_or_operating", "all_committed", "not2022_operating", "not2022_committed", "later_csb_federal_committed", "state_local_other_committed"]
-    dt2 = diff_table(samp2, P2)
-    R["secondary_alt_pulled_as_winners"] = {"note": "Plan wording is ambiguous for districts that are on the Oct-2022 waitlist but have 2022-rebate buses (pulled later). Primary treats lottery-time status (waitlist = loser). This is the literal 'winner = has 2022-rebate buses' reading. Reported, not used for the verdict.",
-                                           "N": int(len(samp2)), "winners": int(samp2.win.sum()), "balance_joint_p_cluster": bal2["joint_test"]["p_cluster_wald"], "balance_joint_p_randomisation": bal2["joint_test"]["randomisation_p_wald_chi2_within_state_perm"],
-                                           "differences": {k: dt2[k] for k in [f"{o}|mean_buses" for o in keyouts]}}
+    R["secondary_alt_pulled_as_winners"] = variant(gm2, prio_of, "Plan wording is ambiguous for districts on the Oct-2022 waitlist that have 2022-rebate buses (pulled later). Primary treats lottery-time status (waitlist = loser). This is the literal 'winner = has 2022-rebate buses' reading; pulled districts keep their waitlist priority flag.", "alt B")
+    prio_of3 = {i: (True if (i in set(winners_A)) else v) for i, v in prio_of.items()}
+    R["secondary_unlisted_winners_as_prioritised"] = variant(gm, prio_of3, "The EPA 2022 priority list contains only prioritised districts (all 7,676 rows have at least one Yes), so a winner absent from it is non-prioritised or self-certified prioritised (not distinguishable). Primary codes absent winners as non-prioritised (levels only); this variant counts all winners as prioritised (EPA: more than 99% of selectees were).", "alt C")
 
     # ---------------- step 7: verification
     V = {}

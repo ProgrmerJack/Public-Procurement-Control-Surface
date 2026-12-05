@@ -1,0 +1,1856 @@
+{
+ "plan": "results/revival/R54_SCHOOL_BUS_LOTTERY_PLAN.md",
+ "run_date": "2026-12-05",
+ "seed": 45,
+ "draws": 1000,
+ "step1_winners_file": {
+  "attempted": [
+   "https://www.epa.gov/cleanschoolbus/awarded-clean-school-bus-program-rebates (one plain GET; redirects to the awards page, which links no xlsx/csv/pdf selectee file; 2022-11 to 2023-09 Wayback captures link only the waitlist PDF)",
+   "https://catalog.data.gov/api/3/action/package_search?q=clean+school+bus+rebate (one plain GET; HTTP 404)",
+   "awsedap.epa.gov Qlik selectee tables: NOT attempted (interactive, needs a browser; plan forbids scripting around it)"
+  ],
+  "only_static_selectee_file": "List-of-CSB-Rebate-FY2022-Selectees-Final.pdf (10/26/22): 391 rows with names, state, buses, dollars; NO NCES ID, so it cannot be joined (name matching is barred). Not used for winners.",
+  "obtained_selectee_file_with_ids": false,
+  "withdrawn_selectees_flagged": false,
+  "winner_definition_used": "districts (by NCES LEA ID) with at least one bus funded by 'Clean School Bus Rebate Program Round 1' (2022 rebates) in WRI v10. Withdrawn selectees (EPA: 56 of 389) are missing."
+ },
+ "step2_waitlist_parse": {
+  "rows_parsed": 1546,
+  "lines_ending_in_dollar_amount": 1546,
+  "unparsed_lines": 0,
+  "prioritized_yes": 928,
+  "unique_ids": 1546,
+  "fuel_counts_sum_to_total": true,
+  "states": 49,
+  "requested_buses": 9499,
+  "electric_requested": 8502,
+  "propane_requested": 930,
+  "cng_requested": 67,
+  "dollars_per_bus_by_column_prioritised(cng,propane,electric)": [
+   43221,
+   30259,
+   392092
+  ],
+  "hand_check_30_rows": [
+   {
+    "line_no_in_pdftotext_layout": 110,
+    "pdf_line": "AR    DISTRICT           0504410   PARTNERS LLC       Yes   0   0    4    4    $ 1,580,000",
+    "parsed": [
+     "AR",
+     "0504410",
+     "Yes",
+     0,
+     0,
+     4,
+     4,
+     1580000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 166,
+    "pdf_line": "AZ    District (4280)   0400600   DISTRICT #68         Yes   0   0   6    6    $ 2,370,000",
+    "parsed": [
+     "AZ",
+     "0400600",
+     "Yes",
+     0,
+     0,
+     6,
+     6,
+     2370000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 261,
+    "pdf_line": "AZ    District (4278)    0404440   #65                   No    0   0   2    2    $ 526,000",
+    "parsed": [
+     "AZ",
+     "0404440",
+     "No",
+     0,
+     0,
+     2,
+     2,
+     526000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 429,
+    "pdf_line": "CA    Fillmore Unified    0613800   BUSES, INC.         No    0   0   6    6    $ 1,578,000",
+    "parsed": [
+     "CA",
+     "0613800",
+     "No",
+     0,
+     0,
+     6,
+     6,
+     1578000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 453,
+    "pdf_line": "CA    Kern High           0619540   SCHOOL DISTRICT     Yes   0   0   10   10   $ 3,950,000",
+    "parsed": [
+     "CA",
+     "0619540",
+     "Yes",
+     0,
+     0,
+     10,
+     10,
+     3950000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 467,
+    "pdf_line": "CA    High                0621400   DISTRICT            Yes   0   0   8    8    $ 3,160,000",
+    "parsed": [
+     "CA",
+     "0621400",
+     "Yes",
+     0,
+     0,
+     8,
+     8,
+     3160000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 500,
+    "pdf_line": "CA    Unified             0626100   DISTRICT            Yes   0   0   1    1    $ 305,000",
+    "parsed": [
+     "CA",
+     "0626100",
+     "Yes",
+     0,
+     0,
+     1,
+     1,
+     305000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 680,
+    "pdf_line": "CO    Ouray a              0806210   SCHOOL DISTRICT      Yes   0   0   1    1    $ 395,000",
+    "parsed": [
+     "CO",
+     "0806210",
+     "Yes",
+     0,
+     0,
+     1,
+     1,
+     395000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 700,
+    "pdf_line": "CO    District No. Re 1    0806810   CORP.                No    0   0   4    4    $ 1,052,000",
+    "parsed": [
+     "CO",
+     "0806810",
+     "No",
+     0,
+     0,
+     4,
+     4,
+     1052000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 796,
+    "pdf_line": "FL    ORANGE            1201440   FLORIDA              No    0    0    20   20   $ 5,260,000",
+    "parsed": [
+     "FL",
+     "1201440",
+     "No",
+     0,
+     0,
+     20,
+     20,
+     5260000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 838,
+    "pdf_line": "GA    Clinch County      1301260   EDUCATION          Yes   0   0    4    4    $ 1,580,000",
+    "parsed": [
+     "GA",
+     "1301260",
+     "Yes",
+     0,
+     0,
+     4,
+     4,
+     1580000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 893,
+    "pdf_line": "GA    Madison County     1303480   COMPANY              Yes   0   0    12   12   $ 4,740,000",
+    "parsed": [
+     "GA",
+     "1303480",
+     "Yes",
+     0,
+     0,
+     12,
+     12,
+     4740000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 1215,
+    "pdf_line": "IL    Triopia CUSD 27      1710830   DISTRICT 27          Yes   0   0    1    1    $ 395,000",
+    "parsed": [
+     "IL",
+     "1710830",
+     "Yes",
+     0,
+     0,
+     1,
+     1,
+     395000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 1494,
+    "pdf_line": "MA     Goshen             2500014   UNION 66            Yes   0   0   5    5    $ 1,885,000",
+    "parsed": [
+     "MA",
+     "2500014",
+     "Yes",
+     0,
+     0,
+     5,
+     5,
+     1885000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 1555,
+    "pdf_line": "MA     Wayland            2512210   SCHOOLS              No    0   0   3    3    $ 669,000",
+    "parsed": [
+     "MA",
+     "2512210",
+     "No",
+     0,
+     0,
+     3,
+     3,
+     669000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 1614,
+    "pdf_line": "ME     Public Schools       2307800   SON, INC.             Yes   0   0   1    1    $ 395,000",
+    "parsed": [
+     "ME",
+     "2307800",
+     "Yes",
+     0,
+     0,
+     1,
+     1,
+     395000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 1701,
+    "pdf_line": "MI    Schools             2606090   SCHOOL DISTRICT     No    0   0   5   5   $ 1,315,000",
+    "parsed": [
+     "MI",
+     "2606090",
+     "No",
+     0,
+     0,
+     5,
+     5,
+     1315000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 1742,
+    "pdf_line": "MI    Schools             2618480   EQUIPMENT, INC.     No    0   0   3   3   $ 789,000",
+    "parsed": [
+     "MI",
+     "2618480",
+     "No",
+     0,
+     0,
+     3,
+     3,
+     789000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 1905,
+    "pdf_line": "MN     DISTRICT          2700008   COMPANY               Yes   0   5   0    5    $ 150,000",
+    "parsed": [
+     "MN",
+     "2700008",
+     "Yes",
+     0,
+     5,
+     0,
+     5,
+     150000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 2241,
+    "pdf_line": "NE    SCHOOLS              3100134   EQUIPMENT, INC.      Yes   0   0   4    4    $ 1,580,000",
+    "parsed": [
+     "NE",
+     "3100134",
+     "Yes",
+     0,
+     0,
+     4,
+     4,
+     1580000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 2291,
+    "pdf_line": "NH    District           3306660   NAVISTAR, INC.        Yes   0   0   3    3    $ 1,185,000",
+    "parsed": [
+     "NH",
+     "3306660",
+     "Yes",
+     0,
+     0,
+     3,
+     3,
+     1185000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 2352,
+    "pdf_line": "NJ    District             3407530   DISTRICT             No    0   0   9    9    $ 1,827,000",
+    "parsed": [
+     "NJ",
+     "3407530",
+     "No",
+     0,
+     0,
+     9,
+     9,
+     1827000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 2711,
+    "pdf_line": "NY    SCHOOL DISTRICT   3624030   SALES, INC.         No    0   0   4    4    $ 1,052,000",
+    "parsed": [
+     "NY",
+     "3624030",
+     "No",
+     0,
+     0,
+     4,
+     4,
+     1052000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 2732,
+    "pdf_line": "NY    SCHOOL DISTRICT   3600023   DISTRICT            Yes   0   0   24   24   $ 9,480,000",
+    "parsed": [
+     "NY",
+     "3600023",
+     "Yes",
+     0,
+     0,
+     24,
+     24,
+     9480000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 3374,
+    "pdf_line": "SC    Williamsburg 01   4503780   EDUCATION           Yes   0   0   10   10   $ 3,950,000",
+    "parsed": [
+     "SC",
+     "4503780",
+     "Yes",
+     0,
+     0,
+     10,
+     10,
+     3950000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 3438,
+    "pdf_line": "TN    Hamblen County      4700001   TRUCKS, INC.        No    0   0   1    1    $ 263,000",
+    "parsed": [
+     "TN",
+     "4700001",
+     "No",
+     0,
+     0,
+     1,
+     1,
+     263000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 3581,
+    "pdf_line": "TX    LONGVIEW ISD     4828110   SCHOOL DISTRICT     Yes   0    0   6    6    $ 2,370,000",
+    "parsed": [
+     "TX",
+     "4828110",
+     "Yes",
+     0,
+     0,
+     6,
+     6,
+     2370000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 3929,
+    "pdf_line": "WA     District           5310050   SCHOOLS               No    0   0    8    8    $ 2,104,000",
+    "parsed": [
+     "WA",
+     "5310050",
+     "No",
+     0,
+     0,
+     8,
+     8,
+     2104000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 4030,
+    "pdf_line": "WI    School District     5500017   NAVISTAR, INC.       Yes   0   1    0    1    $   30,000",
+    "parsed": [
+     "WI",
+     "5500017",
+     "Yes",
+     0,
+     1,
+     0,
+     1,
+     30000
+    ],
+    "token_recheck_ok": true
+   },
+   {
+    "line_no_in_pdftotext_layout": 4057,
+    "pdf_line": "WI    School District     5516410   SCHOOL DISTRICT      Yes   0   0    1    1    $ 395,000",
+    "parsed": [
+     "WI",
+     "5516410",
+     "Yes",
+     0,
+     0,
+     1,
+     1,
+     395000
+    ],
+    "token_recheck_ok": true
+   }
+  ],
+  "hand_check_all_ok": true
+ },
+ "waitlist_2023_parse": {
+  "lines": 338,
+  "unique_ids": 338,
+  "expected": 338
+ },
+ "step3_wri": {
+  "version": "WRI Dataset of Electric School Bus Adoption v10 (released 2026-06; technical note April 2026)",
+  "latest_stage_quarter_recorded": "2025 Q4",
+  "district_sheet_rows": 19519,
+  "district_rows_with_federal_id": 19474,
+  "district_rows_without_federal_id": 45,
+  "district_rows_without_id_with_committed_buses": 44,
+  "bus_rows": 14155,
+  "bus_rows_without_federal_id": 586,
+  "buses_without_id_by_entity_type": {
+   "Non-LEA (municipality)": 4,
+   "Non-LEA (nonprofit)": 3,
+   "Non-LEA (private fleet operator)": 359,
+   "Non-LEA (private school)": 9,
+   "Non-LEA (state government)": 211
+  },
+  "buses_without_id_funded_by_2022_rebate": 4,
+  "entities_without_id_with_2022_rebate_buses": 1,
+  "bus_ids_not_in_district_sheet": 0,
+  "coverage_quote": "Technical note (Sheet 1): 'The approximately 19,500 LEAs in the United States make up the rows of this dataset... This ESB adoption dataset includes all LEA types because there may eventually be ESBs owned by any of these LEA types.' Rows come from the NCES provisional 2022-23 LEA directory. Limitations: 'the dataset may inadvertently omit ESBs'; buses owned by private fleet operators 'would not be represented' at district level.",
+  "zero_rule": "The sheet has a row for every LEA in the 2022-23 NCES directory, so a district ID present in the sheet with no committed buses is coded 0. A district ID ABSENT from the sheet (closed/merged before 2022-23, or not in the directory) is NOT coded 0: it is flagged and excluded. The dataset is NOT documented as covering only districts with any electric bus, and buses held by contractors are not attributed to districts, so zeros are 'no recorded bus', not 'no bus'.",
+  "crosscheck_all_committed_mismatching_districts": 0,
+  "crosscheck_all_operating_mismatching_districts": 0,
+  "crosscheck_all_delivered_or_operating_mismatching_districts": 0
+ },
+ "step3_priority": {
+  "prioritized_list_rows": 7676,
+  "rows_with_federal_id": 7675,
+  "waitlisted_ids_found_in_priority_list": 900,
+  "waitlist_flag_agrees_with_priority_list": 900,
+  "waitlist_yes_not_in_list_or_list_no": 28,
+  "waitlist_no_but_list_yes": 0
+ },
+ "step3_winners": {
+  "districts_with_2022_rebate_buses_valid_id": 350,
+  "expected_distinct_ids_from_notes": "351 (= 350 valid IDs + 1 entity without a federal ID holding 4 of the 2,241 buses)",
+  "of_which_on_oct2022_waitlist_B": 7,
+  "of_which_not_on_waitlist_A": 343,
+  "A_prioritised_per_EPA_2022_list": 326,
+  "A_not_prioritised_or_not_in_list": 17,
+  "A_not_in_list_at_all": 17,
+  "waitlisted_ids_in_wri_district_sheet": 1534,
+  "waitlisted_ids_total": 1546,
+  "waitlisted_prioritised_in_sheet": 917,
+  "waitlisted_prioritised_total": 928,
+  "winners_A_in_sheet": 343,
+  "waitlisted_ids_not_in_sheet_list": [
+   "3399919",
+   "3399944",
+   "3399960",
+   "4500930",
+   "4500960",
+   "4501020",
+   "4501050",
+   "4502220",
+   "4503913",
+   "5101190",
+   "BIE0004",
+   "BIE0007"
+  ],
+  "match_rate_waitlist_to_wri_sheet": 0.9922,
+  "match_rate_waitlist_prioritised_to_wri_sheet": 0.9881
+ },
+ "step4_covariates": {
+  "sources": [
+   "CCD LEA membership 2021-22 (ccd_lea_052_2122_l_1a_071722): 'Derived - Education Unit Total minus Adult Education Count' (fallback 'Education Unit Total'), Reported only",
+   "NCES EDGE public LEA geocodes 2021-22: LOCALE (the CCD 2021-22 LEA directory file carries no locale field)",
+   "Census SAIPE 2020 school-district estimates (ussd20.txt, released 2021-11): poverty rate = relevant children 5-17 in poverty / relevant children 5-17 (the vintage available at the 2022 application)",
+   "CCD LEA directory 2021-22 (ST used only to cross-check state)"
+  ],
+  "file_rows": {
+   "ccd_enrol_rows": 18852,
+   "edge_locale_rows": 19713,
+   "saipe2020_rows": 13163,
+   "ccd_directory_rows": 19713
+  },
+  "missing_enrol_among_all_sample_ids": 17,
+  "missing_locale_among_all_sample_ids": 3,
+  "missing_pov_rate_among_all_sample_ids": 90,
+  "state_pdf_vs_wri_mismatch": 0,
+  "state_ccd_vs_used_mismatch": 11,
+  "ids_without_state": 0
+ },
+ "sample": {
+  "winners_A_prioritised_in_sheet": 326,
+  "losers_prioritised_in_sheet": 917,
+  "losers_prioritised_total_waitlist": 928,
+  "prioritised_losers_also_with_2022_rebate_buses_B": 5,
+  "winners_A_not_prioritised_levels_only": 17,
+  "waitlisted_not_prioritised_in_sheet": 617,
+  "states_total": 52,
+  "states_with_both_winners_and_losers": 45,
+  "N_in_informative_states": 1230,
+  "winners_in_informative_states": 321,
+  "losers_in_informative_states": 909,
+  "states_dropped_no_within_variation": {
+   "AK": [
+    0,
+    1
+   ],
+   "AS": [
+    1,
+    1
+   ],
+   "CT": [
+    0,
+    7
+   ],
+   "DC": [
+    1,
+    1
+   ],
+   "GU": [
+    1,
+    1
+   ],
+   "PR": [
+    1,
+    1
+   ],
+   "VI": [
+    1,
+    1
+   ]
+  }
+ },
+ "step5_balance": {
+  "label": "A. winners (WRI 2022-rebate districts not on the waitlist) vs prioritised waitlisted; pulled-from-waitlist districts counted as losers",
+  "N_complete_cases_informative_states": 1168,
+  "winners": 308,
+  "states": 44,
+  "dropped_for_missing_covariate": 62,
+  "covariate_differences_state_FE": {
+   "log_enrol": {
+    "winner_minus_loser": 0.0921,
+    "se_state_clustered": 0.0683,
+    "p": 0.1773,
+    "mean_winners": 7.1777,
+    "mean_losers": 7.0996
+   },
+   "loc_suburb": {
+    "winner_minus_loser": -0.0018,
+    "se_state_clustered": 0.0161,
+    "p": 0.9128,
+    "mean_winners": 0.0714,
+    "mean_losers": 0.0814
+   },
+   "loc_town": {
+    "winner_minus_loser": 0.0191,
+    "se_state_clustered": 0.0165,
+    "p": 0.2477,
+    "mean_winners": 0.1429,
+    "mean_losers": 0.1291
+   },
+   "loc_rural": {
+    "winner_minus_loser": -0.0234,
+    "se_state_clustered": 0.0274,
+    "p": 0.3937,
+    "mean_winners": 0.6916,
+    "mean_losers": 0.6953
+   },
+   "pov_rate": {
+    "winner_minus_loser": -0.0031,
+    "se_state_clustered": 0.0038,
+    "p": 0.4067,
+    "mean_winners": 0.1929,
+    "mean_losers": 0.1946
+   },
+   "pre_oct22": {
+    "winner_minus_loser": -0.074,
+    "se_state_clustered": 0.0717,
+    "p": 0.3015,
+    "mean_winners": 0.2175,
+    "mean_losers": 0.2872
+   }
+  },
+  "joint_test": {
+   "model": "winner ~ log enrolment + suburb + town + rural (city omitted) + poverty rate + pre-Oct-2022 buses + state FE (linear probability)",
+   "F": 1.3756,
+   "df_num": 6,
+   "df_den": 43,
+   "p_cluster_wald": 0.2462,
+   "G_clusters": 44,
+   "numpy_twin_chi2_over_q": 1.3756,
+   "numpy_matches_statsmodels": true,
+   "randomisation_p_wald_chi2_within_state_perm": 0.6563
+  }
+ },
+ "balance_verdict": "BALANCE NOT REJECTED",
+ "balance_decision_rule": "state-clustered Wald F test (joint, all six covariates, state FE) at 5%; the within-state randomisation p of the same statistic is reported alongside, not used for the decision",
+ "step6_outcomes": {
+  "label": "estimate",
+  "data_as_of": "WRI v10 (released 2026-06); latest stage quarter recorded in bus sheet: 2025 Q4",
+  "construction_note": "Winners are defined BY having 2022-rebate buses in WRI, so every winner has >=1 committed bus and >=1 bus from source 'rebate2022' by construction (shares of 1.0 for those rows are not findings). Pulled-from-waitlist districts have 2022-rebate buses but are counted as losers (lottery-time status).",
+  "source_definitions": {
+   "rebate2022": "any funding source = Clean School Bus Rebate Program Round 1",
+   "later_csb_federal": "any funding source = Clean School Bus Rebate Program Round 3 (2023 rebates) or Clean School Bus Grant Program Round 2 (2023/2024 grants as labelled by WRI)",
+   "state_local_other": "any funding source that is none of the CSB rounds above (state, local, utility, other federal such as Clean Heavy-Duty Vehicles, DERA, ARP 2021, district funds, donations)",
+   "unknown": "all four funding-source fields blank",
+   "not2022": "buses with no Round-1 funding source (all other buses)",
+   "overlap": "categories are non-exclusive flags: a bus with two funders counts under each; 'all' counts every bus once"
+  },
+  "levels_all_matched_prioritised": {
+   "winners": {
+    "N": 326,
+    "table": {
+     "all_operating": {
+      "share_with_ge1": 0.9294,
+      "mean_buses": 5.3681,
+      "N": 326
+     },
+     "rebate2022_operating": {
+      "share_with_ge1": 0.9294,
+      "mean_buses": 5.0613,
+      "N": 326
+     },
+     "later_csb_federal_operating": {
+      "share_with_ge1": 0.0061,
+      "mean_buses": 0.0583,
+      "N": 326
+     },
+     "state_local_other_operating": {
+      "share_with_ge1": 0.0583,
+      "mean_buses": 0.3344,
+      "N": 326
+     },
+     "unknown_operating": {
+      "share_with_ge1": 0.0184,
+      "mean_buses": 0.0798,
+      "N": 326
+     },
+     "not2022_operating": {
+      "share_with_ge1": 0.0613,
+      "mean_buses": 0.3067,
+      "N": 326
+     },
+     "all_delivered_or_operating": {
+      "share_with_ge1": 0.9816,
+      "mean_buses": 6.2577,
+      "N": 326
+     },
+     "rebate2022_delivered_or_operating": {
+      "share_with_ge1": 0.9816,
+      "mean_buses": 5.9294,
+      "N": 326
+     },
+     "later_csb_federal_delivered_or_operating": {
+      "share_with_ge1": 0.0092,
+      "mean_buses": 0.0644,
+      "N": 326
+     },
+     "state_local_other_delivered_or_operating": {
+      "share_with_ge1": 0.0644,
+      "mean_buses": 0.3804,
+      "N": 326
+     },
+     "unknown_delivered_or_operating": {
+      "share_with_ge1": 0.0184,
+      "mean_buses": 0.0798,
+      "N": 326
+     },
+     "not2022_delivered_or_operating": {
+      "share_with_ge1": 0.0675,
+      "mean_buses": 0.3282,
+      "N": 326
+     },
+     "all_committed": {
+      "share_with_ge1": 1.0,
+      "mean_buses": 8.2761,
+      "N": 326
+     },
+     "rebate2022_committed": {
+      "share_with_ge1": 1.0,
+      "mean_buses": 6.1626,
+      "N": 326
+     },
+     "later_csb_federal_committed": {
+      "share_with_ge1": 0.135,
+      "mean_buses": 1.5307,
+      "N": 326
+     },
+     "state_local_other_committed": {
+      "share_with_ge1": 0.0798,
+      "mean_buses": 0.7607,
+      "N": 326
+     },
+     "unknown_committed": {
+      "share_with_ge1": 0.0184,
+      "mean_buses": 0.0798,
+      "N": 326
+     },
+     "not2022_committed": {
+      "share_with_ge1": 0.1963,
+      "mean_buses": 2.1135,
+      "N": 326
+     }
+    }
+   },
+   "prioritised_losers": {
+    "N": 917,
+    "table": {
+     "all_operating": {
+      "share_with_ge1": 0.0752,
+      "mean_buses": 0.4602,
+      "N": 917
+     },
+     "rebate2022_operating": {
+      "share_with_ge1": 0.0055,
+      "mean_buses": 0.0349,
+      "N": 917
+     },
+     "later_csb_federal_operating": {
+      "share_with_ge1": 0.0098,
+      "mean_buses": 0.1516,
+      "N": 917
+     },
+     "state_local_other_operating": {
+      "share_with_ge1": 0.06,
+      "mean_buses": 0.2541,
+      "N": 917
+     },
+     "unknown_operating": {
+      "share_with_ge1": 0.0065,
+      "mean_buses": 0.0196,
+      "N": 917
+     },
+     "not2022_operating": {
+      "share_with_ge1": 0.0698,
+      "mean_buses": 0.4253,
+      "N": 917
+     },
+     "all_delivered_or_operating": {
+      "share_with_ge1": 0.0796,
+      "mean_buses": 0.4656,
+      "N": 917
+     },
+     "rebate2022_delivered_or_operating": {
+      "share_with_ge1": 0.0055,
+      "mean_buses": 0.0349,
+      "N": 917
+     },
+     "later_csb_federal_delivered_or_operating": {
+      "share_with_ge1": 0.0131,
+      "mean_buses": 0.1559,
+      "N": 917
+     },
+     "state_local_other_delivered_or_operating": {
+      "share_with_ge1": 0.0611,
+      "mean_buses": 0.2552,
+      "N": 917
+     },
+     "unknown_delivered_or_operating": {
+      "share_with_ge1": 0.0065,
+      "mean_buses": 0.0196,
+      "N": 917
+     },
+     "not2022_delivered_or_operating": {
+      "share_with_ge1": 0.0742,
+      "mean_buses": 0.4308,
+      "N": 917
+     },
+     "all_committed": {
+      "share_with_ge1": 0.2279,
+      "mean_buses": 2.4984,
+      "N": 917
+     },
+     "rebate2022_committed": {
+      "share_with_ge1": 0.0055,
+      "mean_buses": 0.0349,
+      "N": 917
+     },
+     "later_csb_federal_committed": {
+      "share_with_ge1": 0.1701,
+      "mean_buses": 1.735,
+      "N": 917
+     },
+     "state_local_other_committed": {
+      "share_with_ge1": 0.0785,
+      "mean_buses": 0.7634,
+      "N": 917
+     },
+     "unknown_committed": {
+      "share_with_ge1": 0.0087,
+      "mean_buses": 0.0218,
+      "N": 917
+     },
+     "not2022_committed": {
+      "share_with_ge1": 0.2225,
+      "mean_buses": 2.4635,
+      "N": 917
+     }
+    }
+   }
+  },
+  "levels_informative_states": {
+   "winners": {
+    "N": 321,
+    "table": {
+     "all_operating": {
+      "share_with_ge1": 0.9377,
+      "mean_buses": 5.4455,
+      "N": 321
+     },
+     "rebate2022_operating": {
+      "share_with_ge1": 0.9377,
+      "mean_buses": 5.134,
+      "N": 321
+     },
+     "later_csb_federal_operating": {
+      "share_with_ge1": 0.0062,
+      "mean_buses": 0.0592,
+      "N": 321
+     },
+     "state_local_other_operating": {
+      "share_with_ge1": 0.0592,
+      "mean_buses": 0.3396,
+      "N": 321
+     },
+     "unknown_operating": {
+      "share_with_ge1": 0.0187,
+      "mean_buses": 0.081,
+      "N": 321
+     },
+     "not2022_operating": {
+      "share_with_ge1": 0.0623,
+      "mean_buses": 0.3115,
+      "N": 321
+     },
+     "all_delivered_or_operating": {
+      "share_with_ge1": 0.9875,
+      "mean_buses": 6.1963,
+      "N": 321
+     },
+     "rebate2022_delivered_or_operating": {
+      "share_with_ge1": 0.9875,
+      "mean_buses": 5.8629,
+      "N": 321
+     },
+     "later_csb_federal_delivered_or_operating": {
+      "share_with_ge1": 0.0093,
+      "mean_buses": 0.0654,
+      "N": 321
+     },
+     "state_local_other_delivered_or_operating": {
+      "share_with_ge1": 0.0654,
+      "mean_buses": 0.3863,
+      "N": 321
+     },
+     "unknown_delivered_or_operating": {
+      "share_with_ge1": 0.0187,
+      "mean_buses": 0.081,
+      "N": 321
+     },
+     "not2022_delivered_or_operating": {
+      "share_with_ge1": 0.0685,
+      "mean_buses": 0.3333,
+      "N": 321
+     },
+     "all_committed": {
+      "share_with_ge1": 1.0,
+      "mean_buses": 7.9595,
+      "N": 321
+     },
+     "rebate2022_committed": {
+      "share_with_ge1": 1.0,
+      "mean_buses": 5.9907,
+      "N": 321
+     },
+     "later_csb_federal_committed": {
+      "share_with_ge1": 0.1277,
+      "mean_buses": 1.3769,
+      "N": 321
+     },
+     "state_local_other_committed": {
+      "share_with_ge1": 0.081,
+      "mean_buses": 0.7726,
+      "N": 321
+     },
+     "unknown_committed": {
+      "share_with_ge1": 0.0187,
+      "mean_buses": 0.081,
+      "N": 321
+     },
+     "not2022_committed": {
+      "share_with_ge1": 0.19,
+      "mean_buses": 1.9688,
+      "N": 321
+     }
+    }
+   },
+   "prioritised_losers": {
+    "N": 909,
+    "table": {
+     "all_operating": {
+      "share_with_ge1": 0.0759,
+      "mean_buses": 0.4642,
+      "N": 909
+     },
+     "rebate2022_operating": {
+      "share_with_ge1": 0.0055,
+      "mean_buses": 0.0352,
+      "N": 909
+     },
+     "later_csb_federal_operating": {
+      "share_with_ge1": 0.0099,
+      "mean_buses": 0.1529,
+      "N": 909
+     },
+     "state_local_other_operating": {
+      "share_with_ge1": 0.0605,
+      "mean_buses": 0.2563,
+      "N": 909
+     },
+     "unknown_operating": {
+      "share_with_ge1": 0.0066,
+      "mean_buses": 0.0198,
+      "N": 909
+     },
+     "not2022_operating": {
+      "share_with_ge1": 0.0704,
+      "mean_buses": 0.429,
+      "N": 909
+     },
+     "all_delivered_or_operating": {
+      "share_with_ge1": 0.0803,
+      "mean_buses": 0.4697,
+      "N": 909
+     },
+     "rebate2022_delivered_or_operating": {
+      "share_with_ge1": 0.0055,
+      "mean_buses": 0.0352,
+      "N": 909
+     },
+     "later_csb_federal_delivered_or_operating": {
+      "share_with_ge1": 0.0132,
+      "mean_buses": 0.1573,
+      "N": 909
+     },
+     "state_local_other_delivered_or_operating": {
+      "share_with_ge1": 0.0616,
+      "mean_buses": 0.2574,
+      "N": 909
+     },
+     "unknown_delivered_or_operating": {
+      "share_with_ge1": 0.0066,
+      "mean_buses": 0.0198,
+      "N": 909
+     },
+     "not2022_delivered_or_operating": {
+      "share_with_ge1": 0.0748,
+      "mean_buses": 0.4345,
+      "N": 909
+     },
+     "all_committed": {
+      "share_with_ge1": 0.2277,
+      "mean_buses": 2.4653,
+      "N": 909
+     },
+     "rebate2022_committed": {
+      "share_with_ge1": 0.0055,
+      "mean_buses": 0.0352,
+      "N": 909
+     },
+     "later_csb_federal_committed": {
+      "share_with_ge1": 0.1694,
+      "mean_buses": 1.6953,
+      "N": 909
+     },
+     "state_local_other_committed": {
+      "share_with_ge1": 0.0792,
+      "mean_buses": 0.7701,
+      "N": 909
+     },
+     "unknown_committed": {
+      "share_with_ge1": 0.0088,
+      "mean_buses": 0.022,
+      "N": 909
+     },
+     "not2022_committed": {
+      "share_with_ge1": 0.2222,
+      "mean_buses": 2.4301,
+      "N": 909
+     }
+    }
+   }
+  },
+  "differences_state_FE_informative_states": {
+   "all_operating|mean_buses": {
+    "winner_minus_loser": 4.9679,
+    "se_state_clustered": 0.4924,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0061,
+    "perm_sd": 0.3413
+   },
+   "all_operating|share_with_ge1": {
+    "winner_minus_loser": 0.8641,
+    "se_state_clustered": 0.0295,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0002,
+    "perm_sd": 0.032
+   },
+   "rebate2022_operating|mean_buses": {
+    "winner_minus_loser": 5.0527,
+    "se_state_clustered": 0.5017,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0005,
+    "perm_sd": 0.2618
+   },
+   "rebate2022_operating|share_with_ge1": {
+    "winner_minus_loser": 0.9285,
+    "se_state_clustered": 0.0189,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0007,
+    "perm_sd": 0.0309
+   },
+   "later_csb_federal_operating|mean_buses": {
+    "winner_minus_loser": -0.0789,
+    "se_state_clustered": 0.0685,
+    "p_cluster": 0.249,
+    "randomisation_p": 0.4765,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.003,
+    "perm_sd": 0.105
+   },
+   "later_csb_federal_operating|share_with_ge1": {
+    "winner_minus_loser": -0.0042,
+    "se_state_clustered": 0.0058,
+    "p_cluster": 0.469,
+    "randomisation_p": 0.7433,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0001,
+    "perm_sd": 0.0061
+   },
+   "state_local_other_operating|mean_buses": {
+    "winner_minus_loser": 0.1114,
+    "se_state_clustered": 0.153,
+    "p_cluster": 0.4664,
+    "randomisation_p": 0.6124,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0024,
+    "perm_sd": 0.1713
+   },
+   "state_local_other_operating|share_with_ge1": {
+    "winner_minus_loser": 0.0033,
+    "se_state_clustered": 0.0176,
+    "p_cluster": 0.8533,
+    "randomisation_p": 0.8541,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0006,
+    "perm_sd": 0.0138
+   },
+   "unknown_operating|mean_buses": {
+    "winner_minus_loser": 0.0669,
+    "se_state_clustered": 0.0501,
+    "p_cluster": 0.1813,
+    "randomisation_p": 0.044,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0006,
+    "perm_sd": 0.0318
+   },
+   "unknown_operating|share_with_ge1": {
+    "winner_minus_loser": 0.014,
+    "se_state_clustered": 0.008,
+    "p_cluster": 0.0776,
+    "randomisation_p": 0.031,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0002,
+    "perm_sd": 0.0061
+   },
+   "not2022_operating|mean_buses": {
+    "winner_minus_loser": -0.0848,
+    "se_state_clustered": 0.1032,
+    "p_cluster": 0.4113,
+    "randomisation_p": 0.7283,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0066,
+    "perm_sd": 0.1965
+   },
+   "not2022_operating|share_with_ge1": {
+    "winner_minus_loser": -0.004,
+    "se_state_clustered": 0.0163,
+    "p_cluster": 0.8037,
+    "randomisation_p": 0.8711,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0007,
+    "perm_sd": 0.0151
+   },
+   "all_delivered_or_operating|mean_buses": {
+    "winner_minus_loser": 5.759,
+    "se_state_clustered": 0.5905,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0039,
+    "perm_sd": 0.3537
+   },
+   "all_delivered_or_operating|share_with_ge1": {
+    "winner_minus_loser": 0.9136,
+    "se_state_clustered": 0.0211,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0004,
+    "perm_sd": 0.0321
+   },
+   "rebate2022_delivered_or_operating|mean_buses": {
+    "winner_minus_loser": 5.8274,
+    "se_state_clustered": 0.6038,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0027,
+    "perm_sd": 0.2839
+   },
+   "rebate2022_delivered_or_operating|share_with_ge1": {
+    "winner_minus_loser": 0.9815,
+    "se_state_clustered": 0.0067,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.001,
+    "perm_sd": 0.0313
+   },
+   "later_csb_federal_delivered_or_operating|mean_buses": {
+    "winner_minus_loser": -0.0772,
+    "se_state_clustered": 0.0687,
+    "p_cluster": 0.2608,
+    "randomisation_p": 0.4835,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.003,
+    "perm_sd": 0.1052
+   },
+   "later_csb_federal_delivered_or_operating|share_with_ge1": {
+    "winner_minus_loser": -0.0041,
+    "se_state_clustered": 0.0065,
+    "p_cluster": 0.5301,
+    "randomisation_p": 0.7622,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0001,
+    "perm_sd": 0.0069
+   },
+   "state_local_other_delivered_or_operating|mean_buses": {
+    "winner_minus_loser": 0.1614,
+    "se_state_clustered": 0.1859,
+    "p_cluster": 0.3853,
+    "randomisation_p": 0.3996,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0022,
+    "perm_sd": 0.1699
+   },
+   "state_local_other_delivered_or_operating|share_with_ge1": {
+    "winner_minus_loser": 0.0086,
+    "se_state_clustered": 0.02,
+    "p_cluster": 0.6663,
+    "randomisation_p": 0.6344,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0005,
+    "perm_sd": 0.0141
+   },
+   "unknown_delivered_or_operating|mean_buses": {
+    "winner_minus_loser": 0.0669,
+    "se_state_clustered": 0.0501,
+    "p_cluster": 0.1813,
+    "randomisation_p": 0.044,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0006,
+    "perm_sd": 0.0318
+   },
+   "unknown_delivered_or_operating|share_with_ge1": {
+    "winner_minus_loser": 0.014,
+    "se_state_clustered": 0.008,
+    "p_cluster": 0.0776,
+    "randomisation_p": 0.031,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0002,
+    "perm_sd": 0.0061
+   },
+   "not2022_delivered_or_operating|mean_buses": {
+    "winner_minus_loser": -0.0684,
+    "se_state_clustered": 0.0995,
+    "p_cluster": 0.4921,
+    "randomisation_p": 0.7762,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0065,
+    "perm_sd": 0.1963
+   },
+   "not2022_delivered_or_operating|share_with_ge1": {
+    "winner_minus_loser": -0.0021,
+    "se_state_clustered": 0.0164,
+    "p_cluster": 0.8975,
+    "randomisation_p": 1.0,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0007,
+    "perm_sd": 0.0155
+   },
+   "all_committed|mean_buses": {
+    "winner_minus_loser": 5.6089,
+    "se_state_clustered": 0.8987,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0164,
+    "perm_sd": 0.7736
+   },
+   "all_committed|share_with_ge1": {
+    "winner_minus_loser": 0.7809,
+    "se_state_clustered": 0.0241,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0001,
+    "perm_sd": 0.0326
+   },
+   "rebate2022_committed|mean_buses": {
+    "winner_minus_loser": 5.9533,
+    "se_state_clustered": 0.6113,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0016,
+    "perm_sd": 0.2873
+   },
+   "rebate2022_committed|share_with_ge1": {
+    "winner_minus_loser": 0.9936,
+    "se_state_clustered": 0.0028,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.001,
+    "perm_sd": 0.0311
+   },
+   "later_csb_federal_committed|mean_buses": {
+    "winner_minus_loser": -0.2428,
+    "se_state_clustered": 0.3052,
+    "p_cluster": 0.4264,
+    "randomisation_p": 0.6184,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0077,
+    "perm_sd": 0.4617
+   },
+   "later_csb_federal_committed|share_with_ge1": {
+    "winner_minus_loser": -0.032,
+    "se_state_clustered": 0.0214,
+    "p_cluster": 0.134,
+    "randomisation_p": 0.1958,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0008,
+    "perm_sd": 0.0234
+   },
+   "state_local_other_committed|mean_buses": {
+    "winner_minus_loser": 0.0762,
+    "se_state_clustered": 0.2201,
+    "p_cluster": 0.7292,
+    "randomisation_p": 0.8951,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0081,
+    "perm_sd": 0.4906
+   },
+   "state_local_other_committed|share_with_ge1": {
+    "winner_minus_loser": 0.0064,
+    "se_state_clustered": 0.0219,
+    "p_cluster": 0.7702,
+    "randomisation_p": 0.8022,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0008,
+    "perm_sd": 0.0157
+   },
+   "unknown_committed|mean_buses": {
+    "winner_minus_loser": 0.0654,
+    "se_state_clustered": 0.0495,
+    "p_cluster": 0.1863,
+    "randomisation_p": 0.048,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0006,
+    "perm_sd": 0.0319
+   },
+   "unknown_committed|share_with_ge1": {
+    "winner_minus_loser": 0.0125,
+    "se_state_clustered": 0.008,
+    "p_cluster": 0.1167,
+    "randomisation_p": 0.0789,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0002,
+    "perm_sd": 0.0066
+   },
+   "not2022_committed|mean_buses": {
+    "winner_minus_loser": -0.3444,
+    "se_state_clustered": 0.4639,
+    "p_cluster": 0.4578,
+    "randomisation_p": 0.6144,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.018,
+    "perm_sd": 0.6903
+   },
+   "not2022_committed|share_with_ge1": {
+    "winner_minus_loser": -0.0214,
+    "se_state_clustered": 0.0202,
+    "p_cluster": 0.2889,
+    "randomisation_p": 0.4515,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0011,
+    "perm_sd": 0.0252
+   }
+  },
+  "non_prioritised_levels_only": {
+   "waitlisted_not_prioritised": {
+    "N": 617,
+    "table": {
+     "all_operating": {
+      "share_with_ge1": 0.2269,
+      "mean_buses": 1.953,
+      "N": 617
+     },
+     "rebate2022_operating": {
+      "share_with_ge1": 0.0,
+      "mean_buses": 0.0,
+      "N": 617
+     },
+     "later_csb_federal_operating": {
+      "share_with_ge1": 0.0113,
+      "mean_buses": 0.1831,
+      "N": 617
+     },
+     "state_local_other_operating": {
+      "share_with_ge1": 0.2058,
+      "mean_buses": 1.2642,
+      "N": 617
+     },
+     "unknown_operating": {
+      "share_with_ge1": 0.034,
+      "mean_buses": 0.5624,
+      "N": 617
+     },
+     "not2022_operating": {
+      "share_with_ge1": 0.2269,
+      "mean_buses": 1.953,
+      "N": 617
+     },
+     "all_delivered_or_operating": {
+      "share_with_ge1": 0.235,
+      "mean_buses": 2.0357,
+      "N": 617
+     },
+     "rebate2022_delivered_or_operating": {
+      "share_with_ge1": 0.0,
+      "mean_buses": 0.0,
+      "N": 617
+     },
+     "later_csb_federal_delivered_or_operating": {
+      "share_with_ge1": 0.0211,
+      "mean_buses": 0.2431,
+      "N": 617
+     },
+     "state_local_other_delivered_or_operating": {
+      "share_with_ge1": 0.2075,
+      "mean_buses": 1.2723,
+      "N": 617
+     },
+     "unknown_delivered_or_operating": {
+      "share_with_ge1": 0.0373,
+      "mean_buses": 0.5786,
+      "N": 617
+     },
+     "not2022_delivered_or_operating": {
+      "share_with_ge1": 0.235,
+      "mean_buses": 2.0357,
+      "N": 617
+     },
+     "all_committed": {
+      "share_with_ge1": 0.3825,
+      "mean_buses": 5.7326,
+      "N": 617
+     },
+     "rebate2022_committed": {
+      "share_with_ge1": 0.0032,
+      "mean_buses": 0.0259,
+      "N": 617
+     },
+     "later_csb_federal_committed": {
+      "share_with_ge1": 0.2366,
+      "mean_buses": 2.5559,
+      "N": 617
+     },
+     "state_local_other_committed": {
+      "share_with_ge1": 0.2642,
+      "mean_buses": 2.3809,
+      "N": 617
+     },
+     "unknown_committed": {
+      "share_with_ge1": 0.0389,
+      "mean_buses": 0.8687,
+      "N": 617
+     },
+     "not2022_committed": {
+      "share_with_ge1": 0.3793,
+      "mean_buses": 5.7066,
+      "N": 617
+     }
+    }
+   },
+   "winners_not_prioritised_or_not_in_EPA_list": {
+    "N": 17,
+    "table": {
+     "all_operating": {
+      "share_with_ge1": 0.7647,
+      "mean_buses": 7.5294,
+      "N": 17
+     },
+     "rebate2022_operating": {
+      "share_with_ge1": 0.7059,
+      "mean_buses": 6.9412,
+      "N": 17
+     },
+     "later_csb_federal_operating": {
+      "share_with_ge1": 0.0,
+      "mean_buses": 0.0,
+      "N": 17
+     },
+     "state_local_other_operating": {
+      "share_with_ge1": 0.1765,
+      "mean_buses": 2.1176,
+      "N": 17
+     },
+     "unknown_operating": {
+      "share_with_ge1": 0.0,
+      "mean_buses": 0.0,
+      "N": 17
+     },
+     "not2022_operating": {
+      "share_with_ge1": 0.0588,
+      "mean_buses": 0.5882,
+      "N": 17
+     },
+     "all_delivered_or_operating": {
+      "share_with_ge1": 0.9412,
+      "mean_buses": 10.2941,
+      "N": 17
+     },
+     "rebate2022_delivered_or_operating": {
+      "share_with_ge1": 0.9412,
+      "mean_buses": 9.7059,
+      "N": 17
+     },
+     "later_csb_federal_delivered_or_operating": {
+      "share_with_ge1": 0.0,
+      "mean_buses": 0.0,
+      "N": 17
+     },
+     "state_local_other_delivered_or_operating": {
+      "share_with_ge1": 0.1765,
+      "mean_buses": 2.1176,
+      "N": 17
+     },
+     "unknown_delivered_or_operating": {
+      "share_with_ge1": 0.0,
+      "mean_buses": 0.0,
+      "N": 17
+     },
+     "not2022_delivered_or_operating": {
+      "share_with_ge1": 0.0588,
+      "mean_buses": 0.5882,
+      "N": 17
+     },
+     "all_committed": {
+      "share_with_ge1": 1.0,
+      "mean_buses": 14.0,
+      "N": 17
+     },
+     "rebate2022_committed": {
+      "share_with_ge1": 1.0,
+      "mean_buses": 10.5882,
+      "N": 17
+     },
+     "later_csb_federal_committed": {
+      "share_with_ge1": 0.1765,
+      "mean_buses": 2.7059,
+      "N": 17
+     },
+     "state_local_other_committed": {
+      "share_with_ge1": 0.1765,
+      "mean_buses": 2.2353,
+      "N": 17
+     },
+     "unknown_committed": {
+      "share_with_ge1": 0.0,
+      "mean_buses": 0.0,
+      "N": 17
+     },
+     "not2022_committed": {
+      "share_with_ge1": 0.2353,
+      "mean_buses": 3.4118,
+      "N": 17
+     }
+    }
+   }
+  },
+  "loser_funding_context": {
+   "prioritised_losers_in_sheet": 917,
+   "of_which_pulled_B_have_2022_rebate_buses": 5,
+   "losers_ge1_bus_not_2022rebate_committed": 204,
+   "losers_ge1_later_csb_committed": 156,
+   "losers_ge1_state_local_other_committed": 72,
+   "losers_ge1_other_federal_noncsb_committed(subset of state_local_other)": 18,
+   "losers_ge1_later_csb_and_ge1_other": 24,
+   "losers_ge1_unknown_committed": 8,
+   "losers_no_later_csb_but_ge1_other_or_unknown_committed": 48,
+   "losers_zero_committed_any_source": 708,
+   "losers_pulled_excluded_ge1_not2022_committed": 204,
+   "losers_excluding_pulled_N": 912
+  }
+ },
+ "step6_waitlist2023_flag": {
+  "provenance": "2023 waitlist is an Internet Archive copy (live EPA URL 404 since fall 2024); used only as an ID flag",
+  "waitlist_2023_ids": 338,
+  "all_2022_losers_on_2023_list": 136,
+  "all_2022_losers_total": 1546,
+  "prioritised_2022_losers_on_2023_list": 90,
+  "prioritised_2022_losers_total": 928,
+  "non_prioritised_2022_losers_on_2023_list": 46,
+  "winners_A_on_2023_list": 22
+ },
+ "secondary_alt_pulled_as_winners": {
+  "note": "Plan wording is ambiguous for districts on the Oct-2022 waitlist that have 2022-rebate buses (pulled later). Primary treats lottery-time status (waitlist = loser). This is the literal 'winner = has 2022-rebate buses' reading; pulled districts keep their waitlist priority flag.",
+  "N": 1230,
+  "winners": 326,
+  "balance_joint_p_cluster": 0.1906,
+  "balance_joint_p_randomisation": 0.5984,
+  "differences_mean_buses": {
+   "all_operating": {
+    "winner_minus_loser": 5.008,
+    "se_state_clustered": 0.5134,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0052,
+    "perm_sd": 0.3407
+   },
+   "all_delivered_or_operating": {
+    "winner_minus_loser": 5.7873,
+    "se_state_clustered": 0.5971,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0023,
+    "perm_sd": 0.3537
+   },
+   "all_committed": {
+    "winner_minus_loser": 5.5979,
+    "se_state_clustered": 0.8758,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0097,
+    "perm_sd": 0.7687
+   },
+   "not2022_operating": {
+    "winner_minus_loser": -0.0941,
+    "se_state_clustered": 0.106,
+    "p_cluster": 0.3748,
+    "randomisation_p": 0.6893,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0061,
+    "perm_sd": 0.1963
+   },
+   "not2022_committed": {
+    "winner_minus_loser": -0.3924,
+    "se_state_clustered": 0.4403,
+    "p_cluster": 0.3728,
+    "randomisation_p": 0.5604,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0122,
+    "perm_sd": 0.687
+   },
+   "later_csb_federal_committed": {
+    "winner_minus_loser": -0.2658,
+    "se_state_clustered": 0.2981,
+    "p_cluster": 0.3726,
+    "randomisation_p": 0.5814,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0056,
+    "perm_sd": 0.4604
+   },
+   "state_local_other_committed": {
+    "winner_minus_loser": 0.0496,
+    "se_state_clustered": 0.2042,
+    "p_cluster": 0.8079,
+    "randomisation_p": 0.9301,
+    "fwl_equals_ols": true,
+    "perm_mean": -0.0046,
+    "perm_sd": 0.4866
+   }
+  }
+ },
+ "secondary_unlisted_winners_as_prioritised": {
+  "note": "The EPA 2022 priority list contains only prioritised districts (all 7,676 rows have at least one Yes), so a winner absent from it is non-prioritised or self-certified prioritised (not distinguishable). Primary codes absent winners as non-prioritised (levels only); this variant counts all winners as prioritised (EPA: more than 99% of selectees were).",
+  "N": 1253,
+  "winners": 337,
+  "balance_joint_p_cluster": 0.2299,
+  "balance_joint_p_randomisation": 0.6444,
+  "differences_mean_buses": {
+   "all_operating": {
+    "winner_minus_loser": 5.0442,
+    "se_state_clustered": 0.4837,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0077,
+    "perm_sd": 0.3371
+   },
+   "all_delivered_or_operating": {
+    "winner_minus_loser": 5.9076,
+    "se_state_clustered": 0.59,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0059,
+    "perm_sd": 0.357
+   },
+   "all_committed": {
+    "winner_minus_loser": 5.7136,
+    "se_state_clustered": 0.9218,
+    "p_cluster": 0.0,
+    "randomisation_p": 0.001,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0212,
+    "perm_sd": 0.7814
+   },
+   "not2022_operating": {
+    "winner_minus_loser": -0.1025,
+    "se_state_clustered": 0.0973,
+    "p_cluster": 0.2921,
+    "randomisation_p": 0.6004,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0096,
+    "perm_sd": 0.1971
+   },
+   "not2022_committed": {
+    "winner_minus_loser": -0.448,
+    "se_state_clustered": 0.5368,
+    "p_cluster": 0.4039,
+    "randomisation_p": 0.5235,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0255,
+    "perm_sd": 0.702
+   },
+   "later_csb_federal_committed": {
+    "winner_minus_loser": -0.2525,
+    "se_state_clustered": 0.3255,
+    "p_cluster": 0.4378,
+    "randomisation_p": 0.5824,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.0184,
+    "perm_sd": 0.4638
+   },
+   "state_local_other_committed": {
+    "winner_minus_loser": 0.0071,
+    "se_state_clustered": 0.2122,
+    "p_cluster": 0.9734,
+    "randomisation_p": 0.998,
+    "fwl_equals_ols": true,
+    "perm_mean": 0.004,
+    "perm_sd": 0.5103
+   }
+  }
+ },
+ "step7_verification": {
+  "totals_2022_rebate_buses": {
+   "computed_buses": 2241,
+   "expected": 2241,
+   "operating_computed": 1804,
+   "operating_expected": 1804,
+   "distinct_valid_ids": 350,
+   "expected_ids_from_notes": 351,
+   "status_counts": {
+    "Operating": 1804,
+    "Delivered": 330,
+    "Awarded": 82,
+    "Ordered": 25
+   },
+   "all_bus_rows": 14155,
+   "all_status": {
+    "Operating": 5025,
+    "Awarded": 4971,
+    "Ordered": 3753,
+    "Delivered": 406
+   }
+  },
+  "boundary_check_permuted_status": {
+   "outcome": "all_operating (mean buses)",
+   "observed_diff": 4.9679,
+   "mean_over_1000_permuted_diffs": -0.0061,
+   "sd_over_permuted_diffs": 0.3413,
+   "single_draw_1_diff": -0.6153,
+   "mean_within_0.1_sd": true,
+   "winner_count_preserved": true
+  },
+  "wrong_input_check": {
+   "norm_id": {
+    "'17COOKI'": "ValueError",
+    "'ABC1234'": "ValueError",
+    "nan": "ValueError",
+    "None": "ValueError",
+    "'80916'": "ValueError",
+    "'12345678'": "ValueError"
+   },
+   "strict_normalisation_of_full_WRI_bus_ID_column": "ValueError: not a federal district ID: '80916'",
+   "valid_ids": {
+    "'1100390'": "1100390",
+    "100390 (6-digit padded)": "0100390",
+    "BIE0007": "BIE0007"
+   }
+  },
+  "hand_rederivation_three_states": {
+   "outcome": "operating buses per district (all sources)",
+   "states": [
+    {
+     "state": "MO",
+     "n_winners": 25,
+     "n_losers": 47,
+     "mean_winners": 2.4,
+     "mean_losers": 0.1277,
+     "diff": 2.2723,
+     "weight_nw_nl_over_n": 16.3194
+    },
+    {
+     "state": "OK",
+     "n_winners": 18,
+     "n_losers": 52,
+     "mean_winners": 4.3333,
+     "mean_losers": 0.0385,
+     "diff": 4.2949,
+     "weight_nw_nl_over_n": 13.3714
+    },
+    {
+     "state": "NY",
+     "n_winners": 14,
+     "n_losers": 48,
+     "mean_winners": 5.2143,
+     "mean_losers": 0.4583,
+     "diff": 4.756,
+     "weight_nw_nl_over_n": 10.8387
+    }
+   ],
+   "hand_weighted_average_of_within_state_diffs": 3.603795,
+   "fe_regression_on_same_districts": 3.603795,
+   "match": true
+  }
+ },
+ "skipped_or_not_as_specified": [
+  "Agency selectee file with IDs not obtainable without the Qlik browser table; winners = WRI 2022-rebate districts (undercount; withdrawn winners missing).",
+  "Poverty: SAIPE 2020 (pre-lottery vintage), not CCD; no CCD poverty field used.",
+  "Locale from NCES EDGE 2021-22 (CCD LEA directory file has no locale).",
+  "Withdrawn selectees cannot be identified or added; selectee list with IDs not available as a file.",
+  "Districts in the sample absent from the WRI district sheet are excluded, not coded zero."
+ ]
+}
