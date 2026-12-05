@@ -70,7 +70,12 @@ def save(fig, stem):
 # Figure 1: share of districts with an electric school bus, by quarter
 # --------------------------------------------------------------------------------------
 def figure1():
-    d = pd.read_csv(CSV)
+    # by-quarter series on the main sample (R69 item 2): 369 selected, 889 non-selected
+    import json as _json
+    _t = _json.load(open(OUT.parent / "results" / "revival" / "r69_main_table.json"))["item2_by_quarter"]["table"]
+    d = pd.DataFrame(_t).rename(columns={"e_share_selected": "b_share_selected",
+                                         "e_share_non_selected": "b_share_non_selected"})
+    assert int(d["a_selected_of"].iloc[0]) == 369 and int(d["a_non_selected_of"].iloc[0]) == 889
     q = d["quarter"].tolist()
     x = list(range(len(q)))
     pct = lambda col: (d[col] * 100).tolist()
@@ -116,7 +121,7 @@ def figure1():
         placed[stem] = (y[-1], d[col].iloc[-1])
 
     fig.text(15 / 140, 3.5 / 80,
-             "368 selected and 917 non-selected priority districts; adoption data to 2025 Q4.",
+             "369 selected and 889 non-selected priority districts; adoption data to 2025 Q4.",
              fontsize=7, color=INK2, ha="left", va="center")
     save(fig, "fig_lottery_by_quarter")
     plt.close(fig)
@@ -139,12 +144,12 @@ def figure2():
     tot = lambda key: [res[key]["groups"][c]["total"]["benefit_usd_per_additional_bus"] / 1000 for c in classes]
     my2010, my2005, fleet17 = tot("MY2010"), tot("MY2005"), tot("fleet2017")
     cost = j["benefits"]["incremental_cost_published"] / 1000
-    # federal dollars per additional bus: the agency's current awards (R68 A3), not the award at selection
+    # federal dollars per additional bus: the agency's current awards on the main sample (R69 item 7), not the award at selection
     import json as _json, os as _os
-    _r68 = _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "results", "revival", "r68_award_records.json")))
-    fed_src = _r68["A3_dollars"]["c_dollars_per_additional_bus"]["bases"]["export_total_awarded_(absent_selectees_count_zero)"]["previous_divisor"]["point"]
+    _r69 = _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "results", "revival", "r69_main_table.json")))
+    fed_src = _r69["item7_dollars_per_additional_bus"]["bases"]["agency_current_total_awarded_(absent_selectees_count_zero)"]["point"]
     fed = fed_src / 1000
-    assert cost == 156 and round(fed) == 419
+    assert cost == 156 and round(fed) == 425
     assert all(a < b < c for a, b, c in zip(my2010, fleet17, my2005))
 
     n = len(classes)
@@ -183,7 +188,7 @@ def figure2():
     axR.set_xlabel("Published benefit per bus (thousand 2022 US$)")
 
     for xv, text, ha, dx, yt in [(cost, "Extra lifetime cost of an\nelectric bus, $156,000", "left", 6, 4.5),
-                             (fed, "Federal award per\nadditional bus, $419,000", "right", -6, 2.0)]:
+                             (fed, "Federal award per\nadditional bus, $425,000", "right", -6, 2.0)]:
         axR.axvline(xv, color=INK2, linewidth=0.8, zorder=2)
         axR.text(xv + dx, yt, text, fontsize=7, color=INK, ha=ha, va="center", linespacing=1.25)
 
@@ -212,7 +217,7 @@ def figure2():
         print(f"  {nm:20s} share {s:5.2f}%  {a:7.2f} / {b:7.2f} / {c:7.2f}")
     print(f"  reference lines: cost {cost:.0f}k (source {j['benefits']['incremental_cost_published']}), "
           f"federal award {fed:.3f}k (source {fed_src}; "
-          f"label rounds to $419,000)")
+          f"label rounds to $425,000)")
 
 
 if __name__ == "__main__":
