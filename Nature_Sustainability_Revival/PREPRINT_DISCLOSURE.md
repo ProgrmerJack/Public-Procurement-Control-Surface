@@ -1,4 +1,4 @@
-# Preprint and prior-submission disclosure (draft, 2026-12-04)
+# Preprint and prior-submission disclosure (draft, 2026-12-05)
 
 Policy basis: `research_notes/Binding green procurement evidence gaps/framing_scope_preprint.md` (Q4). Under Nature
 Portfolio policy, a preprint is not prior publication and does not count against the advance. Authors must disclose
@@ -11,19 +11,19 @@ the DOI and licence, related manuscripts, and any prior contact with an NS edito
 ## Cover-letter paragraph (fill in the bracketed items from the earlier NS decision letter)
 > An earlier manuscript from this project, "Competition in Public Procurement Reduces Supply Chain Carbon Intensity"
 > ([NS manuscript number], submitted [date], [outcome]), was posted as a preprint (Research Square,
-> doi:10.21203/rs.3.rs-8767793/v1). The present manuscript is a different study. It asks how far green
-> procurement rules ask buyers to move beyond what they already buy, and what they deliver when they do. It uses a
-> two-coder atlas of 39 green procurement requirements in four jurisdictions, delivered-change measures against
-> comparison groups or pre-rule trends, and a staggered difference-in-differences on Norway's zero- and
-> low-emission ferry tender requirement. The two papers share only data infrastructure (procurement-notice
-> processing), which the Methods cite. Several results of the earlier preprint did not survive our re-analysis on
-> cleaned data, including the threshold regression-discontinuity design and the 21.6 million contract count. We
-> report these corrections in the Supplementary Information and no longer rely on them. [Prior discussions with an
-> NS editor: none / describe.]
+> doi:10.21203/rs.3.rs-8767793/v1). The present manuscript is a different study. It asks how much of the
+> greenhouse-gas footprint of public procurement falls under climate-procurement rules that bind buyers, set a
+> numeric requirement, and ask for more than buyers already did. It codes 116 instruments in 32 jurisdictions from
+> their own legal texts, weights them by procurement emissions from a multi-regional input-output model, and reports
+> what official monitoring shows for the rules that bind. It makes no causal claim. The two papers share no data
+> or results. Several results of the earlier preprint did not survive our re-analysis on cleaned data, including
+> the threshold regression-discontinuity design and the 21.6 million contract count; we no longer rely on them and
+> list the corrections in the Supplementary Information. The legal coding was done by language-model coders under
+> a dated protocol; [human validation: n tools, agreement]. [Prior discussions with an NS editor: none / describe.]
 
 ## Manuscript
-* Methods, data section: "Procurement-notice processing follows ref. [preprint], with corrections described in
-  Supplementary Note X."
+* Methods: the present paper does not use the preprint's procurement-notice data. If the EU tender-text box is
+  kept, cite the preprint for notice processing there only.
 * Supplementary Note X: list the corrections (ANALYSIS_MEMO section 4).
 * Review mode: the preprint, the Zenodo record and the GitHub repository all name the author, so choose
   single-anonymised review. Double-anonymised review would need anonymised code links.
