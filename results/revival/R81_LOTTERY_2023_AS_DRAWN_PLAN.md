@@ -46,3 +46,46 @@ Also reported, as a count only: how many announced districts are absent from the
 * G4 failing in both tiers: the round cannot support a lottery comparison of useful size; closed.
 * All passing: an estimation plan for the 2023 round (outcomes, estimator, balance, the pooled analysis with 2022)
   is written and reviewed before any outcome is opened.
+
+## Result (`results/revival/r81_lottery_2023_as_drawn.json`, `r81_announced_2023.csv`, checksum 0c859e6f…; 2026-12-06). No outcome or status was tabulated by arm.
+**The 2023 selection as drawn exists on live pages.** 49 state and territory releases of 29–31 May 2024 were found
+(46 states, the District of Columbia and Puerto Rico) by requesting the agency's own page addresses one by one;
+its search and listing pages answered with a bot check and were not used. Florida, Alaska, Hawaii and Nevada were
+not found; only Florida has 2023 awards (6 districts).
+
+| Bar | Required | Found | |
+|---|---|---|---|
+| G1 coverage | 90% of the agency's count | 533 announced rows against "approximately 530" | met |
+| G2 identity | 95% matched to a district ID | 482 of 533 (90.4%); none ambiguous; 51 unmatched | **not met** |
+| G3 reconciliation | 95% of table districts not on the waitlist appear in a release | 330 of 378 (87.3%) | **not met** |
+| G4 arms, priority tier (USD 345,000 a bus) | 150 announced, 100 waitlisted, 20 states | 153 announced, 267 waitlisted, 36 states | met, barely |
+| G4 arms, non-priority tier (USD 200,000 a bus) | same | 170 announced, 71 waitlisted, 15 states | not met |
+
+* Tier could be read from dollars per bus for 368 rows (153 at 345,000; 170 at 200,000; 45 propane); 119 are mixed
+  or other amounts; 46 cannot be determined (four states give buses only as a state total; a few amounts are
+  misprinted).
+* G5: of matched announced districts, 34% are on the 2023 priority list, against 62% of waitlisted districts. In
+  the 345,000 tier 108 of 139 are on the list and most of the rest are marked self-certified in the award table;
+  none of the 200,000 tier is on the list.
+* No announced district is on the waitlist.
+* **152 matched announced districts are absent from the current award table** (51 more have no ID yet). In 2022
+  the figure was 44 of 391.
+* Why G2 and G3 failed: the 51 unmatched names are mostly district names that carry a number or code in the
+  federal directory and not in the release (for example "SD 4J", "#307", "R-1", "(4242)"), plus a few misprints in
+  the releases. Of the 48 table districts not found in a release, 5 are in Florida and 36 are in states where a
+  release row stayed unmatched. This is a matching problem, not a missing-pages problem.
+
+## R81b, specified now before re-running: better name matching only (identity; nothing else changes)
+The bars stay as they are. The matching rules are extended, and written here before the re-run:
+1. District-number and code fragments are removed from both sides before comparison: a trailing or embedded
+   district number or code with its marker ("No.", "#", "SD", "USD", "ISD", "CUSD", "RSD", "R-" or "C-" followed by
+   digits or letters, a number in brackets), and legal-form words ("school district", "public schools",
+   "schools", "unified", "independent", "consolidated", "community", "county", "city", "township", "borough",
+   "parish", "regional") only where removing them leaves a name that is unique in the state.
+2. A release row naming a contractor or charter organisation together with a district is matched on the district.
+3. A match must be unique within the state after these rules. Where two directory districts share the reduced name
+   the row stays unmatched and is listed.
+4. Misprinted names are not corrected by hand. Each is listed with the nearest directory name, unassigned.
+5. A release row whose district lies in another state than the release is flagged and matched in its own state.
+Then G2 and G3 are recomputed, and tier counts and G4 restated on the matched set. If G2 still fails, the list is
+reported as rebuilt for the matched share only and the author is asked whether to resolve the remainder by hand.

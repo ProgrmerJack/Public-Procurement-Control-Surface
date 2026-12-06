@@ -1,0 +1,3089 @@
+{
+ "plan": "results/revival/R81_LOTTERY_2023_AS_DRAWN_PLAN.md",
+ "run_date": "2026-12-06",
+ "scope": "Rebuild of the announced list and gate counts G1-G5 only. No bus outcome and no project status tabulated by arm; award table used for identity and reconciliation counts only.",
+ "how_found": "see module docstring",
+ "inputs": {
+  "award_table_2023_rows": 416,
+  "award_table_2023_distinct_ids": 416,
+  "award_rows_with_state_dash_in_export": 1,
+  "directory_rows": 19713,
+  "waitlist_rows": 338,
+  "priority_list_rows_prioritized_sheet": 5572,
+  "priority_list_ids_self_certifiable_sheet": 6287
+ },
+ "normalisation_rules": [
+  "STRICT (copied from scripts/revival/r68_award_records.py norm()): upper-case; '&' -> ' AND '; every character other than A-Z, 0-9, space -> space; whitespace collapsed. Exact equality of the strings within the state.",
+  "RELAXED (used only if strict gives nothing, at the same source): strict, then whole-token abbreviation expansion (ISD -> INDEPENDENT SCHOOL DISTRICT, CISD -> CONSOLIDATED INDEPENDENT SCHOOL DISTRICT, USD -> UNIFIED SCHOOL DISTRICT, SD -> SCHOOL DISTRICT, HSD -> HIGH SCHOOL DISTRICT, COMM -> COMMUNITY, CO and CTY -> COUNTY, PBLC -> PUBLIC, SCHS -> SCHOOLS, ELEM -> ELEMENTARY, TWP -> TOWNSHIP, CONS -> CONSOLIDATED; the federal directory abbreviates names this way); then the tokens THE, SCHOOL, SCHOOLS, DISTRICT, PUBLIC, DIST, SCH removed, and the token NO removed when followed by a number. Exact equality of the result within the state.",
+  "Candidate names per release row, in order: the name as printed before 'has been selected' (a leading 'The ' dropped), then the second name printed after 'for the' / 'in the' (releases of NC, KY, TN, MS, SC, AL, GA name a contractor or the district there). First the award table's 2023 rows, then the CCD 2021-22 LEA directory (all statuses).",
+  "Order of stages: award table strict, directory strict, award table relaxed, directory relaxed. A stage with exactly one distinct ID across the candidates assigns it; a stage with more than one ID is 'ambiguous' and is not assigned (no later stage is tried); no hit at any stage is 'unmatched'.",
+  "State is the state of the release (the state in the award table row, with the one row whose export state is '-' given the directory's state for its ID). No fuzzy or edit-distance matching.",
+  "Release state is as printed: the Kentucky release lists 'Picayune School District', which is a Mississippi district; it is matched within Kentucky only and will therefore be unmatched."
+ ],
+ "releases": {
+  "files_saved": 51,
+  "national_release_files": 1,
+  "state_territory_releases_counted": 48,
+  "duplicate_or_outside_window_saved_not_counted": [
+   "epa_node289915_georgia_2024-05-29.html",
+   "epa_node291020_american_samoa_2024-08-01.html"
+  ],
+  "jurisdictions_covered": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "CO",
+   "CT",
+   "DC",
+   "DE",
+   "GA",
+   "IA",
+   "ID",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "MT",
+   "NC",
+   "ND",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "OR",
+   "PA",
+   "PR",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "UT",
+   "VA",
+   "VT",
+   "WA",
+   "WI",
+   "WV",
+   "WY"
+  ],
+  "n_jurisdictions_covered": 48,
+  "jurisdictions_missing_of_50_states_DC_PR": [
+   "AK",
+   "FL",
+   "HI",
+   "NV"
+  ],
+  "missing_that_have_districts_in_award_table_2023": [
+   "FL"
+  ],
+  "missing_with_no_award_table_2023_row": [
+   "AK",
+   "HI",
+   "NV"
+  ],
+  "award_table_2023_states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "CO",
+   "CT",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "ID",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "MT",
+   "NC",
+   "ND",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "OR",
+   "PA",
+   "PR",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "UT",
+   "VA",
+   "VT",
+   "WA",
+   "WI",
+   "WV",
+   "WY"
+  ],
+  "per_release": [
+   {
+    "file": "epa_node289847_national_2024-05-29.html",
+    "node": 289847,
+    "tag": "national",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-recipients-nearly-900-million-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289847",
+    "published_date": "2024-05-29",
+    "dateline_in_text": null,
+    "title": "Biden-Harris Administration Announces Recipients of nearly $900 Million for Clean School Buses Under President\u2019s Investing in America Agenda",
+    "bytes": 60339,
+    "sha256": "0fc1754cde5e820babbcbb47e73485465bad5dceae6da7883ff17db5e86f03cc",
+    "kind": "national release (not a state list)"
+   },
+   {
+    "file": "epa_node289852_maryland_2024-05-29.html",
+    "node": 289852,
+    "tag": "maryland",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-167-million-rebates-clean-school-buses-across",
+    "node_url": "https://www.epa.gov/node/289852",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $16.7 million in Rebates for Clean School Buses Across Maryland as Part of Investing in America Agenda",
+    "bytes": 61411,
+    "sha256": "e37c20a08c68a94dc32e8f3f5fe4eab2e49cabb85b78b4720fc280b4c33a9e43",
+    "state": "MD",
+    "rows_parsed": 5,
+    "sum_dollars_exact_rows": 16705000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 16700000.0,
+    "rows_sum_over_headline": 1.0002994011976047,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289856_idaho_2024-05-29.html",
+    "node": 289856,
+    "tag": "idaho",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-over-3-million-rebates-electric-school-buses",
+    "node_url": "https://www.epa.gov/node/289856",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration announces over $3 million in rebates for electric school buses across Idaho",
+    "bytes": 56398,
+    "sha256": "18ef81afc7c99976b6cb52a33afaac0addf5d12f1574bce16f9496d0f096d9b4",
+    "state": "ID",
+    "rows_parsed": 2,
+    "sum_dollars_exact_rows": 3160000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 3000000.0,
+    "rows_sum_over_headline": 1.0533333333333332,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289857_washington_2024-05-29.html",
+    "node": 289857,
+    "tag": "washington",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-over-24-million-rebates-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289857",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration announces over $24 million in rebates for clean school buses across Washington",
+    "bytes": 61308,
+    "sha256": "e57d4d157cde0b7541f189827a314fb1fd67003eb7aa6aa3987fbc39dde048b4",
+    "state": "WA",
+    "rows_parsed": 16,
+    "sum_dollars_exact_rows": 24315000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 24000000.0,
+    "rows_sum_over_headline": 1.013125,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289858_virginia_2024-05-29.html",
+    "node": 289858,
+    "tag": "virginia",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-nearly-26-million-rebates-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289858",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces nearly $26 million in rebates for Clean School Buses across Virginia as part of Investing in America Agenda",
+    "bytes": 62910,
+    "sha256": "ad6e319488d0c54818fd4c2a505183a43d9ce5da55514633dd79852d73641ccc",
+    "state": "VA",
+    "rows_parsed": 18,
+    "sum_dollars_exact_rows": 25920000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 26000000.0,
+    "rows_sum_over_headline": 0.9969230769230769,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289859_west_virginia_2024-05-29.html",
+    "node": 289859,
+    "tag": "west_virginia",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-18m-rebates-clean-school-buses-across-west-virginia-part-investing",
+    "node_url": "https://www.epa.gov/node/289859",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "EPA Announces $1.8M in Rebates for Clean School Buses Across West Virginia as Part of Investing in America Agenda",
+    "bytes": 60668,
+    "sha256": "dadd54b74d682c284aab05195bb217b6221a3fc5b254b99501b7b14e2a37e575",
+    "state": "WV",
+    "rows_parsed": 4,
+    "sum_dollars_exact_rows": 1805000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 1800000.0,
+    "rows_sum_over_headline": 1.0027777777777778,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289860_oregon_2024-05-29.html",
+    "node": 289860,
+    "tag": "oregon",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-226-million-rebates-clean-school-buses-across",
+    "node_url": "https://www.epa.gov/node/289860",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration announces $22.6 million in rebates for clean school buses across Oregon",
+    "bytes": 60476,
+    "sha256": "c9e408c9f0cfc82a29f9da4cc8c90ae996979bc28579e7071e52d64eef682ef2",
+    "state": "OR",
+    "rows_parsed": 15,
+    "sum_dollars_exact_rows": 22625000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 22600000.0,
+    "rows_sum_over_headline": 1.0011061946902655,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289862_pennsylvania_2024-05-29.html",
+    "node": 289862,
+    "tag": "pennsylvania",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-557m-rebates-clean-school-buses-across-pennsylvania-part-investing",
+    "node_url": "https://www.epa.gov/node/289862",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "EPA Announces $55.7M in Rebates for Clean School Buses Across Pennsylvania as Part of Investing in America Agenda",
+    "bytes": 64567,
+    "sha256": "9042457d465e190f626d344c048a61e437515ee8a57589da5c9c88e98e51eafd",
+    "state": "PA",
+    "rows_parsed": 21,
+    "sum_dollars_exact_rows": 50715000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 55700000.0,
+    "rows_sum_over_headline": 0.9105026929982046,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289864_connecticut_2024-05-29.html",
+    "node": 289864,
+    "tag": "connecticut",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-nearly-215-million-rebates-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289864",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration announces nearly $21.5 million in rebates for Clean School Buses across Connecticut as part of Investing in America agenda",
+    "bytes": 65194,
+    "sha256": "57c9e0314a352f1ed1e303b59136c36c7dbef7685352963f383bc1b21b49861d",
+    "state": "CT",
+    "rows_parsed": 6,
+    "sum_dollars_exact_rows": 21480000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 21500000.0,
+    "rows_sum_over_headline": 0.9990697674418605,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289867_vermont_2024-05-29.html",
+    "node": 289867,
+    "tag": "vermont",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-over-43-million-rebates-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289867",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration announces over $4.3 million in rebates for Clean School Buses across Vermont as part of Investing in America agenda",
+    "bytes": 64325,
+    "sha256": "45c7866cb14602cb7eb4ca1865adec156ac514fde6c60b0fb52a424d96f37272",
+    "state": "VT",
+    "rows_parsed": 6,
+    "sum_dollars_exact_rows": 4325000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 4300000.0,
+    "rows_sum_over_headline": 1.005813953488372,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289870_delaware_2024-05-29.html",
+    "node": 289870,
+    "tag": "delaware",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-35000-rebate-clean-school-bus-seaford-delaware-0",
+    "node_url": "https://www.epa.gov/node/289870",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $35,000 rebate for Clean School Bus in Seaford, Delaware as part of investing in America Agenda",
+    "bytes": 60367,
+    "sha256": "79ef43cc20222c6cf2b690539b4f3770f96c8b5274e8ef89d9935f565ddef978",
+    "state": "DE",
+    "rows_parsed": 1,
+    "sum_dollars_exact_rows": 35000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 35000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289871_arizona_2024-05-29.html",
+    "node": 289871,
+    "tag": "arizona",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-over-83-million-rebates-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289871",
+    "published_date": "2024-05-29",
+    "dateline_in_text": null,
+    "title": "Biden-Harris Administration Announces Over $8.3 Million in Rebates for Clean School Buses Across Arizona as Part of Investing in America Agenda",
+    "bytes": 64624,
+    "sha256": "89c02f8d356c266b376c45b7ef29779b8a93360501d2ac57e7664252b0a2e7e0",
+    "state": "AZ",
+    "rows_parsed": 10,
+    "sum_dollars_exact_rows": 8345000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 8300000.000000001,
+    "rows_sum_over_headline": 1.0054216867469878,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289872_massachusetts_2024-05-29.html",
+    "node": 289872,
+    "tag": "massachusetts",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-over-42-million-rebates-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289872",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration announces over $42 million in rebates for Clean School Buses across Massachusetts as part of Investing in America agenda",
+    "bytes": 68772,
+    "sha256": "13edd4b83b9d71d5611c1f72f15a5427cff0ea8239fe917e8e24a76a9179a39d",
+    "state": "MA",
+    "rows_parsed": 17,
+    "sum_dollars_exact_rows": 42120000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 42000000.0,
+    "rows_sum_over_headline": 1.002857142857143,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289874_district_of_columbia_2024-05-29.html",
+    "node": 289874,
+    "tag": "district_of_columbia",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-more-68-million-rebates-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289874",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces more than $6.8 million in rebates for Clean School Buses across District of Columbia as part of investing in America Agenda",
+    "bytes": 60620,
+    "sha256": "46178480f3ff4475a035353ce1c72a6d48f288b38403d6a4a995253eb35492ac",
+    "state": "DC",
+    "rows_parsed": 1,
+    "sum_dollars_exact_rows": 0,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 6800000.0,
+    "rows_sum_over_headline": 0.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289875_new_hampshire_2024-05-29.html",
+    "node": 289875,
+    "tag": "new_hampshire",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-nearly-31-million-rebates-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289875",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration announces nearly $31 million in rebates for Clean School Buses across New Hampshire as part of Investing in America agenda",
+    "bytes": 64609,
+    "sha256": "64e14758dbf5002c59efdebe0792828787570310d5cef22b354d648c0e79d53b",
+    "state": "NH",
+    "rows_parsed": 9,
+    "sum_dollars_exact_rows": 30850000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 31000000.0,
+    "rows_sum_over_headline": 0.9951612903225806,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289876_california_2024-05-29.html",
+    "node": 289876,
+    "tag": "california",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-over-91-million-rebates-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289876",
+    "published_date": "2024-05-29",
+    "dateline_in_text": null,
+    "title": "Biden-Harris Administration Announces Over $91 Million in Rebates for Clean School Buses Across California as Part of Investing in America Agenda",
+    "bytes": 83862,
+    "sha256": "5f0c6f34f8d85de40b930d7d5639d3a605903c32d578eae035e24fd0f9fcfc3a",
+    "state": "CA",
+    "rows_parsed": 47,
+    "sum_dollars_exact_rows": 91230000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 91000000.0,
+    "rows_sum_over_headline": 1.0025274725274724,
+    "unparsed_lines": [
+     "U.S. Representative Barbara Lee (CA-12) shared, \u201cI\u2019m excited that the East Bay has been selected to receive rebate funding to purchase clean school buses. The quicker we transition our communities to clean energy, the quicker we reduce pollution, improve public health outcomes, and lower harmful gre"
+    ],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289877_colorado_2024-05-29.html",
+    "node": 289877,
+    "tag": "colorado",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-634-million-rebates-clean-school-buses-across",
+    "node_url": "https://www.epa.gov/node/289877",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $6.34 million in Rebates for Clean School Buses Across Colorado as Part of Investing in America Agenda",
+    "bytes": 62128,
+    "sha256": "b6f165ec26a694061b6061f77a1931f532ed5c007fbce59452183f4919803451",
+    "state": "CO",
+    "rows_parsed": 5,
+    "sum_dollars_exact_rows": 6345000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 6340000.0,
+    "rows_sum_over_headline": 1.000788643533123,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289878_illinois_2024-05-29.html",
+    "node": 289878,
+    "tag": "illinois",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-more-48-million-rebates-clean-school-buses-across-illinois-part",
+    "node_url": "https://www.epa.gov/node/289878",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "EPA Announces More Than $48 Million in Rebates for Clean School Buses Across Illinois as Part of Investing in America Agenda",
+    "bytes": 87571,
+    "sha256": "9322139aece7481618e4fd39b2aba90e05680e0134cb413df53509cea4151058",
+    "state": "IL",
+    "rows_parsed": 28,
+    "sum_dollars_exact_rows": 48400200,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 48000000.0,
+    "rows_sum_over_headline": 1.0083375,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289880_montana_2024-05-29.html",
+    "node": 289880,
+    "tag": "montana",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-549-million-rebates-clean-school-buses-across",
+    "node_url": "https://www.epa.gov/node/289880",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $5.49 million in Rebates for Clean School Buses Across Montana as Part of Investing in America Agenda",
+    "bytes": 63442,
+    "sha256": "2eb2bda8826ce82b7ba62409f2dc0d12951c618954cde792d74354745a892438",
+    "state": "MT",
+    "rows_parsed": 8,
+    "sum_dollars_exact_rows": 5490000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 5490000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289882_north_dakota_2024-05-29.html",
+    "node": 289882,
+    "tag": "north_dakota",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-347-million-rebates-clean-school-buses-across",
+    "node_url": "https://www.epa.gov/node/289882",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $3.47 million in Rebates for Clean School Buses Across North Dakota as Part of Investing in America Agenda",
+    "bytes": 61764,
+    "sha256": "d0ca32bf4bba194a0f2a47ca6199a8e1f121ae513ecf0b1316e3f74b6d3f8b7e",
+    "state": "ND",
+    "rows_parsed": 5,
+    "sum_dollars_exact_rows": 3470000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 3470000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289883_ohio_2024-05-29.html",
+    "node": 289883,
+    "tag": "ohio",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-more-30-million-rebates-clean-school-buses-across-ohio-part-investing",
+    "node_url": "https://www.epa.gov/node/289883",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "EPA Announces More Than $30 Million in Rebates for Clean School Buses Across Ohio as Part of Investing in America Agenda",
+    "bytes": 71708,
+    "sha256": "fe1fb206895abf4272fae033d85752d0a707bd8a04fa54ade86b3ac4928261ab",
+    "state": "OH",
+    "rows_parsed": 20,
+    "sum_dollars_exact_rows": 25545000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 30000000.0,
+    "rows_sum_over_headline": 0.8515,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289884_maine_2024-05-29.html",
+    "node": 289884,
+    "tag": "maine",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-over-77-million-rebates-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289884",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration announces over $7.7 million in rebates for Clean School Buses across Maine as part of Investing in America agenda",
+    "bytes": 64237,
+    "sha256": "a4e11aeb938c20be935156905e843988f0f4d890f720543daad6e5e7ce5f1505",
+    "state": "ME",
+    "rows_parsed": 15,
+    "sum_dollars_exact_rows": 7725000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 7700000.0,
+    "rows_sum_over_headline": 1.0032467532467533,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289885_south_dakota_2024-05-29.html",
+    "node": 289885,
+    "tag": "south_dakota",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-365000-rebates-clean-school-bus-south-dakota",
+    "node_url": "https://www.epa.gov/node/289885",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $365,000 in Rebates for Clean School Bus in South Dakota as Part of Investing in America Agenda",
+    "bytes": 58726,
+    "sha256": "0aa2d508df37fc4bbbe923dcffd42ef2ef13b7cd5b067780b4dc1bdc5ce6df91",
+    "state": "SD",
+    "rows_parsed": 1,
+    "sum_dollars_exact_rows": 365000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 365000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289886_utah_2024-05-29.html",
+    "node": 289886,
+    "tag": "utah",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-149-million-rebates-clean-school-buses-across",
+    "node_url": "https://www.epa.gov/node/289886",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $1.49 million in Rebates for Clean School Buses Across Utah as Part of Investing in America Agenda",
+    "bytes": 60476,
+    "sha256": "512dc38e5cd7c295437b1d2b0d7f93974722128d33ffddf675a2b923ccdfae03",
+    "state": "UT",
+    "rows_parsed": 3,
+    "sum_dollars_exact_rows": 1490000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 1490000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289887_indiana_2024-05-29.html",
+    "node": 289887,
+    "tag": "indiana",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-more-11-million-rebates-clean-school-buses-across-indiana-part-investing",
+    "node_url": "https://www.epa.gov/node/289887",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "EPA Announces More Than $11 Million in Rebates for Clean School Buses Across Indiana as Part of Investing in America Agenda",
+    "bytes": 64707,
+    "sha256": "48dfe2b5322cf8a503cd75b5af4f4516a15d384a2f402f54d6edecfa8ad1de2a",
+    "state": "IN",
+    "rows_parsed": 9,
+    "sum_dollars_exact_rows": 11175000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 11000000.0,
+    "rows_sum_over_headline": 1.0159090909090909,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289888_minnesota_2024-05-29.html",
+    "node": 289888,
+    "tag": "minnesota",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-almost-22-million-rebates-clean-school-buses-across-minnesota-part-0",
+    "node_url": "https://www.epa.gov/node/289888",
+    "published_date": "2024-05-29",
+    "dateline_in_text": null,
+    "title": "EPA Announces Almost $22 Million in Rebates for Clean School Buses Across Minnesota as Part of Investing in America Agenda",
+    "bytes": 74407,
+    "sha256": "9de627f517f406a4121d90eb817ddbce711508ba971a8ab520308a6920f05f37",
+    "state": "MN",
+    "rows_parsed": 15,
+    "sum_dollars_exact_rows": 21980000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 22000000.0,
+    "rows_sum_over_headline": 0.9990909090909091,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289889_wyoming_2024-05-29.html",
+    "node": 289889,
+    "tag": "wyoming",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-50000-rebates-clean-school-buses-wyoming-part",
+    "node_url": "https://www.epa.gov/node/289889",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $50,000 in Rebates for Clean School Buses in Wyoming as Part of Investing in America Agenda",
+    "bytes": 58656,
+    "sha256": "361b9d0adc40405013cc85d33e1eeca14b04e01d3a220cadfc70a7d03b04d2c8",
+    "state": "WY",
+    "rows_parsed": 1,
+    "sum_dollars_exact_rows": 50000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 50000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289890_rhode_island_2024-05-29.html",
+    "node": 289890,
+    "tag": "rhode_island",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-nearly-124-million-rebates-clean-school-buses",
+    "node_url": "https://www.epa.gov/node/289890",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration announces nearly $12.4 million in rebates for Clean School Buses across Rhode Island as part of Investing in America agenda",
+    "bytes": 63778,
+    "sha256": "952e712a1a1dce6b77704740ecdcaf52a140dec80f50bf91c414786291313529",
+    "state": "RI",
+    "rows_parsed": 5,
+    "sum_dollars_exact_rows": 12395000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 12400000.0,
+    "rows_sum_over_headline": 0.9995967741935484,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289892_wisconsin_2024-05-29.html",
+    "node": 289892,
+    "tag": "wisconsin",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-almost-23-million-rebates-clean-school-buses-across-wisconsin-part",
+    "node_url": "https://www.epa.gov/node/289892",
+    "published_date": "2024-05-29",
+    "dateline_in_text": null,
+    "title": "EPA Announces Almost $23 Million in Rebates for Clean School Buses Across Wisconsin as Part of Investing in America Agenda",
+    "bytes": 77269,
+    "sha256": "c5bceb6772d49535aca14022ddd6a7c682a40cd3b213a4b985c004b687b6b606",
+    "state": "WI",
+    "rows_parsed": 24,
+    "sum_dollars_exact_rows": 22950000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 23000000.0,
+    "rows_sum_over_headline": 0.9978260869565218,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289893_north_carolina_2024-05-29.html",
+    "node": 289893,
+    "tag": "north_carolina",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-19255000-rebates-clean-school-buses-across-north",
+    "node_url": "https://www.epa.gov/node/289893",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $19,255,000 in Rebates for Clean School Buses Across North Carolina as Part of Investing in America Agenda",
+    "bytes": 64012,
+    "sha256": "24cdbcf09e5289cf35677b5722c9f3b5a1557faf291ad4ff329b644e002f85dc",
+    "state": "NC",
+    "rows_parsed": 14,
+    "sum_dollars_exact_rows": 19255000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 19255000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289894_mississippi_2024-05-29.html",
+    "node": 289894,
+    "tag": "mississippi",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-10390000-rebates-clean-school-buses-across",
+    "node_url": "https://www.epa.gov/node/289894",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $10,390,000 in Rebates for Clean School Buses Across Mississippi as Part of Investing in America Agenda",
+    "bytes": 61199,
+    "sha256": "9b8b78ad6a3145c18b438f726bee72581514b1cce695339a55af2fdb3c5b9b6e",
+    "state": "MS",
+    "rows_parsed": 3,
+    "sum_dollars_exact_rows": 10390000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 10390000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289895_michigan_2024-05-29.html",
+    "node": 289895,
+    "tag": "michigan",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-almost-24-million-rebates-clean-school-buses-across-michigan-part",
+    "node_url": "https://www.epa.gov/node/289895",
+    "published_date": "2024-05-29",
+    "dateline_in_text": null,
+    "title": "EPA Announces Almost $24 Million in Rebates for Clean School Buses Across Michigan as Part of Investing in America Agenda",
+    "bytes": 88277,
+    "sha256": "81e99580bb43beb6928d7deae0f47db0716201b20b6d56b22f7c209d3d7ce753",
+    "state": "MI",
+    "rows_parsed": 27,
+    "sum_dollars_exact_rows": 23975000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 24000000.0,
+    "rows_sum_over_headline": 0.9989583333333333,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289896_kentucky_2024-05-29.html",
+    "node": 289896,
+    "tag": "kentucky",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-6350000-rebates-clean-school-buses-across",
+    "node_url": "https://www.epa.gov/node/289896",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $6,350,000 in Rebates for Clean School Buses Across Kentucky as Part of Investing in America Agenda",
+    "bytes": 61304,
+    "sha256": "6ea8bb93f64cd014a87239bd9347556d69e292c812b86b9f27e0f3a3654c63c2",
+    "state": "KY",
+    "rows_parsed": 6,
+    "sum_dollars_exact_rows": 2210000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 6350000.0,
+    "rows_sum_over_headline": 0.3480314960629921,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289897_iowa_2024-05-29.html",
+    "node": 289897,
+    "tag": "iowa",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-36m-rebates-clean-school-buses-across-iowa-part-investing-america-agenda",
+    "node_url": "https://www.epa.gov/node/289897",
+    "published_date": "2024-05-29",
+    "dateline_in_text": null,
+    "title": "EPA Announces $3.6M in Rebates for Clean School Buses Across Iowa, as Part of Investing in America Agenda",
+    "bytes": 63664,
+    "sha256": "1828d1c8e256eb44e6ea9a4adcab1603b30454f710b88ed2008d539f1cd84763",
+    "state": "IA",
+    "rows_parsed": 7,
+    "sum_dollars_exact_rows": 3600000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 3600000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289900_tennessee_2024-05-29.html",
+    "node": 289900,
+    "tag": "tennessee",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-12005000-rebates-clean-school-buses-across",
+    "node_url": "https://www.epa.gov/node/289900",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $12,005,000 in Rebates for Clean School Buses Across Tennessee as Part of Investing in America Agenda",
+    "bytes": 61946,
+    "sha256": "7a2b6e6df500f5668f7c0fb09daacda66d09606da9179ce6ffa2fc4345dd2011",
+    "state": "TN",
+    "rows_parsed": 8,
+    "sum_dollars_exact_rows": 12005000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 12005000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289902_kansas_2024-05-29.html",
+    "node": 289902,
+    "tag": "kansas",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-965k-rebates-clean-school-buses-across-kansas-part-investing-america",
+    "node_url": "https://www.epa.gov/node/289902",
+    "published_date": "2024-05-29",
+    "dateline_in_text": null,
+    "title": "EPA Announces $965K in Rebates for Clean School Buses Across Kansas, as Part of Investing in America Agenda",
+    "bytes": 62157,
+    "sha256": "9661173fb3ae1a54f7c7a1f6ed008cafe5f3a6acbc3a91a591b1d9127b23e002",
+    "state": "KS",
+    "rows_parsed": 2,
+    "sum_dollars_exact_rows": 965000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 965000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289904_missouri_2024-05-29.html",
+    "node": 289904,
+    "tag": "missouri",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-181m-rebates-clean-school-buses-across-missouri-part-investing-america",
+    "node_url": "https://www.epa.gov/node/289904",
+    "published_date": "2024-05-29",
+    "dateline_in_text": null,
+    "title": "EPA Announces $18.1M in Rebates for Clean School Buses Across Missouri, as Part of Investing in America Agenda",
+    "bytes": 67599,
+    "sha256": "25715215354927035f9e0eb27ad421305842374850dad49c851e3751f91c7bf0",
+    "state": "MO",
+    "rows_parsed": 18,
+    "sum_dollars_exact_rows": 18115000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 18100000.0,
+    "rows_sum_over_headline": 1.000828729281768,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289905_new_jersey_2024-05-29.html",
+    "node": 289905,
+    "tag": "new_jersey",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-more-12-million-rebates-clean-school-buses-across-new-jersey",
+    "node_url": "https://www.epa.gov/node/289905",
+    "published_date": "2024-05-29",
+    "dateline_in_text": null,
+    "title": "EPA Announces More Than $12 Million in Rebates for Clean School Buses Across New Jersey",
+    "bytes": 69835,
+    "sha256": "16d3cbfb40a5ffd9d2c1b4c8a1bd682c5749e91b9f72e40ef4f5e69467fc253c",
+    "state": "NJ",
+    "rows_parsed": 11,
+    "sum_dollars_exact_rows": 12325000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 12000000.0,
+    "rows_sum_over_headline": 1.0270833333333333,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289908_nebraska_2024-05-29.html",
+    "node": 289908,
+    "tag": "nebraska",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-33m-rebates-clean-school-buses-across-nebraska-part-investing-america",
+    "node_url": "https://www.epa.gov/node/289908",
+    "published_date": "2024-05-29",
+    "dateline_in_text": null,
+    "title": "EPA Announces $3.3M in Rebates for Clean School Buses Across Nebraska, as Part of Investing in America Agenda",
+    "bytes": 62590,
+    "sha256": "d85a120939f8644a9536fbc2abc980fbc338da689715d919153bbf4a872d3975",
+    "state": "NE",
+    "rows_parsed": 3,
+    "sum_dollars_exact_rows": 3300000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 3300000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289912_alabama_2024-05-29.html",
+    "node": 289912,
+    "tag": "alabama",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-16910000-rebates-clean-school-buses-across",
+    "node_url": "https://www.epa.gov/node/289912",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $16,910,000 in Rebates for Clean School Buses Across Alabama as Part of Investing in America Agenda",
+    "bytes": 66017,
+    "sha256": "b9b350cbc17a9cc39754c0d4fe982583490d7b394c55e69532543ddf66be64ce",
+    "state": "AL",
+    "rows_parsed": 9,
+    "sum_dollars_exact_rows": 16870000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 16910000.0,
+    "rows_sum_over_headline": 0.9976345357776464,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289913_south_carolina_2024-05-29.html",
+    "node": 289913,
+    "tag": "south_carolina",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-9335000-rebates-clean-school-buses-across-south",
+    "node_url": "https://www.epa.gov/node/289913",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $9,335,000 in Rebates for Clean School Buses Across South Carolina as Part of Investing in America Agenda",
+    "bytes": 61449,
+    "sha256": "a1c7f01351617a4af73693dafc518ffb3fb470b557313758ceaa1112bbe72746",
+    "state": "SC",
+    "rows_parsed": 8,
+    "sum_dollars_exact_rows": 9315000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 9335000.0,
+    "rows_sum_over_headline": 0.9978575254418853,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289914_georgia_2024-05-29.html",
+    "node": 289914,
+    "tag": "georgia",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-29495000-rebates-clean-school-buses-across",
+    "node_url": "https://www.epa.gov/node/289914",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $29,495,000 in Rebates for Clean School Buses Across Georgia as Part of Investing in America Agenda",
+    "bytes": 62443,
+    "sha256": "70c83caeb016064e6f258ec80c56a728744930238f79f63a3cb1140748aa2c56",
+    "state": "GA",
+    "rows_parsed": 10,
+    "sum_dollars_exact_rows": 8643845000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 29495000.0,
+    "rows_sum_over_headline": 293.06136633327685,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289915_georgia_2024-05-29.html",
+    "node": 289915,
+    "tag": "georgia",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-29495000-rebates-clean-school-buses-across-0",
+    "node_url": "https://www.epa.gov/node/289915",
+    "published_date": "2024-05-29",
+    "dateline_in_text": "May 29, 2024",
+    "title": "Biden-Harris Administration Announces $29,495,000 in Rebates for Clean School Buses Across Georgia as Part of Investing in America Agenda",
+    "bytes": 62536,
+    "sha256": "e51645fae8c0a54eba58fcb00a4963231827dedb8105f5d2616d6ac968906cab",
+    "state": "GA",
+    "rows_parsed": 10,
+    "sum_dollars_exact_rows": 8643845000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 29495000.0,
+    "rows_sum_over_headline": 293.06136633327685,
+    "unparsed_lines": [],
+    "kind": "second copy of the Georgia release (node 289914); text identical on the district lines; not counted twice",
+    "counted": false,
+    "district_lines_identical_to_289914": true
+   },
+   {
+    "file": "epa_node289923_texas_2024-05-30.html",
+    "node": 289923,
+    "tag": "texas",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-31510000-texas-schools-purchase-clean-school",
+    "node_url": "https://www.epa.gov/node/289923",
+    "published_date": "2024-05-30",
+    "dateline_in_text": "May 30, 2024",
+    "title": "Biden-Harris Administration Announces $31,510,000 for Texas Schools to Purchase Clean School Buses as Part of the Investing in America Agenda",
+    "bytes": 63358,
+    "sha256": "a813d13696066a6be30d100676ebd4381494c7e5fa8f4b455dd68cb3e736463e",
+    "state": "TX",
+    "rows_parsed": 20,
+    "sum_dollars_exact_rows": 31510000,
+    "total_stated_in_release": "stated state total $31,510,000 and 123 buses",
+    "headline_usd_from_title": 31510000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289924_oklahoma_2024-05-30.html",
+    "node": 289924,
+    "tag": "oklahoma",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-10360000-oklahoma-schools-purchase-clean-school",
+    "node_url": "https://www.epa.gov/node/289924",
+    "published_date": "2024-05-30",
+    "dateline_in_text": "May 30, 2024",
+    "title": "Biden-Harris Administration Announces $10,360,000 for Oklahoma Schools to Purchase Clean School Buses as Part of the Investing in America Agenda",
+    "bytes": 62340,
+    "sha256": "edf879bedd3be2888492e0401bec5b11b20043ae831f80d2472f5576c37596e6",
+    "state": "OK",
+    "rows_parsed": 12,
+    "sum_dollars_exact_rows": 10360000,
+    "total_stated_in_release": "stated state total $10,360,000 and 44 buses",
+    "headline_usd_from_title": 10360000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289926_new_mexico_2024-05-30.html",
+    "node": 289926,
+    "tag": "new_mexico",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-6900000-new-mexico-school-purchase-clean-school",
+    "node_url": "https://www.epa.gov/node/289926",
+    "published_date": "2024-05-30",
+    "dateline_in_text": "May 30, 2024",
+    "title": "Biden-Harris Administration Announces $6,900,000 for New Mexico School to Purchase Clean School Buses as Part of the Investing in America Agenda",
+    "bytes": 63990,
+    "sha256": "89007d7e6195cff61e96899840a4c9492c78d4f4bc6eb63a9d67cb0460e9e269",
+    "state": "NM",
+    "rows_parsed": 1,
+    "sum_dollars_exact_rows": 6900000,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 6900000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289927_louisiana_2024-05-30.html",
+    "node": 289927,
+    "tag": "louisiana",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-15560000-louisiana-schools-purchase-clean-school",
+    "node_url": "https://www.epa.gov/node/289927",
+    "published_date": "2024-05-30",
+    "dateline_in_text": "May 30, 2024",
+    "title": "Biden-Harris Administration Announces $15,560,000 for Louisiana Schools to Purchase Clean School Buses as Part of the Investing in America Agenda",
+    "bytes": 62526,
+    "sha256": "a196745f1d33b294d1fd00e7500aa28af1bf30c5b856e3fa6c0535b03f116127",
+    "state": "LA",
+    "rows_parsed": 5,
+    "sum_dollars_exact_rows": 15560000,
+    "total_stated_in_release": "stated state total $15,560,000 and 52 buses",
+    "headline_usd_from_title": 15560000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289928_arkansas_2024-05-30.html",
+    "node": 289928,
+    "tag": "arkansas",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-11030000-arkansas-schools-purchase-clean-school",
+    "node_url": "https://www.epa.gov/node/289928",
+    "published_date": "2024-05-30",
+    "dateline_in_text": "May 30, 2024",
+    "title": "Biden-Harris Administration Announces $11,030,000 for Arkansas Schools to Purchase Clean School Buses as Part of the Investing in America Agenda",
+    "bytes": 62065,
+    "sha256": "b80d5e2c41b018758421fdd5187a981c2f7c1774e02ce64de0fa74eb1a374c07",
+    "state": "AR",
+    "rows_parsed": 4,
+    "sum_dollars_exact_rows": 11030000,
+    "total_stated_in_release": "stated state total $11,030,000 and 36 buses",
+    "headline_usd_from_title": 11030000.0,
+    "rows_sum_over_headline": 1.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289939_puerto_rico_2024-05-30.html",
+    "node": 289939,
+    "tag": "puerto_rico",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-more-7-million-rebates-clean-school-buses-across-puerto-rico",
+    "node_url": "https://www.epa.gov/node/289939",
+    "published_date": "2024-05-30",
+    "dateline_in_text": null,
+    "title": "EPA Announces More Than $7 million in Rebates for Clean School Buses Across Puerto Rico",
+    "bytes": 60823,
+    "sha256": "ad412bf9bb2d2321ac0a1ad49cc3aa5286062ada0b3222976b17b2e2908bd2ec",
+    "state": "PR",
+    "rows_parsed": 1,
+    "sum_dollars_exact_rows": 0,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 7000000.0,
+    "rows_sum_over_headline": 0.0,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node289958_new_york_2024-05-31.html",
+    "node": 289958,
+    "tag": "new_york",
+    "canonical_url": "https://www.epa.gov/newsreleases/epa-announces-111-million-funding-new-york-state-upgrade-school-bus-fleet-and",
+    "node_url": "https://www.epa.gov/node/289958",
+    "published_date": "2024-05-31",
+    "dateline_in_text": null,
+    "title": "EPA Announces $111 Million in Funding for New York State to Upgrade School Bus Fleet and Revitalize Communities",
+    "bytes": 85328,
+    "sha256": "69ccfb7ae5f8678b209e238ea8fbb27b621518d6b709305549abeed6316ab975",
+    "state": "NY",
+    "rows_parsed": 47,
+    "sum_dollars_exact_rows": 95760000,
+    "total_stated_in_release": "stated: 47 communities, about $95.7 million, over 350 electric and five propane buses",
+    "headline_usd_from_title": 111000000.0,
+    "rows_sum_over_headline": 0.8627027027027027,
+    "unparsed_lines": [],
+    "kind": "state/territory release",
+    "counted": true
+   },
+   {
+    "file": "epa_node291020_american_samoa_2024-08-01.html",
+    "node": 291020,
+    "tag": "american_samoa",
+    "canonical_url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-26-million-clean-school-buses-american-samoa",
+    "node_url": "https://www.epa.gov/node/291020",
+    "published_date": "2024-08-01",
+    "dateline_in_text": null,
+    "title": "Biden-Harris Administration Announces $2.6 Million for Clean School Buses in American Samoa as Part of Investing in America Agenda",
+    "bytes": 59689,
+    "sha256": "9a49f65a4b4f3a06d96b53d186e25b1183b5ba03629bb04baa3a1eb05f2c5d1a",
+    "state": "AS",
+    "rows_parsed": 0,
+    "sum_dollars_exact_rows": 0,
+    "total_stated_in_release": null,
+    "headline_usd_from_title": 2600000.0,
+    "rows_sum_over_headline": 0.0,
+    "unparsed_lines": [],
+    "kind": "OUTSIDE the 28-31 May 2024 window (published 2024-07/08): saved, not counted in the announced list; text gives American Samoa Department of Education, $2,555,000, seven electric school buses (read by eye, not parsed)",
+    "counted": false
+   }
+  ],
+  "unparsed_candidate_lines": {
+   "epa_node289876_california_2024-05-29.html": [
+    "U.S. Representative Barbara Lee (CA-12) shared, \u201cI\u2019m excited that the East Bay has been selected to receive rebate funding to purchase clean school buses. The quicker we transition our communities to clean energy, the quicker we reduce pollution, improve public health outcomes, and lower harmful gre"
+   ]
+  }
+ },
+ "not_found_how_tried": {
+  "florida": "No release found. Tried: node scan 288600-291300 by plain GET (redirect slug read for each; 404 for unpublished/removed nodes; none of the 301 targets names Florida with school-bus rebates), the agency's static sitemap.xml (73,708 URLs; slug filters on Florida / school / rebate: only the 2012-2014 Florida school-bus rebate releases), the national release and the Region 4 and Florida pages (no links to a state release). The agency's news-release search and listing pages return a bot challenge (HTTP 202, empty body, WAF challenge) and were not used. Nodes 289853, 289861, 289863, 289865, 289868, 289869, 289873, 289898, 289899, 289903, 289906, 289907, 289910, 289918-289922 and 289925 (inside the block of the other state releases) return 404; what they hold is unknown.",
+  "alaska_hawaii_nevada": "No release found by the same routes; none has a row in the award table's 2023 rows. The national release says selections in 47 states plus DC; the releases found cover 46 states plus DC and Puerto Rico."
+ },
+ "agency_count": {
+  "primary_for_G1": {
+   "count": 530,
+   "source": "EPA national news release, 'Biden-Harris Administration Announces Recipients of nearly $900 Million for Clean School Buses Under President's Investing in America Agenda', May 29, 2024, https://www.epa.gov/newsreleases/biden-harris-administration-announces-recipients-nearly-900-million-clean-school-buses (saved: epa_node289847_national_2024-05-29.html)",
+   "quote": "EPA selected approximately 530 school districts spanning nearly every state, Washington, D.C., and several Tribes and U.S. territories to receive nearly $900 million in funds",
+   "quote_found_verbatim_in_saved_file": true,
+   "also": [
+    "The selections announced today will provide funds to school districts in 47 states and Washington D.C., along with several federally recognized Tribes and U.S. territories.",
+    "These rebates will help school districts purchase over 3,400 clean school buses"
+   ],
+   "also_found": [
+    true,
+    true
+   ]
+  },
+  "other_agency_statements": [
+   {
+    "count": "more than 550 school districts (over 3,600 buses)",
+    "source": "EPA, Fourth Report to Congress (EPA-420-R-25-004), 'Selectee Summary', zdata/school_bus/epa/reports/420r25004.pdf",
+    "quote": "The EPA selected more than 550 school districts spanning nearly every state, Washington, D.C., and several Tribes and U.S. territories.",
+    "found_verbatim": true
+   },
+   {
+    "count": "approximately 530 applicants",
+    "source": "EPA Office of Inspector General, report 24-E-0050 (2024-07-31), zdata/school_bus/epa/reports/_epaoig_20240731-24-e-0050_osre-fy23-0099.pdf",
+    "quote": "On May 31, 2024, the EPA announced that it selected approximately 530 applicants to receive nearly $900 million to purchase over 3,400 school buses",
+    "found_verbatim": true
+   }
+  ]
+ },
+ "announced": {
+  "rows_counted": 533,
+  "by_state": {
+   "AL": 9,
+   "AR": 4,
+   "AZ": 10,
+   "CA": 47,
+   "CO": 5,
+   "CT": 6,
+   "DC": 1,
+   "DE": 1,
+   "GA": 10,
+   "IA": 7,
+   "ID": 2,
+   "IL": 28,
+   "IN": 9,
+   "KS": 2,
+   "KY": 6,
+   "LA": 5,
+   "MA": 17,
+   "MD": 5,
+   "ME": 15,
+   "MI": 27,
+   "MN": 15,
+   "MO": 18,
+   "MS": 3,
+   "MT": 8,
+   "NC": 14,
+   "ND": 5,
+   "NE": 3,
+   "NH": 9,
+   "NJ": 11,
+   "NM": 1,
+   "NY": 47,
+   "OH": 20,
+   "OK": 12,
+   "OR": 15,
+   "PA": 21,
+   "PR": 1,
+   "RI": 5,
+   "SC": 8,
+   "SD": 1,
+   "TN": 8,
+   "TX": 20,
+   "UT": 3,
+   "VA": 18,
+   "VT": 6,
+   "WA": 16,
+   "WI": 24,
+   "WV": 4,
+   "WY": 1
+  },
+  "by_tier": {
+   "nonpriority_electric_200000": 170,
+   "priority_electric_345000": 153,
+   "mixed_or_other": 119,
+   "not_determinable": 46,
+   "propane_25000_35000": 45
+  },
+  "dollars_sum_exact_rows_as_printed_incl_Dekalb_GA_8_625_000_000": 9458300200,
+  "dollars_sum_exact_rows_excluding_rows_over_1M_per_bus": 833300200,
+  "rows_dollars_malformed_as_printed": [
+   {
+    "state": "PA",
+    "district_name_as_printed": "Plum Borough SD",
+    "dollars_printed": "$,000"
+   },
+   {
+    "state": "OH",
+    "district_name_as_printed": "Green Local",
+    "dollars_printed": "$1,00,000"
+   },
+   {
+    "state": "OH",
+    "district_name_as_printed": "Princeton",
+    "dollars_printed": "$3,840,0000"
+   }
+  ],
+  "rows_with_dollars_exact": 528,
+  "rows_buses_given": 492,
+  "rows_release_states_bus_type": 33,
+  "distinct_matched_ids": 482,
+  "rows_with_second_name_printed": 51,
+  "tier_by_state": {
+   "AL": {
+    "priority_electric_345000": 7,
+    "nonpriority_electric_200000": 2
+   },
+   "AR": {
+    "not_determinable": 4
+   },
+   "AZ": {
+    "mixed_or_other": 7,
+    "nonpriority_electric_200000": 2,
+    "priority_electric_345000": 1
+   },
+   "CA": {
+    "mixed_or_other": 18,
+    "nonpriority_electric_200000": 15,
+    "priority_electric_345000": 14
+   },
+   "CO": {
+    "priority_electric_345000": 2,
+    "propane_25000_35000": 2,
+    "mixed_or_other": 1
+   },
+   "CT": {
+    "nonpriority_electric_200000": 4,
+    "mixed_or_other": 1,
+    "priority_electric_345000": 1
+   },
+   "DC": {
+    "not_determinable": 1
+   },
+   "DE": {
+    "propane_25000_35000": 1
+   },
+   "GA": {
+    "propane_25000_35000": 5,
+    "priority_electric_345000": 3,
+    "mixed_or_other": 1,
+    "nonpriority_electric_200000": 1
+   },
+   "IA": {
+    "mixed_or_other": 3,
+    "nonpriority_electric_200000": 2,
+    "priority_electric_345000": 1,
+    "propane_25000_35000": 1
+   },
+   "ID": {
+    "priority_electric_345000": 1,
+    "nonpriority_electric_200000": 1
+   },
+   "IL": {
+    "nonpriority_electric_200000": 10,
+    "mixed_or_other": 10,
+    "priority_electric_345000": 8
+   },
+   "IN": {
+    "nonpriority_electric_200000": 4,
+    "mixed_or_other": 2,
+    "priority_electric_345000": 2,
+    "propane_25000_35000": 1
+   },
+   "KS": {
+    "mixed_or_other": 1,
+    "priority_electric_345000": 1
+   },
+   "KY": {
+    "priority_electric_345000": 5,
+    "propane_25000_35000": 1
+   },
+   "LA": {
+    "not_determinable": 5
+   },
+   "MA": {
+    "nonpriority_electric_200000": 10,
+    "priority_electric_345000": 4,
+    "mixed_or_other": 3
+   },
+   "MD": {
+    "priority_electric_345000": 2,
+    "mixed_or_other": 2,
+    "nonpriority_electric_200000": 1
+   },
+   "ME": {
+    "nonpriority_electric_200000": 11,
+    "priority_electric_345000": 2,
+    "mixed_or_other": 1,
+    "propane_25000_35000": 1
+   },
+   "MI": {
+    "nonpriority_electric_200000": 15,
+    "priority_electric_345000": 7,
+    "mixed_or_other": 3,
+    "propane_25000_35000": 2
+   },
+   "MN": {
+    "propane_25000_35000": 8,
+    "nonpriority_electric_200000": 3,
+    "mixed_or_other": 2,
+    "priority_electric_345000": 2
+   },
+   "MO": {
+    "priority_electric_345000": 11,
+    "nonpriority_electric_200000": 4,
+    "mixed_or_other": 3
+   },
+   "MS": {
+    "priority_electric_345000": 2,
+    "mixed_or_other": 1
+   },
+   "MT": {
+    "nonpriority_electric_200000": 4,
+    "priority_electric_345000": 3,
+    "mixed_or_other": 1
+   },
+   "NC": {
+    "priority_electric_345000": 8,
+    "nonpriority_electric_200000": 3,
+    "mixed_or_other": 3
+   },
+   "ND": {
+    "priority_electric_345000": 4,
+    "mixed_or_other": 1
+   },
+   "NE": {
+    "mixed_or_other": 2,
+    "priority_electric_345000": 1
+   },
+   "NH": {
+    "priority_electric_345000": 4,
+    "nonpriority_electric_200000": 3,
+    "mixed_or_other": 2
+   },
+   "NJ": {
+    "mixed_or_other": 5,
+    "nonpriority_electric_200000": 5,
+    "priority_electric_345000": 1
+   },
+   "NM": {
+    "priority_electric_345000": 1
+   },
+   "NY": {
+    "nonpriority_electric_200000": 25,
+    "mixed_or_other": 13,
+    "priority_electric_345000": 8,
+    "propane_25000_35000": 1
+   },
+   "OH": {
+    "priority_electric_345000": 7,
+    "propane_25000_35000": 5,
+    "mixed_or_other": 5,
+    "not_determinable": 2,
+    "nonpriority_electric_200000": 1
+   },
+   "OK": {
+    "not_determinable": 12
+   },
+   "OR": {
+    "nonpriority_electric_200000": 6,
+    "mixed_or_other": 4,
+    "priority_electric_345000": 4,
+    "propane_25000_35000": 1
+   },
+   "PA": {
+    "nonpriority_electric_200000": 11,
+    "mixed_or_other": 3,
+    "priority_electric_345000": 3,
+    "propane_25000_35000": 3,
+    "not_determinable": 1
+   },
+   "PR": {
+    "not_determinable": 1
+   },
+   "RI": {
+    "mixed_or_other": 3,
+    "priority_electric_345000": 1,
+    "nonpriority_electric_200000": 1
+   },
+   "SC": {
+    "priority_electric_345000": 7,
+    "mixed_or_other": 1
+   },
+   "SD": {
+    "mixed_or_other": 1
+   },
+   "TN": {
+    "priority_electric_345000": 5,
+    "mixed_or_other": 2,
+    "nonpriority_electric_200000": 1
+   },
+   "TX": {
+    "not_determinable": 20
+   },
+   "UT": {
+    "nonpriority_electric_200000": 2,
+    "priority_electric_345000": 1
+   },
+   "VA": {
+    "priority_electric_345000": 7,
+    "nonpriority_electric_200000": 6,
+    "mixed_or_other": 4,
+    "propane_25000_35000": 1
+   },
+   "VT": {
+    "priority_electric_345000": 3,
+    "nonpriority_electric_200000": 3
+   },
+   "WA": {
+    "nonpriority_electric_200000": 5,
+    "propane_25000_35000": 5,
+    "mixed_or_other": 3,
+    "priority_electric_345000": 3
+   },
+   "WI": {
+    "nonpriority_electric_200000": 9,
+    "propane_25000_35000": 6,
+    "priority_electric_345000": 5,
+    "mixed_or_other": 4
+   },
+   "WV": {
+    "mixed_or_other": 3,
+    "priority_electric_345000": 1
+   },
+   "WY": {
+    "propane_25000_35000": 1
+   }
+  },
+  "mixed_or_other_rows": [
+   {
+    "state": "MD",
+    "district_name_as_printed": "Prince George's County Public Schools",
+    "tier_arithmetic": "5,215,000 / 15 = 347,666.67 (buses printed with 'over')"
+   },
+   {
+    "state": "MD",
+    "district_name_as_printed": "Anne Arundel County Public Schools",
+    "tier_arithmetic": "1,320,000 / 6 = 220,000.00 (buses printed with 'over')"
+   },
+   {
+    "state": "WA",
+    "district_name_as_printed": "Seattle School District No. 1",
+    "tier_arithmetic": "7,825,000 / 25 = 313,000.00"
+   },
+   {
+    "state": "WA",
+    "district_name_as_printed": "Spokane School District",
+    "tier_arithmetic": "9,125,000 / 25 = 365,000.00"
+   },
+   {
+    "state": "WA",
+    "district_name_as_printed": "Issaquah School District",
+    "tier_arithmetic": "1,035,000 / 6 = 172,500.00"
+   },
+   {
+    "state": "VA",
+    "district_name_as_printed": "Loudoun County Public Schools",
+    "tier_arithmetic": "3,975,000 / 25 = 159,000.00"
+   },
+   {
+    "state": "VA",
+    "district_name_as_printed": "Fredericksburg City Public Schools",
+    "tier_arithmetic": "3,490,000 / 10 = 349,000.00"
+   },
+   {
+    "state": "VA",
+    "district_name_as_printed": "Arlington County Public Schools",
+    "tier_arithmetic": "1,020,000 / 5 = 204,000.00"
+   },
+   {
+    "state": "VA",
+    "district_name_as_printed": "Charlottesville City Public Schools",
+    "tier_arithmetic": "420,000 / 2 = 210,000.00"
+   },
+   {
+    "state": "WV",
+    "district_name_as_printed": "Randolph County Schools",
+    "tier_arithmetic": "730,000 / 2 = 365,000.00"
+   },
+   {
+    "state": "WV",
+    "district_name_as_printed": "McDowell County Schools",
+    "tier_arithmetic": "365,000 / 1 = 365,000.00"
+   },
+   {
+    "state": "WV",
+    "district_name_as_printed": "Summers County Schools",
+    "tier_arithmetic": "365,000 / 1 = 365,000.00"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Gresham-Barlow School District",
+    "tier_arithmetic": "2,020,000 / 10 = 202,000.00"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "North Marion School District",
+    "tier_arithmetic": "910,000 / 5 = 182,000.00"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Pendleton School District",
+    "tier_arithmetic": "4,165,000 / 13 = 320,384.62"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "La Grande School District",
+    "tier_arithmetic": "2,020,000 / 10 = 202,000.00"
+   },
+   {
+    "state": "PA",
+    "district_name_as_printed": "Reading SD",
+    "tier_arithmetic": "8,985,000 / 25 = 359,400.00"
+   },
+   {
+    "state": "PA",
+    "district_name_as_printed": "Philadelphia City SD",
+    "tier_arithmetic": "8,965,000 / 25 = 358,600.00"
+   },
+   {
+    "state": "PA",
+    "district_name_as_printed": "Woodland Hills SD",
+    "tier_arithmetic": "7,370,000 / 22 = 335,000.00"
+   },
+   {
+    "state": "CT",
+    "district_name_as_printed": "Ridgefield School District",
+    "tier_arithmetic": "1,055,000 / 7 = 150,714.29"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Casa Blanca Community School",
+    "tier_arithmetic": "265,000 / 1 = 265,000.00"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Chandler Unified District #80",
+    "tier_arithmetic": "640,000 / 3 = 213,333.33"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Creighton Elementary District",
+    "tier_arithmetic": "1,765,000 / 5 = 353,000.00"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Isaac Elementary District",
+    "tier_arithmetic": "1,765,000 / 5 = 353,000.00"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Littleton Elementary District",
+    "tier_arithmetic": "420,000 / 2 = 210,000.00"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Mohave Valley Elementary District",
+    "tier_arithmetic": "1,055,000 / 3 = 351,666.67"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Patagonia Union High School District",
+    "tier_arithmetic": "145,000 / 1 = 145,000.00"
+   },
+   {
+    "state": "MA",
+    "district_name_as_printed": "Cape Cod Regional Vocational Technical",
+    "tier_arithmetic": "3,490,000 / 10 = 349,000.00"
+   },
+   {
+    "state": "MA",
+    "district_name_as_printed": "Advanced Math and Science Academy Charter (District)",
+    "tier_arithmetic": "290,000 / 2 = 145,000.00"
+   },
+   {
+    "state": "MA",
+    "district_name_as_printed": "Beverly",
+    "tier_arithmetic": "1,455,000 / 8 = 181,875.00"
+   },
+   {
+    "state": "NH",
+    "district_name_as_printed": "Derry Cooperative SAU Office",
+    "tier_arithmetic": "8,665,000 / 25 = 346,600.00"
+   },
+   {
+    "state": "NH",
+    "district_name_as_printed": "Nashua SAU Office",
+    "tier_arithmetic": "6,830,000 / 22 = 310,454.55"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Alameda Unified",
+    "tier_arithmetic": "1,135,000 / 7 = 162,142.86"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Alhambra Unified",
+    "tier_arithmetic": "2,090,000 / 11 = 190,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Aveson School of Leaders District",
+    "tier_arithmetic": "650,000 / 2 = 325,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Centinela Valley Union High",
+    "tier_arithmetic": "2,690,000 / 10 = 269,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Fresno Unified",
+    "tier_arithmetic": "6,625,000 / 25 = 265,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Galt Joint Union Elementary",
+    "tier_arithmetic": "660,000 / 3 = 220,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Galt Joint Union High",
+    "tier_arithmetic": "420,000 / 2 = 210,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Liberty Elementary",
+    "tier_arithmetic": "265,000 / 1 = 265,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Montebello Unified",
+    "tier_arithmetic": "4,235,000 / 25 = 169,400.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Orange Unified",
+    "tier_arithmetic": "4,505,000 / 25 = 180,200.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Paradise Elementary",
+    "tier_arithmetic": "2,295,000 / 15 = 153,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Roseville City Elementary",
+    "tier_arithmetic": "440,000 / 2 = 220,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Sacramento City Unified",
+    "tier_arithmetic": "2,440,000 / 8 = 305,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Saddleback Valley Unified",
+    "tier_arithmetic": "1,530,000 / 10 = 153,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Salinas City Elementary",
+    "tier_arithmetic": "1,505,000 / 10 = 150,500.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "San Mateo Union High",
+    "tier_arithmetic": "950,000 / 5 = 190,000.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Santa Barbara Unified",
+    "tier_arithmetic": "5,080,000 / 25 = 203,200.00"
+   },
+   {
+    "state": "CA",
+    "district_name_as_printed": "Simi Valley Unified",
+    "tier_arithmetic": "1,980,000 / 10 = 198,000.00"
+   },
+   {
+    "state": "CO",
+    "district_name_as_printed": "Kiowa County School District No. RE1",
+    "tier_arithmetic": "630,000 / 2 = 315,000.00"
+   },
+   {
+    "state": "IL",
+    "district_name_as_printed": "A-C Central CUSD 262",
+    "tier_arithmetic": "420,000 / 2 = 210,000.00"
+   },
+   {
+    "state": "IL",
+    "district_name_as_printed": "McLean County USD 5",
+    "tier_arithmetic": "1,060,000 / 5 = 212,000.00"
+   },
+   {
+    "state": "IL",
+    "district_name_as_printed": "Tremont CUSD 702",
+    "tier_arithmetic": "565,000 / 3 = 188,333.33"
+   },
+   {
+    "state": "IL",
+    "district_name_as_printed": "Township HSD 113",
+    "tier_arithmetic": "565,000 / 3 = 188,333.33"
+   },
+   {
+    "state": "IL",
+    "district_name_as_printed": "Wethersfield CUSD 230",
+    "tier_arithmetic": "620,000 / 3 = 206,666.67"
+   },
+   {
+    "state": "IL",
+    "district_name_as_printed": "Urbana SD 116",
+    "tier_arithmetic": "3,060,000 / 15 = 204,000.00"
+   },
+   {
+    "state": "IL",
+    "district_name_as_printed": "River Trails SD 26",
+    "tier_arithmetic": "2,020,200 / 10 = 202,020.00"
+   },
+   {
+    "state": "IL",
+    "district_name_as_printed": "United Township HSD 30",
+    "tier_arithmetic": "840,000 / 4 = 210,000.00"
+   },
+   {
+    "state": "IL",
+    "district_name_as_printed": "Du Quoin CUSD 300",
+    "tier_arithmetic": "2,620,000 / 8 = 327,500.00"
+   },
+   {
+    "state": "IL",
+    "district_name_as_printed": "Forest Park SD 91",
+    "tier_arithmetic": "1,040,000 / 5 = 208,000.00"
+   },
+   {
+    "state": "MT",
+    "district_name_as_printed": "Alberton K-12 Schools",
+    "tier_arithmetic": "620,000 / 3 = 206,666.67"
+   },
+   {
+    "state": "ND",
+    "district_name_as_printed": "Northern Cass 97",
+    "tier_arithmetic": "20,000 / 1 = 20,000.00"
+   },
+   {
+    "state": "OH",
+    "district_name_as_printed": "Sidney City",
+    "tier_arithmetic": "85,000 / 2 = 42,500.00"
+   },
+   {
+    "state": "OH",
+    "district_name_as_printed": "Fairbanks Local",
+    "tier_arithmetic": "45,000 / 1 = 45,000.00"
+   },
+   {
+    "state": "OH",
+    "district_name_as_printed": "Lima City",
+    "tier_arithmetic": "1,400,000 / 4 = 350,000.00"
+   },
+   {
+    "state": "OH",
+    "district_name_as_printed": "Bradford Exempted Village",
+    "tier_arithmetic": "420,000 / 2 = 210,000.00"
+   },
+   {
+    "state": "OH",
+    "district_name_as_printed": "Euclid City",
+    "tier_arithmetic": "8,725,000 / 25 = 349,000.00"
+   },
+   {
+    "state": "ME",
+    "district_name_as_printed": "RSU 28/MSAD 28",
+    "tier_arithmetic": "1,220,000 / 6 = 203,333.33"
+   },
+   {
+    "state": "SD",
+    "district_name_as_printed": "Tripp-Delmont School District 33-5",
+    "tier_arithmetic": "365,000 / 1 = 365,000.00"
+   },
+   {
+    "state": "IN",
+    "district_name_as_printed": "Steel City Academy",
+    "tier_arithmetic": "2,455,000 / 7 = 350,714.29"
+   },
+   {
+    "state": "IN",
+    "district_name_as_printed": "Goshen Community Schools",
+    "tier_arithmetic": "1,260,000 / 6 = 210,000.00"
+   },
+   {
+    "state": "MN",
+    "district_name_as_printed": "Rochester Public School District",
+    "tier_arithmetic": "8,685,000 / 25 = 347,400.00"
+   },
+   {
+    "state": "MN",
+    "district_name_as_printed": "St. Paul Public School District",
+    "tier_arithmetic": "8,685,000 / 25 = 347,400.00"
+   },
+   {
+    "state": "RI",
+    "district_name_as_printed": "Jamestown",
+    "tier_arithmetic": "910,000 / 5 = 182,000.00"
+   },
+   {
+    "state": "RI",
+    "district_name_as_printed": "Pawtucket",
+    "tier_arithmetic": "7,630,000 / 22 = 346,818.18"
+   },
+   {
+    "state": "RI",
+    "district_name_as_printed": "Westerly",
+    "tier_arithmetic": "1,165,000 / 6 = 194,166.67"
+   },
+   {
+    "state": "WI",
+    "district_name_as_printed": "Augusta School District",
+    "tier_arithmetic": "530,000 / 2 = 265,000.00"
+   },
+   {
+    "state": "WI",
+    "district_name_as_printed": "Milwaukee School District",
+    "tier_arithmetic": "7,465,000 / 25 = 298,600.00"
+   },
+   {
+    "state": "WI",
+    "district_name_as_printed": "Beloit School District",
+    "tier_arithmetic": "8,705,000 / 25 = 348,200.00"
+   },
+   {
+    "state": "WI",
+    "district_name_as_printed": "Marion School District",
+    "tier_arithmetic": "420,000 / 2 = 210,000.00"
+   },
+   {
+    "state": "NC",
+    "district_name_as_printed": "The Girls Leadership Academy of Wilmington Foundation",
+    "tier_arithmetic": "365,000 / 1 = 365,000.00"
+   },
+   {
+    "state": "NC",
+    "district_name_as_printed": "The Northeast Carolina Preparatory School",
+    "tier_arithmetic": "365,000 / 1 = 365,000.00"
+   },
+   {
+    "state": "NC",
+    "district_name_as_printed": "The Telra Institute",
+    "tier_arithmetic": "420,000 / 2 = 210,000.00"
+   },
+   {
+    "state": "MS",
+    "district_name_as_printed": "First Student, Inc.",
+    "tier_arithmetic": "7,975,000 / 23 = 346,739.13"
+   },
+   {
+    "state": "MI",
+    "district_name_as_printed": "Kent ISD",
+    "tier_arithmetic": "3,080,000 / 15 = 205,333.33"
+   },
+   {
+    "state": "MI",
+    "district_name_as_printed": "Allen Park Public Schools",
+    "tier_arithmetic": "1,040,000 / 5 = 208,000.00"
+   },
+   {
+    "state": "MI",
+    "district_name_as_printed": "Southfield Public School District",
+    "tier_arithmetic": "220,000 / 1 = 220,000.00"
+   },
+   {
+    "state": "IA",
+    "district_name_as_printed": "Albia Community School District",
+    "tier_arithmetic": "620,000 / 3 = 206,666.67"
+   },
+   {
+    "state": "IA",
+    "district_name_as_printed": "Melcher-Dallas Community School District",
+    "tier_arithmetic": "620,000 / 3 = 206,666.67"
+   },
+   {
+    "state": "IA",
+    "district_name_as_printed": "Tri-Center Community School District",
+    "tier_arithmetic": "820,000 / 4 = 205,000.00"
+   },
+   {
+    "state": "TN",
+    "district_name_as_printed": "The Cheatham County Board of Education",
+    "tier_arithmetic": "375,000 / 8 = 46,875.00"
+   },
+   {
+    "state": "TN",
+    "district_name_as_printed": "Cumberland International Trucks, Inc.",
+    "tier_arithmetic": "880,000 / 4 = 220,000.00"
+   },
+   {
+    "state": "KS",
+    "district_name_as_printed": "Ell-Saline Unified School District #307",
+    "tier_arithmetic": "275,000 / 4 = 68,750.00"
+   },
+   {
+    "state": "MO",
+    "district_name_as_printed": "Campbell R-II School District",
+    "tier_arithmetic": "710,000 / 2 = 355,000.00"
+   },
+   {
+    "state": "MO",
+    "district_name_as_printed": "Kennett School District #39",
+    "tier_arithmetic": "730,000 / 2 = 365,000.00"
+   },
+   {
+    "state": "MO",
+    "district_name_as_printed": "Scotland County R-1 School District",
+    "tier_arithmetic": "730,000 / 2 = 365,000.00"
+   },
+   {
+    "state": "NJ",
+    "district_name_as_printed": "Brick Township Public School District",
+    "tier_arithmetic": "5,180,000 / 25 = 207,200.00"
+   },
+   {
+    "state": "NJ",
+    "district_name_as_printed": "Burlington County Special Services School District",
+    "tier_arithmetic": "1,615,000 / 10 = 161,500.00"
+   },
+   {
+    "state": "NJ",
+    "district_name_as_printed": "Clifton Public School District",
+    "tier_arithmetic": "640,000 / 3 = 213,333.33"
+   },
+   {
+    "state": "NJ",
+    "district_name_as_printed": "Haddonfield School District",
+    "tier_arithmetic": "745,000 / 4 = 186,250.00"
+   },
+   {
+    "state": "NJ",
+    "district_name_as_printed": "Toms River Regional School District",
+    "tier_arithmetic": "600,000 / 10 = 60,000.00"
+   },
+   {
+    "state": "NE",
+    "district_name_as_printed": "Lincoln Public Schools, the second largest school district in Nebraska,",
+    "tier_arithmetic": "815,000 / 3 = 271,666.67"
+   },
+   {
+    "state": "NE",
+    "district_name_as_printed": "Omaha Public Schools, the largest school district in Nebraska,",
+    "tier_arithmetic": "1,450,000 / 10 = 145,000.00"
+   },
+   {
+    "state": "SC",
+    "district_name_as_printed": "Charleston 01",
+    "tier_arithmetic": "1,725,000 / 8 = 215,625.00"
+   },
+   {
+    "state": "GA",
+    "district_name_as_printed": "Dekalb County",
+    "tier_arithmetic": "8,625,000,000 / 25 = 345,000,000.00"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "Alexandria Central School District",
+    "tier_arithmetic": "420,000 / 2 = 210,000.00"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "Arlington Central School District",
+    "tier_arithmetic": "145,000 / 1 = 145,000.00"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "Jericho Union Free School District",
+    "tier_arithmetic": "2,020,000 / 10 = 202,000.00"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "Kings Park Central School District",
+    "tier_arithmetic": "690,000 / 4 = 172,500.00"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "Nassau Boces",
+    "tier_arithmetic": "145,000 / 1 = 145,000.00"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "New York City Geographic District # 2",
+    "tier_arithmetic": "6,305,000 / 21 = 300,238.10"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "New York City Geographic District # 3",
+    "tier_arithmetic": "6,225,000 / 21 = 296,428.57"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "New York City Geographic District # 4",
+    "tier_arithmetic": "6,225,000 / 21 = 296,428.57"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "New York City Geographic District #23",
+    "tier_arithmetic": "6,625,000 / 25 = 265,000.00"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "North Colonie CSD",
+    "tier_arithmetic": "290,000 / 2 = 145,000.00"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "NYC Chancellor\u2019s Office",
+    "tier_arithmetic": "6,625,000 / 25 = 265,000.00"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "Union Free School District of the Tarrytowns",
+    "tier_arithmetic": "1,020,000 / 5 = 204,000.00"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "Westbury Union Free School District",
+    "tier_arithmetic": "2,020,000 / 10 = 202,000.00"
+   }
+  ],
+  "not_determinable_rows": {
+   "count": 46,
+   "by_state": {
+    "TX": 20,
+    "OK": 12,
+    "LA": 5,
+    "AR": 4,
+    "OH": 2,
+    "PA": 1,
+    "DC": 1,
+    "PR": 1
+   },
+   "reasons": {
+    "buses per district not stated in the release (state total only)": 41,
+    "dollars not given as an exact figure (malformed figure as printed (comma groups); not converted)": 3,
+    "dollars not given as an exact figure (approximate, headline only)": 1,
+    "dollars not given as an exact figure (approximate)": 1
+   }
+  }
+ },
+ "printing_anomalies": {
+  "dollars_per_bus_above_1_million": [
+   {
+    "state": "GA",
+    "district_name_as_printed": "Dekalb County",
+    "dollars_printed": "$8,625,000,000",
+    "buses_printed": "25"
+   }
+  ],
+  "buses_qualified_with_over": 5,
+  "dollars_without_dollar_sign": 1
+ },
+ "matching": {
+  "status": {
+   "matched": 482,
+   "unmatched": 51
+  },
+  "by_stage_among_matched": {
+   "award_table_2023/strict": 278,
+   "directory_ccd_2122/strict": 136,
+   "award_table_2023/relaxed": 44,
+   "directory_ccd_2122/relaxed": 24
+  },
+  "matched_share": 0.9043151969981238,
+  "strict_only_share": 0.776735459662289,
+  "ambiguous": [],
+  "unmatched": [
+   {
+    "state": "WA",
+    "district_name_as_printed": "North Shore School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$600,000",
+    "buses_printed": "three"
+   },
+   {
+    "state": "VA",
+    "district_name_as_printed": "Virginia Beach City Public Schools",
+    "second_name_as_printed": "",
+    "dollars_printed": "$450,000",
+    "buses_printed": "18"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Eugene School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$100,000",
+    "buses_printed": "four"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Gresham-Barlow School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$2,020,000",
+    "buses_printed": "10"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "North Marion School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$910,000",
+    "buses_printed": "five"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Elkton School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$2,070,000",
+    "buses_printed": "six"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Ashland School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$200,000",
+    "buses_printed": "one"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Pendleton School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$4,165,000",
+    "buses_printed": "13"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "McMinnville School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$2,000,000",
+    "buses_printed": "10"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "North Douglas School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$1,380,000",
+    "buses_printed": "four"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "La Grande School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$2,020,000",
+    "buses_printed": "10"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Morrow School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$2,800,000",
+    "buses_printed": "14"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Neah-Kah-Nie School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$1,725,000",
+    "buses_printed": "five"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Yoncalla School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$1,035,000",
+    "buses_printed": "three"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Umatilla School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$1,600,000",
+    "buses_printed": "eight"
+   },
+   {
+    "state": "OR",
+    "district_name_as_printed": "Corbett School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$200,000",
+    "buses_printed": "one"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Chandler Unified District #80",
+    "second_name_as_printed": "",
+    "dollars_printed": "$640,000",
+    "buses_printed": "three"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Creighton Elementary District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$1,765,000",
+    "buses_printed": "five"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Isaac Elementary District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$1,765,000",
+    "buses_printed": "five"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Joseph City Unified District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$690,000",
+    "buses_printed": "two"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Laveen Elementary District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$1,000,000",
+    "buses_printed": "five"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Littleton Elementary District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$420,000",
+    "buses_printed": "two"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Madison Elementary District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$600,000",
+    "buses_printed": "three"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Mohave Valley Elementary District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$1,055,000",
+    "buses_printed": "three"
+   },
+   {
+    "state": "AZ",
+    "district_name_as_printed": "Patagonia Union High School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$145,000",
+    "buses_printed": "one"
+   },
+   {
+    "state": "CO",
+    "district_name_as_printed": "Kiowa County School District No. RE1",
+    "second_name_as_printed": "",
+    "dollars_printed": "$630,000",
+    "buses_printed": "2"
+   },
+   {
+    "state": "ND",
+    "district_name_as_printed": "Glenn Ullin 48",
+    "second_name_as_printed": "",
+    "dollars_printed": "$345,000",
+    "buses_printed": "1"
+   },
+   {
+    "state": "OH",
+    "district_name_as_printed": "Princeton",
+    "second_name_as_printed": "",
+    "dollars_printed": "$3,840,0000",
+    "buses_printed": "19"
+   },
+   {
+    "state": "ME",
+    "district_name_as_printed": "Education in Unorganized Territory",
+    "second_name_as_printed": "",
+    "dollars_printed": "$690,000",
+    "buses_printed": "two"
+   },
+   {
+    "state": "IN",
+    "district_name_as_printed": "North Central Parke Community School Corporation",
+    "second_name_as_printed": "",
+    "dollars_printed": "$345,000",
+    "buses_printed": "1"
+   },
+   {
+    "state": "IN",
+    "district_name_as_printed": "Monroe County Community School Corporation",
+    "second_name_as_printed": "",
+    "dollars_printed": "$5,000,000",
+    "buses_printed": "25"
+   },
+   {
+    "state": "IN",
+    "district_name_as_printed": "Perry Central Community Schools Corporation",
+    "second_name_as_printed": "",
+    "dollars_printed": "$690,000",
+    "buses_printed": "2"
+   },
+   {
+    "state": "WY",
+    "district_name_as_printed": "Sweet Water County School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$50,000 (headline)",
+    "buses_printed": "two"
+   },
+   {
+    "state": "NC",
+    "district_name_as_printed": "The Northeast Carolina Preparatory School",
+    "second_name_as_printed": "",
+    "dollars_printed": "$365,000",
+    "buses_printed": "one"
+   },
+   {
+    "state": "NC",
+    "district_name_as_printed": "Carolina Thomas LLC",
+    "second_name_as_printed": "Shining Rock Classical Academy",
+    "dollars_printed": "$690,000",
+    "buses_printed": "two"
+   },
+   {
+    "state": "KY",
+    "district_name_as_printed": "Central States Bus Sales, Inc.",
+    "second_name_as_printed": "Picayune School District",
+    "dollars_printed": "$345,000",
+    "buses_printed": "one"
+   },
+   {
+    "state": "KS",
+    "district_name_as_printed": "Ell-Saline Unified School District #307",
+    "second_name_as_printed": "",
+    "dollars_printed": "$275,000",
+    "buses_printed": "four"
+   },
+   {
+    "state": "KS",
+    "district_name_as_printed": "Iola Unified School District #257",
+    "second_name_as_printed": "",
+    "dollars_printed": "$690,000",
+    "buses_printed": "two"
+   },
+   {
+    "state": "MO",
+    "district_name_as_printed": "Affton School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$200,000",
+    "buses_printed": "one"
+   },
+   {
+    "state": "MO",
+    "district_name_as_printed": "Crawford County R-1 School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$1,380,000",
+    "buses_printed": "four"
+   },
+   {
+    "state": "MO",
+    "district_name_as_printed": "Lamar R-1 School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$200,000",
+    "buses_printed": "one"
+   },
+   {
+    "state": "MO",
+    "district_name_as_printed": "Scotland County R-1 School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$730,000",
+    "buses_printed": "two"
+   },
+   {
+    "state": "NE",
+    "district_name_as_printed": "Lincoln Public Schools, the second largest school district in Nebraska,",
+    "second_name_as_printed": "",
+    "dollars_printed": "$815,000",
+    "buses_printed": "three"
+   },
+   {
+    "state": "NE",
+    "district_name_as_printed": "Omaha Public Schools, the largest school district in Nebraska,",
+    "second_name_as_printed": "",
+    "dollars_printed": "$1,450,000",
+    "buses_printed": "10"
+   },
+   {
+    "state": "SC",
+    "district_name_as_printed": "South Carolina Public Charter School District",
+    "second_name_as_printed": "Lead Academy Public Charter School",
+    "dollars_printed": "$690,000",
+    "buses_printed": "two"
+   },
+   {
+    "state": "TX",
+    "district_name_as_printed": "Oakland ISD",
+    "second_name_as_printed": "",
+    "dollars_printed": "690,000",
+    "buses_printed": ""
+   },
+   {
+    "state": "TX",
+    "district_name_as_printed": "Hitchcock",
+    "second_name_as_printed": "",
+    "dollars_printed": "$345,000",
+    "buses_printed": ""
+   },
+   {
+    "state": "TX",
+    "district_name_as_printed": "West Hardin County ISD",
+    "second_name_as_printed": "",
+    "dollars_printed": "$400,000",
+    "buses_printed": ""
+   },
+   {
+    "state": "TX",
+    "district_name_as_printed": "Wyle ISD",
+    "second_name_as_printed": "",
+    "dollars_printed": "$4,400,000",
+    "buses_printed": ""
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "South Glens Fall Central School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$2,000,000.00",
+    "buses_printed": "10"
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "Van Hornesville-Owen Young Central School District",
+    "second_name_as_printed": "",
+    "dollars_printed": "$200,000.00",
+    "buses_printed": "1"
+   }
+  ],
+  "duplicate_ids_assigned_to_more_than_one_row": {}
+ },
+ "announced_also_on_waitlist": {
+  "n_rows": 0,
+  "rows": []
+ },
+ "announced_absent_from_award_table_2023": {
+  "matched_rows_with_id_not_in_table": 152,
+  "unmatched_or_ambiguous_rows_not_assignable": 51,
+  "count_total_note": "count only; matched rows whose assigned ID is not among the table's 2023 IDs. Rows without an ID are reported separately and are not counted here."
+ },
+ "waitlist": {
+  "rows": 338,
+  "by_priority_flag": {
+   "Yes": 267,
+   "No": 71
+  },
+  "states": 42,
+  "on_2023_priority_list_by_id": 209,
+  "on_priority_list_by_flag": {
+   "Yes": 209,
+   "No": 0
+  },
+  "on_self_certifiable_sheet_by_id": 60
+ },
+ "gates": {
+  "G1": {
+   "rows_found": 533,
+   "agency_count": 530,
+   "share": 1.0056603773584907,
+   "threshold_rows": 477.0,
+   "met": true,
+   "also_distinct_ids_and_unmatched_rows_as_rows": 533,
+   "against_550": {
+    "share": 0.9690909090909091,
+    "met": true
+   },
+   "note": "Rows are one per name as printed (applicants in NC, KY, TN, MS, AL, GA, SC may be contractors or charter organisations, see second_name_as_printed); the agency says 'school districts'."
+  },
+  "G2": {
+   "matched": 482,
+   "rows": 533,
+   "share": 0.9043151969981238,
+   "threshold": 0.95,
+   "met": false,
+   "strict_stage_only": {
+    "matched": 414,
+    "share": 0.776735459662289,
+    "met": false
+   },
+   "ambiguous": 0,
+   "unmatched": 51
+  },
+  "G3": {
+   "award_table_2023_distinct_ids": 416,
+   "on_waitlist": 38,
+   "not_on_waitlist": 378,
+   "of_these_in_releases_by_assigned_id": 330,
+   "share": 0.873015873015873,
+   "threshold": 0.95,
+   "met": false,
+   "not_in_any_release_n": 48,
+   "not_in_any_release": [
+    {
+     "state": "NY",
+     "award_table_name": "Jefferson-Lewis-Hamilton-Herkimer-Oneida Boces",
+     "nces_id": "3680440",
+     "prioritization": "No"
+    },
+    {
+     "state": "NY",
+     "award_table_name": "South Glens Falls Central School District",
+     "nces_id": "3627240",
+     "prioritization": "No"
+    },
+    {
+     "state": "VA",
+     "award_table_name": "Va Beach City Pblc Schs",
+     "nces_id": "5103840",
+     "prioritization": "No"
+    },
+    {
+     "state": "FL",
+     "award_table_name": "Duval",
+     "nces_id": "1200480",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "FL",
+     "award_table_name": "Hillsborough",
+     "nces_id": "1200870",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "state": "FL",
+     "award_table_name": "Miami-Dade",
+     "nces_id": "1200390",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "state": "KY",
+     "award_table_name": "Bell County",
+     "nces_id": "2100390",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "NC",
+     "award_table_name": "Ascend Leadership Academy: Lee County",
+     "nces_id": "3700438",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "state": "NC",
+     "award_table_name": "North East Carolina Preparatory School",
+     "nces_id": "3700323",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "state": "IN",
+     "award_table_name": "Monroe County Community Sch Corp",
+     "nces_id": "1800630",
+     "prioritization": "No"
+    },
+    {
+     "state": "IN",
+     "award_table_name": "Perry Central Com Schools Corp",
+     "nces_id": "1801740",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "MI",
+     "award_table_name": "Northview Public Schools",
+     "nces_id": "2625950",
+     "prioritization": "No"
+    },
+    {
+     "state": "TX",
+     "award_table_name": "Oakwood Isd",
+     "nces_id": "4833340",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "TX",
+     "award_table_name": "Plano Isd",
+     "nces_id": "4835100",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "state": "KS",
+     "award_table_name": "Ell-Saline",
+     "nces_id": "2005800",
+     "prioritization": "No"
+    },
+    {
+     "state": "KS",
+     "award_table_name": "Iola",
+     "nces_id": "2007740",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "NE",
+     "award_table_name": "Lincoln Public Schools",
+     "nces_id": "3172840",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "state": "NE",
+     "award_table_name": "Omaha Public Schools",
+     "nces_id": "3174820",
+     "prioritization": "No"
+    },
+    {
+     "state": "CO",
+     "award_table_name": "Kiowa County School District No. Re-1",
+     "nces_id": "0803510",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "WY",
+     "award_table_name": "Sweetwater County School District #1",
+     "nces_id": "5605302",
+     "prioritization": "No"
+    },
+    {
+     "state": "AZ",
+     "award_table_name": "Creighton Elementary District (4263)",
+     "nces_id": "0402430",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "AZ",
+     "award_table_name": "Isaac Elementary District (4259)",
+     "nces_id": "0403960",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "AZ",
+     "award_table_name": "Mohave Valley Elementary District (4379)",
+     "nces_id": "0405190",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "CA",
+     "award_table_name": "Hacienda La Puente Unified",
+     "nces_id": "0616325",
+     "prioritization": "No"
+    },
+    {
+     "state": "CA",
+     "award_table_name": "Stanislaus County Office Of Education",
+     "nces_id": "0691041",
+     "prioritization": "No"
+    },
+    {
+     "state": "OR",
+     "award_table_name": "Corbett Sd 39",
+     "nces_id": "4103420",
+     "prioritization": "No"
+    },
+    {
+     "state": "OR",
+     "award_table_name": "Eugene Sd 4j",
+     "nces_id": "4104740",
+     "prioritization": "No"
+    },
+    {
+     "state": "WA",
+     "award_table_name": "Northshore School District",
+     "nces_id": "5305910",
+     "prioritization": "No"
+    },
+    {
+     "state": "FL",
+     "award_table_name": "Broward",
+     "nces_id": "1200180",
+     "prioritization": "No"
+    },
+    {
+     "state": "FL",
+     "award_table_name": "Kipp Miami Charter School",
+     "nces_id": "1200990",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "SC",
+     "award_table_name": "Sc Public Charter School District",
+     "nces_id": "4503901",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "state": "IL",
+     "award_table_name": "Freeport Sd 145",
+     "nces_id": "1715900",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "MO",
+     "award_table_name": "Crawford Co. R-I",
+     "nces_id": "2905640",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "CO",
+     "award_table_name": "School District N. 14 In The County Of Adams & State Of Colo",
+     "nces_id": "0801950",
+     "prioritization": "No"
+    },
+    {
+     "state": "AZ",
+     "award_table_name": "Laveen Elementary District (4276)",
+     "nces_id": "0404290",
+     "prioritization": "No"
+    },
+    {
+     "state": "OR",
+     "award_table_name": "Gresham-Barlow Sd 10j",
+     "nces_id": "4106000",
+     "prioritization": "No"
+    },
+    {
+     "state": "OR",
+     "award_table_name": "Mcminnville Sd 40",
+     "nces_id": "4108010",
+     "prioritization": "No"
+    },
+    {
+     "state": "OR",
+     "award_table_name": "Neah-Kah-Nie Sd 56",
+     "nces_id": "4108650",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "OR",
+     "award_table_name": "North Marion Sd 15",
+     "nces_id": "4108880",
+     "prioritization": "No"
+    },
+    {
+     "state": "OR",
+     "award_table_name": "Pendleton Sd 16",
+     "nces_id": "4109510",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "TX",
+     "award_table_name": "Socorro Independent School District",
+     "nces_id": "4812780",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "WV",
+     "award_table_name": "Greenbrier County Schools",
+     "nces_id": "5400390",
+     "prioritization": "No"
+    },
+    {
+     "state": "IN",
+     "award_table_name": "North Central Parke Comm Schl Corp",
+     "nces_id": "1800118",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "LA",
+     "award_table_name": "Concordia Parish",
+     "nces_id": "2200480",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "TX",
+     "award_table_name": "Wylie Isd",
+     "nces_id": "4846500",
+     "prioritization": "No"
+    },
+    {
+     "state": "MO",
+     "award_table_name": "Scotland Co. R-I",
+     "nces_id": "2920700",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "CA",
+     "award_table_name": "Lynwood Unified",
+     "nces_id": "0623160",
+     "prioritization": "Yes"
+    },
+    {
+     "state": "AZ",
+     "award_table_name": "Flagstaff Unified District (4192)",
+     "nces_id": "0402860",
+     "prioritization": "Yes"
+    }
+   ],
+   "not_in_any_release_by_state": {
+    "OR": 7,
+    "FL": 5,
+    "AZ": 5,
+    "TX": 4,
+    "IN": 3,
+    "CA": 3,
+    "NY": 2,
+    "NC": 2,
+    "KS": 2,
+    "NE": 2,
+    "CO": 2,
+    "MO": 2,
+    "VA": 1,
+    "KY": 1,
+    "MI": 1,
+    "WY": 1,
+    "WA": 1,
+    "SC": 1,
+    "IL": 1,
+    "WV": 1,
+    "LA": 1
+   },
+   "table_districts_on_waitlist_ids_listing_note": "see announced_also_on_waitlist for announced rows whose assigned ID is on the waitlist",
+   "of_not_in_release_the_state_has_an_unmatched_or_ambiguous_row": 36,
+   "of_not_in_release_the_state_has_no_release": 5
+  },
+  "G4": {
+   "priority_tier": {
+    "announced": 153,
+    "waitlisted_priority_yes": 267,
+    "states_with_both": 36,
+    "state_list": [
+     "AL",
+     "AZ",
+     "CA",
+     "CO",
+     "CT",
+     "GA",
+     "IA",
+     "ID",
+     "IL",
+     "IN",
+     "KS",
+     "KY",
+     "MA",
+     "MD",
+     "ME",
+     "MI",
+     "MN",
+     "MO",
+     "MS",
+     "MT",
+     "NC",
+     "NE",
+     "NJ",
+     "NM",
+     "NY",
+     "OH",
+     "OR",
+     "PA",
+     "RI",
+     "SC",
+     "TN",
+     "VA",
+     "VT",
+     "WA",
+     "WI",
+     "WV"
+    ],
+    "met": true
+   },
+   "nonpriority_tier": {
+    "announced": 170,
+    "waitlisted_priority_no": 71,
+    "states_with_both": 15,
+    "state_list": [
+     "CA",
+     "GA",
+     "IA",
+     "IL",
+     "IN",
+     "ME",
+     "MN",
+     "MO",
+     "NJ",
+     "NY",
+     "OH",
+     "OR",
+     "PA",
+     "VA",
+     "WI"
+    ],
+    "met": false
+   },
+   "announced_propane_tier": 45,
+   "announced_mixed_or_other": 119,
+   "announced_not_determinable": 46,
+   "met": true
+  },
+  "G5": {
+   "announced_matched_rows": 482,
+   "announced_matched_on_priority_list": 164,
+   "share_of_matched": 0.34024896265560167,
+   "announced_all_rows_share_on_list_counting_unmatched_as_not": 0.3076923076923077,
+   "waitlisted_on_priority_list": 209,
+   "waitlisted_share": 0.6183431952662722,
+   "tier_by_priority_list_membership_announced_matched": {
+    "priority_electric_345000": {
+     "matched_rows": 139,
+     "on_priority_list": 108,
+     "not_on_priority_list": 31
+    },
+    "nonpriority_electric_200000": {
+     "matched_rows": 157,
+     "on_priority_list": 0,
+     "not_on_priority_list": 157
+    },
+    "propane_25000_35000": {
+     "matched_rows": 42,
+     "on_priority_list": 6,
+     "not_on_priority_list": 36
+    },
+    "mixed_or_other": {
+     "matched_rows": 103,
+     "on_priority_list": 25,
+     "not_on_priority_list": 78
+    },
+    "not_determinable": {
+     "matched_rows": 41,
+     "on_priority_list": 25,
+     "not_on_priority_list": 16
+    }
+   },
+   "agreement_priority_tier_and_nonpriority_tier": {
+    "priority_electric_on_list": 108,
+    "priority_electric_n": 139,
+    "nonpriority_electric_not_on_list": 157,
+    "nonpriority_electric_n": 157
+   },
+   "award_table_prioritization_field_by_tier_where_id_in_table": {
+    "priority_electric_345000": {
+     "Yes, Self-Certified": 26,
+     "Yes": 88
+    },
+    "nonpriority_electric_200000": {
+     "No": 86
+    }
+   },
+   "waitlist_flag_vs_priority_list": {
+    "Yes": {
+     "n": 267,
+     "on_list": 209
+    },
+    "No": {
+     "n": 71,
+     "on_list": 0
+    }
+   }
+  }
+ },
+ "gate_summary": {
+  "G1": "met",
+  "G2": "not met",
+  "G3": "not met",
+  "G4": "met"
+ },
+ "csv": {
+  "path": "results/revival/r81_announced_2023.csv",
+  "rows": 533,
+  "sha256": "0c859e6f6b0e19c1c9b04ec879a54b474395e802ca7605aa9291d0905940436a"
+ }
+}
