@@ -204,3 +204,22 @@ Verdict of the search: partly taken; what is left is broad.
 * Rivals: two groups on waste, one on chemicals, one World Bank team with the method.
 * Search limits: about 40 queries; several working-paper series not combed.
 One lead goes to a data gate (R77).
+
+### Do legislated trade bans bite? Closed at stage A on what a plain request can fetch (2026-12-06)
+R77: 16 bans meet the definitions against a bar of 300. The two registers that could hold a cross-domain ledger
+(the WTO quantitative-restrictions register and the WTO environmental database's export) are public but served
+through interactive pages; the registers that did open either lack dates and product codes (Rotterdam, Basel) or
+are ratification lists (Montreal, Minamata). Reopens if the author exports the two WTO registers in a browser.
+
+## Position after the reserve list (2026-12-06). I stop here and report to the author, as fixed above.
+| Candidate | Stage reached | Outcome | What would reopen it |
+|---|---|---|---|
+| Gas flaring | prior work | closed | the World Bank flaring-rules site opening normally |
+| Building in floodplains | prior work | closed | nothing; done by others |
+| Ship-fuel sulphur limits | prior work | reserve | accepting a one-basin paper |
+| Fuel-price reforms (two designs) | data gate, prices only | closed | city-level prices or a dated register of price decisions |
+| Targets that fell due | data gate, counts | closed on open sources | the account-gated document corpus, and a large reading effort |
+| Ships under the EU carbon price | prior work | closed | nothing; done by others |
+| Trade bans | data gate, registers | closed on plain requests | two WTO registers exported in a browser |
+Seven candidates, none through. Cost: seven prior-work searches, four plan reviews, one price file, ten small
+target sources, six register downloads. No satellite data, no trade data, no outcome estimate.

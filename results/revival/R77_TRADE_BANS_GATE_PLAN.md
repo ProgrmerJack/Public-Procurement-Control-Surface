@@ -104,3 +104,38 @@ any trade file is opened. It will use the log change in three-year mean trade fo
 controls matched on pre-ban trend as well as level, a permutation of ban status for precision with a pass level
 tied to the fall a working ban should produce, a declared positive control (China's 2018 ban on plastic scrap),
 and a plain statement of whether the trade values are one side's declaration or reconciled.
+
+## Stage A result (registers only; `results/revival/r77a_ban_ledger.json`, `r77a_ban_ledger.csv`, checksum a1c70773…; 2026-12-06). No trade data were opened.
+**Bar A fails: 16 bans against 300, from 3 actors against 60, none in an environmental domain.**
+
+| Clause | Required | Found |
+|---|---|---|
+| Bans meeting the definitions | 300 | 16 |
+| Actors | 60 | 3 (Philippines 13, United Arab Emirates 2, Ecuador 1) |
+| Domains with 30 or more | 4 | 0 (all 16 are animal-health and plant-pest import bans) |
+| Years with 15 or more | 8 | 0 |
+
+What each register gave, by plain request:
+* WTO environmental database: the bulk spreadsheet link returned "not found" and the search export runs through
+  an interactive page. Only eight static annex files (2009–2016) were obtained: 8,614 notification rows, of which
+  1,537 carry a usable date and 484 a six-digit code.
+* WTO quantitative-restrictions register: an interactive application; its export refused a plain request. Not
+  obtained. This is the register most likely to hold dated, coded prohibitions with their legal justification.
+* Rotterdam import responses: 8,046 rows for 171 parties and 58 chemicals, of which 7,792 are refusals. They carry a
+  publication date but no entry-into-force date, chemical registry numbers but no product code, and no grounds
+  field. Under the definitions they do not count. This is also the material the 2023 paper in this journal used.
+* Basel: yes-or-no survey answers about "restrictions" without dates or codes; the Ban Amendment list has dates of
+  effect for 105 parties but no codes.
+* Montreal and Minamata: ratification lists only. Wildlife suspensions: blocked by a bot check; not obtained.
+Of 8,798 ban-stating records, 6,412 fall on the grounds rule (almost all Rotterdam and Basel rows, whose registers
+have no grounds field), 1,812 are conditional, 398 have no date and 145 no six-digit code.
+
+**Decision: closed at Stage A. No trade data are downloaded.** I do not rewrite the definitions to let the
+Rotterdam rows in: that would rebuild the 2023 paper's ledger, not a cross-domain one.
+
+**Diagnosis: needs a person, and even then uncertain.** The design failed on what a plain request can fetch, not on
+the question. The two WTO registers are public but served through interactive pages. If the author exports them in
+a browser (the quantitative-restrictions register for all members and years; the environmental database search
+results for measure type "ban/prohibition"), Stage A can be re-run under a new number. Whether that would reach 300
+independent, dated, coded environmental bans is unknown; the reviewer expected clustering in a few treaties and
+self-selected notifiers.

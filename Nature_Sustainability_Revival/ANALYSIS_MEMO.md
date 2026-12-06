@@ -1318,3 +1318,27 @@ Record: `results/revival/R68_AWARD_RECORDS_PLAN.md`, `r69_main_table.md`, `R70_A
   Energy Policy as better-than-even homes for the package as it stands.
 * **Not run:** R71 (county-level values from the valuation's public code) was refused by the session's permission
   check and waits on the author.
+
+### R72–R77: attendance power, then an open search beyond procurement (2026-12-05 to 2026-12-06)
+* **R72.** The lottery could detect an effect on chronic absenteeism of about 0.9 points; the only prior evidence
+  implies 0.2–0.4. Attendance is not decidable with this lottery. The last route from the lottery to an Article
+  is closed.
+* **Open search (author's instruction: stop confining the search to procurement).** Five independent searches, none
+  told about earlier work; 53 candidates merged to 44 (`reports/Open sustainability Article directions.md`).
+  The journal's 2024–2026 record: 60 papers verified as public-data-only, 32 of them Articles, nearly all either a
+  new global measurement with a headline number and a deposited dataset, or a natural experiment with a measured
+  outcome; footprint accounting landed as Analysis five times in seven.
+* **Selection (R73, rule fixed before any search).** Seven candidates taken through prior work and, where they
+  survived, a data gate with the plan reviewed first. None came through:
+  flaring, floodplain building and ships under the EU carbon price fell to prior work (the last two to deposits of
+  October and November 2026 using the same data and design); sulphur limits went to reserve (worldwide claim
+  filled); fuel-price reforms failed twice on price data alone (21 events against 25; pass-through not a stable
+  trait); the targets ledger failed on open sources (367 scoreable against 400, all but one renewables); the
+  trade-bans ledger failed on what a plain request can fetch (16 against 300).
+* **What it cost.** Searches, plan reviews and small downloads. No satellite data, no trade data and no outcome
+  estimate were touched.
+* **Lessons recorded in `FAILURES.md`.** Measurements needing one or two open downloads are made by others within
+  months; test an exposure on its own data for reliability before any outcome; count scoreable units from
+  metadata before reading; a page that opens is not a dataset that downloads.
+* **Open, needing the author:** two WTO registers exported in a browser (trade bans); an account for the full
+  climate-policy document corpus (targets); the earlier R71 run of third-party code (county health values).

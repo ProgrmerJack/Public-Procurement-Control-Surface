@@ -1,0 +1,2177 @@
+{
+ "stage": "R77 Stage A (registers only; no trade-flow data opened)",
+ "window": [
+  2010,
+  2020
+ ],
+ "declared_before_counting": {
+  "accepted_prohibition_measure_type_values": [
+   "p: prohibition",
+   "p-x: prohibition for exportation",
+   "p -x: prohibition for exportation",
+   "import ban",
+   "ban",
+   "import prohibition",
+   "ban/prohibition",
+   "ban/ prohibition",
+   "export prohibition",
+   "prohibition",
+   "imports prohibition",
+   "exports prohibition",
+   "total ban",
+   "imports and exports prohibition",
+   "imports and export prohibitions",
+   "import and export prohibition",
+   "export and logging prohibition"
+  ],
+  "also_accepted_as_prohibition": [
+   "WTO EDB harmonised category value \"Ban/Prohibition\"",
+   "WTO EDB TPR field value \"Ban/Prohibition\"",
+   "Rotterdam: Decision \"No consent to import\" with DecisionType \"Final decision\"",
+   "Basel ERS Q3: answer Yes and free-text nature of restriction containing ban/banned/prohibit*",
+   "Basel Ban Amendment: party record (agreement name \"Ban Amendment ...\")"
+  ],
+  "partial_values_not_counted": [
+   "cp: prohibition except under defined conditions",
+   "cp-x: prohibition except under defined conditions for exportation",
+   "prohibition except under defined conditions",
+   "conditional exports prohibition",
+   "conditional imports prohibition",
+   "export prohibition except under defined conditions",
+   "import and export prohibition except under defined conditions",
+   "consent to import only subject to specified conditions",
+   "Basel ERS nature text containing ban/prohibit* AND except/unless/permit/consent/licen/condition/subject to",
+   "Rotterdam: \"No consent to import\" with DecisionType other than Final decision (interim)"
+  ],
+  "rejected_words": "\\blift|exception|licen[cs]",
+  "accepted_grounds": {
+   "harmonised_categories_accepted": [
+    "Energy conservation and efficiency",
+    "Chemical, toxic and hazardous substances management",
+    "Plant protection",
+    "Water management",
+    "Biodiversity and ecosystem",
+    "Alternative and renewable energy",
+    "MEAs implementation and compliance",
+    "Sustainable agriculture management",
+    "Animal protection",
+    "Soil management",
+    "Waste management and recycling",
+    "Climate change mitigation",
+    "Environmental protection from pests and diseases",
+    "Air pollution reduction",
+    "General environmental protection",
+    "Sustainable fisheries management",
+    "Natural resources conservation",
+    "Sustainable forestry management",
+    "Ozone layer protection",
+    "Sustainable and environmentally friendly production",
+    "Environmental goods and services promotion",
+    "Afforestation/reforestation",
+    "Sustainable mining management",
+    "Climate change mitigation and adaptation",
+    "Other environmental risks mitigation",
+    "Environmentally friendly consumption",
+    "Sustainable fisheries management (aquaculture)",
+    "Energy efficiency and conservation"
+   ],
+   "free_text_regex": "environment|health|ozone|pollut|waste|toxic|hazard|conserv|endangered|species|wildlife|ecosystem|biodivers|forest|climate|emission|stockholm|basel|rotterdam|montreal|minamata|cites|asbestos|mercury|radioactive|pest|disease|life or health|exhaustible|cetacean|fauna|flora",
+   "not_accepted": "Unspecified environmental objective; blank; registers with no grounds field (Rotterdam, Basel ERS, Basel Ban Amendment)"
+  },
+  "domain_table": {
+   "domains": [
+    "waste and scrap",
+    "hazardous chemicals and pesticides",
+    "ozone-depleting substances and refrigerant gases",
+    "mercury and asbestos",
+    "timber and logs",
+    "wildlife products",
+    "used goods (vehicles, electronics, tyres)",
+    "plastics other than waste",
+    "other"
+   ],
+   "by_treaty_instrument": {
+    "Rotterdam Convention (Annex III import response)": "hazardous chemicals and pesticides",
+    "Basel Convention (Ban Amendment)": "waste and scrap",
+    "Basel Convention (ERS Q3 restrictions report)": "waste and scrap",
+    "Montreal Protocol": "ozone-depleting substances and refrigerant gases",
+    "Minamata Convention": "mercury and asbestos",
+    "CITES": "wildlife products"
+   },
+   "by_heading_or_subheading_prefix_of_six_digit_code_first_match": [
+    [
+     "2524",
+     "mercury and asbestos"
+    ],
+    [
+     "6811",
+     "mercury and asbestos"
+    ],
+    [
+     "6812",
+     "mercury and asbestos"
+    ],
+    [
+     "6813",
+     "mercury and asbestos"
+    ],
+    [
+     "280540",
+     "mercury and asbestos"
+    ],
+    [
+     "2903",
+     "ozone-depleting substances and refrigerant gases"
+    ],
+    [
+     "38247",
+     "ozone-depleting substances and refrigerant gases"
+    ],
+    [
+     "3915",
+     "waste and scrap"
+    ],
+    [
+     "4004",
+     "waste and scrap"
+    ],
+    [
+     "4707",
+     "waste and scrap"
+    ],
+    [
+     "7001",
+     "waste and scrap"
+    ],
+    [
+     "7204",
+     "waste and scrap"
+    ],
+    [
+     "7404",
+     "waste and scrap"
+    ],
+    [
+     "7503",
+     "waste and scrap"
+    ],
+    [
+     "7602",
+     "waste and scrap"
+    ],
+    [
+     "7802",
+     "waste and scrap"
+    ],
+    [
+     "7902",
+     "waste and scrap"
+    ],
+    [
+     "8002",
+     "waste and scrap"
+    ],
+    [
+     "8548",
+     "waste and scrap"
+    ],
+    [
+     "2620",
+     "waste and scrap"
+    ],
+    [
+     "2621",
+     "waste and scrap"
+    ],
+    [
+     "3825",
+     "waste and scrap"
+    ],
+    [
+     "4012",
+     "used goods (vehicles, electronics, tyres)"
+    ],
+    [
+     "6309",
+     "used goods (vehicles, electronics, tyres)"
+    ]
+   ],
+   "by_chapter": {
+    "44": "timber and logs",
+    "28": "hazardous chemicals and pesticides",
+    "29": "hazardous chemicals and pesticides",
+    "31": "hazardous chemicals and pesticides",
+    "38": "hazardous chemicals and pesticides",
+    "39": "plastics other than waste",
+    "87": "used goods (vehicles, electronics, tyres)"
+   },
+   "otherwise": "other (includes chapters 01,03,05,41,43 under any non-CITES instrument and any ban with no usable code under a non-treaty instrument); several codes: most frequent domain, ties first listed"
+  },
+  "six_digit_code_rule": "a code in the register counts if it has 6 digits or more (first six digits used); \"exact-six-digit\" sensitivity counts only codes of exactly six digits; 2- and 4-digit codes, ICS codes and unlabelled numbers do not count",
+  "date_rule": "Implementation period text read as entry into force only where it carries a force/effect/apply/implement/enter/start/commence keyword and a date; Rotterdam PIC circular dates and Montreal/Minamata ratification dates are not entry-into-force dates",
+  "instrument_rule": "treaty for treaty registers; notification document symbol for WTO EDB notifications; \"TPR <symbol>\" for TPR entries",
+  "duplicate_rule": "same actor, direction, instrument and six-digit code set as an earlier record that carries a six-digit code (date not part of the key, per the amendment); first kept; records without a six-digit code cannot be matched",
+  "exclusion_cascade_order": [
+   "partial (conditional prohibition)",
+   "duplicate",
+   "grounds not environmental or health",
+   "no entry-into-force date",
+   "outside 2010-2020",
+   "no usable six-digit code"
+  ]
+ },
+ "access_status": {
+  "wto_edb_bulk_spreadsheet_data_wto_org": "dataset page (data.wto.org/dataset/ext_edb) read via WebFetch; plain curl to data.wto.org returned HTTP 403 (Azure gateway / Cloudflare). The listed file edb.wto.org/sites/default/files/WTO_EDB_Export_notification_65f69e3eea529a74f8c43a33b657320ca1511bf6.xlsx returned HTTP 404. Not obtained.",
+  "wto_edb_search_export": "edb.wto.org/index.php/search/export-csv redirects to a Drupal batch page (\"Exporting data to CSV\") that is advanced by page JavaScript with a session; noscript refresh path not followed (would emulate a browser session). Not obtainable by plain request.",
+  "wto_edb_documents_page": "edb.wto.org/documents lists static Excel annexes for years 2009-2016 (EDB9A1-02 ... EDB16A1-02); all 8 downloaded (HTTP 200). Data since 2017 is only in the interactive application.",
+  "wto_qr_register": "qr.wto.org is a Livewire/Filament JavaScript application (2420 results shown; \"Export QRs\" is a Livewire action, not a link); data.wto.org lists notifications.wto.org/export/quantitative-restrictions which returns HTTP 403 {\"message\":\"Forbidden\"}. Not obtainable by plain request.",
+  "rotterdam_import_responses": "page tabid/1370 has no embedded table; its script reads an open JSON feed (informea.pops.int/asbCountryProfiles/asbRcIrFra.svc/asbGetRcIR) that loaded by plain GET (HTTP 200, 22.5 MB).",
+  "basel_restrictions": "basel.int page embeds ers.basel.int KendoQ3Report; its OData feed (WcfERS_OdataService.svc GetControlTool_Q3) loaded by plain GET for 25 survey years; Ban Amendment party list from informea.pops.int/RatificationWebProd BRS_Parties.svc (plain GET, 105 parties).",
+  "montreal": "ozone.unep.org/all-ratifications loaded (HTML table). No import/export prohibition or licensing register found at ozone.unep.org (countries/data-table holds consumption data and was not opened).",
+  "minamata": "minamataconvention.org/en/parties loaded (HTML roster).",
+  "cites_suspensions": "cites.org returned HTTP 403 with a Cloudflare \"Just a moment\" challenge (also via WebFetch); not bypassed. Species+ (speciesplus.net) loads only as a JavaScript application with login; no static suspension list found. The CITES trade database was not opened."
+ },
+ "source_summary": {
+  "WTO EDB annex files": {
+   "notification_rows": 8614,
+   "tpr_rows": 5831,
+   "files": [
+    "EDB10A1-02_0.xls",
+    "EDB11A1-02_0.xls",
+    "EDB12A1-02_0.xls",
+    "EDB13A1-02_0.xls",
+    "EDB14A1-02_0.xlsx",
+    "EDB15A1-02_0.xlsx",
+    "EDB16A1-02_0.xlsx",
+    "EDB9A1-02_0.xls"
+   ],
+   "notification_fields": [
+    "Nr",
+    "Agreement",
+    "Document symbol",
+    "Document link (1)",
+    "Document link (2)",
+    "Notifying Member",
+    "Region group",
+    "Development status",
+    "Year",
+    "Notification pursuant to",
+    "Measure description",
+    "Type of measure",
+    "Coverage of the measure",
+    "ICS - HS code",
+    "Implementation period",
+    "Environment-related objective",
+    "Keywords",
+    "Category of environment-related objective",
+    "Category of type of measure",
+    "Category of the products/activities subject to the measure"
+   ],
+   "tpr_fields": [
+    "Development Status",
+    "Development status",
+    "Document link",
+    "Document link (1)",
+    "Document link (2)",
+    "Document reference",
+    "Document symbol",
+    "Entries",
+    "Keywords",
+    "Member",
+    "Nr",
+    "Region group",
+    "Relevant Information",
+    "Type of Information",
+    "Type of TPR",
+    "Type of measures",
+    "Type of measures or sectors",
+    "Type of sectors",
+    "Year of publication"
+   ],
+   "agreements": {
+    "Technical Barriers to Trade": 2589,
+    "Agriculture": 1756,
+    "Subsidies and countervailing measures": 1203,
+    "Subsidies and Countervailing Measures": 1010,
+    "Sanitary and Phytosanitary Measures": 591,
+    "Import Licensing Procedures": 430,
+    "Import licensing procedures": 364,
+    "Quantitative Restrictions": 255,
+    "Quantitative restrictions": 177,
+    "Government procurement": 55,
+    "General Agreement on Trade in Services": 51,
+    "Trade-Related Aspects of Intellectual Property Rights": 43,
+    "Regional trade agreements": 15,
+    "Trade-Related Investment Measures": 12,
+    "State Trading": 11,
+    "Customs Valuation": 11,
+    "Government Procurement": 11,
+    "Safeguards": 10,
+    "Regional Trade Agreements": 10,
+    "Customs valuation": 5,
+    "Other notification provisions": 2,
+    "Agreement on Anti-dumping": 2,
+    "Understanding on the Balance-of-Payments Provisions of GATS 1994": 1
+   },
+   "notification_year_counts": {
+    "2009": 829,
+    "2010": 680,
+    "2011": 1143,
+    "2012": 963,
+    "2013": 1197,
+    "2014": 1277,
+    "2015": 1349,
+    "2016": 1176
+   },
+   "measure_type_field": "Type of measure (free text, elements split on ; and newline); harmonised: Category of type of measure",
+   "measure_type_top_values": [
+    [
+     "technical regulation",
+     1760
+    ],
+    [
+     "technical regulation or specifications",
+     681
+    ],
+    [
+     "grants",
+     515
+    ],
+    [
+     "import licensing",
+     351
+    ],
+    [
+     "import licences",
+     336
+    ],
+    [
+     "conformity assessment procedure",
+     216
+    ],
+    [
+     "conformity assessment procedures",
+     209
+    ],
+    [
+     "environmental program",
+     164
+    ],
+    [
+     "grant",
+     149
+    ],
+    [
+     "import requirements",
+     124
+    ],
+    [
+     "environmental programmes",
+     114
+    ],
+    [
+     "tax credits",
+     100
+    ],
+    [
+     "research services",
+     96
+    ],
+    [
+     "infrastructural services",
+     93
+    ],
+    [
+     "loans",
+     86
+    ],
+    [
+     "countervailing duties",
+     86
+    ],
+    [
+     "phytosanitary requirements",
+     72
+    ],
+    [
+     "emergency technical regulation",
+     69
+    ],
+    [
+     "unspecified",
+     63
+    ],
+    [
+     "tax exemption",
+     63
+    ],
+    [
+     "tax credit",
+     61
+    ],
+    [
+     "pest and disease program",
+     60
+    ],
+    [
+     "public procurement",
+     60
+    ],
+    [
+     "research program",
+     54
+    ],
+    [
+     "subsidy investigation",
+     54
+    ]
+   ],
+   "category_of_type_values": [
+    [
+     "technical/quality specification",
+     1067
+    ],
+    [
+     "grants and direct payments",
+     999
+    ],
+    [
+     "conformity assessment procedure",
+     714
+    ],
+    [
+     "labelling/packaging/marking specification",
+     451
+    ],
+    [
+     "unspecified measures",
+     448
+    ],
+    [
+     "performance/efficiency specification",
+     446
+    ],
+    [
+     "import licenses/permits/certificates",
+     408
+    ],
+    [
+     "ban/prohibition",
+     321
+    ],
+    [
+     "non-monetary support",
+     311
+    ],
+    [
+     "tax concessions",
+     308
+    ],
+    [
+     "harmonization specification",
+     280
+    ],
+    [
+     "loans",
+     200
+    ],
+    [
+     "risk analysis and toxicological evaluation procedure",
+     176
+    ],
+    [
+     "handling/transportation/storage/distribution specification",
+     148
+    ],
+    [
+     "registration requirement",
+     114
+    ]
+   ],
+   "entry_into_force_field": "Implementation period (free text; a date is read only where the text carries a force/effect/apply/implement keyword)",
+   "entry_into_force_field_nonempty": 7471,
+   "entry_into_force_filled_with_date": 1537,
+   "product_code_field": "ICS - HS code (free text; only HS-labelled codes read)",
+   "rows_with_any_hs_code": 977,
+   "hs_code_levels_tokens": {
+    "6": 546,
+    "2": 167,
+    "4": 747,
+    "8+": 1411,
+    "other(5)": 27,
+    "other(7)": 10,
+    "other(3)": 1
+   },
+   "rows_with_6plus_digit_code": 484,
+   "grounds_field": "Environment-related objective (free text) and harmonised Category of environment-related objective",
+   "objective_text_filled": 8614,
+   "objective_category_filled": 4812,
+   "tpr_ban_prohibition_rows": 218,
+   "tpr_type_values_top": [
+    [
+     "Energy",
+     475
+    ],
+    [
+     "Agriculture",
+     347
+    ],
+    [
+     "General environmental reference",
+     237
+    ],
+    [
+     "Ban/Prohibition",
+     218
+    ],
+    [
+     "Fisheries",
+     215
+    ],
+    [
+     "Tax concessions",
+     192
+    ],
+    [
+     "Technical regulation or specifications",
+     181
+    ],
+    [
+     "Forestry",
+     173
+    ],
+    [
+     "Import licences",
+     161
+    ],
+    [
+     "Import prohibitions, licensing and restrictions",
+     156
+    ],
+    [
+     "Services",
+     148
+    ],
+    [
+     "Grants and direct payments",
+     130
+    ]
+   ]
+  },
+  "Rotterdam import responses": {
+   "rows": 8046,
+   "fields": [
+    "ID",
+    "Fk_Chemical",
+    "CAS",
+    "CountryName_en",
+    "CountryName_fr",
+    "CountryName_sp",
+    "Decision_en",
+    "Decision_fr",
+    "Decision_sp",
+    "Category_en",
+    "Category_fr",
+    "Category_sp",
+    "DecisionType_en",
+    "DecisionType_fr",
+    "DecisionType_sp",
+    "PIC_circular_date",
+    "date_revised",
+    "Eu_member",
+    "country",
+    "VERIFIED",
+    "ChemicalName_en",
+    "ChemicalName_fr",
+    "ChemicalName_sp",
+    "listed",
+    "listed_id",
+    "REMARKS_EN",
+    "REMARKS_SP",
+    "REMARKS_FR",
+    "AdministrativeMeasure_fr",
+    "AdministrativeMeasure_sp",
+    "AdministrativeMeasure_en",
+    "CONDITIONS_FR",
+    "CONDITIONS_SP",
+    "CONDITIONS_EN"
+   ],
+   "decision_values": {
+    "No consent to import": 6570,
+    "Consent to import": 208,
+    "unspecified": 46,
+    "Consent to import only subject to specified conditions": 1222
+   },
+   "decision_type_values": {
+    "Final decision": 7090,
+    "Interim decision": 956
+   },
+   "parties": 171,
+   "chemicals": 58,
+   "date_field": "PIC_circular_date (publication date; filled 8046 of 8046); date_revised filled 948; no entry-into-force field",
+   "product_code_field": "none (CAS number only; HS codes for Annex III chemicals are in a separate PDF list, not in this register)",
+   "grounds_field": "none"
+  },
+  "Basel ERS Q3": {
+   "survey_years": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "answer_rows": 99818,
+   "parties": 186,
+   "fields": [
+    "ID",
+    "SurveyId",
+    "VoterID",
+    "AnswerText",
+    "AnswerMetaData",
+    "mdType",
+    "Voter",
+    "PageNumber",
+    "QuestionId",
+    "SCQ",
+    "DisplayOrder",
+    "SectionNumber",
+    "AnswerID",
+    "AnswerTypeId",
+    "AnswerOrder",
+    "FreeTextAnswer",
+    "OptionText",
+    "QuestionText",
+    "date",
+    "username"
+   ],
+   "party_question_pairs_latest_answer": 740,
+   "answered_yes_latest": 480,
+   "yes_with_nature_text": 469,
+   "yes_with_dateable_entry_into_force_text": 0,
+   "measure_type_field": "answer Yes/No/In preparation to \"any restrictions on import/export (final disposal / recovery)\" plus free-text \"nature of the restriction\"; the question asks about restrictions, not prohibitions",
+   "product_code_field": "none (wastes covered given as Annex VIII BC / Annex II BC / Amber List / free text)",
+   "grounds_field": "none"
+  },
+  "Basel Ban Amendment party list": {
+   "rows": 105,
+   "fields": [
+    "name",
+    "brs_iso2a",
+    "brs_iso3a",
+    "brs_datesignature",
+    "brs_signaturedatequalifier",
+    "brs_signaturedatequalifiername",
+    "brs_dateratification",
+    "brs_dateratificationqualifier",
+    "brs_dateratificationqualifiername",
+    "brs_entryintoforce",
+    "agreement_guid",
+    "agreement_name",
+    "accountid",
+    "connectionid"
+   ],
+   "date_field": "brs_entryintoforce (Date of effect): filled 105 of 105",
+   "date_year_counts": {
+    "2019": 97,
+    "2023": 2,
+    "2027": 1,
+    "2020": 2,
+    "2024": 1,
+    "2022": 1,
+    "2021": 1
+   },
+   "measure_type_field": "agreement_name = \"Ban Amendment to the Basel Convention ...\" (single value)",
+   "product_code_field": "none",
+   "grounds_field": "none"
+  },
+  "Montreal Protocol ratification roster (ozone.unep.org/all-ratifications)": {
+   "parties_rows": 199,
+   "ratification_cells_by_instrument": {
+    "Vienna Convention": 199,
+    "Montreal Protocol": 199,
+    "London Amendment": 198,
+    "Copenhagen Amendment": 198,
+    "Montreal Amendment": 198,
+    "Beijing Amendment": 198,
+    "Kigali Amendment": 177
+   },
+   "fields": [
+    "Country",
+    "Signature Vienna Convention",
+    "Signature Montreal Protocol",
+    "Vienna Convention",
+    "Montreal Protocol",
+    "London Amendment",
+    "Copenhagen Amendment",
+    "Montreal Amendment",
+    "Beijing Amendment",
+    "Kigali Amendment"
+   ],
+   "measure_type_field": "none (roster of signature and ratification dates; states no prohibition)",
+   "product_code_field": "none",
+   "grounds_field": "none",
+   "note": "dates are ratification/acceptance dates, not entry-into-force dates; no import/export prohibition, product code or licensing record is on this page"
+  },
+  "Minamata parties and signatories (minamataconvention.org/en/parties)": {
+   "stated_signatories": 128,
+   "stated_parties": 154,
+   "fields": [
+    "Participant",
+    "Signature (date)",
+    "Status (Ratification/Accession/Acceptance/Approval)",
+    "Date"
+   ],
+   "status_tokens": {
+    "Signature": 14,
+    "Accession": 39,
+    "Ratification": 106,
+    "Approval": 3,
+    "Acceptance": 6
+   },
+   "measure_type_field": "none (roster; states no prohibition)",
+   "product_code_field": "none",
+   "grounds_field": "none",
+   "note": "dates are ratification/accession dates; party-level product bans are in Annex A/B of the treaty text, not in this register"
+  }
+ },
+ "records_by_source_before_filtering": {
+  "WTO EDB notifications (annex files 2009-2016)": {
+   "rows_before_filtering": 8614,
+   "no_prohibition_stated": 8156,
+   "ban_stating_records": 458,
+   "partial": 64,
+   "counted_toward_bar_a": 16
+  },
+  "WTO EDB TPR entries (annex files 2009-2016)": {
+   "rows_before_filtering": 5831,
+   "no_prohibition_stated": 5613,
+   "ban_stating_records": 218,
+   "partial": 0,
+   "counted_toward_bar_a": 0
+  },
+  "Rotterdam import responses": {
+   "rows_before_filtering": 8046,
+   "no_prohibition_stated": 254,
+   "ban_stating_records": 7792,
+   "partial": 1748,
+   "counted_toward_bar_a": 0
+  },
+  "Basel ERS Q3 restrictions report": {
+   "rows_before_filtering": 740,
+   "no_prohibition_stated": 515,
+   "ban_stating_records": 225,
+   "partial": 0,
+   "counted_toward_bar_a": 0
+  },
+  "Basel Ban Amendment party list": {
+   "rows_before_filtering": 105,
+   "no_prohibition_stated": 0,
+   "ban_stating_records": 105,
+   "partial": 0,
+   "counted_toward_bar_a": 0
+  },
+  "Montreal ratification roster": {
+   "rows_before_filtering": 1367,
+   "no_prohibition_stated": 1367,
+   "ban_stating_records": 0,
+   "partial": 0,
+   "counted_toward_bar_a": 0
+  },
+  "Minamata parties roster": {
+   "rows_before_filtering": 154,
+   "no_prohibition_stated": 154,
+   "ban_stating_records": 0,
+   "partial": 0,
+   "counted_toward_bar_a": 0
+  }
+ },
+ "ban_stating_fill_by_source": {
+  "WTO EDB notifications (annex files 2009-2016)": {
+   "ban_stating": 458,
+   "with_entry_into_force_date": 216,
+   "with_any_product_code": 74,
+   "with_six_digit_or_longer_code": 51,
+   "with_exact_six_digit_code": 28,
+   "code_digit_level_records": {
+    "2": 5,
+    "4": 35,
+    "6": 28,
+    "8+": 23
+   },
+   "grounds_accepted": 446,
+   "measure_type_values": {
+    "Technical regulation": 71,
+    "Import ban": 46,
+    "P: Prohibition": 42,
+    "CP: Prohibition except under defined conditions": 25,
+    "Ban/Prohibition": 23,
+    "Import prohibition": 21,
+    "Export prohibition": 17,
+    "Prohibition except under defined conditions": 14,
+    "Ban": 12,
+    "P-X: Prohibition for exportation": 12,
+    "Ban; Import licences": 11,
+    "Imports prohibition": 10
+   },
+   "direction": {
+    "import (from description)": 44,
+    "not stated": 116,
+    "import and export (from description)": 17,
+    "import": 182,
+    "import and export": 34,
+    "export": 61,
+    "export (from description)": 4
+   }
+  },
+  "WTO EDB TPR entries (annex files 2009-2016)": {
+   "ban_stating": 218,
+   "with_entry_into_force_date": 0,
+   "with_any_product_code": 0,
+   "with_six_digit_or_longer_code": 0,
+   "with_exact_six_digit_code": 0,
+   "code_digit_level_records": {
+    "2": 0,
+    "4": 0,
+    "6": 0,
+    "8+": 0
+   },
+   "grounds_accepted": 191,
+   "measure_type_values": {
+    "Ban/Prohibition": 144,
+    "Ban/Prohibition; Import licences": 21,
+    "Ban/Prohibition; Export licences": 14,
+    "Ban/Prohibition; Other environmental requirements": 8,
+    "Ban/Prohibition; Not specified": 5,
+    "Import licences; Ban/Prohibition": 3,
+    "Ban/Prohibition; Export licences; Export quotas": 3,
+    "Ban/Prohibition; Import quotas": 3,
+    "Ban/Prohibition; Export licences; Import licences": 2,
+    "Ban/Prohibition; Grants and direct payments": 1,
+    "Import quotas; Ban/Prohibition": 1,
+    "Other measures; Ban/Prohibition": 1
+   },
+   "direction": {
+    "import and export (from description)": 29,
+    "import (from description)": 112,
+    "not stated": 22,
+    "export (from description)": 55
+   }
+  },
+  "Rotterdam import responses": {
+   "ban_stating": 7792,
+   "with_entry_into_force_date": 0,
+   "with_any_product_code": 0,
+   "with_six_digit_or_longer_code": 0,
+   "with_exact_six_digit_code": 0,
+   "code_digit_level_records": {
+    "2": 0,
+    "4": 0,
+    "6": 0,
+    "8+": 0
+   },
+   "grounds_accepted": 0,
+   "measure_type_values": {
+    "Consent to import only subject to specified conditions / Final decisio": 953,
+    "Consent to import only subject to specified conditions / Interim decis": 269,
+    "No consent to import / Final decision [Aldrin, CAS 309002]": 163,
+    "No consent to import / Final decision [Dieldrin, CAS 60571]": 162,
+    "No consent to import / Final decision [Chlordane, CAS 57749]": 159,
+    "No consent to import / Final decision [Heptachlor, CAS 76448]": 157,
+    "No consent to import / Final decision [HCH (mixed isomers), CAS 608731": 155,
+    "No consent to import / Final decision [DDT, CAS 50293]": 152,
+    "No consent to import / Final decision [Dinoseb and its salts and ester": 152,
+    "No consent to import / Final decision [Chlordimeform, CAS 6164983]": 152,
+    "No consent to import / Final decision [Hexachlorobenzene, CAS 118741]": 151,
+    "No consent to import / Final decision [Mercury compounds, including in": 149
+   },
+   "direction": {
+    "import": 7792
+   }
+  },
+  "Basel ERS Q3 restrictions report": {
+   "ban_stating": 225,
+   "with_entry_into_force_date": 0,
+   "with_any_product_code": 0,
+   "with_six_digit_or_longer_code": 0,
+   "with_exact_six_digit_code": 0,
+   "code_digit_level_records": {
+    "2": 0,
+    "4": 0,
+    "6": 0,
+    "8+": 0
+   },
+   "grounds_accepted": 0,
+   "measure_type_values": {
+    "Yes (import, final disposal)": 117,
+    "Yes (import, recovery)": 75,
+    "Yes (export, final disposal)": 21,
+    "Yes (export, recovery)": 12
+   },
+   "direction": {
+    "import": 192,
+    "export": 33
+   }
+  },
+  "Basel Ban Amendment party list": {
+   "ban_stating": 105,
+   "with_entry_into_force_date": 105,
+   "with_any_product_code": 0,
+   "with_six_digit_or_longer_code": 0,
+   "with_exact_six_digit_code": 0,
+   "code_digit_level_records": {
+    "2": 0,
+    "4": 0,
+    "6": 0,
+    "8+": 0
+   },
+   "grounds_accepted": 0,
+   "measure_type_values": {
+    "Ban Amendment to the Basel Convention on the Control of Transboundary ": 105
+   },
+   "direction": {
+    "export": 105
+   }
+  },
+  "Montreal ratification roster": {
+   "ban_stating": 0,
+   "with_entry_into_force_date": 0,
+   "with_any_product_code": 0,
+   "with_six_digit_or_longer_code": 0,
+   "with_exact_six_digit_code": 0,
+   "code_digit_level_records": {
+    "2": 0,
+    "4": 0,
+    "6": 0,
+    "8+": 0
+   },
+   "grounds_accepted": 0,
+   "measure_type_values": {},
+   "direction": {}
+  },
+  "Minamata parties roster": {
+   "ban_stating": 0,
+   "with_entry_into_force_date": 0,
+   "with_any_product_code": 0,
+   "with_six_digit_or_longer_code": 0,
+   "with_exact_six_digit_code": 0,
+   "code_digit_level_records": {
+    "2": 0,
+    "4": 0,
+    "6": 0,
+    "8+": 0
+   },
+   "grounds_accepted": 0,
+   "measure_type_values": {},
+   "direction": {}
+  }
+ },
+ "ban_stating_records": 8798,
+ "flag_counts_nonexclusive": {
+  "partial": 1812,
+  "no_usable_code": 8747,
+  "no_date": 8477,
+  "grounds_not_env_or_health": 8161,
+  "outside_2010_2020": 22,
+  "duplicate": 0
+ },
+ "exclusion_cascade_counts": {
+  "no usable six-digit code": 145,
+  "no entry-into-force date": 398,
+  "COUNTED": 16,
+  "partial (conditional prohibition)": 1812,
+  "outside 2010-2020": 15,
+  "grounds not environmental or health": 6412
+ },
+ "exclusion_cascade_by_source": {
+  "WTO EDB notifications (annex files 2009-2016)": {
+   "no usable six-digit code": 145,
+   "no entry-into-force date": 207,
+   "COUNTED": 16,
+   "partial (conditional prohibition)": 64,
+   "outside 2010-2020": 15,
+   "grounds not environmental or health": 11
+  },
+  "WTO EDB TPR entries (annex files 2009-2016)": {
+   "no entry-into-force date": 191,
+   "grounds not environmental or health": 27
+  },
+  "Rotterdam import responses": {
+   "grounds not environmental or health": 6044,
+   "partial (conditional prohibition)": 1748
+  },
+  "Basel ERS Q3 restrictions report": {
+   "grounds not environmental or health": 225
+  },
+  "Basel Ban Amendment party list": {
+   "grounds not environmental or health": 105
+  },
+  "Montreal ratification roster": {},
+  "Minamata parties roster": {}
+ },
+ "extra_counts": {
+  "full_prohibition_records": 6986,
+  "full_with_6plus_digit_code": 45,
+  "full_with_date": 287,
+  "full_with_date_and_6plus_code": 20,
+  "full_with_date_in_window": 266,
+  "full_with_date_in_window_and_code": 16,
+  "full_with_date_window_code_grounds": 16,
+  "code_levels_among_ban_records": {
+   "6": 70,
+   "2": 9,
+   "8+": 344,
+   "4": 90,
+   "other(5)": 1
+  },
+  "ban_records_by_code_digit_level_max": {
+   "2": 5,
+   "4": 35,
+   "6": 28,
+   "8+": 23
+  },
+  "ban_records_with_exact_six_digit": 28,
+  "ban_records_direction": {
+   "import (from description)": 156,
+   "not stated": 138,
+   "import and export (from description)": 46,
+   "import": 8166,
+   "import and export": 34,
+   "export": 199,
+   "export (from description)": 59
+  },
+  "measure_type_values_matched": {
+   "Technical regulation": 71,
+   "Import ban": 46,
+   "P: Prohibition": 42,
+   "CP: Prohibition except under defined conditions": 25,
+   "Ban/Prohibition": 23,
+   "Import prohibition": 21,
+   "Export prohibition": 17,
+   "Prohibition except under defined conditions": 14,
+   "Ban": 12,
+   "P-X: Prohibition for exportation": 12,
+   "Ban; Import licences": 11,
+   "Imports prohibition": 10,
+   "Prohibition": 9,
+   "Export prohibition; Import prohibition": 9,
+   "Customs code": 8,
+   "Technical regulation; Conformity assessment procedure": 7,
+   "Import requirements": 7,
+   "Ban; Import licences; Export licences": 7,
+   "Phytosanitary requirements": 6,
+   "Protective measures": 6,
+   "CP-X: Prohibition except under defined conditions for export": 5,
+   "SPS measure": 4,
+   "Prohibition and export restriction": 4,
+   "Ban; Import licensing": 4,
+   "Conditional imports prohibition": 4
+  },
+  "grounds_accepted_by_source": {
+   "WTO EDB notifications (annex files 2009-2016) | accepted=True": 446,
+   "WTO EDB notifications (annex files 2009-2016) | accepted=False": 12,
+   "WTO EDB TPR entries (annex files 2009-2016) | accepted=True": 191,
+   "WTO EDB TPR entries (annex files 2009-2016) | accepted=False": 27,
+   "Rotterdam import responses | accepted=False": 7792,
+   "Basel ERS Q3 restrictions report | accepted=False": 225,
+   "Basel Ban Amendment party list | accepted=False": 105
+  }
+ },
+ "ban_stating_records_by_year": {
+  "2003": 1,
+  "2009": 14,
+  "2010": 22,
+  "2011": 24,
+  "2012": 43,
+  "2013": 21,
+  "2014": 17,
+  "2015": 9,
+  "2016": 63,
+  "2017": 1,
+  "2019": 97,
+  "2020": 2,
+  "2021": 1,
+  "2022": 2,
+  "2023": 2,
+  "2024": 1,
+  "2027": 1,
+  "None": 8477
+ },
+ "ban_stating_records_by_source_and_year": {
+  "WTO EDB notifications (annex files 2009-2016)": {
+   "2003": 1,
+   "2009": 14,
+   "2010": 22,
+   "2011": 24,
+   "2012": 43,
+   "2013": 21,
+   "2014": 17,
+   "2015": 9,
+   "2016": 63,
+   "2017": 1,
+   "2022": 1,
+   "None": 242
+  },
+  "WTO EDB TPR entries (annex files 2009-2016)": {
+   "None": 218
+  },
+  "Rotterdam import responses": {
+   "None": 7792
+  },
+  "Basel ERS Q3 restrictions report": {
+   "None": 225
+  },
+  "Basel Ban Amendment party list": {
+   "2019": 97,
+   "2020": 2,
+   "2021": 1,
+   "2022": 1,
+   "2023": 2,
+   "2024": 1,
+   "2027": 1
+  },
+  "Montreal ratification roster": {},
+  "Minamata parties roster": {}
+ },
+ "twenty_largest_instruments_all_ban_stating_records": [
+  [
+   "Rotterdam Convention (Annex III import response)",
+   7792
+  ],
+  [
+   "Basel Convention (ERS Q3 restrictions report)",
+   225
+  ],
+  [
+   "Basel Convention (Ban Amendment)",
+   105
+  ],
+  [
+   "Restricted",
+   18
+  ],
+  [
+   "G/MA/QR/N/USA/3",
+   15
+  ],
+  [
+   "G/MA/QR/N/USA/2",
+   14
+  ],
+  [
+   "G/MA/QR/N/TPKM/2",
+   14
+  ],
+  [
+   "G/MA/QR/N/USA/1",
+   12
+  ],
+  [
+   "G/MA/QR/N/NZL/1",
+   11
+  ],
+  [
+   "G/MA/QR/N/NIC/2",
+   10
+  ],
+  [
+   "G/MA/QR/N/TUR/1",
+   8
+  ],
+  [
+   "G/MA/QR/N/URY/2",
+   8
+  ],
+  [
+   "G/MA/QR/N/SGP/1",
+   7
+  ],
+  [
+   "G/MA/QR/N/THA/1",
+   6
+  ],
+  [
+   "G/LIC/N/3/AUS/7",
+   6
+  ],
+  [
+   "G/MA/QR/N/AFG/1",
+   6
+  ],
+  [
+   "G/MA/QR/N/RUS/1",
+   5
+  ],
+  [
+   "G/MA/QR/N/TUR/1/Corr.1",
+   5
+  ],
+  [
+   "TPR WT/TPR/S/304 S-Table-A3.3",
+   5
+  ],
+  [
+   "G/MA/QR/N/CHN/2",
+   5
+  ]
+ ],
+ "counted_toward_bar_a": {
+  "total": 16,
+  "actors": 3,
+  "by_actor": {
+   "Philippines": 13,
+   "United Arab Emirates": 2,
+   "Ecuador": 1
+  },
+  "by_domain": {
+   "other": 16
+  },
+  "by_instrument_top20": [
+   [
+    "G/SPS/N/PHL/188",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/189",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/190",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/197",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/198",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/204",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/209; G/SPS/N/PHL/209/Add.1",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/218",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/ARE/24",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/ARE/26",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/ECU/118",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/222",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/241",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/242",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/245",
+    1,
+    0.0625
+   ],
+   [
+    "G/SPS/N/PHL/250",
+    1,
+    0.0625
+   ]
+  ],
+  "instruments_distinct": 16,
+  "max_instrument_share": 0.0625,
+  "by_instrument_family": [
+   [
+    "WTO Sanitary and Phytosanitary Measures",
+    16,
+    1.0
+   ]
+  ],
+  "max_family_share": 1.0,
+  "by_direction": {
+   "import": 14,
+   "import (from description)": 2
+  },
+  "by_year": {
+   "2010": 3,
+   "2011": 3,
+   "2012": 2,
+   "2013": 8
+  },
+  "by_source": {
+   "WTO EDB notifications (annex files 2009-2016)": 16
+  },
+  "years_with_15_or_more": [],
+  "n_years_15": 0,
+  "domains_with_30_or_more": [],
+  "n_domains_30": 0,
+  "bar_a": {
+   "bans >= 300": {
+    "value": 16,
+    "met": false
+   },
+   "actors >= 60": {
+    "value": 3,
+    "met": false
+   },
+   "domains (excluding other) with >= 30 bans, need >= 4": {
+    "value": 0,
+    "domains": [],
+    "met": false
+   },
+   "no instrument above 25% of total": {
+    "value": 0.0625,
+    "met": true
+   },
+   "years (2010-2020) with >= 15 bans, need >= 8": {
+    "value": 0,
+    "years": [],
+    "met": false
+   }
+  },
+  "bar_a_all_met": false,
+  "instrument_family_share_sensitivity_max": 1.0
+ },
+ "bar_a_sensitivity_exact_six_digit_codes_only": {
+  "total": 15,
+  "actors": 2,
+  "by_actor": {
+   "Philippines": 13,
+   "United Arab Emirates": 2
+  },
+  "by_domain": {
+   "other": 15
+  },
+  "by_instrument_top20": [
+   [
+    "G/SPS/N/PHL/188",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/189",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/190",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/197",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/198",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/204",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/209; G/SPS/N/PHL/209/Add.1",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/218",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/ARE/24",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/ARE/26",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/222",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/241",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/242",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/245",
+    1,
+    0.0667
+   ],
+   [
+    "G/SPS/N/PHL/250",
+    1,
+    0.0667
+   ]
+  ],
+  "instruments_distinct": 15,
+  "max_instrument_share": 0.06666666666666667,
+  "by_instrument_family": [
+   [
+    "WTO Sanitary and Phytosanitary Measures",
+    15,
+    1.0
+   ]
+  ],
+  "max_family_share": 1.0,
+  "by_direction": {
+   "import": 13,
+   "import (from description)": 2
+  },
+  "by_year": {
+   "2010": 3,
+   "2011": 3,
+   "2012": 2,
+   "2013": 7
+  },
+  "by_source": {
+   "WTO EDB notifications (annex files 2009-2016)": 15
+  },
+  "years_with_15_or_more": [],
+  "n_years_15": 0,
+  "domains_with_30_or_more": [],
+  "n_domains_30": 0,
+  "bar_a": {
+   "bans >= 300": {
+    "value": 15,
+    "met": false
+   },
+   "actors >= 60": {
+    "value": 2,
+    "met": false
+   },
+   "domains (excluding other) with >= 30 bans, need >= 4": {
+    "value": 0,
+    "domains": [],
+    "met": false
+   },
+   "no instrument above 25% of total": {
+    "value": 0.06666666666666667,
+    "met": true
+   },
+   "years (2010-2020) with >= 15 bans, need >= 8": {
+    "value": 0,
+    "years": [],
+    "met": false
+   }
+  },
+  "bar_a_all_met": false
+ },
+ "duplicates_removed": 0,
+ "examples_counted": {
+  "rule": "every 1-th row of 16 rows in ledger order (rec_id)",
+  "rows": [
+   {
+    "rec_id": 55,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/188",
+    "direction": "import",
+    "date": "2010-11-17",
+    "measure_type": "Import ban || category: Ban/Prohibition",
+    "grounds": "To protect animal health || category: Animal protection",
+    "codes": [
+     "010511",
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 56,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/189",
+    "direction": "import",
+    "date": "2010-11-26",
+    "measure_type": "Import ban || category: Ban/Prohibition",
+    "grounds": "To protect animal health || category: Animal protection",
+    "codes": [
+     "010511",
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 57,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/190",
+    "direction": "import",
+    "date": "2010-12-06",
+    "measure_type": "Import ban || category: Ban/Prohibition",
+    "grounds": "To protect animal health || category: Animal protection",
+    "codes": [
+     "010511",
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 58,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/197",
+    "direction": "import",
+    "date": "2011-04-04",
+    "measure_type": "Import ban || category: Ban/Prohibition",
+    "grounds": "To protect animal health || category: Animal protection",
+    "codes": [
+     "010511",
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 59,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/198",
+    "direction": "import",
+    "date": "2011-05-24",
+    "measure_type": "Import ban || category: Ban/Prohibition",
+    "grounds": "To protect animal health || category: Animal protection",
+    "codes": [
+     "010511",
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 60,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/204",
+    "direction": "import",
+    "date": "2011-04-14",
+    "measure_type": "Import ban || category: Ban/Prohibition",
+    "grounds": "To protect animal health || category: Animal protection",
+    "codes": [
+     "010511",
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 110,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/209; G/SPS/N/PHL/209/Add.1",
+    "direction": "import",
+    "date": "2012-01-31",
+    "measure_type": "Import ban || category: Ban/Prohibition; Derogation/Withdrawal",
+    "grounds": "To protect animal health || category: Animal protection; Environmental protection from pests and diseases",
+    "codes": [
+     "010511",
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 116,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/218",
+    "direction": "import",
+    "date": "2012-11-28",
+    "measure_type": "Import ban || category: Ban/Prohibition",
+    "grounds": "To protect animal health || category: Animal protection; Environmental protection from pests and diseases",
+    "codes": [
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 212,
+    "actor": "United Arab Emirates",
+    "instrument": "G/SPS/N/ARE/24",
+    "direction": "import",
+    "date": "2013-08-25",
+    "measure_type": "Import ban || category: Ban/Prohibition; Harmonization specification",
+    "grounds": "To protect animal health || category: Animal protection",
+    "codes": [
+     "010511"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 213,
+    "actor": "United Arab Emirates",
+    "instrument": "G/SPS/N/ARE/26",
+    "direction": "import",
+    "date": "2013-10-28",
+    "measure_type": "Import ban || category: Ban/Prohibition; Harmonization specification",
+    "grounds": "To protect animal health || category: Animal protection; Environmental protection from pests and diseases",
+    "codes": [
+     "010511"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 216,
+    "actor": "Ecuador",
+    "instrument": "G/SPS/N/ECU/118",
+    "direction": "import",
+    "date": "2013-04-15",
+    "measure_type": "Import ban || category: Ban/Prohibition",
+    "grounds": "To protect territory from other damage from pests || category: Environmental protection from pests and disease",
+    "codes": [
+     "060220"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 219,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/222",
+    "direction": "import",
+    "date": "2013-10-17",
+    "measure_type": "Import ban || category: Ban/Prohibition; Harmonization specification",
+    "grounds": "To protect animal health || category: MEAs implementation and compliance; Animal protection; Environmental pro",
+    "codes": [
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 220,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/241",
+    "direction": "import",
+    "date": "2013-10-17",
+    "measure_type": "Import ban || category: Ban/Prohibition; Harmonization specification",
+    "grounds": "To protect animal health || category: MEAs implementation and compliance; Animal protection; Environmental pro",
+    "codes": [
+     "010511",
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 221,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/242",
+    "direction": "import",
+    "date": "2013-10-22",
+    "measure_type": "Import ban || category: Ban/Prohibition; Harmonization specification",
+    "grounds": "To protect animal health || category: MEAs implementation and compliance; Animal protection; Environmental pro",
+    "codes": [
+     "010511",
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 250,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/245",
+    "direction": "import (from description)",
+    "date": "2013-11-19",
+    "measure_type": "Ban/prohibition",
+    "grounds": "To protect animal health from an outbreak of low pathogenic avian influenza (LPAI) of subtype H5",
+    "codes": [
+     "010511",
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   },
+   {
+    "rec_id": 251,
+    "actor": "Philippines",
+    "instrument": "G/SPS/N/PHL/250",
+    "direction": "import (from description)",
+    "date": "2013-11-19",
+    "measure_type": "Ban/prohibition",
+    "grounds": "To protect animal health from an outbreak of highly pathogenic avian influenza (HPAI) serotype H5N2 was detect",
+    "codes": [
+     "010511",
+     "051199"
+    ],
+    "domain": "other",
+    "first_exclusion_reason": null,
+    "counts": true
+   }
+  ]
+ },
+ "examples_all_ban_stating_records": {
+  "rule": "every 293-th row of 8798 rows in ledger order (rec_id)",
+  "rows": [
+   {
+    "rec_id": 293,
+    "actor": "China",
+    "instrument": "TPR WT/TPR/S/300/Rev.1 S-III\u00a729",
+    "direction": "import (from description)",
+    "date": null,
+    "measure_type": "Ban/Prohibition || (\u2026) In addition, since 1 October 2012, in order to improve energy efficiency and to protect",
+    "grounds": "Energy; Environment",
+    "codes": [],
+    "domain": "other",
+    "first_exclusion_reason": "no entry-into-force date",
+    "counts": false
+   },
+   {
+    "rec_id": 586,
+    "actor": "Malawi",
+    "instrument": "TPR WT/TPR/S/335/Rev.1 S-III\u00a759",
+    "direction": "import (from description)",
+    "date": null,
+    "measure_type": "Ban/Prohibition; Import licences || (...) While a general import ban on genetically modified organisms (GMO) r",
+    "grounds": "Genetic; Modified organism",
+    "codes": [],
+    "domain": "other",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 879,
+    "actor": "Burkina Faso",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [DDT, CAS 50293]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 1172,
+    "actor": "Uruguay",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Interim decision [2,4,5-T and its salts and esters, CAS 93765]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "partial (conditional prohibition)",
+    "counts": false
+   },
+   {
+    "rec_id": 1465,
+    "actor": "EU",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Hexachlorobenzene, CAS 118741]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 1758,
+    "actor": "EU",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Chlorobenzilate, CAS 510156]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 2051,
+    "actor": "EU",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Captafol, CAS 2425061]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 2344,
+    "actor": "EU",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Chlorobenzilate, CAS 510156]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 2637,
+    "actor": "EU",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Dinoseb and its salts and esters, CAS 88857]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 2930,
+    "actor": "EU",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Dinitro-ortho-cresol (DNOC) and its salts (such as ammonium salt, potas",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 3223,
+    "actor": "EU",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Hexachlorobenzene, CAS 118741]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 3516,
+    "actor": "EU",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "Consent to import only subject to specified conditions / Final decision [Tetramethyl lead, CAS 75741]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "partial (conditional prohibition)",
+    "counts": false
+   },
+   {
+    "rec_id": 3809,
+    "actor": "Venezuela (Bolivarian Republic of)",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Tremolite asbestos, CAS 77536686]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 4102,
+    "actor": "El Salvador",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "Consent to import only subject to specified conditions / Final decision [Tris(2,3-dibromopropyl) phosphate, CA",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "partial (conditional prohibition)",
+    "counts": false
+   },
+   {
+    "rec_id": 4395,
+    "actor": "Venezuela (Bolivarian Republic of)",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Interim decision [Ethylene dichloride, CAS 107062]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "partial (conditional prohibition)",
+    "counts": false
+   },
+   {
+    "rec_id": 4688,
+    "actor": "Lebanon",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Pentachlorophenol and its salts and esters, CAS 87865]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 4981,
+    "actor": "Canada",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Alachlor, CAS 15972608]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 5274,
+    "actor": "Malawi",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Alachlor, CAS 15972608]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 5567,
+    "actor": "Dominican Republic",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Alachlor, CAS 15972608]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 5860,
+    "actor": "Kyrgyzstan",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Perfluorooctane sulfonic acid, perfluorooctane sulfonates, perfluorooct",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 6153,
+    "actor": "Viet Nam",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Azinphos-methyl, CAS 86500]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 6446,
+    "actor": "Lesotho",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "Consent to import only subject to specified conditions / Interim decision [Commercial pentabromodiphenyl ether",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "partial (conditional prohibition)",
+    "counts": false
+   },
+   {
+    "rec_id": 6739,
+    "actor": "Suriname",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Dustable powder formulations containing a combination of benomyl at or ",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 7032,
+    "actor": "Botswana",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Heptachlor, CAS 76448]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 7325,
+    "actor": "EU",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "Consent to import only subject to specified conditions / Final decision [Commercial octabromodiphenyl ether (i",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "partial (conditional prohibition)",
+    "counts": false
+   },
+   {
+    "rec_id": 7618,
+    "actor": "Cuba",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Hexabromocyclododecane, CAS 25637994]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 7911,
+    "actor": "EU",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Final decision [Terbufos, CAS 13071799]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 8204,
+    "actor": "Ethiopia",
+    "instrument": "Rotterdam Convention (Annex III import response)",
+    "direction": "import",
+    "date": null,
+    "measure_type": "No consent to import / Interim decision [Crocidolite asbestos, CAS 12001284]",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "hazardous chemicals and pesticides",
+    "first_exclusion_reason": "partial (conditional prohibition)",
+    "counts": false
+   },
+   {
+    "rec_id": 8497,
+    "actor": "CL",
+    "instrument": "Basel Convention (ERS Q3 restrictions report)",
+    "direction": "export",
+    "date": null,
+    "measure_type": "Yes (export, recovery) || nature: Total prohibition",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "waste and scrap",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   },
+   {
+    "rec_id": 8790,
+    "actor": "Syrian Arab Republic",
+    "instrument": "Basel Convention (Ban Amendment)",
+    "direction": "export",
+    "date": "2019-12-05",
+    "measure_type": "Ban Amendment to the Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their ",
+    "grounds": "(no grounds field in register)",
+    "codes": [],
+    "domain": "waste and scrap",
+    "first_exclusion_reason": "grounds not environmental or health",
+    "counts": false
+   }
+  ]
+ },
+ "ledger_csv_sha256": "a1c70773f3bf4844cd43195c7c30fb52b09f3cf5c9b958d0dd763237dc210e1a"
+}

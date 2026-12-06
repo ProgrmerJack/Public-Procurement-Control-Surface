@@ -309,3 +309,13 @@ Rule: before designing on a "policy regime" exposure, test on the exposure data 
 Tried: thorough prior-work searches on five leads ranked from an unseeded 44-candidate search (ship-fuel sulphur limits, floodplain building, fuel reforms, targets ledger, gas flaring).
 Failed: flaring (company pledges and asset-sale leakage done by two groups with commercial data); floodplain building (same two datasets, October 2026 anonymous deposit, 85 countries); sulphur (2025 satellite paper on coastal cities worldwide).
 Rule: a global measurement that needs only one or two open datasets is made by others within months of the data appearing; search preprints and data deposits, not only journals, before any gate, and prefer questions whose difficulty is in the joining or reading, not in the download.
+
+## 2026-12-06 — Targets that fell due: fails on open sources
+Tried: R75; ten open sources (two hand-coded target files, annotated passages, pledge indicators, a policy database, restoration pledges, EU 2020 targets); 4,626 distinct targets, 1,319 due by 2025; scoreability decided from metadata only.
+Failed: 367 scoreable against 400, 366 of them renewables; emission targets lack stated land-use scope (674), others are relative to projections or conditional; no independent series for efficiency, vehicle, forest or methane targets.
+Rule: for a ledger paper, count scoreable units by type from metadata before any reading effort; if the only scoreable type is one another group has hand-coded, the lead is theirs.
+
+## 2026-12-06 — Trade bans against partner-reported trade: 16 bans against a bar of 300
+Tried: R77 stage A; WTO environmental database (static annexes only), Rotterdam import responses, Basel reports and Ban Amendment, Montreal and Minamata rosters; registers by plain request only.
+Failed: the two registers with dated, coded prohibitions sit behind interactive exports; Rotterdam's 7,792 refusals have no entry-into-force date, product code or grounds field; treaty rosters state no prohibition.
+Rule: verify that a register's export works by plain request, and read its field list, before writing a design on it; "the page opened" is not "the data are obtainable".
