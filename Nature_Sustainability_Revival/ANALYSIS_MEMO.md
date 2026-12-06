@@ -3,10 +3,39 @@
 **Date:** 2026-12-04 · **Branch:** `claude/nature-sustainability-paper-fipsaq` (committed locally; not pushed)
 **Code:** `scripts/revival/r1–r15*.py` · **Results:** `results/revival/*.json` · **Figures:** `results/revival/figures/fig1–fig6`
 **Pre-registrations:** `results/revival/R2_ANALYSIS_PLAN.md` (eForms 2024–25) and `results/revival/R12_REPLICATION_PLAN_2026.md`
-(held-out 2026 data). Each was committed *before* the data it governs were fetched.
+(held-out 2026 data). The 2026 plan was committed before its data were fetched. **Correction (2026-12-06,
+independent verification):** the 2024–25 plan was written after five months of data had been fetched and looked at
+(first estimate −0.020, SE 0.012), and two more months were downloaded before it was committed; it is not a
+pre-registration in the strict sense.
 **Legal sources:** `LEGAL_DATES.md`, `MANDATES_RESEARCH.md`.
 
-## 0. Bottom line (v7, 2026-12-04: conditional thesis; headroom test; rule durability)
+## Status and corrections, 2026-12-06 (read this first)
+An independent verification and an independent assessment of the whole project were run on 2026-12-06
+(`reports/Independent review of results - verification.md`, `reports/Independent review of results - assessment.md`).
+* **Section 0 below is stale.** It is the bottom line of 2026-12-04 (the "already bought" atlas thesis). It does
+  not cover the tender-text audit (R43), the legal audit (R45, R46), the school-bus lottery (R54, R64–R70) or the
+  gates R72–R80. The current state is at the end of this memo ("R78–R80 and the independent reviews").
+* **Verification result:** quoted numbers match stored outputs with the exceptions corrected here; every script
+  re-run reproduced its stored file. Design judgement over 18 rows: 4 sound, 9 sound with stated caveats, 5 fragile
+  (the 0.155 Gt "above practice" layer and monitoring; mandate pooling and Lithuania; the erosion trend; the atlas;
+  the allocation-rule accounting).
+* **Corrections made in place today:** the R16 sample description (section 2); "corroborated by national metered
+  electricity" removed (section 3; R42 found no corroboration); the pre-registration claim in the header; the
+  R64–R66 lottery paragraph marked superseded by R69; the R72 wording.
+* **Corrections noted, text left as written with this warning:**
+  * the erosion "trend" is a step in 2017 (flat 26.2–26.8% to 2016, then 30.6%); for 2017–23 the within-market
+    slope is 0.78 points a year (SE 0.27); the 2026 figure (34.8%) joins a different data build and has no stored
+    output; within market, entrant share does not predict single bidding (p = 0.90);
+  * "0.0 in 2012–23" for voluntary green criteria holds only with buyer-by-product effects; within buyer it is
+    −0.66 points (SE 0.25), and the old and new green flags are different variables;
+  * the audit's last layer moved from 0.12 to 0.155 Gt after a rule was clarified following review, rests on four
+    instrument groups, and has 12 of 41 baselines from accepted primary sources; "upper bound" wording in R45 was
+    withdrawn; all coders were language models, so agreement figures are not validation;
+  * atlas denominators vary between passages (37, 38, 39);
+  * randomisation p-values quoted as 0.0001 and 0.001 are the smallest the procedures can return;
+  * the 7.40 Gt denominator includes the public sector's own production and wages as well as purchases.
+
+## 0. Bottom line (v7, 2026-12-04: conditional thesis; headroom test; rule durability). STALE: see the status block above
 
 ### Headline (Analysis)
 > **Green public procurement rules often ask for what is already bought. When they ask for more, they close part of
@@ -154,9 +183,10 @@
 * **Carbon-intensive NAICS:** no interactions are significant.
 
 ### R16 — stringency and "teeth" (`r16_stringency_and_teeth.py`, Fig. 6)
-* **Sample:** 3.59 M weighted (MEAT) awards with aligned criterion names and weights. 8.3% carry an environmental
-  criterion; its median weight is 15%, and the p90 is 60% (mixed technical-environmental criteria). The average weight
-  rose from 17% (2012) to 28% (2023).
+* **Sample (corrected 2026-12-06 from `r16_stringency_and_teeth.json`; the earlier text gave 3.59 M, 8.3%, a p90
+  of 60% and 17% → 28%, which do not match the stored output):** 2.09 M weighted (MEAT) awards with aligned
+  criterion names and weights. 6.2% carry an environmental criterion; the p90 of its weight is 67% (mixed
+  technical-environmental criteria). The average weight rose from 16% (2012) to 31% (2023).
 * **Dose-response** (within buyer; reference = no environmental criterion):
   * single bid: 0.0 / −1.4 / −0.6 / −0.9 / −0.3 pp for the 0–5 / 5–10 / 10–20 / 20–30 / >30% bins; per +10 pp, −0.07 pp
     (SE 0.07);
@@ -203,7 +233,8 @@ requirements exceed existing practice" (v5), which claimed an untested dose-resp
 * the binding case is one country;
 * no instrument has slack, cost and delivery all measured;
 * the atlas has 12 heterogeneous cells;
-* the outcome is modelled (corroborated by national metered electricity).
+* the outcome is modelled. (An earlier version of this line said "corroborated by national metered electricity";
+  R42 later found that municipal metered electricity does not corroborate it. Removed 2026-12-06.)
 * Work in progress addresses each: ferry cost per tonne; metered energy; robust estimators (done, R27); a second
   binding case (R28 partial); a 25–30-cell double-coded atlas.
 
@@ -1272,7 +1303,7 @@ an asset tracked by an outside system, and timing set by contract expiry or by l
 * Four configurations have now been reviewed (audit alone; audit plus older results; this composite): every
   composite scored below its parts. Composites are closed as a route.
 
-### R64–R66: the school-bus lottery as a stand-alone paper (2026-12-05)
+### R64–R66: the school-bus lottery as a stand-alone paper (2026-12-05). SUPERSEDED for all numbers by R69 (369 selected, 889 non-selected; see the next section and `results/revival/r69_main_table.md`)
 Full record: `results/revival/R64_LOTTERY_PAPER_PLAN.md`; working summary: `LOTTERY_PAPER_SUMMARY.md`; figures:
 `figures/fig_lottery_by_quarter.png`, `figures/fig_lottery_benefit_by_county.png`.
 * **Result (re-created independently at every step).** One priority rule for both arms (368 selected, 889
@@ -1321,8 +1352,9 @@ Record: `results/revival/R68_AWARD_RECORDS_PLAN.md`, `r69_main_table.md`, `R70_A
 
 ### R72–R77: attendance power, then an open search beyond procurement (2026-12-05 to 2026-12-06)
 * **R72.** The lottery could detect an effect on chronic absenteeism of about 0.9 points; the only prior evidence
-  implies 0.2–0.4. Attendance is not decidable with this lottery. The last route from the lottery to an Article
-  is closed.
+  implies 0.2–0.4. (Corrected 2026-12-06: 0.9 falls in the plan's middle branch, "report the largest effect the
+  design could rule out", not in "not decidable"; and the statement that the last route from the lottery to an
+  Article was closed was wrong: the 2023 round's selection can be rebuilt from public state releases.)
 * **Open search (author's instruction: stop confining the search to procurement).** Five independent searches, none
   told about earlier work; 53 candidates merged to 44 (`reports/Open sustainability Article directions.md`).
   The journal's 2024–2026 record: 60 papers verified as public-data-only, 32 of them Articles, nearly all either a
@@ -1342,3 +1374,32 @@ Record: `results/revival/R68_AWARD_RECORDS_PLAN.md`, `r69_main_table.md`, `R70_A
   metadata before reading; a page that opens is not a dataset that downloads.
 * **Open, needing the author:** two WTO registers exported in a browser (trade bans); an account for the full
   climate-policy document corpus (targets); the earlier R71 run of third-party code (county health values).
+
+### R78–R80 and the independent reviews (2026-12-06). CURRENT STATE
+* **R78.** The author exported the two WTO registers. The quantitative-restrictions register holds 345
+  environmental prohibitions from 62 members, but only 35 carry a real start date in 2010–2020 (16 actors),
+  against a bar of 300 and 60. The cross-country ledger of dated environmental trade bans is closed.
+* **R79/R80.** A pilot on 30 randomly drawn laws from the reference database of climate laws (two model coders):
+  retrieval and agreement bars met, codability and the language gap not. The revised design was stopped at review
+  before any main-sample law was opened: whether anyone is bound to a number is a property of statute plus
+  delegated regulation, not of one database entry; the pilot's quantified cases were two blending shares and two
+  tax rates. The independent assessment adds that this line should not have been started: it reused my own idea
+  after an open search.
+* **Independent assessment, main points (accepted unless noted):**
+  * no Article at this journal exists in the results as they stand, and nothing for Nature;
+  * **the 2023 lottery round was closed wrongly.** The agency published a release per state in May 2024 naming
+    every selected district with dollars and buses, as my own input notes record; the as-drawn selection can be
+    rebuilt. The round also has a partial-subsidy tier (USD 200,000 a bus against 345,000) and no later rebate
+    round for its losers;
+  * the sulphur-limits lead was shelved on one abstract and never gated; 366 renewable targets and their outcome
+    series are on disk unscored; the fuel-event design was closed on an unanchored count;
+  * missed in data on disk: district transport spending as a measured consequence of the lottery; the audit's
+    product-group contrast (construction 2.69 Gt with almost none under any numeric rule, equipment 0.70 Gt with
+    0.48 Gt) as its headline; an unopened data model inside the ferry workbook that may hold energy by route;
+    law-firm disagreement across all policy areas (1,164 surveys on disk, about 185 analysed);
+  * agreement between language-model coders is not validation, and simulated desk-review percentages are not data.
+* **Its odds (one reviewer's judgement):** lottery as it stands, Article 5–8%, Analysis about 20%, Nature
+  Communications 15–20%, a field journal 70–80%; with a 2023 round that replicates and a partial-subsidy contrast,
+  Article 12–18%, Analysis 30–35%, Nature Communications about 30%.
+* **Next, in its order:** rebuild the 2023 as-drawn selection list (plan first); a power check on district
+  transport spending; then the paper.
