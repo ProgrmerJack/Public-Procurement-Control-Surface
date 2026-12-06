@@ -65,3 +65,64 @@ Nineteen selected rows could not be matched and four states are out; the waitlis
 site and recovered from a public web archive; group is inferred from printed amounts for most selected districts;
 the award table lists current awards only, so "absent from the table" mixes withdrawal with cancellation by the
 agency.
+
+## Amendment after review by a second analyst (2026-12-06, before any outcome). This section governs where it differs from the text above.
+**What the review found, from the agency's own documents and from counts only.**
+* **How the draw worked** (programme guide, p. 20): one randomly ordered list; first the highest-ranked application
+  in each state, whatever its type; then selection by funding pool and priority status, with electric-only
+  applications eligible in both pools and a 10% cap per state. So selection was random within state, priority
+  status and whether the application was electric-only, with a different cut-off in each cell. My plan left state
+  out of the permutation and had state effects as a second specification. That was backwards.
+* **The standard-rate group is not a lottery contrast.** Of its 71 waitlisted districts, 34 are in New York; all 36
+  electric-only ones are in New York (34) or California (2); the other 35 applied for propane only. Restricted to
+  electric-only applicants outside the 2022 winners it is two states, 37 against 36. The releases print "clean
+  school buses" without a fuel, so my plan's use of "bus types from the release" had no basis.
+* **My group rule was not symmetric.** 31% of selected rows would have been classified from the award table, which
+  exists only for districts that stayed in the programme.
+* **The unit is the district** (the agency required one application per district), so state clustering is not the
+  design.
+* **Reading 3 is mechanical:** it equals one for every selected district still in the table and zero for every
+  waitlisted district not selected later. It measures retention, not adoption.
+* **Screening differed by arm:** selected applications were reviewed after the draw and some removed; waitlisted
+  ones were not reviewed. And 18–38% of waitlisted districts were selected later.
+* The reviewer's judgement: after the changes below, the priority group is a credible second-round
+  intention-to-treat estimate, with crossover and differential screening stated; the standard group is not.
+
+**Changes, all fixed now.**
+1. **Group** is taken from files that existed before the draw: on the agency's September 2023 list of prioritised
+   districts = priority (177 selected, 206 waitlisted before exclusions); on neither that list nor the
+   self-certifiable list = standard; on the self-certifiable list only = a third group, reported separately. No
+   use of the award table or of printed dollars to assign group.
+2. **The lottery contrast is the priority group only.** The standard and self-certifiable groups are reported as
+   levels by arm, without a difference, test or interpretation. **No statement about a partial subsidy is made.**
+3. **Strata:** state by electric-only application. Electric-only is known for waitlisted districts from the
+   waitlist's fuel columns. For selected districts it is taken from the release only where the printed amount
+   divides exactly into the electric rate for the district's group; otherwise the type is "unknown" and the
+   district is left out, with the count reported. Propane-only applicants are reported separately. States without
+   both arms in the stratum are dropped.
+4. **Excluded from both arms:** districts that held a 2022-round award (the 2022 selectee crosswalk and the
+   2022-round rows of the award table). Whether a district applied in 2022 is a covariate.
+5. **Outcomes.** Two readings are primary, and the reason there are two is stated here before looking: R68 showed
+   that the adoption data record later-round deliveries late (37 districts closed out by the agency, 6 recorded).
+   * 1a: an electric bus recorded as delivered or operating in the adoption data, dated 2024 Q2 or later.
+   * 1b: 1a, or a 2023-round project the agency lists as "Project Complete" with at least one electric bus.
+   I keep 1b although the reviewer would make 1a the single primary: a rebate project can only be complete for a
+   district that was funded, so 1b is not measured differently by arm, and 1a alone is known to undercount.
+   Process measures, reported as such: funded or complete; any project in the table; absent from the table
+   (selected arm only, defined as absence from the table's 2023 rows).
+6. **Precision check on the analysis sample, before outcomes:** with the sample and strata of points 1 to 4 fixed,
+   the 95% half-width of the stratified difference at shares of 0.5 must be 15 points or less. If not, the priority
+   group too is reported as levels only and the round is closed as a lottery contrast.
+7. **Estimator:** difference in the share between arms with stratum fixed effects and the pre-specified covariates
+   always included (log enrolment, poverty rate, locale, applied in 2022, a bus delivered or operating by 2023 Q4);
+   heteroskedasticity-robust standard errors; randomisation inference permuting selection within stratum (2,000
+   draws). Sensitivities: without New York and California; clustering by applicant where the applicant is known;
+   without covariates.
+8. **Balance** as of 2023 Q4 on the same covariates and on buses requested (awarded buses for selected districts,
+   stated as such), with a joint randomisation test.
+9. **No pooled estimate with 2022.** The two rounds are reported side by side. Overlap between them (districts in
+   the 2022 comparison group that were selected in 2023) is counted and stated.
+10. **Stated in the result whatever it shows:** selected applications were screened and waitlisted ones were not;
+    some waitlisted districts were selected later and stay in the comparison arm, which pulls the estimate toward
+    zero; four states have no release and seven jurisdictions have no waitlisted district; 19 announced rows are
+    unmatched; nine award-table districts are in neither list.
