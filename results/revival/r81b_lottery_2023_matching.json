@@ -1,0 +1,816 @@
+{
+ "plan_section": "R81b, specified now before re-running",
+ "run_date": "2026-12-06",
+ "scope": "identity only; no outcome or status by arm",
+ "csv_sha256": "b80a1bdfc966da32e985ecc7a93f4e7d901465a151704a875e1a067fce70bcfd",
+ "G2": {
+  "matched": 514,
+  "rows": 533,
+  "share": 0.9643527204502814,
+  "threshold": 0.95,
+  "met": true,
+  "r81_matched": 482,
+  "r81_share": 0.9043151969981238,
+  "by_rule": {
+   "R81 (carried over)": 482,
+   "1b_legal_words_removed_unique": 22,
+   "1a_codes_removed": 9,
+   "5_other_state_1a": 1
+  },
+  "rule2_rows_matched_on_second_name_among_new_matches": 0,
+  "rule5_cross_state": [
+   {
+    "state": "KY",
+    "district_name_as_printed": "Central States Bus Sales, Inc.",
+    "district_state": "MS",
+    "matched_record_name": "PICAYUNE SCHOOL DISTRICT",
+    "r81b_district_id": "2803630"
+   }
+  ]
+ },
+ "rule1_multiple_candidates": {
+  "n_unmatched_rows_with_more_than_one_candidate": 2,
+  "rows": [
+   {
+    "state": "CO",
+    "name": "Kiowa County School District No. RE1",
+    "reason": "rule 1 gave 2 candidate IDs (1a_codes_removed)",
+    "candidate_ids": "0803510;0806930",
+    "candidate_names": [
+     "Kiowa County School District No. Re-1",
+     "Kiowa County School District No. Re-2"
+    ]
+   },
+   {
+    "state": "MO",
+    "name": "Crawford County R-1 School District",
+    "reason": "rule 1 gave 2 candidate IDs (1b_legal_words_removed_unique)",
+    "candidate_ids": "2905640;2910410",
+    "candidate_names": [
+     "CRAWFORD CO. R-I",
+     "CRAWFORD CO. R-II"
+    ]
+   }
+  ]
+ },
+ "r81_matches_changed": {
+  "assigned_ids_changed_vs_R81": 0,
+  "R81_assignments_carried_over": true,
+  "independent_check_of_R81_matches_under_rules_1a_1b": {
+   "same_id": 458,
+   "no_hit_by_rules_1ab": 5,
+   "multiple_candidates_by_rules_1ab": 19,
+   "different_unique_id": []
+  }
+ },
+ "G3": {
+  "table_distinct_ids": 416,
+  "on_waitlist": 38,
+  "not_on_waitlist": 378,
+  "found_in_a_release": 344,
+  "share": 0.91005291005291,
+  "threshold": 0.95,
+  "met": false,
+  "unfound_n": 34,
+  "unfound_by_state": {
+   "AZ": [
+    {
+     "award_table_name": "Flagstaff Unified District (4192)",
+     "nces_id": "0402860",
+     "prioritization": "Yes"
+    }
+   ],
+   "CA": [
+    {
+     "award_table_name": "Hacienda La Puente Unified",
+     "nces_id": "0616325",
+     "prioritization": "No"
+    },
+    {
+     "award_table_name": "Stanislaus County Office Of Education",
+     "nces_id": "0691041",
+     "prioritization": "No"
+    },
+    {
+     "award_table_name": "Lynwood Unified",
+     "nces_id": "0623160",
+     "prioritization": "Yes"
+    }
+   ],
+   "CO": [
+    {
+     "award_table_name": "Kiowa County School District No. Re-1",
+     "nces_id": "0803510",
+     "prioritization": "Yes"
+    },
+    {
+     "award_table_name": "School District N. 14 In The County Of Adams & State Of Colo",
+     "nces_id": "0801950",
+     "prioritization": "No"
+    }
+   ],
+   "FL": [
+    {
+     "award_table_name": "Duval",
+     "nces_id": "1200480",
+     "prioritization": "Yes"
+    },
+    {
+     "award_table_name": "Hillsborough",
+     "nces_id": "1200870",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "award_table_name": "Miami-Dade",
+     "nces_id": "1200390",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "award_table_name": "Broward",
+     "nces_id": "1200180",
+     "prioritization": "No"
+    },
+    {
+     "award_table_name": "Kipp Miami Charter School",
+     "nces_id": "1200990",
+     "prioritization": "Yes"
+    }
+   ],
+   "IL": [
+    {
+     "award_table_name": "Freeport Sd 145",
+     "nces_id": "1715900",
+     "prioritization": "Yes"
+    }
+   ],
+   "IN": [
+    {
+     "award_table_name": "Monroe County Community Sch Corp",
+     "nces_id": "1800630",
+     "prioritization": "No"
+    },
+    {
+     "award_table_name": "Perry Central Com Schools Corp",
+     "nces_id": "1801740",
+     "prioritization": "Yes"
+    },
+    {
+     "award_table_name": "North Central Parke Comm Schl Corp",
+     "nces_id": "1800118",
+     "prioritization": "Yes"
+    }
+   ],
+   "KY": [
+    {
+     "award_table_name": "Bell County",
+     "nces_id": "2100390",
+     "prioritization": "Yes"
+    }
+   ],
+   "LA": [
+    {
+     "award_table_name": "Concordia Parish",
+     "nces_id": "2200480",
+     "prioritization": "Yes"
+    }
+   ],
+   "MI": [
+    {
+     "award_table_name": "Northview Public Schools",
+     "nces_id": "2625950",
+     "prioritization": "No"
+    }
+   ],
+   "MO": [
+    {
+     "award_table_name": "Crawford Co. R-I",
+     "nces_id": "2905640",
+     "prioritization": "Yes"
+    }
+   ],
+   "NC": [
+    {
+     "award_table_name": "Ascend Leadership Academy: Lee County",
+     "nces_id": "3700438",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "award_table_name": "North East Carolina Preparatory School",
+     "nces_id": "3700323",
+     "prioritization": "Yes, Self-Certified"
+    }
+   ],
+   "NE": [
+    {
+     "award_table_name": "Lincoln Public Schools",
+     "nces_id": "3172840",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "award_table_name": "Omaha Public Schools",
+     "nces_id": "3174820",
+     "prioritization": "No"
+    }
+   ],
+   "NY": [
+    {
+     "award_table_name": "Jefferson-Lewis-Hamilton-Herkimer-Oneida Boces",
+     "nces_id": "3680440",
+     "prioritization": "No"
+    },
+    {
+     "award_table_name": "South Glens Falls Central School District",
+     "nces_id": "3627240",
+     "prioritization": "No"
+    }
+   ],
+   "SC": [
+    {
+     "award_table_name": "Sc Public Charter School District",
+     "nces_id": "4503901",
+     "prioritization": "Yes, Self-Certified"
+    }
+   ],
+   "TX": [
+    {
+     "award_table_name": "Oakwood Isd",
+     "nces_id": "4833340",
+     "prioritization": "Yes"
+    },
+    {
+     "award_table_name": "Plano Isd",
+     "nces_id": "4835100",
+     "prioritization": "Yes, Self-Certified"
+    },
+    {
+     "award_table_name": "Socorro Independent School District",
+     "nces_id": "4812780",
+     "prioritization": "Yes"
+    },
+    {
+     "award_table_name": "Wylie Isd",
+     "nces_id": "4846500",
+     "prioritization": "No"
+    }
+   ],
+   "VA": [
+    {
+     "award_table_name": "Va Beach City Pblc Schs",
+     "nces_id": "5103840",
+     "prioritization": "No"
+    }
+   ],
+   "WA": [
+    {
+     "award_table_name": "Northshore School District",
+     "nces_id": "5305910",
+     "prioritization": "No"
+    }
+   ],
+   "WV": [
+    {
+     "award_table_name": "Greenbrier County Schools",
+     "nces_id": "5400390",
+     "prioritization": "No"
+    }
+   ],
+   "WY": [
+    {
+     "award_table_name": "Sweetwater County School District #1",
+     "nces_id": "5605302",
+     "prioritization": "No"
+    }
+   ]
+  }
+ },
+ "tier_counts_matched_set": {
+  "nonpriority_electric_200000": 166,
+  "priority_electric_345000": 146,
+  "mixed_or_other": 115,
+  "not_determinable": 44,
+  "propane_25000_35000": 43
+ },
+ "G4_matched_set": {
+  "state_used": "the district's own state (directory or award table)",
+  "priority_tier": {
+   "announced_matched": 146,
+   "waitlisted_priority_yes": 267,
+   "states_with_both": 35,
+   "met": false
+  },
+  "nonpriority_tier": {
+   "announced_matched": 166,
+   "waitlisted_priority_no": 71,
+   "states_with_both": 15,
+   "met": false
+  },
+  "met_in_at_least_one_tier": false
+ },
+ "matched_announced_absent_from_award_table_2023_total": 169,
+ "matched_announced_also_on_waitlist": 0,
+ "distinct_ids_among_matched": 513,
+ "ids_assigned_to_more_than_one_row": {
+  "2803630": [
+   [
+    "MS",
+    "Navistar, Inc."
+   ],
+   [
+    "KY",
+    "Central States Bus Sales, Inc."
+   ]
+  ]
+ },
+ "unmatched": {
+  "n": 19,
+  "rows": [
+   {
+    "state": "WA",
+    "district_name_as_printed": "North Shore School District",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "Northshore School District",
+    "nearest_name_ratio": 0.981
+   },
+   {
+    "state": "VA",
+    "district_name_as_printed": "Virginia Beach City Public Schools",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "VA BEACH CITY PBLC SCHS",
+    "nearest_name_ratio": 0.807
+   },
+   {
+    "state": "CO",
+    "district_name_as_printed": "Kiowa County School District No. RE1",
+    "second_name_as_printed": "",
+    "unmatched_reason": "rule 1 gave 2 candidate IDs (1a_codes_removed)",
+    "nearest_directory_name_unassigned": "Kiowa County School District No. Re-1 | Kiowa County School District No. Re-2",
+    "nearest_name_ratio": ""
+   },
+   {
+    "state": "ND",
+    "district_name_as_printed": "Glenn Ullin 48",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "GLEN ULLIN 48",
+    "nearest_name_ratio": 0.963
+   },
+   {
+    "state": "ME",
+    "district_name_as_printed": "Education in Unorganized Territory",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "Education in Unorganized Terr",
+    "nearest_name_ratio": 0.921
+   },
+   {
+    "state": "IN",
+    "district_name_as_printed": "North Central Parke Community School Corporation",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "North Central Parke Comm Schl Corp",
+    "nearest_name_ratio": 0.829
+   },
+   {
+    "state": "IN",
+    "district_name_as_printed": "Monroe County Community School Corporation",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "Monroe County Community Sch Corp",
+    "nearest_name_ratio": 0.865
+   },
+   {
+    "state": "IN",
+    "district_name_as_printed": "Perry Central Community Schools Corporation",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "Perry Central Com Schools Corp",
+    "nearest_name_ratio": 0.822
+   },
+   {
+    "state": "WY",
+    "district_name_as_printed": "Sweet Water County School District",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "Sweetwater County School District #2",
+    "nearest_name_ratio": 0.957
+   },
+   {
+    "state": "NC",
+    "district_name_as_printed": "The Northeast Carolina Preparatory School",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "North East Carolina Preparatory School",
+    "nearest_name_ratio": 0.987
+   },
+   {
+    "state": "NC",
+    "district_name_as_printed": "Carolina Thomas LLC",
+    "second_name_as_printed": "Shining Rock Classical Academy",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "Carolina International School",
+    "nearest_name_ratio": 0.542
+   },
+   {
+    "state": "MO",
+    "district_name_as_printed": "Crawford County R-1 School District",
+    "second_name_as_printed": "",
+    "unmatched_reason": "rule 1 gave 2 candidate IDs (1b_legal_words_removed_unique)",
+    "nearest_directory_name_unassigned": "CRAWFORD CO. R-I | CRAWFORD CO. R-II",
+    "nearest_name_ratio": ""
+   },
+   {
+    "state": "NE",
+    "district_name_as_printed": "Lincoln Public Schools, the second largest school district in Nebraska,",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "Winnebago Public Schools District 17",
+    "nearest_name_ratio": 0.533
+   },
+   {
+    "state": "NE",
+    "district_name_as_printed": "Omaha Public Schools, the largest school district in Nebraska,",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "Winnebago Public Schools District 17",
+    "nearest_name_ratio": 0.542
+   },
+   {
+    "state": "SC",
+    "district_name_as_printed": "South Carolina Public Charter School District",
+    "second_name_as_printed": "Lead Academy Public Charter School",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "Sc Public Charter School District",
+    "nearest_name_ratio": 0.846
+   },
+   {
+    "state": "TX",
+    "district_name_as_printed": "Oakland ISD",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "LACKLAND ISD",
+    "nearest_name_ratio": 0.87
+   },
+   {
+    "state": "TX",
+    "district_name_as_printed": "Wyle ISD",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "Wylie Isd",
+    "nearest_name_ratio": 0.941
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "South Glens Fall Central School District",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "South Glens Falls Central School District",
+    "nearest_name_ratio": 0.988
+   },
+   {
+    "state": "NY",
+    "district_name_as_printed": "Van Hornesville-Owen Young Central School District",
+    "second_name_as_printed": "",
+    "unmatched_reason": "no district in the state (directory or award table) reduces to the same name",
+    "nearest_directory_name_unassigned": "VAN HORNESVILLE-OWEN D YOUNG CENTRAL SCHOOL DISTRICT",
+    "nearest_name_ratio": 0.98
+   }
+  ]
+ },
+ "check_30_matches": {
+  "rule": "matched rows in CSV order; every k-th with k = floor(514/30) = 17, positions k, 2k, ..., 30k",
+  "rows": [
+   {
+    "csv_row": 18,
+    "release_state": "WA",
+    "release_name": "Northport School District",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "Northport School District",
+    "award_table_name_for_id": "Northport School District",
+    "district_state": "WA",
+    "id": "5305880"
+   },
+   {
+    "csv_row": 35,
+    "release_state": "VA",
+    "release_name": "Lee County Public Schools",
+    "second_name": "",
+    "rule": "R81:award_table_2023/relaxed",
+    "directory_name": "LEE CO PBLC SCHS",
+    "award_table_name_for_id": "Lee Co Pblc Schs",
+    "district_state": "VA",
+    "id": "5102190"
+   },
+   {
+    "csv_row": 53,
+    "release_state": "OR",
+    "release_name": "North Douglas School District",
+    "second_name": "",
+    "rule": "1b_legal_words_removed_unique",
+    "directory_name": "North Douglas SD 22",
+    "award_table_name_for_id": "",
+    "district_state": "OR",
+    "id": "4104350"
+   },
+   {
+    "csv_row": 70,
+    "release_state": "PA",
+    "release_name": "Valley View SD",
+    "second_name": "",
+    "rule": "R81:directory_ccd_2122/strict",
+    "directory_name": "Valley View SD",
+    "award_table_name_for_id": "",
+    "district_state": "PA",
+    "id": "4224650"
+   },
+   {
+    "csv_row": 87,
+    "release_state": "CT",
+    "release_name": "East Hartford School District",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "East Hartford School District",
+    "award_table_name_for_id": "East Hartford School District",
+    "district_state": "CT",
+    "id": "0901260"
+   },
+   {
+    "csv_row": 104,
+    "release_state": "AZ",
+    "release_name": "Patagonia Union High School District",
+    "second_name": "",
+    "rule": "1a_codes_removed",
+    "directory_name": "Patagonia Union High School District (4462)",
+    "award_table_name_for_id": "",
+    "district_state": "AZ",
+    "id": "0406030"
+   },
+   {
+    "csv_row": 121,
+    "release_state": "MA",
+    "release_name": "Acton-Boxborough",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "Acton-Boxborough",
+    "award_table_name_for_id": "Acton-Boxborough",
+    "district_state": "MA",
+    "id": "2501710"
+   },
+   {
+    "csv_row": 138,
+    "release_state": "CA",
+    "release_name": "Cabrillo Unified",
+    "second_name": "",
+    "rule": "R81:directory_ccd_2122/strict",
+    "directory_name": "Cabrillo Unified",
+    "award_table_name_for_id": "Moreno Valley Unified",
+    "district_state": "CA",
+    "id": "0606780"
+   },
+   {
+    "csv_row": 155,
+    "release_state": "CA",
+    "release_name": "Montebello Unified",
+    "second_name": "",
+    "rule": "R81:directory_ccd_2122/strict",
+    "directory_name": "Montebello Unified",
+    "award_table_name_for_id": "",
+    "district_state": "CA",
+    "id": "0625470"
+   },
+   {
+    "csv_row": 172,
+    "release_state": "CA",
+    "release_name": "Stockton Unified",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "Stockton Unified",
+    "award_table_name_for_id": "Stockton Unified",
+    "district_state": "CA",
+    "id": "0638010"
+   },
+   {
+    "csv_row": 190,
+    "release_state": "IL",
+    "release_name": "Naperville CUSD 203",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "Naperville CUSD 203",
+    "award_table_name_for_id": "Naperville Cusd 203",
+    "district_state": "IL",
+    "id": "1727710"
+   },
+   {
+    "csv_row": 207,
+    "release_state": "IL",
+    "release_name": "Peoria SD 150",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "Peoria SD 150",
+    "award_table_name_for_id": "Peoria Sd 150",
+    "district_state": "IL",
+    "id": "1731230"
+   },
+   {
+    "csv_row": 225,
+    "release_state": "OH",
+    "release_name": "Zenith Academy",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "Zenith Academy",
+    "award_table_name_for_id": "Zenith Academy",
+    "district_state": "OH",
+    "id": "3900396"
+   },
+   {
+    "csv_row": 242,
+    "release_state": "OH",
+    "release_name": "Bradford Exempted Village",
+    "second_name": "",
+    "rule": "R81:directory_ccd_2122/strict",
+    "directory_name": "Bradford Exempted Village",
+    "award_table_name_for_id": "",
+    "district_state": "OH",
+    "id": "3904522"
+   },
+   {
+    "csv_row": 260,
+    "release_state": "SD",
+    "release_name": "Tripp-Delmont School District 33-5",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "Tripp-Delmont School District 33-5",
+    "award_table_name_for_id": "Tripp-Delmont School District 33-5",
+    "district_state": "SD",
+    "id": "4672450"
+   },
+   {
+    "csv_row": 280,
+    "release_state": "MN",
+    "release_name": "St. Paul Public School District",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "ST. PAUL PUBLIC SCHOOL DISTRICT",
+    "award_table_name_for_id": "St. Paul Public School District",
+    "district_state": "MN",
+    "id": "2733840"
+   },
+   {
+    "csv_row": 298,
+    "release_state": "WI",
+    "release_name": "Menominee Indian School District",
+    "second_name": "",
+    "rule": "R81:directory_ccd_2122/strict",
+    "directory_name": "Menominee Indian School District",
+    "award_table_name_for_id": "",
+    "district_state": "WI",
+    "id": "5509070"
+   },
+   {
+    "csv_row": 315,
+    "release_state": "WI",
+    "release_name": "Oneida Nation School",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "Oneida Nation School",
+    "award_table_name_for_id": "Oneida Nation School",
+    "district_state": "WI",
+    "id": "5900114"
+   },
+   {
+    "csv_row": 334,
+    "release_state": "MS",
+    "release_name": "Navistar, Inc.",
+    "second_name": "Picayune School District",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "PICAYUNE SCHOOL DISTRICT",
+    "award_table_name_for_id": "Picayune School District",
+    "district_state": "MS",
+    "id": "2803630"
+   },
+   {
+    "csv_row": 351,
+    "release_state": "MI",
+    "release_name": "Allen Park Public Schools",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "Allen Park Public Schools",
+    "award_table_name_for_id": "Allen Park Public Schools",
+    "district_state": "MI",
+    "id": "2602520"
+   },
+   {
+    "csv_row": 368,
+    "release_state": "IA",
+    "release_name": "Akron Westfield Community School District School District",
+    "second_name": "",
+    "rule": "R81:directory_ccd_2122/relaxed",
+    "directory_name": "Akron Westfield Comm School District",
+    "award_table_name_for_id": "",
+    "district_state": "IA",
+    "id": "1903220"
+   },
+   {
+    "csv_row": 385,
+    "release_state": "MO",
+    "release_name": "Academie Lafayette",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "ACADEMIE LAFAYETTE",
+    "award_table_name_for_id": "Academie Lafayette",
+    "district_state": "MO",
+    "id": "2900017"
+   },
+   {
+    "csv_row": 403,
+    "release_state": "NJ",
+    "release_name": "Beverly City School District",
+    "second_name": "",
+    "rule": "R81:directory_ccd_2122/strict",
+    "directory_name": "Beverly City School District",
+    "award_table_name_for_id": "",
+    "district_state": "NJ",
+    "id": "3401740"
+   },
+   {
+    "csv_row": 422,
+    "release_state": "AL",
+    "release_name": "Jasper City",
+    "second_name": "Transportation South, Inc",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "Jasper City",
+    "award_table_name_for_id": "Jasper City",
+    "district_state": "AL",
+    "id": "0101890"
+   },
+   {
+    "csv_row": 440,
+    "release_state": "GA",
+    "release_name": "Hall County",
+    "second_name": "Blue Bird Body Company",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "Hall County",
+    "award_table_name_for_id": "Hall County",
+    "district_state": "GA",
+    "id": "1302610"
+   },
+   {
+    "csv_row": 458,
+    "release_state": "TX",
+    "release_name": "Longview ISD",
+    "second_name": "",
+    "rule": "R81:directory_ccd_2122/strict",
+    "directory_name": "LONGVIEW ISD",
+    "award_table_name_for_id": "",
+    "district_state": "TX",
+    "id": "4828110"
+   },
+   {
+    "csv_row": 476,
+    "release_state": "NM",
+    "release_name": "Albuquerque Public School",
+    "second_name": "",
+    "rule": "R81:award_table_2023/relaxed",
+    "directory_name": "ALBUQUERQUE PUBLIC SCHOOLS",
+    "award_table_name_for_id": "Albuquerque Public Schools",
+    "district_state": "NM",
+    "id": "3500060"
+   },
+   {
+    "csv_row": 493,
+    "release_state": "NY",
+    "release_name": "Canajoharie Central School District",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "CANAJOHARIE CENTRAL SCHOOL DISTRICT",
+    "award_table_name_for_id": "Canajoharie Central School District",
+    "district_state": "NY",
+    "id": "3606300"
+   },
+   {
+    "csv_row": 510,
+    "release_state": "NY",
+    "release_name": "Nassau Boces",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "NASSAU BOCES",
+    "award_table_name_for_id": "Nassau Boces",
+    "district_state": "NY",
+    "id": "3680540"
+   },
+   {
+    "csv_row": 528,
+    "release_state": "NY",
+    "release_name": "Springville-Griffith Institute Central School District",
+    "second_name": "",
+    "rule": "R81:award_table_2023/strict",
+    "directory_name": "SPRINGVILLE-GRIFFITH INSTITUTE CENTRAL SCHOOL DISTRICT",
+    "award_table_name_for_id": "Springville-Griffith Institute Central School District",
+    "district_state": "NY",
+    "id": "3612990"
+   }
+  ]
+ }
+}

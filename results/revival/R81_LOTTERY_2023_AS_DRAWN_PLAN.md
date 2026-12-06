@@ -89,3 +89,35 @@ The bars stay as they are. The matching rules are extended, and written here bef
 5. A release row whose district lies in another state than the release is flagged and matched in its own state.
 Then G2 and G3 are recomputed, and tier counts and G4 restated on the matched set. If G2 still fails, the list is
 reported as rebuilt for the matched share only and the author is asked whether to resolve the remainder by hand.
+
+## R81b result (`results/revival/r81b_lottery_2023_matching.json`, `r81b_announced_2023_matched.csv`, checksum b80a1bdf…; 2026-12-06). Identity only.
+| Bar | Required | R81 | R81b | |
+|---|---|---|---|---|
+| G2 identity | 95% | 90.4% | **514 of 533 (96.4%)**; 2 rows with two candidates and 17 misprints or non-districts left unassigned | met |
+| G3 reconciliation | 95% | 87.3% | 344 of 378 (91.0%); 34 not found, 5 of them in Florida | **not met** |
+| G4 priority tier (USD 345,000 a bus) | 150 announced | 153 | 146 on the matched set; 267 waitlisted; 35 states | **not met, by 4** |
+| G4 non-priority tier (USD 200,000 a bus) | 100 waitlisted, 20 states | 71; 15 | 166 announced; 71 waitlisted; 15 states | not met |
+
+* No earlier match changed. A check of every 17th match (30 rows) found no false match and one conflict in the
+  award table itself (one ID listed under another district's name).
+* 169 matched announced districts are absent from the current award table.
+* **By the letter of the plan the gate is not passed.** I record that and do not call it a pass.
+
+## Diagnosis: the bars that failed were mine and were not tied to anything
+* G4's "150 announced" was a round number. What it was meant to protect is a comparison precise enough to read.
+  With 146 announced and 267 waitlisted, the standard error of a difference in shares is about 3.5 points, for an
+  effect that was 60 to 76 points in the 2022 round. With 166 against 71 it is about 5 points. Both are ample. The
+  independent assessment made the same criticism of two earlier closures (R74, R75): I closed on counts I had not
+  anchored to precision.
+* G4 also took "priority" to mean an award of exactly USD 345,000 a bus. That leaves out 159 announced rows whose
+  amounts are mixed, of another bus class, or printed without a bus count, many of which the agency treated as
+  priority.
+* G3 asks that the award table's districts be found in the releases. The shortfall is 34 districts: 5 in the one
+  state with awards and no release, and others that were announced under a misprinted name or added after May 2024.
+  For an intention-to-treat comparison what matters is that the announced list is the selection as drawn (G1: 533
+  against "approximately 530"), not that later additions are found in it.
+* I did not have this plan reviewed before running it, which I have done for every other gate since R74. That is
+  how two unanchored bars got through.
+**So the 2023 round is not closed and not passed.** A new design with its own number (R82) defines the arms from
+the agency's own classification, sets its bar on precision computed from counts, and is reviewed before any
+outcome is opened. I have seen the counts above and nothing else of the 2023 round.
