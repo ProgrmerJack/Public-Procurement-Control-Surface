@@ -1,0 +1,211 @@
+{
+ "double_coded": [
+  "2",
+  "4",
+  "6",
+  "8",
+  "10",
+  "12",
+  "14",
+  "16",
+  "18",
+  "20",
+  "22",
+  "24",
+  "26",
+  "28"
+ ],
+ "n_double_coded": 14,
+ "layers": {
+  "L1_instrument": {
+   "raw_agreement": 1.0,
+   "kappa": null,
+   "disagreements": [],
+   "A_counts": {
+    "yes": 14
+   },
+   "B_counts": {
+    "yes": 14
+   }
+  },
+  "L2_obligation": {
+   "raw_agreement": 1.0,
+   "kappa": 1.0,
+   "disagreements": [],
+   "A_counts": {
+    "no": 2,
+    "yes": 11,
+    "cannot tell": 1
+   },
+   "B_counts": {
+    "no": 2,
+    "yes": 11,
+    "cannot tell": 1
+   }
+  },
+  "L3_number": {
+   "raw_agreement": 0.857,
+   "kappa": 0.682,
+   "disagreements": [
+    {
+     "n": "6",
+     "country": "JPN",
+     "A": "no",
+     "B": "cannot tell"
+    },
+    {
+     "n": "12",
+     "country": "HND",
+     "A": "no",
+     "B": "cannot tell"
+    }
+   ],
+   "A_counts": {
+    "no": 11,
+    "yes": 3
+   },
+   "B_counts": {
+    "no": 9,
+    "cannot tell": 2,
+    "yes": 3
+   }
+  },
+  "L4_deadline": {
+   "raw_agreement": 0.857,
+   "kappa": 0.682,
+   "disagreements": [
+    {
+     "n": "6",
+     "country": "JPN",
+     "A": "no",
+     "B": "cannot tell"
+    },
+    {
+     "n": "12",
+     "country": "HND",
+     "A": "no",
+     "B": "cannot tell"
+    }
+   ],
+   "A_counts": {
+    "no": 11,
+    "yes": 3
+   },
+   "B_counts": {
+    "no": 9,
+    "cannot tell": 2,
+    "yes": 3
+   }
+  },
+  "L5_responsible_body": {
+   "raw_agreement": 1.0,
+   "kappa": 1.0,
+   "disagreements": [],
+   "A_counts": {
+    "no": 2,
+    "yes": 11,
+    "cannot tell": 1
+   },
+   "B_counts": {
+    "no": 2,
+    "yes": 11,
+    "cannot tell": 1
+   }
+  },
+  "L6_consequence": {
+   "raw_agreement": 1.0,
+   "kappa": 1.0,
+   "disagreements": [],
+   "A_counts": {
+    "no": 3,
+    "yes": 11
+   },
+   "B_counts": {
+    "no": 3,
+    "yes": 11
+   }
+  }
+ },
+ "instrument_type": {
+  "raw_agreement": 0.929,
+  "pairs": [
+   [
+    "18",
+    "target-setting or framework",
+    "institutional"
+   ]
+  ]
+ },
+ "L6_subcode": {
+  "raw_agreement": 1.0,
+  "pairs": []
+ },
+ "by_language": {
+  "english_n": 6,
+  "other_n": 8,
+  "L2_obligation": {
+   "english": 1.0,
+   "other": 1.0
+  },
+  "L3_number": {
+   "english": 1.0,
+   "other": 0.75
+  },
+  "L6_consequence": {
+   "english": 1.0,
+   "other": 1.0
+  }
+ },
+ "coderA_all": {
+  "coded": 28,
+  "non_english_coded": 19,
+  "all_layers_yes_or_no": 24,
+  "counts": {
+   "L1_instrument": {
+    "yes": 27,
+    "cannot tell": 1
+   },
+   "L2_obligation": {
+    "yes": 20,
+    "no": 5,
+    "cannot tell": 3
+   },
+   "L3_number": {
+    "yes": 5,
+    "no": 20,
+    "cannot tell": 3
+   },
+   "L4_deadline": {
+    "no": 21,
+    "cannot tell": 3,
+    "yes": 4
+   },
+   "L5_responsible_body": {
+    "yes": 21,
+    "no": 5,
+    "cannot tell": 2
+   },
+   "L6_consequence": {
+    "yes": 19,
+    "no": 7,
+    "cannot tell": 2
+   }
+  }
+ },
+ "framework_flag_check": [
+  {
+   "n": "15",
+   "country": "AND",
+   "flag": "Framework law",
+   "A_type": "target-setting or framework (index flags it as a f",
+   "B_type": null
+  },
+  {
+   "n": "18",
+   "country": "PAK",
+   "flag": "Framework law",
+   "A_type": "target-setting or framework (institutional framewo",
+   "B_type": "institutional"
+  }
+ ]
+}

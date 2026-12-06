@@ -106,3 +106,30 @@ from the index, not verified; the layer "above existing practice" used for procu
 * Retrieval note for the pilot: the database's own site answered a plain request with a cookie banner only. The
   coder may keep cookies as a browser does, and may use the document project's own page or file store for the
   same document; nothing beyond that.
+
+## Step 2 result: the pilot (`results/revival/r79_pilot_agreement.json`; coder files in `research_notes/Climate law bindingness pilot/`; 2026-12-06)
+| Bar | Required | Found | |
+|---|---|---|---|
+| P1 retrieval | 21 of 30 | 29 retrieved; 27 usable (1 not the sampled law, 1 a scan without text) | met |
+| P2 every layer coded yes or no | 85% of retrieved laws | coder A 24 of 28 (85.7%; 82.8% of 29); coder B 11 of 14 (78.6%) | **not met** on the stricter reading |
+| P3 agreement on 14 double-coded laws | 80% on L2, L3, L6; none under 70% | L2 100%, L3 85.7%, L6 100%; L1 and L5 100%, L4 85.7% | met |
+| P4 languages | 8 non-English coded; gap of 15 points or less | 19 coded; on L3, 100% (6 English) against 75% (8 others) | **not met on L3** (two laws) |
+| P5 framework flag | flagged laws coded as framework type | 2 flagged; coder A both; coder B coded one as "institutional" | one disagreement |
+
+* Every disagreement between the coders is "no" against "cannot tell". There is no case of "yes" against "no".
+* The "cannot tell" cases come from four gaps in my definitions, not from the texts being unreadable: whether a
+  condition for receiving a tax credit is an obligation; whether a rate set by a formula whose value is left to an
+  order is a number; whether a global temperature aim inside a duty sentence is a quantified obligation; and
+  whether a general constitutional duty "in accordance with law" is operative.
+* Depth of reading is a weakness: a 273-page act was coded from one section and its headings.
+* Both coders are language models of the same family reading the same saved texts, so their agreement overstates
+  what independent human coders would reach. The same caveat applied to R43 and R45.
+* **What one coder found, as indications only (28 laws):** an obligation on an identifiable party in 20; a
+  quantified obligation in 5; with a deadline in 4; a responsible body named in 21; any consequence in 19 (a penalty
+  on private parties in 12, a duty on government in 7). The second coder, on 14: 11, 3, 3, 11 and 11.
+* **What the sample contains:** besides energy and climate acts, a national constitution, a law creating an
+  awareness day, the articles of association of a state company, an authorisation for one land-reclamation
+  project, and several general environment acts in which climate is marginal.
+* **Decision.** The method works where the definitions are clear and breaks where they are silent. As the plan
+  provides, one revision of the codebook is made under a new number (R80) and tested on a fresh sample. Cost of the
+  pilot: about 1.1 million tokens (search 0.24, coder A 0.50, coder B 0.37).
