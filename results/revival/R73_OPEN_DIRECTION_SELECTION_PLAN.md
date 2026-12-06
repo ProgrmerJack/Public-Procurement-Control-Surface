@@ -183,3 +183,24 @@ If both of the searched candidates fall, I stop and report to the author before 
   and lose ships that stop calling in Europe. The Red Sea disruption began as the scheme did.
 * Left: a measured diversion share linked to ship-level emissions with the Red Sea separated. Too narrow, too
   crowded, and it rests on a design whose placebo already fails for others. Closed.
+
+### Do legislated trade bans bite? Survives stage 1 (2026-12-06)
+Verdict of the search: partly taken; what is left is broad.
+* Done: single bans and single treaties on mirror trade data (China's waste ban in several papers, including two
+  2026 working papers on evasion and diversion; the 2023 paper in this journal on 46 chemicals under the Rotterdam
+  Convention, where trade fell for over 70% of chemicals yet 27.5 Mt still went to countries that had refused
+  import; the Basel plastic amendments, about −64%; mercury; logs). A World Bank paper on Nigeria's (non-
+  environmental) import bans supplies the method for measuring evasion and product-code switching.
+* Left: one ledger across domains; the share of bans followed by a collapse in partner-reported trade; the share of
+  banned trade that reappears under neighbouring codes or through third countries; what predicts whether a ban
+  bites.
+* Data as found: the WTO environmental database exports to a spreadsheet (2009–2024, open licence); the WTO
+  quantitative-restrictions register and the Rotterdam and Basel registers open as pages but their exports were
+  not confirmed; the wildlife trade database downloads in full; the reconciled bilateral trade dataset timed out
+  and is unverified.
+* Pitfalls: no dedicated product code for hazardous waste, plastic waste before 2022, used vehicles or single-use
+  plastics; code switching is documented; re-exports and transshipment; announcement against enforcement dates;
+  stockpiling; bans that codify trade that was already zero.
+* Rivals: two groups on waste, one on chemicals, one World Bank team with the method.
+* Search limits: about 40 queries; several working-paper series not combed.
+One lead goes to a data gate (R77).
