@@ -81,3 +81,27 @@ series do not yet reach 2025.
 
 **Legal status.** If legal status is known for fewer than 70% of scoreable targets, the split by legal status is
 removed from the sentence.
+
+## Gate result (`results/revival/r75_targets_ledger_gate.json`, `r75_targets_counted.csv`; 2026-12-06). No target was scored; no outcome value was opened.
+* **Fail: 367 scoreable distinct targets against a floor of 400**, of which 366 are renewables and 1 is not (one
+  coal phase-out date). 135 countries. Types with 50 or more: 1.
+* What was assembled: 4,626 distinct targets from ten open sources, of which 1,319 have a deadline of 2025 or
+  earlier. A second hand-coded global file from the same group as the renewables file turned up (719 climate
+  targets, 189 countries).
+* Why so few are scoreable among those due by 2025: scope not stated, mostly emission targets that do not say
+  whether land use is included (674); relative to a business-as-usual projection (109); conditional (82); no
+  independent series for the metric, covering efficiency, vehicles, forests and methane (about 130); no
+  country-year coverage (73).
+* Sensitivity, not the rule: counting the dataset's stated gas coverage as sufficient scope gives 540 scoreable, 135
+  outside renewables, in 64 countries, with 2 types at 50 or more. That is the "narrow" row, still not a pass.
+* Incomplete: 527 of 1,026 flagged passages were read before a usage limit; the 527 added a net two scoreable
+  targets, so the unread half cannot close the gap. Country labels in the passage set are wrong for many passages.
+* Legal status is known for 6% of scoreable targets; that split could not have been made.
+* **Decision: closed on open sources.** I do not loosen the scope rule after seeing the count.
+* **Diagnosis.** The question is sound and the material is not empty: 1,319 dated targets have fallen due. But on
+  open sources the ledger is renewables plus emission pledges, and both of those are hand-coded by one group that
+  has presented work on about 150 countries and is ahead with better data; the 2020 emission pledges are already
+  evaluated. What would be new, the other target types, is thin in open sources (about 130 targets in the half of
+  the passages read) and mostly lacks an independent outcome series. A real cross-domain ledger needs the full
+  document corpus, which requires an account, and a reading effort of thousands of documents; that is the author's
+  decision and would still face that group.

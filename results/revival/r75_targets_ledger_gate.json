@@ -1,0 +1,571 @@
+{
+ "generated_by": "scripts/revival/r75_targets_ledger_gate.py",
+ "note": "counts only; no target scored; outcome series used through coverage sets only",
+ "coverage_tables": {
+  "ember_years": [
+   1985,
+   2025
+  ],
+  "ember_renewables_share_country_years": 5910,
+  "primap_years": [
+   1750,
+   2025
+  ],
+  "primap_ghg_country_years": 59340,
+  "primap_noextrap_years": [
+   1750,
+   2025
+  ],
+  "primap_noextrap_ghg_country_years": 57110,
+  "eurostat_ren_years": [
+   2004,
+   2025
+  ],
+  "eurostat_ren_country_years": 795
+ },
+ "sources": {
+  "erlangen_renewables_v3": {
+   "url": "https://zenodo.org/records/21106558",
+   "access": "opened normally (Zenodo API, no account)",
+   "licence": "record metadata CC BY 4.0; record text and metadata files say CC BY-SA 4.0 (conflict)",
+   "rows": 900,
+   "countries": 183,
+   "fields_structured": [
+    "country",
+    "metric (electricity / final energy)",
+    "unit (percent)",
+    "direction (implied: increase)",
+    "value (min/max/average/consistent)",
+    "comparator (absolute share; 2 rows \"Percent additional\")",
+    "target year",
+    "scope (technology field; Miscellaneous notes)",
+    "conditional (Miscellaneous only: 1 row)",
+    "source document (URL)",
+    "income group"
+   ],
+   "fields_text_only": [
+    "base year (none; only 2 relative rows)",
+    "legal status (absent)"
+   ]
+  },
+  "erlangen_climate_v3_global": {
+   "url": "https://zenodo.org/records/21107298",
+   "access": "opened normally (found while checking the EU-27 files; global, 2026-07)",
+   "licence": "record CC BY 4.0; metadata files CC BY-SA 4.0",
+   "rows": 719,
+   "countries": 189,
+   "fields_structured": [
+    "country",
+    "metric type (baseline/BAU/trajectory/intensity)",
+    "unit",
+    "direction (negative = reduction)",
+    "value",
+    "comparator",
+    "base year",
+    "target year",
+    "conditional flag",
+    "source document",
+    "BAU level (text)"
+   ],
+   "fields_text_only": [
+    "gas coverage and land use (only dataset documentation; Miscellaneous notes)",
+    "legal status (absent)"
+   ]
+  },
+  "erlangen_climate_v1_v2_eu27": {
+   "url": "https://zenodo.org/records/15476049 and /18482359",
+   "access": "opened normally",
+   "licence": "CC BY 4.0 (record)",
+   "rows": "141 (V1, 27 countries) and 162 (V2, 27 countries)",
+   "note": "V2 holds the 162 rows that V3 marks as added in V1; V3 used"
+  },
+  "cpr_passages": {
+   "url": "https://huggingface.co/datasets/ClimatePolicyRadar/national-climate-targets",
+   "access": "opened normally (not gated)",
+   "licence": "CC BY 4.0",
+   "rows": 2610,
+   "flagged_as_target": 1026,
+   "countries_flagged": 147,
+   "fields_structured": [
+    "text",
+    "geography (country code; unreliable for some documents)",
+    "region",
+    "translated",
+    "annotation flags NZT/Reduction/Other"
+   ],
+   "fields_text_only": [
+    "value",
+    "metric",
+    "unit",
+    "direction",
+    "comparator",
+    "base year",
+    "target year",
+    "scope",
+    "conditional",
+    "legal status",
+    "source document"
+   ]
+  },
+  "cpr_stocktake": {
+   "url": "https://huggingface.co/datasets/ClimatePolicyRadar/global-stocktake-documents",
+   "access": "opened normally (not gated)",
+   "licence": "CC BY 4.0 per card (tag \"cc\")",
+   "rows": "1,241,872 text blocks in full_text.parquet (card says 1,578,645); 1,742 documents in metadata.csv",
+   "countries": 200,
+   "fields_structured": [
+    "document metadata, geography_iso, date, type"
+   ],
+   "fields_text_only": [
+    "every target field"
+   ]
+  },
+  "climatewatch": {
+   "url": "https://www.climatewatchdata.org/api/v1/data/ndc_content/download.csv",
+   "access": "opened normally (public bulk file, no account)",
+   "licence": "Climate Watch NDC content: CC BY-NC 4.0 (sources.csv); DIE rows CC BY 4.0; WB rows World Bank terms",
+   "rows": 388561,
+   "countries": 198,
+   "fields_structured": [
+    "country",
+    "target year (text field)",
+    "target type flags (base-year / baseline / fixed-level / trajectory / intensity)",
+    "gas coverage (text)",
+    "land-use coverage flag",
+    "source document (pledge link)"
+   ],
+   "fields_text_only": [
+    "value",
+    "unit",
+    "comparator numbers",
+    "base-year number",
+    "conditional flag",
+    "legal status"
+   ]
+  },
+  "cpdb_v2025": {
+   "url": "https://zenodo.org/records/19682932 (linked from climatepolicydatabase.org)",
+   "access": "opened normally (Zenodo CSV; the site page itself has no direct file link)",
+   "licence": "CC BY 4.0 (Zenodo record)",
+   "rows": 6727,
+   "countries": 198,
+   "fields_structured": [
+    "country",
+    "metric name with unit (impact_indicators.name)",
+    "value",
+    "base year (partial)",
+    "target year",
+    "policy instrument / status (legal-type hints)",
+    "source reference"
+   ],
+   "fields_text_only": [
+    "scope",
+    "direction (implicit in name)",
+    "conditional",
+    "legal status of the target itself"
+   ]
+  },
+  "nzt_owid": {
+   "url": "https://zerotracker.net (Download Data) ; copy used: https://ourworldindata.org/grapher/net-zero-targets",
+   "access": "Net Zero Tracker own download NOT opened: the Download Data button opens a name/e-mail form with reCAPTCHA and e-mails a link. OWID copy (status + year only, 197 countries) opened normally",
+   "licence": "not stated in the downloaded files (NZT terms page states no licence); OWID file metadata cites Net Zero Tracker (2026)",
+   "rows": 197,
+   "countries": 197,
+   "fields_structured": [
+    "country",
+    "target status (in law / policy / pledge ...)",
+    "target year"
+   ],
+   "fields_text_only": [
+    "interim targets (not in the copy)",
+    "value",
+    "base year",
+    "scope"
+   ]
+  },
+  "bonn_challenge": {
+   "url": "https://www.bonnchallenge.org/pledges",
+   "access": "opened normally (84 pledge pages)",
+   "licence": "not stated on the pages read (copyright IUCN footer)",
+   "rows": 84,
+   "countries": "see json: matched country-level pledges",
+   "fields_structured": [
+    "pledging entity",
+    "pledged area (ha)",
+    "target date (39 of 84 pages)"
+   ],
+   "fields_text_only": [
+    "legal status"
+   ]
+  },
+  "new_york_declaration": {
+   "url": "https://forestdeclaration.org/",
+   "access": "forestdeclaration.org opened normally; nydfglobalplatform.org blocked (Cloudflare challenge, not retried)",
+   "licence": "not read",
+   "note": "global goals; no country-level quantified list found on the pages read"
+  },
+  "eu_2020_targets": {
+   "url": "https://eur-lex.europa.eu (Directive 2009/28/EC Annex I; Decision 406/2009/EC Annex II)",
+   "access": "opened normally",
+   "licence": "EU legal text, reuse per EUR-Lex terms (not read)",
+   "rows": 53,
+   "countries": 27,
+   "fields_structured": [
+    "country",
+    "value",
+    "target year 2020",
+    "unit",
+    "legal status (binding act)",
+    "source document"
+   ],
+   "fields_text_only": [
+    "energy-efficiency national 2020 targets: not located as a table (Eurostat Statistics Explained page opened; no structured national-target table found)"
+   ]
+  },
+  "primap_hist": {
+   "url": "https://zenodo.org/records/22876287",
+   "access": "opened normally",
+   "licence": "CC BY-NC-SA 4.0 (record)",
+   "years": [
+    1750,
+    2025
+   ],
+   "countries": 215,
+   "definition": "national emissions by gas and IPCC category, scenario HISTCR (country-reported priority) and HISTTP (third-party priority; used here); the CSV holds national total excluding land use (M.0.EL), sectors 1,2,M.AG,4,5, no land-use category"
+  },
+  "ember": {
+   "url": "https://ember-energy.org/data/yearly-electricity-data/",
+   "access": "opened normally",
+   "licence": "CC BY 4.0 (Ember Creative Commons page)",
+   "years": [
+    1985,
+    2025
+   ],
+   "countries": 209,
+   "definition": "yearly generation (TWh), share of generation, capacity (GW), emissions by source and country"
+  },
+  "eurostat_nrg_ind_ren": {
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ren",
+   "access": "opened normally (public API)",
+   "licence": "Eurostat reuse policy (not read)",
+   "years": [
+    2004,
+    2025
+   ],
+   "geos": 38,
+   "definition": "share of renewable energy in gross final energy consumption, overall (REN) and by sector; only overall downloaded"
+  },
+  "satellite_forest": {
+   "url": "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss ; Hansen GFC download page",
+   "access": "dataset description and download page opened; no country-statistics table opened (country query needs an API key; not used)",
+   "licence": "CC BY 4.0 (API metadata)",
+   "years": "2001-2025 (version 1.13 per page)",
+   "definition": "annual tree cover loss, 30 m raster; tree cover = vegetation above 5 m, natural forest or plantation"
+  },
+  "world_bank_income": {
+   "url": "https://api.worldbank.org/v2/country",
+   "access": "opened normally",
+   "licence": "not stated in the response",
+   "rows": 217
+  }
+ },
+ "bonn_unmatched_entities": [
+  "Bolivia - Santa Cruz",
+  "Bosques Modelo",
+  "Brazil - Espirito Santo",
+  "Brazil - Mao Grosso",
+  "Brazil - Sao Paulo",
+  "Brazil's Atlantic Forest Restoration Pact",
+  "France SUD",
+  "Mexico - Campeche",
+  "Mexico - Chiapas",
+  "Mexico - Quintana Roo",
+  "Mexico - Yucatan",
+  "Pakistan - Khyber Pakhtunkhwa",
+  "Scotland"
+ ],
+ "raw_target_records_by_source": {
+  "erlangen_renewables_v3": 900,
+  "erlangen_climate_v3": 719,
+  "cpr_passages": 809,
+  "climatewatch_ndc": 2175,
+  "climatewatch_pledges2020": 42,
+  "cpdb_v2025": 645,
+  "nzt_owid": 192,
+  "eu_directive_2009_28": 27,
+  "eu_decision_406_2009": 26,
+  "bonn_challenge": 71
+ },
+ "excluded_before_counting": {
+  "country not identified/valid": 107,
+  "not national (S)": 34,
+  "not national (U)": 31,
+  "not national (G)": 6
+ },
+ "passages": {
+  "flagged_target_passages_in_file": 1026,
+  "passages_read_by_me": 527,
+  "passages_not_yet_read": 499,
+  "passages_with_no_target_found": 48,
+  "none_reasons": {
+   "no_quantity(action deadlines)": 1,
+   "finance_not_outcome": 1,
+   "advocacy_not_adopted_target": 1,
+   "institutional_target_not_national": 3,
+   "infrastructure_not_climate_target": 1,
+   "government_operations_not_national": 9,
+   "subnational_government_operations": 1,
+   "project_measures_activities": 1,
+   "product_standard_not_national_target": 2,
+   "policy_path_not_quantified": 1,
+   "not_quantified_climate_metric": 1,
+   "project_level_not_national": 1,
+   "agricultural_livestock_not_climate_metric": 1,
+   "industrial_capacity_not_outcome_target": 1,
+   "no_quantity": 4,
+   "fuel_supplier_obligation_not_national_target": 1,
+   "adaptation_not_climate_metric": 2,
+   "projection_not_target": 2,
+   "debt_not_climate": 1,
+   "global_requirement_not_national": 1,
+   "subnational_no_quantity": 1,
+   "funding_programme_not_target": 1,
+   "water_not_climate_metric": 2,
+   "measure_descriptions_no_quantity": 1,
+   "modelling_scenario_not_target": 2,
+   "company_level_measures": 1,
+   "fisheries_not_climate_metric": 1,
+   "institutional_objective": 1,
+   "advisory_proposal_not_adopted": 1,
+   "roads_not_climate_metric": 1
+  },
+  "target_lines_coded": 809,
+  "passages_stating_a_number": 479,
+  "passages_stating_a_deadline_year": 468,
+  "passages_with_a_complete_national_target": 371,
+  "complete_national_target_lines": 607,
+  "complete_by_type": {
+   "coal/fossil phase-down": 2,
+   "vehicles": 26,
+   "methane/flaring": 5,
+   "forests/restoration": 32,
+   "energy efficiency/intensity": 64,
+   "renewables": 179,
+   "emissions": 238,
+   "other": 61
+  },
+  "complete_conditional": 39,
+  "complete_bau": 73,
+  "complete_deadline_le2025": 252,
+  "lines_not_complete": {
+   "year": 23,
+   "base": 87,
+   "sub-national": 10,
+   "supranational": 25,
+   "country": 21,
+   "value": 3,
+   "comparator": 9,
+   "metric": 5,
+   "govt operations": 3,
+   "scope": 6
+  },
+  "lines_by_level": {
+   "S": 16,
+   "N": 756,
+   "U": 31,
+   "G": 6
+  },
+  "country_label_mismatch_lines": 118,
+  "country_unidentified_lines": 37
+ },
+ "duplicates": {
+  "matching_rule": "(country, metric class, target year, value rounded to 2 dp); records without value or year are never merged",
+  "records_after_national_and_country_filter": 5428,
+  "distinct": 4626,
+  "removed_as_duplicates": 802,
+  "removed_within_same_source": 348,
+  "removed_across_sources": 454,
+  "cross_source_matches": {
+   "cpr_passages|erlangen_renewables_v3": 36,
+   "climatewatch_ndc|erlangen_renewables_v3": 33,
+   "erlangen_renewables_v3|eu_directive_2009_28": 27,
+   "cpr_passages|eu_directive_2009_28": 10,
+   "climatewatch_ndc|cpr_passages": 43,
+   "erlangen_climate_v3|nzt_owid": 87,
+   "cpr_passages|erlangen_climate_v3": 24,
+   "cpr_passages|nzt_owid": 25,
+   "cpdb_v2025|cpr_passages": 25,
+   "climatewatch_ndc|cpdb_v2025": 30,
+   "climatewatch_pledges2020|cpr_passages": 8,
+   "cpr_passages|eu_decision_406_2009": 5,
+   "climatewatch_pledges2020|cpdb_v2025": 3,
+   "climatewatch_ndc|climatewatch_pledges2020": 1
+  }
+ },
+ "distinct_by_type": {
+  "renewables": 1429,
+  "emissions": 2003,
+  "other": 501,
+  "vehicles": 104,
+  "forests/restoration": 236,
+  "energy efficiency/intensity": 306,
+  "coal/fossil phase-down": 31,
+  "methane/flaring": 16
+ },
+ "distinct_by_band": {
+  "": 584,
+  ">2025": 2723,
+  "2025": 308,
+  "<=2023": 1002,
+  "2024": 9
+ },
+ "distinct_le2025": 1319,
+ "distinct_le2025_by_type": {
+  "renewables": 645,
+  "emissions": 343,
+  "energy efficiency/intensity": 128,
+  "forests/restoration": 55,
+  "other": 104,
+  "vehicles": 32,
+  "methane/flaring": 3,
+  "coal/fossil phase-down": 9
+ },
+ "scoreable_primary_strict": {
+  "n": 367,
+  "countries": 135,
+  "by_type": {
+   "coal/fossil phase-down": 1,
+   "renewables": 366
+  },
+  "by_band": {
+   "<=2023": 339,
+   "2025": 25,
+   "2024": 3
+  },
+  "by_source": {
+   "cpr_passages": 32,
+   "erlangen_renewables_v3": 354,
+   "climatewatch_ndc": 5,
+   "eu_directive_2009_28": 22
+  },
+  "countries_by_source": {
+   "cpr_passages": 25,
+   "erlangen_renewables_v3": 132,
+   "climatewatch_ndc": 5,
+   "eu_directive_2009_28": 22
+  },
+  "n_outside_renewables": 1,
+  "countries_outside_renewables": 1,
+  "n_types_ge50": 1,
+  "types_ge50": [
+   "renewables"
+  ],
+  "share_legal_known": 0.0599,
+  "share_income_group": 1.0,
+  "cross": {
+   "('renewables', '<=2023')": 339,
+   "('renewables', '2025')": 24,
+   "('renewables', '2024')": 3,
+   "('coal/fossil phase-down', '2025')": 1
+  },
+  "decision_row": "Fail (row 3: under 400 scoreable)"
+ },
+ "scoreable_sensitivity_relaxed_scope": {
+  "n": 540,
+  "countries": 151,
+  "by_type": {
+   "coal/fossil phase-down": 5,
+   "renewables": 405,
+   "emissions": 130
+  },
+  "by_band": {
+   "<=2023": 492,
+   "2025": 45,
+   "2024": 3
+  },
+  "by_source": {
+   "cpr_passages": 49,
+   "erlangen_renewables_v3": 355,
+   "climatewatch_ndc": 24,
+   "eu_directive_2009_28": 22,
+   "erlangen_climate_v3": 72,
+   "cpdb_v2025": 59,
+   "climatewatch_pledges2020": 17
+  },
+  "countries_by_source": {
+   "cpr_passages": 38,
+   "erlangen_renewables_v3": 133,
+   "climatewatch_ndc": 19,
+   "eu_directive_2009_28": 22,
+   "erlangen_climate_v3": 50,
+   "cpdb_v2025": 36,
+   "climatewatch_pledges2020": 16
+  },
+  "n_outside_renewables": 135,
+  "countries_outside_renewables": 64,
+  "n_types_ge50": 2,
+  "types_ge50": [
+   "renewables",
+   "emissions"
+  ],
+  "share_legal_known": 0.1111,
+  "share_income_group": 1.0,
+  "cross": {
+   "('renewables', '<=2023')": 377,
+   "('renewables', '2025')": 25,
+   "('renewables', '2024')": 3,
+   "('emissions', '<=2023')": 112,
+   "('emissions', '2025')": 18,
+   "('coal/fossil phase-down', '2025')": 2,
+   "('coal/fossil phase-down', '<=2023')": 3
+  },
+  "decision_row": "Narrow (row 2: 400+ scoreable but not all Pass conditions)"
+ },
+ "not_scoreable_deadline_le2025_by_first_failing_reason": {
+  "missing field: scope": 577,
+  "no coverage entry (country-year; Eurostat covers European countries only)": 48,
+  "missing field: base_year+scope": 36,
+  "no independent series for this metric (not electricity/capacity/overall final-energy share)": 32,
+  "missing field: base+base_year+scope": 29,
+  "no independent series (sector subset / BAU)": 29,
+  "missing field: comparator(base or BAU not stated)": 28,
+  "no coverage entry (country-year)": 25,
+  "no independent series (type other)": 25,
+  "missing field: comparator(base or BAU not stated)+scope": 23,
+  "relative to business-as-usual": 21,
+  "no independent series in the list for type energy efficiency/intensity": 18,
+  "no independent series in the list for type forests/restoration": 16,
+  "missing field: base+base_year": 11,
+  "no independent series (PRIMAP-hist file holds national total excluding land use only)": 10,
+  "no independent series in the list for type vehicles": 6,
+  "missing field: comparator+scope": 4,
+  "missing field: metric+scope": 4,
+  "missing field: base_year": 3,
+  "conditional": 3,
+  "missing field: base_year+metric+scope": 1,
+  "no independent series check for single-technology capacity (only aggregate renewables checked)": 1,
+  "missing field: value": 1,
+  "no independent series for this methane metric": 1
+ },
+ "not_scoreable_missing_field_breakdown": {
+  "scope": 674,
+  "base_year": 80,
+  "comparator(base or BAU not stated)": 51,
+  "base": 40,
+  "metric": 5,
+  "comparator": 4,
+  "value": 1
+ },
+ "not_scoreable_nonexclusive_counts_le2025": {
+  "relative to business-as-usual": 109,
+  "conditional": 82
+ },
+ "decision_primary": "Fail (row 3: under 400 scoreable)",
+ "decision_relaxed": "Narrow (row 2: 400+ scoreable but not all Pass conditions)",
+ "decision_four_numbers": {
+  "scoreable": 367,
+  "outside_renewables": 1,
+  "types_with_50_or_more": 1,
+  "countries_with_nonrenewable_target": 1
+ }
+}

@@ -144,3 +144,11 @@ evaluated; trade bans; the Mediterranean sulphur step) get prior-work searches o
 * R76, the one redesign (a country's earlier pass-through of oil prices as exposure): fails three of four bars on
   price data alone (66 importers against 70; reliability 0.43 against 0.6; predicts the 2021–22 response at 0.20
   against 0.4, F 4.4 against 20). Closed. No satellite file was opened for either.
+### Targets that fell due: closed on open sources (2026-12-06)
+R75: 367 scoreable distinct targets against a floor of 400; 366 of them renewables. On open sources the ledger
+would be a paper on renewable and emission targets, where one group holds better hand-coded data and is ahead.
+
+## Position after stage 2 (2026-12-06)
+None of the five leads passed both stages. Three fell to prior work, two to data gates. Total cost of the five
+closures: five searches, one price file, ten small source downloads; no satellite data, no estimates.
+As fixed above, the reserve list is opened next, prior work first.
