@@ -169,3 +169,17 @@ What the five closures taught, used here as selection criteria in addition to th
 | Tree-planting credits against observed trees | not searched | Project boundaries are not downloadable |
 | Mediterranean sulphur step | held | Already searched: clean but one sea basin, three groups positioned |
 If both of the searched candidates fall, I stop and report to the author before opening anything further.
+
+### Ships under the EU carbon price: closed on prior work (2026-12-06)
+* The ship-level design I had in mind exists: a replication package deposited in November 2026 uses each ship's
+  2018–19 share of emissions in scope as exposure, on the same public reports for 2018–2025, with ship and
+  ship-type-by-year effects. Its finding is a loose null (the speed response is 0.13 of the engineering
+  prediction, interval −0.29 to 0.56), it is fragile to an exposure-specific trend, and its fake-2022 placebo is
+  significant, which is a warning about this kind of design. A second paper (in press) finds speed down 2.1% on
+  3,678 ships.
+* Diversion of port calls is crowded: the Commission's consultant, a port-authority observatory and at least three
+  2026 working papers, two of them on Tanger Med.
+* The public reports cannot support a within-ship comparison by voyage type (distance and time are annual totals)
+  and lose ships that stop calling in Europe. The Red Sea disruption began as the scheme did.
+* Left: a measured diversion share linked to ship-level emissions with the Red Sea separated. Too narrow, too
+  crowded, and it rests on a design whose placebo already fails for others. Closed.
