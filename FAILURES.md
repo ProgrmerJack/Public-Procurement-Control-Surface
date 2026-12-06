@@ -319,3 +319,8 @@ Rule: for a ledger paper, count scoreable units by type from metadata before any
 Tried: R77 stage A; WTO environmental database (static annexes only), Rotterdam import responses, Basel reports and Ban Amendment, Montreal and Minamata rosters; registers by plain request only.
 Failed: the two registers with dated, coded prohibitions sit behind interactive exports; Rotterdam's 7,792 refusals have no entry-into-force date, product code or grounds field; treaty rosters state no prohibition.
 Rule: verify that a register's export works by plain request, and read its field list, before writing a design on it; "the page opened" is not "the data are obtainable".
+
+## 2026-12-06 — Trade-bans ledger on the WTO registers themselves (author-exported): 35 dated bans against 300
+Tried: R78; WTO quantitative-restrictions register, 2,420 restrictions from 62 members, rules fixed before counting, counted directly.
+Failed: 345 environmental prohibitions in all, but most carry a notification-period start, not an entry-into-force date; 35 have a real date in 2010–2020, from 16 actors; only 62 members notify at all.
+Rule: a register of measures "in force" is not a register of when they began; check the date field's frequency table for notification-period artefacts before designing an event study on it.

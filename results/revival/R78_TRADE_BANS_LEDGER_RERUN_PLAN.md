@@ -44,3 +44,33 @@ quantitative-restrictions register and carry a six-digit code and a parseable da
 * Fail on actors (the register has 62 notifying members) or on years would close the cross-country ledger on WTO
   registers: the question would then rest on national legal texts.
 * A pass leads to a stage B specification, written and reviewed before any trade file is opened.
+
+## Result (`results/revival/r78_ban_ledger.json`, `r78_ban_ledger.csv`; 2026-12-06). Counted directly, no trade data opened.
+**Bar A fails: 35 environmental bans with a real start date in 2010–2020, from 16 actors.**
+
+| Clause | Required | Found |
+|---|---|---|
+| Environmental bans | 300 | 35 |
+| Actors | 60 | 16 |
+| Domains with 30 or more | 4 | 0 (largest: waste and scrap, 12) |
+| Years with 15 or more | 8 | 0 (largest: 2020, 11) |
+
+* The register holds 2,420 restrictions from 62 members; 969 are prohibitions; 345 of those are in the
+  environmental domains (waste 92, chemicals 86, ozone and refrigerant gases 40, timber 39, mercury and asbestos 37,
+  used goods 23, plastics 14, wildlife 14).
+* Most of those 345 carry a notification-period start as their date (1,474 of all rows do), so when they began is
+  not in the register. Accepting those dates anyway would give 165 bans from about 34 actors, and 251 with any
+  year; still short of 300 and of 60 actors, and with dates that are not dates.
+* The register cannot reach 60 actors in any case: only 62 members notify at all.
+**Decision: the cross-country ledger of dated environmental trade bans is closed.** The best public register holds
+about 345 such prohibitions in total and a start date for about a tenth of them. The question would need national
+legal texts read country by country; that is a different project.
+
+## Side count on the policy-document index the author also uploaded (no reading by any model; a pattern search over summaries)
+7,723 laws and policies in 203 countries; 7,019 have a summary (median 640 characters). Sentences in those summaries
+that state a quantity and a target year: 947; with a year of 2025 or earlier: 522 (emissions 119, renewables 107,
+efficiency 91, coal or fossil 47, forests 33, vehicles 13, methane 4, other 108). The pattern search is crude and
+over-counts (several examples are taxes or programme sizes, not targets). The summaries therefore hold a few
+hundred candidate targets, mostly emissions, renewables and efficiency. A cross-domain ledger of the size R75
+required would need the full text of several thousand documents to be read, which I estimate at tens of millions
+of tokens, with one group already ahead on the two largest target types. Not started.

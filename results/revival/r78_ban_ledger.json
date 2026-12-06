@@ -1,0 +1,159 @@
+{
+ "plan": "results/revival/R78_TRADE_BANS_LEDGER_RERUN_PLAN.md",
+ "run_date": "2026-12-06",
+ "ledger_sha256": "736418b9d1699662316151649ef90dca7ece609bedde94e41156d792c80833ad",
+ "register_rows": 2420,
+ "reporting_members": 62,
+ "prohibitions_P_or_PX": 969,
+ "conditional_only": 478,
+ "exclusion_flag_counts_non_exclusive": {
+  "grounds": 1014,
+  "period start": 1474,
+  "domain other": 1553,
+  "partial": 478,
+  "not a prohibition": 973,
+  "no six-digit code": 419,
+  "outside 2010-2020": 727
+ },
+ "prohibitions_by_domain_before_other_filters": {
+  "other": 624,
+  "waste and scrap": 92,
+  "chemicals": 86,
+  "ozone and refrigerant gases": 40,
+  "timber": 39,
+  "mercury and asbestos": 37,
+  "used goods": 23,
+  "plastics": 14,
+  "wildlife": 14
+ },
+ "counted": {
+  "total": 35,
+  "actors": 16,
+  "by_domain": {
+   "waste and scrap": 12,
+   "chemicals": 7,
+   "mercury and asbestos": 5,
+   "used goods": 3,
+   "plastics": 3,
+   "timber": 2,
+   "ozone and refrigerant gases": 2,
+   "wildlife": 1
+  },
+  "by_actor": {
+   "Philippines": 7,
+   "Bahrain, Kingdom of": 4,
+   "Uruguay": 4,
+   "Thailand": 3,
+   "China": 3,
+   "United Kingdom": 2,
+   "Malaysia": 2,
+   "Macao, China": 2,
+   "Kazakhstan": 1,
+   "Egypt": 1,
+   "Saudi Arabia, Kingdom of": 1,
+   "Moldova, Republic of": 1,
+   "Ecuador": 1,
+   "Russian Federation": 1,
+   "New Zealand": 1,
+   "European Union": 1
+  },
+  "by_direction": {
+   "import": 20,
+   "both": 9,
+   "export": 6
+  },
+  "by_year": {
+   "2011": 1,
+   "2012": 2,
+   "2013": 1,
+   "2014": 3,
+   "2015": 4,
+   "2017": 2,
+   "2018": 6,
+   "2019": 5,
+   "2020": 11
+  },
+  "years_with_15_or_more": 0,
+  "domains_with_30_or_more": 0,
+  "largest_instrument_share": 0.02857142857142857,
+  "largest_instruments": [
+   {
+    "actor": "Kazakhstan",
+    "legal_basis": "Annex No. 1 to Decision No. 30 of the EEC Board dated April 21, 2015  (as amended by Decision No. 41 of the EEC Board da",
+    "n": 1
+   },
+   {
+    "actor": "Philippines",
+    "legal_basis": "Section 101 of Tariff and Customs Code of the Philippines (TCCP); as amended",
+    "n": 1
+   },
+   {
+    "actor": "Egypt",
+    "legal_basis": "-\tMinisterial Decree No. 275 issued  by the Minister of Trade and Industry on 17 June 2020. -\tMinisterial Decree No. 187",
+    "n": 1
+   },
+   {
+    "actor": "Saudi Arabia, Kingdom of",
+    "legal_basis": "Royal Decrees No. 35700 for year 1441H dated 09/7/1441H (4/2/2020) and No. 46009 for year 1441H dated 28/7/1441H (23/3/2",
+    "n": 1
+   },
+   {
+    "actor": "Bahrain, Kingdom of",
+    "legal_basis": "Customs Affairs Administrative Order (26/10/1989) based on Cabinet Decision   Ministry of Commerce & Agriculture Circula",
+    "n": 1
+   },
+   {
+    "actor": "Bahrain, Kingdom of",
+    "legal_basis": "Law (21) for year 1996 in respect with the environment",
+    "n": 1
+   },
+   {
+    "actor": "Bahrain, Kingdom of",
+    "legal_basis": "Supreme Council of Environment Order No (2) for the year 2019",
+    "n": 1
+   },
+   {
+    "actor": "Bahrain, Kingdom of",
+    "legal_basis": "Ministry of Industry and Commerce Ministerial Order No 6 for 1995",
+    "n": 1
+   }
+  ]
+ },
+ "not_part_of_bar": {
+  "would_count_if_period_start_dates_accepted": 130,
+  "by_domain": {
+   "chemicals": 43,
+   "ozone and refrigerant gases": 26,
+   "waste and scrap": 21,
+   "mercury and asbestos": 10,
+   "timber": 10,
+   "used goods": 8,
+   "wildlife": 7,
+   "plastics": 5
+  },
+  "actors": 34,
+  "would_count_if_period_start_and_any_year": 216
+ },
+ "bar_A": {
+  "300 environmental bans": [
+   35,
+   false
+  ],
+  "60 actors": [
+   16,
+   false
+  ],
+  "4 domains with 30 or more": [
+   0,
+   false
+  ],
+  "no instrument above 25%": [
+   0.02857142857142857,
+   true
+  ],
+  "8 years with 15 or more": [
+   0,
+   false
+  ]
+ }
+}
