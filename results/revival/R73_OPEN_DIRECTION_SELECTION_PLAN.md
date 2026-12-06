@@ -137,3 +137,10 @@ Verdict of the search: open for this design.
 | Gas flaring | partly taken; remainder needs blocked or commercial data | closed |
 Two leads go to a data gate. The reserves (forest loss around new mines; climate laws in countries not yet
 evaluated; trade bans; the Mediterranean sulphur step) get prior-work searches only if both gates fail.
+
+## Stage 2 results (data gates)
+### Fuel-price reforms and nitrogen dioxide: closed (2026-12-06)
+* R74, discrete one-month price jumps: 21 usable events against a bar of 25; closed on price data alone.
+* R76, the one redesign (a country's earlier pass-through of oil prices as exposure): fails three of four bars on
+  price data alone (66 importers against 70; reliability 0.43 against 0.6; predicts the 2021–22 response at 0.20
+  against 0.4, F 4.4 against 20). Closed. No satellite file was opened for either.

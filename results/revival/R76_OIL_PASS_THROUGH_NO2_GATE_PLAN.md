@@ -113,3 +113,23 @@ events or one global shock that cannot be separated from the pandemic recovery.
 **The sentence.** Its second half ("left urban nitrogen dioxide Y% higher than…") needs the further assumptions
 that the oil price acts on cities only through the pump price and that the response is the same in countries that
 hold prices and those that do not. If the design is ever run, that half is stated as conditional on them.
+
+## Stage A result (prices and classifications only; `results/revival/r76a_pass_through_exposure.json`; checksum of the exposure file b74f4db5…; 2026-12-06). No satellite data were opened.
+| Bar | Required | Found | |
+|---|---|---|---|
+| A1 importing countries with an exposure | 70 | 66 | not met |
+| A2 reliability across the two halves of the window | 0.6 | 0.43 (importers); 0.24 (all) | not met |
+| A3 not just region and income | residual SD 0.1 or more; R-squared under 0.7 | residual SD 0.12; R-squared 0.67 (importers) | met, narrowly |
+| A4 predicts the 2021–22 response | correlation 0.4 or more; F of 20 or more | correlation 0.20; F 4.4 (0.95 without near-frozen series) | not met |
+
+* 95 countries have both endpoints of the 2016–2018 window; 66 are importers, 27 exporters.
+* The lowest "exposures" among importers are currency collapses, not price policy (Congo, Argentina, Uzbekistan,
+  Turkey): the dollar pump price fell while oil rose.
+* **The design closes.** A country's pass-through in 2016–2018 is not a stable trait: it agrees with itself only
+  weakly across two halves of the same oil-price rise, and it barely predicts what the same country did in
+  2021–22. There is no dependable exposure to multiply the oil price by.
+* **The fuel-price lead closes for this project.** Diagnosis: the question is sound, but in this period public data
+  offer either too few clean discrete reforms (R74: 21 against 25) or one global shock with no stable country
+  trait to sort on (this gate). Neither failure can be repaired from the price file; a third design would be
+  fishing. It would reopen with city-level fuel prices or with a dated register of administered-price decisions.
+* The prior-work search for this redesign, which a usage limit interrupted, is not resumed.

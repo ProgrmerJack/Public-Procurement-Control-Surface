@@ -299,3 +299,13 @@ Rule: an award table is not a selection list; before planning a replication on a
 Tried: updating the lottery summary by hand after each new result (R66, R68).
 Failed: levels from one sample beside differences from another; a cost using the old divisor; sensitivities quoted from plan text with no result file; "no bus to rural priority districts" when 15% of buses went to rural-flagged districts; a plan heading timed after its commit.
 Rule: one generated table on one sample (R69) is the only source for summary numbers, and a line-by-line check against the files precedes any review; the check found 17 items even after the table existed.
+
+## 2026-12-06 — Fuel-price reforms read in satellite nitrogen dioxide: closed on price data before any satellite file was opened
+Tried: R74 (events: a 20% one-month rise in both local and dollar pump prices in a stable series) and R76 (exposure: a country's 2016–2018 pass-through of world oil prices), World Bank fuel price file, 144 countries, 2015–2025.
+Failed: 21 usable gasoline events against 25 (three of them artefacts); pass-through is not a stable trait (split-half 0.43 against 0.6; predicts 2021–22 at 0.20 against 0.4; F 4.4 against 20); 66 importers against 70.
+Rule: before designing on a "policy regime" exposure, test on the exposure data alone that it is reliable across sub-periods and predicts the later shock; and check event counts with the full rule (both currencies, stability) before believing a list of well-known reforms.
+
+## 2026-12-06 — Open direction search, stage 1: three of five leads fell to prior work in one evening
+Tried: thorough prior-work searches on five leads ranked from an unseeded 44-candidate search (ship-fuel sulphur limits, floodplain building, fuel reforms, targets ledger, gas flaring).
+Failed: flaring (company pledges and asset-sale leakage done by two groups with commercial data); floodplain building (same two datasets, October 2026 anonymous deposit, 85 countries); sulphur (2025 satellite paper on coastal cities worldwide).
+Rule: a global measurement that needs only one or two open datasets is made by others within months of the data appearing; search preprints and data deposits, not only journals, before any gate, and prefer questions whose difficulty is in the joining or reading, not in the download.

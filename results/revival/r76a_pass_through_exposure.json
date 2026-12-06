@@ -1,0 +1,800 @@
+{
+ "stage": "A (prices and country classifications only; no satellite or air-quality data opened)",
+ "brent": {
+  "source_file": "CMO-Historical-Data-Monthly.xlsx, sheet 'Monthly Prices', column 'Crude oil, Brent' ($/bbl), file header: 'Updated on January 03, 2025'",
+  "three_month_means_usd": {
+   "feb16": 34.35666666666666,
+   "jun17": 48.81666666666666,
+   "oct18": 74.83333333333333,
+   "jan21": 55.46,
+   "jun22": 113.79
+  },
+  "dlog_full_feb16_oct18": 0.7784673381336078,
+  "dlog_h1_feb16_jun17": 0.3512757042250412,
+  "dlog_h2_jun17_oct18": 0.4271916339085666,
+  "dlog_realised_jan21_jun22": 0.7186926041812853
+ },
+ "endpoints_months_centred": {
+  "feb16": "2016-02",
+  "jun17": "2017-06",
+  "oct18": "2018-10",
+  "jan21": "2021-01",
+  "jun22": "2022-06",
+  "note": "three-month mean of USD prices (arithmetic mean of the three monthly levels, all three must be numeric and positive) centred on the month; log taken of the mean"
+ },
+ "classification": {
+  "income": "World Bank historical analytical classification OGHIST.xlsx ('Country Analytical History'), column for data year 2019 (FY21, FY21, in force July 2020 - June 2021); the FY20 column (data year 2018, July 2019 - June 2020) is used only in the A3 sensitivity",
+  "region": "CURRENT World Bank region from the API country list (wb_class/raw/wb_countries.json). No historical region file was obtained. Under the current list Afghanistan and Pakistan are in 'Middle East, North Africa, Afghanistan & Pakistan'; a sensitivity moves them to South Asia."
+ },
+ "series_choice_rule": "per country: retail gasoline series with a US-dollar counterpart; regular grade if any such series has a numeric USD price in Dec 2015-Dec 2019, else premium; within the grade: most numeric USD months in Dec 2015-Oct 2018, then label containing 'country average', then label containing 'regular', then first sheet row. Non-retail series (ex-refinery, excluding tax, foreigner, fishermen, contraband) are never used. Rule does not use the exposure.",
+ "counts": {
+  "n_countries_with_gasoline_series_in_file": 144,
+  "n_countries_with_a_usable_retail_series": 137,
+  "n_series_used_regular": 80,
+  "n_series_used_premium": 57,
+  "premium_used_for": [
+   "ABW",
+   "AGO",
+   "AUS",
+   "AUT",
+   "BEL",
+   "BGR",
+   "BIH",
+   "BRB",
+   "COL",
+   "CUW",
+   "CYP",
+   "CZE",
+   "DEU",
+   "DNK",
+   "ESP",
+   "EST",
+   "FRA",
+   "GBR",
+   "GRC",
+   "GRD",
+   "GUF",
+   "HRV",
+   "HUN",
+   "IND",
+   "IRL",
+   "ISR",
+   "ITA",
+   "KEN",
+   "KOR",
+   "LBN",
+   "LTU",
+   "LUX",
+   "LVA",
+   "MDV",
+   "MKD",
+   "MLT",
+   "MOZ",
+   "MTQ",
+   "MWI",
+   "MYS",
+   "NAM",
+   "NGA",
+   "NLD",
+   "NOR",
+   "PNG",
+   "POL",
+   "PRT",
+   "PSE",
+   "ROU",
+   "SLE",
+   "SRB",
+   "SVK",
+   "SVN",
+   "SWE",
+   "TTO",
+   "TUR",
+   "URY"
+  ],
+  "n_countries_with_more_than_one_candidate_series": 62,
+  "n_countries_with_both_window_endpoints": 95,
+  "n_countries_with_both_endpoints_if_two_of_three_months_suffice": 96,
+  "countries_with_series_but_missing_an_endpoint": [
+   "ABW",
+   "ARE",
+   "BEN",
+   "BIH",
+   "BRB",
+   "BWA",
+   "CAF",
+   "CAN",
+   "CHN",
+   "CIV",
+   "CPV",
+   "CYM",
+   "ETH",
+   "GHA",
+   "GMB",
+   "GNQ",
+   "GRL",
+   "GUF",
+   "HND",
+   "IRN",
+   "KEN",
+   "LBR",
+   "MDG",
+   "MEX",
+   "MKD",
+   "MLI",
+   "MWI",
+   "NAM",
+   "NPL",
+   "OMN",
+   "PAN",
+   "PHL",
+   "PNG",
+   "PSE",
+   "SRB",
+   "SYR",
+   "TGO",
+   "TZA",
+   "URY",
+   "VEN",
+   "ZAF",
+   "ZWE"
+  ],
+  "n_countries_with_an_exposure_and_a_series_with_endpoint_annotations": 1,
+  "countries_with_annotated_cells_in_any_endpoint_window": [
+   "SEN"
+  ]
+ },
+ "exposure_distribution_all": {
+  "n": 95,
+  "mean": 0.22609219550167534,
+  "sd": 0.3001267080186884,
+  "min": -0.8264916479318563,
+  "max": 0.7740096462303129,
+  "p10": -0.030358839460293878,
+  "p20": 0.0561709940773718,
+  "p30": 0.20454859936866937,
+  "p40": 0.27077577637942574,
+  "p50": 0.2964496392875374,
+  "p60": 0.318068791206355,
+  "p70": 0.3413469445694814,
+  "p80": 0.3874082652049786,
+  "p90": 0.49816291276524316
+ },
+ "exposure_distribution_importers": {
+  "n": 66,
+  "mean": 0.2465295299116283,
+  "sd": 0.2563534431229479,
+  "min": -0.7197979589273404,
+  "max": 0.6402738434586552,
+  "p10": -0.0029004748901911665,
+  "p20": 0.18609437396659437,
+  "p30": 0.2557550737801686,
+  "p40": 0.27890373953273284,
+  "p50": 0.2988627924852233,
+  "p60": 0.3207767939471162,
+  "p70": 0.34010592188290123,
+  "p80": 0.3847892293728029,
+  "p90": 0.46286885377278864
+ },
+ "exposure_distribution_exporters": {
+  "n": 27,
+  "mean": 0.16299966091247492,
+  "sd": 0.3903765569581715,
+  "min": -0.8264916479318563,
+  "max": 0.7740096462303129,
+  "p10": -0.3049686061098127,
+  "p20": 0.0,
+  "p30": 0.05542797090158727,
+  "p40": 0.15233499649852422,
+  "p50": 0.23217635509118328,
+  "p60": 0.28698807958372363,
+  "p70": 0.32796619274083827,
+  "p80": 0.3785388636398301,
+  "p90": 0.6064787439215686
+ },
+ "coarse_exposure": {
+  "definition": "share of consecutive-month pairs, Dec 2015-Dec 2019, with both local-currency prices present, whose values are exactly equal",
+  "n_countries_with_coarse_among_those_with_exposure": 95,
+  "n_countries_coarse_ge_half_among_those_with_exposure": 30,
+  "n_countries_with_coarse_all_series_used": 137,
+  "n_countries_coarse_ge_half_all_series_used": 45,
+  "n_importers_coarse_ge_half": 13,
+  "distribution_all_with_exposure": {
+   "n": 95,
+   "mean": 0.2996548900002087,
+   "sd": 0.39979074913117063,
+   "min": 0.0,
+   "max": 1.0,
+   "p10": 0.0,
+   "p20": 0.0,
+   "p30": 0.0,
+   "p40": 0.0,
+   "p50": 0.020833333333333332,
+   "p60": 0.09166666666666663,
+   "p70": 0.5296985815602837,
+   "p80": 0.875,
+   "p90": 0.970567375886525
+  },
+  "n_pairs_distribution_all_with_exposure": {
+   "n": 95,
+   "mean": 47.73684210526316,
+   "sd": 1.093603513626761,
+   "min": 40.0,
+   "max": 48.0,
+   "p10": 47.4,
+   "p20": 48.0,
+   "p30": 48.0,
+   "p40": 48.0,
+   "p50": 48.0,
+   "p60": 48.0,
+   "p70": 48.0,
+   "p80": 48.0,
+   "p90": 48.0
+  },
+  "n_with_fewer_than_36_pairs": 0
+ },
+ "importer_classification": {
+  "rule": "exporter if mean of available years 2015-2019 of TX.VAL.FUEL.ZS.UN >= 20; importer if the indicator exists and is below 20; no indicator = left out of main sample",
+  "among_all_countries_with_gasoline_series": {
+   "exporters": 34,
+   "importers": 101,
+   "without_indicator": 9
+  },
+  "among_countries_with_an_exposure": {
+   "exporters": 27,
+   "importers": 66,
+   "without_indicator": 2
+  },
+  "exporters_with_exposure": [
+   "AGO",
+   "AUS",
+   "AZE",
+   "BHR",
+   "BOL",
+   "CMR",
+   "COG",
+   "COL",
+   "CYP",
+   "DZA",
+   "ECU",
+   "EGY",
+   "GAB",
+   "GRC",
+   "IDN",
+   "IRQ",
+   "MLT",
+   "MMR",
+   "MNG",
+   "MOZ",
+   "NER",
+   "NGA",
+   "NOR",
+   "QAT",
+   "RUS",
+   "SAU",
+   "TTO"
+  ],
+  "without_indicator_with_exposure": [
+   "CUW",
+   "MTQ"
+  ],
+  "without_indicator_all": [
+   "CUW",
+   "CYM",
+   "GNQ",
+   "GUF",
+   "MTQ",
+   "SRB",
+   "SYR",
+   "VEN",
+   "VUT"
+  ]
+ },
+ "sensitivity_other_series_for_countries_missing_an_endpoint": {
+  "note": "not the specified rule; first sheet-row series with both endpoints; not used anywhere else",
+  "n_countries": 2,
+  "n_of_them_importers": 0,
+  "importers_with_exposure_if_added": 66,
+  "list": [
+   {
+    "iso3": "ARE",
+    "series": "UAE (Special 95)",
+    "grade": "premium",
+    "exposure": 0.64,
+    "exporter": 1
+   },
+   {
+    "iso3": "IRN",
+    "series": "Iran",
+    "grade": "premium",
+    "exposure": -0.321,
+    "exporter": 1
+   }
+  ]
+ },
+ "A1": {
+  "n_importers_with_exposure": 66,
+  "threshold": 70,
+  "met": false
+ },
+ "A2": {
+  "all": {
+   "n": 94,
+   "pearson": 0.23745254526370757,
+   "spearman": 0.3483787767133383,
+   "exp_h1_dist": {
+    "n": 94,
+    "mean": 0.21082624506874703,
+    "sd": 0.4323776491770596,
+    "min": -1.3247601899982018,
+    "max": 1.2631634480963059,
+    "p10": -0.17212965326882942,
+    "p20": -0.014210881195260181,
+    "p30": 0.06210108222723019,
+    "p40": 0.2657711881498959,
+    "p50": 0.3040695283092002,
+    "p60": 0.3425487620362757,
+    "p70": 0.37304845538629994,
+    "p80": 0.45470415059495184,
+    "p90": 0.5994674553079585
+   },
+   "exp_h2_dist": {
+    "n": 94,
+    "mean": 0.23674977872760083,
+    "sd": 0.3430212831083473,
+    "min": -1.3669760848798032,
+    "max": 1.6077575496567171,
+    "p10": -0.03214486687014277,
+    "p20": 0.1284186333908136,
+    "p30": 0.20782775878107645,
+    "p40": 0.23961445339457998,
+    "p50": 0.2683458360806351,
+    "p60": 0.299172423915805,
+    "p70": 0.3466666848149664,
+    "p80": 0.39784346631999945,
+    "p90": 0.47407750246842006
+   },
+   "met_pearson": false,
+   "met_spearman": false
+  },
+  "importers": {
+   "n": 65,
+   "pearson": 0.42770885924265906,
+   "spearman": 0.4039772727272727,
+   "exp_h1_dist": {
+    "n": 65,
+    "mean": 0.2498701958258635,
+    "sd": 0.37681842066249566,
+    "min": -1.3247601899982018,
+    "max": 1.2631634480963059,
+    "p10": -0.16244110943321347,
+    "p20": 0.02144580548305083,
+    "p30": 0.21506108029376086,
+    "p40": 0.2939911948855175,
+    "p50": 0.3287542377800516,
+    "p60": 0.35006433473001153,
+    "p70": 0.3826136908531131,
+    "p80": 0.45060210356971714,
+    "p90": 0.5719636167884969
+   },
+   "exp_h2_dist": {
+    "n": 65,
+    "mean": 0.24161436199092906,
+    "sd": 0.24546484376996,
+    "min": -0.9715443272352682,
+    "max": 0.5320439725466634,
+    "p10": 0.02509497378868405,
+    "p20": 0.19947960394366657,
+    "p30": 0.23509347969851682,
+    "p40": 0.25653795101391874,
+    "p50": 0.28377720637699744,
+    "p60": 0.3149589326573748,
+    "p70": 0.3447694781090822,
+    "p80": 0.38928023149123553,
+    "p90": 0.45231360059890724
+   },
+   "met_pearson": false,
+   "met_spearman": false
+  },
+  "threshold": 0.6
+ },
+ "A3": {
+  "all": {
+   "n": 92,
+   "n_columns_incl_intercept": 12,
+   "rank": 12,
+   "r2": 0.45181227438015503,
+   "adj_r2": 0.3764364621074263,
+   "resid_sd_df_adjusted": 0.21359091750111636,
+   "resid_sd_rss_over_n": 0.19917455756625121,
+   "tss_sd": 0.2704845261546798,
+   "n_region_levels": 7,
+   "n_income_levels": 4,
+   "n_with_exposure_but_dropped_for_missing_region_income_fx_or_cpi": 3,
+   "dropped_iso3": [
+    "ARG",
+    "COD",
+    "MTQ"
+   ],
+   "resid_sd_ge_0_1": true,
+   "r2_ge_0_7_design_closes": false
+  },
+  "importers": {
+   "n": 64,
+   "n_columns_incl_intercept": 12,
+   "rank": 12,
+   "r2": 0.6689849065955447,
+   "adj_r2": 0.598962482990756,
+   "resid_sd_df_adjusted": 0.1227069194259964,
+   "resid_sd_rss_over_n": 0.11060652246116456,
+   "tss_sd": 0.19376554395489412,
+   "n_region_levels": 7,
+   "n_income_levels": 4,
+   "n_with_exposure_but_dropped_for_missing_region_income_fx_or_cpi": 2,
+   "dropped_iso3": [
+    "ARG",
+    "COD"
+   ],
+   "resid_sd_ge_0_1": true,
+   "r2_ge_0_7_design_closes": false
+  },
+  "bar_resid_sd": 0.1,
+  "closing_r2": 0.7,
+  "sensitivity_income_FY20_column": {
+   "all": {
+    "n": 92,
+    "n_columns_incl_intercept": 12,
+    "rank": 12,
+    "r2": 0.44705314592396694,
+    "adj_r2": 0.37102295348851233,
+    "resid_sd_df_adjusted": 0.21451606583403232,
+    "resid_sd_rss_over_n": 0.20003726283503084,
+    "tss_sd": 0.2704845261546798,
+    "n_region_levels": 7,
+    "n_income_levels": 4,
+    "n_with_exposure_but_dropped_for_missing_region_income_fx_or_cpi": 3,
+    "dropped_iso3": [
+     "ARG",
+     "COD",
+     "MTQ"
+    ]
+   },
+   "importers": {
+    "n": 64,
+    "n_columns_incl_intercept": 12,
+    "rank": 12,
+    "r2": 0.6626061501517511,
+    "adj_r2": 0.5912343742223137,
+    "resid_sd_df_adjusted": 0.12388357673046503,
+    "resid_sd_rss_over_n": 0.11166714702239229,
+    "tss_sd": 0.19376554395489412,
+    "n_region_levels": 7,
+    "n_income_levels": 4,
+    "n_with_exposure_but_dropped_for_missing_region_income_fx_or_cpi": 2,
+    "dropped_iso3": [
+     "ARG",
+     "COD"
+    ]
+   }
+  },
+  "sensitivity_afghanistan_pakistan_in_south_asia": {
+   "all": {
+    "n": 92,
+    "n_columns_incl_intercept": 12,
+    "rank": 12,
+    "r2": 0.4442532024324086,
+    "adj_r2": 0.36783801776686487,
+    "resid_sd_df_adjusted": 0.21505849990746173,
+    "resid_sd_rss_over_n": 0.20054308521665712,
+    "tss_sd": 0.2704845261546798,
+    "n_region_levels": 7,
+    "n_income_levels": 4,
+    "n_with_exposure_but_dropped_for_missing_region_income_fx_or_cpi": 3,
+    "dropped_iso3": [
+     "ARG",
+     "COD",
+     "MTQ"
+    ]
+   },
+   "importers": {
+    "n": 64,
+    "n_columns_incl_intercept": 12,
+    "rank": 12,
+    "r2": 0.6490683108846784,
+    "adj_r2": 0.5748327612641296,
+    "resid_sd_df_adjusted": 0.12634453115581468,
+    "resid_sd_rss_over_n": 0.11388542136418683,
+    "tss_sd": 0.19376554395489412,
+    "n_region_levels": 7,
+    "n_income_levels": 4,
+    "n_with_exposure_but_dropped_for_missing_region_income_fx_or_cpi": 2,
+    "dropped_iso3": [
+     "ARG",
+     "COD"
+    ]
+   }
+  }
+ },
+ "A4": {
+  "correlation_all": {
+   "n": 90,
+   "pearson": 0.2183026136736834,
+   "spearman": 0.2909753919248908,
+   "realised_dist": {
+    "n": 90,
+    "mean": 0.4366704019925942,
+    "sd": 0.5120853930593915,
+    "min": -0.21047466830754702,
+    "max": 4.3294640020716795,
+    "p10": -0.01072585931620665,
+    "p20": 0.10576251776837946,
+    "p30": 0.29108810941247737,
+    "p40": 0.3698715366291095,
+    "p50": 0.4095926552290936,
+    "p60": 0.4989061695905389,
+    "p70": 0.5608286493354592,
+    "p80": 0.598341025687095,
+    "p90": 0.7709584316843863
+   },
+   "met_pearson": false,
+   "met_spearman": false
+  },
+  "correlation_importers": {
+   "n": 63,
+   "pearson": 0.1980734381714218,
+   "spearman": 0.3091877880184332,
+   "realised_dist": {
+    "n": 63,
+    "mean": 0.5118597914186107,
+    "sd": 0.5504039216583895,
+    "min": -0.2104719321918755,
+    "max": 4.3294640020716795,
+    "p10": 0.10840870154078053,
+    "p20": 0.28190403372327116,
+    "p30": 0.3322688375146449,
+    "p40": 0.38409886098623247,
+    "p50": 0.4622408936440455,
+    "p60": 0.5287188712014506,
+    "p70": 0.5741097716928528,
+    "p80": 0.6495957827444615,
+    "p90": 0.827225177886589
+   },
+   "met_pearson": false,
+   "met_spearman": false
+  },
+  "regression_dlog_usd_pump_price_jan21_jun22_on_exposure": {
+   "importers": {
+    "n": 63,
+    "k": 11,
+    "coef_exposure": 0.3443965689744447,
+    "se_hc1": 0.16415697493455744,
+    "F_hc1": 4.4014822175131325,
+    "se_hc3": 0.21503673860743358,
+    "F_hc3": 2.5650291390349174,
+    "max_leverage": 1.0,
+    "n_leverage_ge_0_99": 1,
+    "collinear_dummies_dropped": [],
+    "n_dropped_for_six_or_fewer_nonzero_changes": 0,
+    "F_ge_20_hc1": false,
+    "F_ge_20_hc3": false
+   },
+   "all": {
+    "n": 89,
+    "k": 11,
+    "coef_exposure": 0.2579482242939931,
+    "se_hc1": 0.12241755131156615,
+    "F_hc1": 4.439946211169799,
+    "se_hc3": 0.13828054952101246,
+    "F_hc3": 3.47970872115404,
+    "max_leverage": 1.0,
+    "n_leverage_ge_0_99": 1,
+    "collinear_dummies_dropped": [],
+    "n_dropped_for_six_or_fewer_nonzero_changes": 0,
+    "F_ge_20_hc1": false,
+    "F_ge_20_hc3": false
+   },
+   "importers_dropping_six_or_fewer_nonzero_changes": {
+    "n": 57,
+    "k": 10,
+    "coef_exposure": 0.2496254930435138,
+    "se_hc1": 0.25544940515371456,
+    "F_hc1": 0.9549223978831156,
+    "se_hc3": 0.34099198736403535,
+    "F_hc3": 0.5359071152667543,
+    "max_leverage": 1.0000000000000002,
+    "n_leverage_ge_0_99": 1,
+    "collinear_dummies_dropped": [],
+    "n_dropped_for_six_or_fewer_nonzero_changes": 6,
+    "F_ge_20_hc1": false,
+    "F_ge_20_hc3": false
+   },
+   "all_dropping_six_or_fewer_nonzero_changes": {
+    "n": 71,
+    "k": 11,
+    "coef_exposure": 0.26844801041279603,
+    "se_hc1": 0.13809679848711612,
+    "F_hc1": 3.7787934885253622,
+    "se_hc3": 0.16733913968769892,
+    "F_hc3": 2.573506771643673,
+    "max_leverage": 1.0,
+    "n_leverage_ge_0_99": 2,
+    "collinear_dummies_dropped": [],
+    "n_dropped_for_six_or_fewer_nonzero_changes": 18,
+    "F_ge_20_hc1": false,
+    "F_ge_20_hc3": false
+   }
+  },
+  "n_with_six_or_fewer_nonzero_changes_among_exposure_countries": 20,
+  "n_with_six_or_fewer_nonzero_changes_among_importers": 7,
+  "thresholds": {
+   "correlation": 0.4,
+   "F": 20
+  }
+ },
+ "face_validity_importers": {
+  "lowest_10": [
+   {
+    "country": "Congo, Dem. Rep.",
+    "iso3": "COD",
+    "series": "DRC (Western Region where Kinshasha is located)",
+    "exposure": -0.72,
+    "coarse": 1.0,
+    "dlog_usd_price": -0.56
+   },
+   {
+    "country": "Argentina",
+    "iso3": "ARG",
+    "series": "Argentina (Nafta (super) between 92 and 95 Ron)",
+    "exposure": -0.71,
+    "coarse": 0.0,
+    "dlog_usd_price": -0.553
+   },
+   {
+    "country": "Uzbekistan",
+    "iso3": "UZB",
+    "series": "Uzbekistan (AI-80)",
+    "exposure": -0.559,
+    "coarse": 0.915,
+    "dlog_usd_price": -0.435
+   },
+   {
+    "country": "Turkey",
+    "iso3": "TUR",
+    "series": "Turkey (95 Unleaded Gasoline) - Ankara",
+    "exposure": -0.242,
+    "coarse": 0.021,
+    "dlog_usd_price": -0.188
+   },
+   {
+    "country": "Bangladesh",
+    "iso3": "BGD",
+    "series": "Bangladesh (Gasoline)",
+    "exposure": -0.088,
+    "coarse": 1.0,
+    "dlog_usd_price": -0.069
+   },
+   {
+    "country": "Mauritania",
+    "iso3": "MRT",
+    "series": "Mauritania",
+    "exposure": -0.044,
+    "coarse": 0.979,
+    "dlog_usd_price": -0.034
+   },
+   {
+    "country": "Peru",
+    "iso3": "PER",
+    "series": "Peru (90 Plus) - Lima - 2024 onwards \"Gasoline Regular\"",
+    "exposure": -0.01,
+    "coarse": 0.0,
+    "dlog_usd_price": -0.008
+   },
+   {
+    "country": "Burkina Faso",
+    "iso3": "BFA",
+    "series": "Burkina Faso",
+    "exposure": 0.005,
+    "coarse": 0.917,
+    "dlog_usd_price": 0.004
+   },
+   {
+    "country": "Senegal",
+    "iso3": "SEN",
+    "series": "Senegal (regular gasoline)",
+    "exposure": 0.018,
+    "coarse": 0.958,
+    "dlog_usd_price": 0.014
+   },
+   {
+    "country": "Sierra Leone",
+    "iso3": "SLE",
+    "series": "Sierra Leone",
+    "exposure": 0.043,
+    "coarse": 0.915,
+    "dlog_usd_price": 0.033
+   }
+  ],
+  "highest_10": [
+   {
+    "country": "Lesotho",
+    "iso3": "LSO",
+    "series": "Lesotho (93)",
+    "exposure": 0.64,
+    "coarse": 0.083,
+    "dlog_usd_price": 0.498
+   },
+   {
+    "country": "Jordan",
+    "iso3": "JOR",
+    "series": "Jordan (Gasoline 90)",
+    "exposure": 0.609,
+    "coarse": 0.271,
+    "dlog_usd_price": 0.474
+   },
+   {
+    "country": "Ukraine",
+    "iso3": "UKR",
+    "series": "Ukraine (A-92)",
+    "exposure": 0.549,
+    "coarse": 0.0,
+    "dlog_usd_price": 0.427
+   },
+   {
+    "country": "United States",
+    "iso3": "USA",
+    "series": "USA (Regular Gasoline Octane 87 RON91) - Country Average",
+    "exposure": 0.519,
+    "coarse": 0.021,
+    "dlog_usd_price": 0.404
+   },
+   {
+    "country": "El Salvador",
+    "iso3": "SLV",
+    "series": "El Salvador (Regular Gasoline) - Central Region (where capital is located)",
+    "exposure": 0.5,
+    "coarse": 0.0,
+    "dlog_usd_price": 0.389
+   },
+   {
+    "country": "Jamaica",
+    "iso3": "JAM",
+    "series": "Jamaica (Gasoline 87)",
+    "exposure": 0.495,
+    "coarse": 0.0,
+    "dlog_usd_price": 0.386
+   },
+   {
+    "country": "Thailand",
+    "iso3": "THA",
+    "series": "Thailand (Gasohol 91 mix of gasoline and ethanol with 91 referring to the octane rating) - Table 9 Retail Price",
+    "exposure": 0.465,
+    "coarse": 0.0,
+    "dlog_usd_price": 0.362
+   },
+   {
+    "country": "Zambia",
+    "iso3": "ZMB",
+    "series": "Zambia",
+    "exposure": 0.461,
+    "coarse": 0.833,
+    "dlog_usd_price": 0.359
+   },
+   {
+    "country": "Estonia",
+    "iso3": "EST",
+    "series": "Estonia",
+    "exposure": 0.457,
+    "coarse": 0.0,
+    "dlog_usd_price": 0.356
+   },
+   {
+    "country": "Kyrgyz Republic",
+    "iso3": "KGZ",
+    "series": "Kyrgyz Republic (Gasoline 80) - Country Average",
+    "exposure": 0.456,
+    "coarse": 0.042,
+    "dlog_usd_price": 0.355
+   }
+  ]
+ },
+ "sha256_exposure_by_country_csv": "b74f4db5244229afaedbefd05f244de9dc32c043b707c9a74fa7fa2e928f4603"
+}
