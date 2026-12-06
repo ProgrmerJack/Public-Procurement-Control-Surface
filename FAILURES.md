@@ -324,3 +324,8 @@ Rule: verify that a register's export works by plain request, and read its field
 Tried: R78; WTO quantitative-restrictions register, 2,420 restrictions from 62 members, rules fixed before counting, counted directly.
 Failed: 345 environmental prohibitions in all, but most carry a notification-period start, not an entry-into-force date; 35 have a real date in 2010–2020, from 16 actors; only 62 members notify at all.
 Rule: a register of measures "in force" is not a register of when they began; check the date field's frequency table for notification-period artefacts before designing an event study on it.
+
+## 2026-12-06 — How binding is climate law? Statute-level sample design stopped at review, before the main sample
+Tried: R79 pilot (30 random laws from the reference database, two blind coders, six layers) and R80 (revised codebook, frozen main sample of 270); a second analyst reviewed R80 before any main-sample law was opened.
+Failed: the pilot's "quantified" cases were two blending shares and two tax rates, no emission duty; a third of laws delegate their numbers to regulations, so the headline was built into the unit; two bars could not fail; raw agreement is uninformative when positives are one in six; coders are same-family models.
+Rule: before coding legal texts, ask whether the property lives in the unit sampled (a statute) or in the system (statute plus regulations); size the double-coded set by the rarest code; and price the idea only after a reviewer has applied the codebook to the pilot's hard cases.

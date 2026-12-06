@@ -102,3 +102,47 @@ Numbers that sit in delegated regulations are outside the texts read ("number de
 amendments after the linked text are not followed; whether a law is in force is taken from the index; the two
 coders are language models, and no human coder is available, so agreement overstates human agreement; the frame
 is one database's definition of a climate law.
+
+## Review by a second analyst before batch 1 (2026-12-06), and my decision: the design stops here. No main-sample law was opened.
+**The reviewer's verdict, as given:** "even if batch 1 passes, a careful referee would not accept it as a
+measurement. The headline would rest on 4 to 5 yes cases per 30, a definition that decides the result (taxes,
+blending and delegation), and same-model coders. It would pass as a transparent, descriptive taxonomy of statutory
+numbers."
+
+**What it showed, checked against the pilot files:**
+* Under the revised rules the pilot's quantified cases are 4 of 28, and they are two fuel-blending shares and two
+  tax or levy rates. **None is an emission cap, an emission-reduction duty, or a product or building standard.**
+  A tax rate binds no one to a quantity. A reader would not take "obliges a party to meet a number" to mean these.
+* About 10 of 28 pilot laws leave their numbers to later orders or regulations. Primary legislation normally works
+  that way. So "few laws state a number in the statute" is partly a fact about how law is drafted, not about
+  whether anyone is bound: the definition builds the headline in.
+* The rules still leave a choice on the case that matters most for framework laws: whether "the State shall cut
+  emissions by 40%" is a quantified duty on an identifiable party or a general duty of the state.
+* Two of my bars could not fail: with "cannot tell" banned for doubt, the codability bar is met by construction,
+  and the low-confidence cap depends on coders choosing to flag.
+* With about one "yes" in six, 85% raw agreement is reached by two coders who answer "no" throughout. An
+  informative test needs at least 15 positives in the double-coded set, which a random 30 will almost never give.
+* A machine search for "obligation verbs" is not workable across thirty languages, several without word
+  boundaries, and "all hits read" in a 273-page act is a statement, not evidence.
+* The emissions weighting is ill-defined for the European Union, for non-states and for sampled countries, and it
+  is not "emissions covered".
+* The consequence layer (19 of 28) is inflated by review and reporting clauses.
+
+**Why I stop instead of patching.** Each defect could be patched, and the reviewer supplied the patches. But the
+central one cannot: whether anyone is bound to a number is a property of a country's statute together with its
+delegated regulations, not of one database entry, and the two coders are language models with no human check. A
+country-level census that follows delegation would be the valid design. For emission targets that is close to
+what the database's own institute has already published for framework laws (over 30 with legally binding targets;
+accountability coded for 43), and it would need legal expertise to be believed.
+
+**Diagnosis.** The question is sound and open at scale. The law-level statute-text design cannot answer it to the
+standard of a measurement; it can yield a descriptive taxonomy. That would suit a data journal, not this target.
+**My earlier estimate (25–35% as an Article if the pilot held) was too high.** After this review I would put a
+taxonomy at about 10% as an Article here.
+
+**Cost and what it bought.** About 1.3 million tokens (search, two coders, review). It ended a line that would
+have cost 7 to 8 million before the same objection arrived.
+
+**Kept from the pilot:** the observation that the counted "climate laws" in a random 30 include a constitution, an
+awareness-day law, a state company's articles and a single project's authorisation, and that none of 28 obliges
+anyone to an emission level in the statute itself. With 28 laws these are illustrations, not estimates.
