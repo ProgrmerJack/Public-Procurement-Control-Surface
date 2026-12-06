@@ -119,6 +119,32 @@ applicant quantities. Not an estimate of health effects.
     below zero for another) and it leaves out exposure on the bus, which it says matters most in rural areas;
     districts would apply differently under another rule.
 
+## Second round: the 2023 lottery (added 2026-12-06; `results/revival/R81_LOTTERY_2023_AS_DRAWN_PLAN.md`, `R82_LOTTERY_2023_ESTIMATION_PLAN.md`, `r82_lottery_2023.json`; re-created independently)
+* **Selection as drawn** was rebuilt from the agency's 49 state news releases of May 2024: 533 announced districts
+  against the agency's "approximately 530"; 514 matched to a district ID.
+* **Comparison:** districts on the agency's September 2023 priority list, selected against waitlisted, within state
+  and electric-only application, excluding holders of a 2022 award: 109 selected, 145 waitlisted, 32 states.
+  Balanced at the draw (joint randomisation p = 0.48).
+* **Result (intention to treat):**
+
+  | Reading | Selected | Waitlisted | Difference |
+  |---|---|---|---|
+  | Adoption data alone, delivered since the draw | 7 of 109 (6.4%) | 5 of 145 (3.4%) | 4.0 points (SE 3.7) |
+  | Adoption data or agency close-out | 40 of 109 (36.7%) | 8 of 145 (5.5%) | **31.0 points (SE 5.1)**; randomisation p = 0.0005 |
+  | Agency table only, closed out | 36 of 108 (33.3%) | 4 of 141 (2.8%) | 30.4 points (SE 4.6) |
+
+* The adoption data record later-round deliveries late (40 districts closed out by the agency, 7 recorded), which
+  is why two readings were fixed in advance.
+* **Process, not a lottery contrast:** 57% of selected priority districts are funded or closed out; 23% are no
+  longer in the agency's table (41% of standard-rate districts), against 11% in the 2022 round.
+* **Not claimed:** any effect of the lower subsidy rate (the standard-rate waitlist is 68 districts, half of them in
+  one state); a pooled estimate; that 31 and 76 points are the same quantity at the same horizon. The 2023 round
+  ran through the programme's disruption in 2025.
+* Caveats: selected applications were screened after the draw and waitlisted ones were not; 8 waitlisted districts
+  in the sample were selected later and stay in the comparison arm; 38 selected priority districts were left out
+  because their application type cannot be read from the release; four states have no release; the waitlist was
+  recovered from a public web archive after the agency removed it.
+
 ## What is and is not claimed
 * Claimed: the causal effect of winning the 2022 draw on electric buses delivered, relative to losing it while
   later federal rounds stayed open; who left the programme; federal awards per additional bus.
@@ -136,8 +162,8 @@ applicant quantities. Not an estimate of health effects.
 * **Applications on neither list:** about 63 of roughly 2,000; if all were bus-less winners the effect is about 64
   (earlier sample).
 * These could compound; no floor is claimed.
-* **One round.** The 2023 lottery cannot be analysed as drawn: the agency's table lists current awards only and a
-  quarter of the districts selected in 2023 are no longer in it.
+* **Two rounds, of unequal weight.** The 2023 round was rebuilt as drawn from state releases and estimated for
+  priority districts (see the section above); its sample is a third of the 2022 one and its horizon shorter.
 * **No measured consequence.** District absenteeism is published only to 2022–23; test scores cannot detect an
   effect of the expected size (`R55_SCHOOL_BUS_DOWNSTREAM_PLAN.md`).
 * **Scope.** One country, one programme, one vehicle type. All sources public; no confidential data.

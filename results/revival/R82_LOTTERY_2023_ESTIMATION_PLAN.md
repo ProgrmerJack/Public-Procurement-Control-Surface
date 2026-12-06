@@ -174,3 +174,19 @@ arms).
 * Caveats fixed in advance and now applying: selected applications were screened after the draw and waitlisted
   ones were not; later selections stay in the comparison arm; 38 selected priority districts were left out for
   unknown application type; four states have no release.
+
+## Independent re-creation (second analyst, own code, 2026-12-06)
+* Seen beforehand: the plan and amendment, the result section's heading line (file names and checksum), no numbers.
+* **Reproduces.** Same funnel (176 selected and 206 waitlisted priority districts after the four states; 153 and 188
+  after 2022 award holders; 109 and 145 in strata with both arms, 32 strata). Reading 1a: 7 of 109 against 5 of 145,
+  difference 0.0399 (SE 0.0368). Reading 1b: 40 of 109 against 8 of 145, difference 0.3099 (SE 0.0506),
+  randomisation p 0.0005. Sensitivities and process measures identical. Randomisation p-values within 0.011
+  except the balance test (0.455 against 0.482, permutation noise).
+* **One choice the plan left open:** which printed amounts count as "electric". The recorded run accepts multiples
+  of the large-bus rate only; accepting the smaller electric bus rate as well adds 4 selected districts and gives
+  +30.3 points on reading 1b. The conclusion does not depend on it.
+* **Extra check, agency table only (no adoption data):** closed out with an electric bus, 36 of 108 (33.3%) against
+  4 of 141 (2.8%); difference 30.4 points (SE 4.6).
+* Of the 5 waitlisted districts with a delivered bus on reading 1a, 4 have no 2023 project in the table: their
+  buses came from elsewhere.
+* Not computed by either analyst: clustering by applicant.

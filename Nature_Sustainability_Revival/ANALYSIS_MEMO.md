@@ -1403,3 +1403,19 @@ Record: `results/revival/R68_AWARD_RECORDS_PLAN.md`, `r69_main_table.md`, `R70_A
   Article 12–18%, Analysis 30–35%, Nature Communications about 30%.
 * **Next, in its order:** rebuild the 2023 as-drawn selection list (plan first); a power check on district
   transport spending; then the paper.
+
+### R81–R82: the 2023 lottery round, rebuilt and estimated (2026-12-06)
+* The 2023 selection as drawn was rebuilt from 49 live state news releases (533 announced against "approximately
+  530"; 514 matched after a pre-specified extension of the name rules). Two of my count bars (150 announced in the
+  priority tier; 95% of table districts found in a release) missed by small margins and are recorded as failed;
+  they were unanchored and the plan had not been reviewed. A new design (R82) set its bar on precision and was
+  reviewed before any outcome.
+* The review removed the partial-subsidy comparison (the standard-rate waitlist is 68 districts, half in New York)
+  and fixed the group rule on the agency's pre-draw priority list.
+* **Result, priority group, intention to treat (109 selected, 145 waitlisted, 32 states; balanced, p = 0.48):**
+  adoption data or agency close-out 36.7% against 5.5%, **+31.0 points (SE 5.1)**; adoption data alone +4.0 (3.7);
+  agency table only +30.4 (4.6). Re-created independently with own code; identical.
+* 23% of selected priority districts and 41% of standard-rate districts are no longer in the agency's table,
+  against 11% in 2022.
+* The lottery paper now has two rounds: money is additional in both; delivery under the same programme was far
+  weaker a year later. Still no measured consequence.
