@@ -152,3 +152,20 @@ would be a paper on renewable and emission targets, where one group holds better
 None of the five leads passed both stages. Three fell to prior work, two to data gates. Total cost of the five
 closures: five searches, one price file, ten small source downloads; no satellite data, no estimates.
 As fixed above, the reserve list is opened next, prior work first.
+
+## Reserve list: which two go to a prior-work search, and why (written 2026-12-06 before either search)
+What the five closures taught, used here as selection criteria in addition to those fixed above:
+* a measurement that needs one or two open downloads is made by others within months, so prefer work whose
+  difficulty is in joining several registers or in a design, not in obtaining a file;
+* an exposure or event definition must be testable on its own data before any outcome is opened;
+* a lead whose natural owner is the group that built its key dataset is weak for us.
+
+| Reserve candidate | Decision | Reason |
+|---|---|---|
+| Do legislated trade bans bite? (bans on environmentally harmful goods against partner-reported trade) | **search** | Global; the outcome is independent of the banning country's own reports; the work is in joining several registers to trade data; this journal published a narrower version for 46 chemicals in 2023, so the question is one its editors accept |
+| Ships' response to the EU carbon price from 2024 (about 12,000 ships; each ship's earlier share of voyages inside Europe as exposure; diversion of port calls) | **search** | Many units, a dated and contested policy, an exposure fixed before the policy, public ship-level reports and daily port-call data; the agency's own report says "no major evasion", which is a claim to test |
+| Forest loss around new mines | not searched | The report already records two 2026 papers on it and the dataset's authors as the obvious team |
+| Climate laws in countries not yet evaluated | not searched | The outcome is modelled inventory data, weakest where the new countries are; the teams behind the 41- and 43-country studies are the natural owners |
+| Tree-planting credits against observed trees | not searched | Project boundaries are not downloadable |
+| Mediterranean sulphur step | held | Already searched: clean but one sea basin, three groups positioned |
+If both of the searched candidates fall, I stop and report to the author before opening anything further.
