@@ -1,0 +1,792 @@
+id,state,arm,group,application_type,stratum,in_priority_group_contrast,printed_dollars,buses,buses_basis,enrol,log_enrol,pov_rate,locale,loc_suburb,loc_town,loc_rural,applied_2022,delivered_by_2023q4
+0100750,AL,selected,priority,electric_only,AL|elec,1,1035000,3,awarded (printed in release),1826,7.509883061,0.2309670782,42,0,0,1,1,0
+0101560,AL,selected,priority,electric_only,AL|elec,1,1380000,4,awarded (printed in release),3498,8.159946656,0.1861022364,32,0,1,0,1,1
+0101890,AL,selected,priority,electric_only,AL|elec,1,690000,2,awarded (printed in release),2599,7.862882035,0.186888454,32,0,1,0,0,0
+0101980,AL,selected,priority,electric_only,AL|elec,1,1725000,5,awarded (printed in release),970,6.877296071,0.3879781421,32,0,1,0,0,0
+0102430,AL,selected,priority,electric_only,AL|elec,1,690000,2,awarded (printed in release),27396,10.2181523,0.2567907375,12,0,0,0,0,0
+0102970,AL,selected,priority,electric_only,AL|elec,1,1725000,5,awarded (printed in release),2479,7.815610532,0.4316903738,32,0,1,0,0,0
+0402430,AZ,selected,priority,unknown,AZ|unknown,0,1765000,5,awarded (printed in release),5308,8.576970395,0.2649889713,11,0,0,0,1,0
+0404010,AZ,selected,priority,electric_only,AZ|elec,1,690000,2,awarded (printed in release),463,6.137727054,0.3004807692,42,0,0,1,1,0
+0500019,AR,selected,priority,unknown,AR|unknown,0,365000,,awarded (printed in release),3485,8.156223323,0.1519635743,41,0,0,1,0,0
+0509000,AR,selected,priority,electric_only,AR|elec,1,8625000,,awarded (printed in release),22054,10.00124927,0.2126338973,12,0,0,0,1,0
+0600067,CA,selected,priority,electric_only,CA|elec,1,345000,1,awarded (printed in release),1569,7.358193753,0.1986394558,42,0,0,1,0,0
+0600069,CA,selected,priority,electric_only,CA|elec,1,1380000,4,awarded (printed in release),3826,8.24957515,0.08064884624,41,0,0,1,1,1
+0603690,CA,selected,priority,electric_only,CA|elec,1,1035000,3,awarded (printed in release),10738,9.281544131,0.1791003651,21,1,0,0,1,1
+0606810,CA,selected,priority,electric_only,CA|elec,1,1035000,3,awarded (printed in release),14799,9.60231489,0.1926350158,21,1,0,0,1,1
+0607920,CA,selected,priority,unknown,CA|unknown,0,2690000,10,awarded (printed in release),5936,8.688790785,0.1680176007,21,1,0,0,0,0
+0609665,CA,selected,priority,electric_only,CA|elec,1,345000,1,awarded (printed in release),124,4.820281566,0.1379310345,43,0,0,1,0,0
+0611760,CA,selected,priority,electric_only,CA|elec,1,1035000,3,awarded (printed in release),1445,7.275864601,0.283062645,31,0,1,0,1,0
+0614550,CA,selected,priority,unknown,CA|unknown,0,6625000,25,awarded (printed in release),69873,11.15443459,0.2715811528,11,0,0,0,0,0
+0621570,CA,selected,priority,unknown,CA|unknown,0,265000,1,awarded (printed in release),749,6.618738984,0.2527472527,41,0,0,1,0,0
+0622740,CA,selected,priority,electric_only,CA|elec,1,2415000,7,awarded (printed in release),10928,9.299083582,0.1791392405,32,0,1,0,1,0
+0624780,CA,selected,priority,electric_only,CA|elec,1,690000,2,awarded (printed in release),64,4.158883083,0.2407407407,42,0,0,1,0,0
+0636270,CA,selected,priority,electric_only,CA|elec,1,1380000,4,awarded (printed in release),6001,8.699681401,0.2291276136,31,0,1,0,1,0
+0900450,CT,selected,priority,electric_only,CT|elec,1,8625000,25,awarded (printed in release),19085,9.856657965,0.2694073724,12,0,0,0,1,0
+1001530,DE,selected,priority,unknown,DE|unknown,0,35000,1,awarded (printed in release),3222,8.077757564,0.1899804815,23,1,0,0,0,0
+1300090,GA,selected,priority,unknown,GA|unknown,0,210000,6,awarded (printed in release),1610,7.383989458,0.3177511055,43,0,0,1,1,0
+1300210,GA,selected,priority,electric_only,GA|elec,1,2070000,6,awarded (printed in release),4856,8.487970333,0.2934939759,32,0,1,0,1,0
+1300540,GA,selected,priority,unknown,GA|unknown,0,315000,9,awarded (printed in release),2114,7.656337166,0.3148604269,41,0,0,1,0,0
+1301740,GA,selected,priority,electric_only,GA|elec,1,8625000000,25,awarded (printed in release),93473,11.4454279,0.2690322637,21,1,0,0,1,0
+1303480,GA,selected,priority,unknown,GA|unknown,0,175000,5,awarded (printed in release),4944,8.505929999,0.1861137898,42,0,0,1,1,0
+1700125,IL,selected,priority,electric_only,IL|elec,1,1725000,5,awarded (printed in release),980,6.887552572,0.130600572,43,0,0,1,1,0
+1712760,IL,selected,priority,unknown,IL|unknown,0,2620000,8,awarded (printed in release),1392,7.238496841,0.1639108555,32,0,1,0,0,0
+1713660,IL,selected,priority,electric_only,IL|elec,1,1035000,3,awarded (printed in release),1100,7.003065459,0.2014388489,32,0,1,0,0,0
+1717580,IL,selected,priority,electric_only,IL|elec,1,690000,2,awarded (printed in release),261,5.564520407,0.2006802721,42,0,0,1,1,0
+1719680,IL,selected,priority,electric_only,IL|elec,1,1725000,5,awarded (printed in release),854,6.749931194,0.266025641,21,1,0,0,0,1
+1722020,IL,selected,priority,electric_only,IL|elec,1,2760000,8,awarded (printed in release),2630,7.874739125,0.1959433601,21,1,0,0,0,0
+1731230,IL,selected,priority,electric_only,IL|elec,1,4830000,14,awarded (printed in release),12770,9.454853949,0.2524315331,12,0,0,0,1,0
+1737080,IL,selected,priority,electric_only,IL|elec,1,7935000,23,awarded (printed in release),13070,9.478074807,0.2211849192,12,0,0,0,1,0
+1918630,IA,selected,priority,electric_only,IA|elec,1,690000,2,awarded (printed in release),368,5.908082938,0.06896551724,43,0,0,1,0,0
+2007740,KS,selected,priority,electric_only,KS|elec,1,690000,2,awarded (printed in release),1198,7.088408779,0.193163752,33,0,1,0,0,0
+2100180,KY,selected,priority,electric_only,KY|elec,1,690000,2,awarded (printed in release),320,5.768320996,0.2520661157,42,0,0,1,0,0
+2102910,KY,selected,priority,electric_only,KY|elec,1,345000,1,awarded (printed in release),324,5.780743516,0.4166666667,33,0,1,0,0,0
+2104650,KY,selected,priority,electric_only,KY|elec,1,345000,1,awarded (printed in release),3081,8.033009499,0.2806349206,33,0,1,0,0,0
+2105220,KY,selected,priority,electric_only,KY|elec,1,345000,1,awarded (printed in release),438,6.08221891,0.3917525773,41,0,0,1,0,0
+2201500,LA,selected,priority,unknown,LA|unknown,0,8705000,,awarded (printed in release),3425,8.138856751,0.2012779553,31,0,1,0,1,0
+2201830,LA,selected,priority,unknown,LA|unknown,0,280000,,awarded (printed in release),7975,8.984066928,0.1949853634,43,0,0,1,0,0
+2310830,ME,selected,priority,electric_only,ME|elec,1,345000,1,awarded (printed in release),109,4.691347882,0.2589928058,43,0,0,1,0,0
+2400030,MD,selected,priority,electric_only,MD|elec,0,345000,1,awarded (printed in release),8132,9.003562175,0.1697346132,13,0,0,0,0,0
+2504890,MA,selected,priority,electric_only,MA|elec,1,6210000,18,awarded (printed in release),5187,8.553910774,0.1922493682,22,1,0,0,0,0
+2506270,MA,selected,priority,electric_only,MA|elec,1,7245000,21,awarded (printed in release),5102,8.537387899,0.2814534444,21,1,0,0,1,0
+2607040,MI,selected,priority,electric_only,MI|elec,1,345000,1,awarded (printed in release),715,6.572282543,0.2126245847,42,0,0,1,0,0
+2608400,MI,selected,priority,electric_only,MI|elec,1,690000,2,awarded (printed in release),931,6.836259277,0.1758333333,43,0,0,1,1,0
+2610590,MI,selected,priority,electric_only,MI|elec,1,1035000,3,awarded (printed in release),1750,7.467371067,0.1915359358,22,1,0,0,0,0
+2614690,MI,selected,priority,unknown,MI|unknown,0,35000,1,awarded (printed in release),1015,6.922643891,0.2029611351,43,0,0,1,1,0
+2616440,MI,selected,priority,electric_only,MI|elec,1,5175000,15,awarded (printed in release),13900,9.539644119,0.1955335153,12,0,0,0,0,0
+2621150,MI,selected,priority,electric_only,MI|elec,1,1725000,5,awarded (printed in release),10136,9.223848722,0.2332164861,12,0,0,0,1,0
+2717910,MN,selected,priority,electric_only,MN|elec,1,690000,2,awarded (printed in release),417,6.033086222,0.07534246575,43,0,0,1,1,0
+2717940,MN,selected,priority,electric_only,MN|elec,1,345000,1,awarded (printed in release),333,5.80814249,0.1258992806,43,0,0,1,0,0
+2733840,MN,selected,priority,unknown,MN|unknown,0,8685000,25,awarded (printed in release),33475,10.41855417,0.2044070962,11,0,0,0,1,0
+2801710,MS,selected,priority,unknown,MS|unknown,0,7975000,23,awarded (printed in release),6349,8.756052599,0.2525101154,13,0,0,0,0,0
+2802520,MS,selected,priority,electric_only,MS|elec,1,2070000,6,awarded (printed in release),2577,7.854381211,0.2415822934,32,0,1,0,0,0
+2803630,MS,selected,priority,electric_only,MS|elec,1,345000,1,awarded (printed in release),3315,8.106212903,0.2681063998,32,0,1,0,1,0
+2900003,MO,selected,priority,electric_only,MO|elec,1,690000,2,awarded (printed in release),691,6.538139824,0.2391304348,33,0,1,0,1,0
+2918460,MO,selected,priority,electric_only,MO|elec,1,690000,2,awarded (printed in release),916,6.820016365,0.1536231884,43,0,0,1,1,1
+2919840,MO,selected,priority,electric_only,MO|elec,1,345000,1,awarded (printed in release),184,5.214935758,0.1906779661,43,0,0,1,1,0
+2920700,MO,selected,priority,unknown,MO|unknown,0,730000,2,awarded (printed in release),503,6.22059017,0.2270433905,43,0,0,1,1,0
+2921420,MO,selected,priority,electric_only,MO|elec,1,690000,2,awarded (printed in release),299,5.700443573,0.2156862745,42,0,0,1,0,0
+2922470,MO,selected,priority,electric_only,MO|elec,1,345000,1,awarded (printed in release),73,4.290459441,0.2325581395,43,0,0,1,0,0
+2922650,MO,selected,priority,electric_only,MO|elec,1,1725000,5,awarded (printed in release),2865,7.960323629,0.2978657112,21,1,0,0,0,0
+2925500,MO,selected,priority,electric_only,MO|elec,1,3450000,10,awarded (printed in release),2000,7.60090246,0.2067064768,41,0,0,1,1,0
+2925590,MO,selected,priority,electric_only,MO|elec,1,1725000,5,awarded (printed in release),360,5.886104031,0.1598173516,43,0,0,1,1,1
+2932300,MO,selected,priority,electric_only,MO|elec,1,1725000,5,awarded (printed in release),270,5.598421959,0.1709090909,43,0,0,1,1,0
+3000654,MT,selected,priority,electric_only,MT|elec,1,345000,1,awarded (printed in release),400,5.991464547,0.1021126761,43,0,0,1,0,0
+3024990,MT,selected,priority,electric_only,MT|elec,1,690000,2,awarded (printed in release),100,4.605170186,0.1666666667,43,0,0,1,0,0
+3178810,NE,selected,priority,electric_only,NE|elec,1,1035000,3,awarded (printed in release),621,6.431331082,0.2516339869,42,0,0,1,0,0
+3304290,NH,selected,priority,electric_only,NH|elec,0,345000,1,awarded (printed in release),309,5.733341277,0.143812709,42,0,0,1,0,0
+3304960,NH,selected,priority,electric_only,NH|elec,0,2415000,7,awarded (printed in release),501,6.216606101,0.08897485493,43,0,0,1,1,0
+3401740,NJ,selected,priority,electric_only,NJ|elec,1,345000,1,awarded (printed in release),346,5.846438775,0.1504178273,21,1,0,0,0,0
+3500060,NM,selected,priority,electric_only,NM|elec,1,6900000,20,awarded (printed in release),81762,11.31156787,0.1597413395,11,0,0,0,1,0
+3604370,NY,selected,priority,electric_only,NY|elec,1,345000,1,awarded (printed in release),509,6.232448017,0.1920792079,42,0,0,1,0,0
+3605850,NY,selected,priority,electric_only,NY|elec,1,8625000,25,awarded (printed in release),30823,10.33601644,0.3276078865,11,0,0,0,0,0
+3616740,NY,selected,priority,electric_only,NY|elec,1,7590000,22,awarded (printed in release),2104,7.651595574,0.2140612726,13,0,0,0,0,0
+3618510,NY,selected,priority,electric_only,NY|elec,1,345000,1,awarded (printed in release),344,5.840641657,0.1744471744,43,0,0,1,0,0
+3623070,NY,selected,priority,electric_only,NY|elec,1,2760000,8,awarded (printed in release),554,6.317164687,0.2045454545,42,0,0,1,1,0
+3623280,NY,selected,priority,electric_only,NY|elec,1,345000,1,awarded (printed in release),1775,7.481555702,0.1444002274,32,0,1,0,1,0
+3808890,ND,selected,priority,electric_only,ND|elec,0,1035000,3,awarded (printed in release),364,5.897153868,0.1279620853,43,0,0,1,0,0
+3812020,ND,selected,priority,electric_only,ND|elec,0,1380000,4,awarded (printed in release),238,5.472270674,0.103202847,43,0,0,1,0,0
+3819470,ND,selected,priority,electric_only,ND|elec,0,690000,2,awarded (printed in release),152,5.023880521,0.1044776119,43,0,0,1,0,0
+3904353,OH,selected,priority,electric_only,OH|elec,1,690000,2,awarded (printed in release),3694,8.214465161,0.2052133913,21,1,0,0,1,0
+3904370,OH,selected,priority,electric_only,OH|elec,1,690000,2,awarded (printed in release),1072,6.977281342,0.3196046129,21,1,0,0,1,0
+3904375,OH,selected,priority,electric_only,OH|elec,1,8625000,25,awarded (printed in release),35820,10.48626168,0.2544486945,11,0,0,0,0,0
+3904395,OH,selected,priority,unknown,OH|unknown,0,8725000,25,awarded (printed in release),4897,8.496378052,0.2263857466,21,1,0,0,0,0
+3904422,OH,selected,priority,unknown,OH|unknown,0,1400000,4,awarded (printed in release),3375,8.124150603,0.2700590814,13,0,0,0,1,0
+3905012,OH,selected,priority,electric_only,OH|elec,1,690000,2,awarded (printed in release),972,6.879355804,0.2623539982,41,0,0,1,0,0
+3906190,OH,selected,priority,electric_only,OH|elec,1,1380000,4,awarded (printed in release),3579,8.182838711,0.2486026731,41,0,0,1,0,0
+4000013,OK,selected,priority,electric_only,OK|elec,1,690000,,awarded (printed in release),270,5.598421959,0.1173020528,43,0,0,1,1,0
+4000048,OK,selected,priority,electric_only,OK|elec,1,1035000,,awarded (printed in release),,,,43,0,0,1,0,0
+4005520,OK,selected,priority,unknown,OK|unknown,0,125000,,awarded (printed in release),1587,7.369600721,0.2575757576,33,0,1,0,0,0
+4008250,OK,selected,priority,electric_only,OK|elec,1,1380000,,awarded (printed in release),693,6.541029999,0.2407079646,42,0,0,1,1,0
+4009390,OK,selected,priority,unknown,OK|unknown,0,1745000,,awarded (printed in release),780,6.65929392,0.1083333333,42,0,0,1,1,0
+4013290,OK,selected,priority,electric_only,OK|elec,1,690000,,awarded (printed in release),242,5.488937726,0.1744186047,42,0,0,1,1,0
+4023580,OK,selected,priority,electric_only,OK|elec,1,1035000,,awarded (printed in release),702,6.553933404,0.1832061069,32,0,1,0,0,0
+4104350,OR,selected,priority,electric_only,OR|elec,1,1380000,4,awarded (printed in release),330,5.799092654,0.1851851852,43,0,0,1,1,0
+4104620,OR,selected,priority,electric_only,OR|elec,1,2070000,6,awarded (printed in release),224,5.411646052,0.1369047619,43,0,0,1,1,0
+4108650,OR,selected,priority,electric_only,OR|elec,1,1725000,5,awarded (printed in release),691,6.538139824,0.1463414634,42,0,0,1,1,0
+4109510,OR,selected,priority,unknown,OR|unknown,0,4165000,13,awarded (printed in release),3045,8.02125618,0.1136929461,32,0,1,0,0,0
+4113650,OR,selected,priority,electric_only,OR|elec,1,1035000,3,awarded (printed in release),227,5.424950017,0.2005208333,43,0,0,1,1,0
+4209300,PA,selected,priority,electric_only,PA|elec,1,4140000,12,awarded (printed in release),10130,9.223256597,0.2727763895,13,0,0,0,0,0
+4210950,PA,selected,priority,electric_only,PA|elec,1,3450000,10,awarded (printed in release),3019,8.01268093,0.3050030139,13,0,0,0,1,0
+4216500,PA,selected,priority,unknown,PA|unknown,0,7370000,22,awarded (printed in release),3236,8.082093278,0.2226793943,21,1,0,0,0,0
+4218990,PA,selected,priority,unknown,PA|unknown,0,8965000,25,awarded (printed in release),118053,11.67888896,0.2768829691,11,0,0,0,1,1
+4220040,PA,selected,priority,unknown,PA|unknown,0,8985000,25,awarded (printed in release),17975,9.796737183,0.2642785291,13,0,0,0,1,0
+4226300,PA,selected,priority,electric_only,PA|elec,1,1380000,4,awarded (printed in release),7395,8.908559375,0.3183632735,21,1,0,0,1,0
+4400840,RI,selected,priority,unknown,RI|unknown,0,7630000,22,awarded (printed in release),8127,9.002947131,0.1777013204,21,1,0,0,0,0
+4501560,SC,selected,priority,electric_only,SC|elec,1,690000,2,awarded (printed in release),6901,8.839421608,0.2371175523,42,0,0,1,1,0
+4501830,SC,selected,priority,electric_only,SC|elec,1,1380000,4,awarded (printed in release),4971,8.511376306,0.2842798354,41,0,0,1,1,0
+4503030,SC,selected,priority,electric_only,SC|elec,1,1380000,4,awarded (printed in release),5749,8.656781206,0.2204815303,41,0,0,1,1,0
+4503750,SC,selected,priority,electric_only,SC|elec,1,1380000,4,awarded (printed in release),3859,8.258163362,0.2163438829,32,0,1,0,1,0
+4503780,SC,selected,priority,electric_only,SC|elec,1,1380000,4,awarded (printed in release),3014,8.011023379,0.3328156201,42,0,0,1,1,0
+4672450,SD,selected,priority,unknown,SD|unknown,0,365000,1,awarded (printed in release),161,5.081404365,0.1686746988,43,0,0,1,0,0
+4700270,TN,selected,priority,electric_only,TN|elec,1,690000,2,awarded (printed in release),1628,7.395107547,0.2352941176,42,0,0,1,1,1
+4701830,TN,selected,priority,electric_only,TN|elec,1,2070000,6,awarded (printed in release),3053,8.023879993,0.2131282615,42,0,0,1,1,0
+4702070,TN,selected,priority,electric_only,TN|elec,1,1035000,3,awarded (printed in release),1473,7.295056416,0.2239358421,43,0,0,1,0,0
+4703180,TN,selected,priority,electric_only,TN|elec,1,5175000,15,awarded (printed in release),80381,11.29453311,0.1658723591,11,0,0,0,1,0
+4810620,TX,selected,priority,electric_only,TX|elec,1,690000,,awarded (printed in release),228,5.429345629,0.09154929577,43,0,0,1,1,0
+4818840,TX,selected,priority,unknown,TX|unknown,0,710000,,awarded (printed in release),68,4.219507705,0.2448979592,43,0,0,1,0,0
+4820460,TX,selected,priority,unknown,TX|unknown,0,795000,,awarded (printed in release),487,6.188264123,0.1943573668,42,0,0,1,0,0
+4823310,TX,selected,priority,electric_only,TX|elec,1,345000,,awarded (printed in release),1717,7.448333861,0.1932822628,22,1,0,0,1,0
+4825560,TX,selected,priority,unknown,TX|unknown,0,90000,,awarded (printed in release),1271,7.147559271,0.1629986245,32,0,1,0,0,0
+4828110,TX,selected,priority,electric_only,TX|elec,1,3450000,,awarded (printed in release),8236,9.016270068,0.2584867076,13,0,0,0,1,0
+4830810,TX,selected,priority,electric_only,TX|elec,1,1035000,,awarded (printed in release),299,5.700443573,0.1254901961,43,0,0,1,0,0
+4832130,TX,selected,priority,electric_only,TX|elec,1,1725000,,awarded (printed in release),1146,7.044032897,0.2028985507,41,0,0,1,0,0
+4838970,TX,selected,priority,electric_only,TX|elec,1,2070000,,awarded (printed in release),8171,9.008346579,0.1503952933,13,0,0,0,1,0
+4842240,TX,selected,priority,unknown,TX|unknown,0,1930000,,awarded (printed in release),1475,7.296413269,0.1347785108,42,0,0,1,0,0
+4843800,TX,selected,priority,electric_only,TX|elec,1,2760000,,awarded (printed in release),3790,8.240121298,0.3114141192,21,1,0,0,1,0
+5100480,VA,selected,priority,electric_only,VA|elec,1,1725000,5,awarded (printed in release),1419,7.257707677,0.2327447833,41,0,0,1,1,0
+5101510,VA,selected,priority,unknown,VA|unknown,0,3490000,10,awarded (printed in release),3624,8.195333667,0.1871303525,22,1,0,0,1,1
+5102400,VA,selected,priority,electric_only,VA|elec,1,1725000,5,awarded (printed in release),1817,7.504942068,0.272567151,32,0,1,0,1,0
+5102710,VA,selected,priority,electric_only,VA|elec,1,1380000,4,awarded (printed in release),1350,7.207859871,0.2483383686,43,0,0,1,1,0
+5103980,VA,selected,priority,electric_only,VA|elec,1,2070000,6,awarded (printed in release),1531,7.333676396,0.2023267577,42,0,0,1,0,0
+5305880,WA,selected,priority,electric_only,WA|elec,1,345000,1,awarded (printed in release),255,5.541263545,0.2424242424,43,0,0,1,0,0
+5307260,WA,selected,priority,electric_only,WA|elec,1,345000,1,awarded (printed in release),355,5.872117789,0.2303797468,43,0,0,1,1,1
+5400210,WV,selected,priority,electric_only,WV|elec,1,345000,1,awarded (printed in release),861,6.758094504,0.232312566,43,0,0,1,0,0
+5400810,WV,selected,priority,unknown,WV|unknown,0,365000,1,awarded (printed in release),2622,7.871692664,0.3391969407,43,0,0,1,0,1
+5401260,WV,selected,priority,unknown,WV|unknown,0,730000,2,awarded (printed in release),3623,8.195057691,0.1960784314,33,0,1,0,0,0
+5401350,WV,selected,priority,unknown,WV|unknown,0,365000,1,awarded (printed in release),1361,7.215975003,0.2789115646,41,0,0,1,1,0
+5500180,WI,selected,priority,electric_only,WI|elec,1,345000,1,awarded (printed in release),246,5.505331536,0.09770114943,43,0,0,1,1,0
+5501050,WI,selected,priority,unknown,WI|unknown,0,8705000,25,awarded (printed in release),5534,8.61866616,0.1842346471,13,0,0,0,0,0
+5504980,WI,selected,priority,electric_only,WI|elec,1,690000,2,awarded (printed in release),393,5.973809612,0.2192982456,43,0,0,1,1,0
+5509070,WI,selected,priority,electric_only,WI|elec,1,690000,2,awarded (printed in release),957,6.863803391,0.3440486533,42,0,0,1,0,0
+5509600,WI,selected,priority,unknown,WI|unknown,0,7465000,25,awarded (printed in release),69115,11.14352706,0.2976707644,11,0,0,0,1,0
+5511790,WI,selected,priority,electric_only,WI|elec,1,690000,2,awarded (printed in release),563,6.333279628,0.07383627608,43,0,0,1,1,0
+5900114,WI,selected,priority,unknown,WI|unknown,0,245000,7,awarded (printed in release),358,5.880532986,,41,0,0,1,0,0
+5900186,AZ,selected,priority,unknown,AZ|unknown,0,265000,1,awarded (printed in release),252,5.529429088,,42,0,0,1,0,0
+0100012,AL,waitlist,priority,electric_only,AL|elec,1,690000,2,requested (waitlist),2448,7.803026644,0.2303338993,32,0,1,0,1,0
+0100870,AL,waitlist,priority,electric_only,AL|elec,1,2070000,6,requested (waitlist),1513,7.321849714,0.325607064,41,0,0,1,0,0
+0102370,AL,waitlist,priority,propane_only,AL|propane_only,0,875000,25,requested (waitlist),52614,10.87073752,0.2463965147,12,0,0,0,1,0
+0401680,AZ,waitlist,priority,electric_only,AZ|elec,1,1380000,4,requested (waitlist),14826,9.604137675,0.2711284807,11,0,0,0,1,1
+0403010,AZ,waitlist,priority,electric_only,AZ|elec,1,345000,1,requested (waitlist),5450,8.603370888,0.2595553822,21,1,0,0,0,0
+0403200,AZ,waitlist,priority,electric_only,AZ|elec,1,345000,1,requested (waitlist),612,6.416732283,0.2406832298,43,0,0,1,1,0
+0403730,AZ,waitlist,priority,electric_only,AZ|elec,1,265000,1,requested (waitlist),291,5.673323267,0.2139303483,43,0,0,1,0,0
+0408170,AZ,waitlist,priority,electric_only,AZ|elec,1,690000,2,requested (waitlist),14569,9.586651263,0.2503827702,11,0,0,0,0,0
+0409250,AZ,waitlist,priority,electric_only,AZ|elec,1,265000,1,requested (waitlist),1059,6.965080346,0.1608247423,41,0,0,1,1,0
+0508040,AR,waitlist,priority,electric_only,AR|elec,1,2415000,7,requested (waitlist),5035,8.524168805,0.3874120407,21,1,0,0,0,0
+0511340,AR,waitlist,priority,electric_only,AR|elec,1,1725000,5,requested (waitlist),923,6.827629235,0.2036585366,42,0,0,1,1,0
+0600039,CA,waitlist,priority,electric_only,CA|elec,1,690000,2,requested (waitlist),2440,7.799753318,0.1750972763,23,1,0,0,0,0
+0605700,CA,waitlist,priority,electric_only,CA|elec,1,690000,2,requested (waitlist),355,5.872117789,0.04980079681,42,0,0,1,0,0
+0613290,CA,waitlist,priority,electric_only,CA|elec,1,1380000,4,requested (waitlist),2676,7.892078421,0.2894636744,21,1,0,0,0,0
+0613530,CA,waitlist,priority,electric_only,CA|elec,1,1915000,7,requested (waitlist),2128,7.66293785,0.09137240626,21,1,0,0,1,0
+0621400,CA,waitlist,priority,electric_only,CA|elec,1,3795000,11,requested (waitlist),1958,7.579678823,0.1210724759,23,1,0,0,1,0
+0621870,CA,waitlist,priority,other_mixed_or_cng,CA|other_mixed_or_cng,0,45000,1,requested (waitlist),4000,8.29404964,0.2951380963,31,0,1,0,1,1
+0622710,CA,waitlist,priority,electric_only,CA|elec,1,8625000,25,requested (waitlist),435958,12.98530119,0.1900176996,11,0,0,0,1,1
+0625230,CA,waitlist,priority,electric_only,CA|elec,1,1380000,4,requested (waitlist),3036,8.018296139,0.3761772853,32,0,1,0,1,0
+0629550,CA,waitlist,priority,electric_only,CA|elec,1,6625000,25,requested (waitlist),21306,9.966744002,0.2025278249,21,1,0,0,0,0
+0634170,CA,waitlist,priority,electric_only,CA|elec,1,7125000,25,requested (waitlist),46509,10.74740112,0.2543962697,12,0,0,0,0,0
+0691134,CA,waitlist,priority,electric_only,CA|elec,1,345000,1,requested (waitlist),1424,7.261225092,0.1944177093,42,0,0,1,0,0
+0805220,CO,waitlist,priority,electric_only,CO|elec,0,1035000,3,requested (waitlist),1573,7.360739903,0.2073813708,33,0,1,0,1,0
+0805580,CO,waitlist,priority,electric_only,CO|elec,0,265000,1,requested (waitlist),237,5.468060141,0.1709401709,43,0,0,1,0,0
+0805760,CO,waitlist,priority,electric_only,CO|elec,0,1725000,5,requested (waitlist),1074,6.979145275,0.1927825261,33,0,1,0,0,0
+0902790,CT,waitlist,priority,electric_only,CT|elec,1,8625000,25,requested (waitlist),19216,9.863498544,0.2364113737,12,0,0,0,0,0
+0903120,CT,waitlist,priority,electric_only,CT|elec,1,8465000,25,requested (waitlist),3219,8.076826031,0.1890189019,13,0,0,0,0,0
+1300870,GA,waitlist,priority,electric_only,GA|elec,1,6900000,20,requested (waitlist),5495,8.611593867,0.2316187155,31,0,1,0,1,0
+1303330,GA,waitlist,priority,propane_only,GA|propane_only,0,315000,9,requested (waitlist),1174,7.068172,0.2877094972,42,0,0,1,1,0
+1303930,GA,waitlist,priority,electric_only,GA|elec,1,3450000,10,requested (waitlist),18785,9.840813958,0.205549186,21,1,0,0,1,0
+1304620,GA,waitlist,priority,propane_only,GA|propane_only,0,105000,3,requested (waitlist),3620,8.194229305,0.3304961594,41,0,0,1,1,0
+1601830,ID,waitlist,priority,electric_only,ID|elec,0,690000,2,requested (waitlist),517,6.248042875,0.1961471103,42,0,0,1,1,0
+1701388,IL,waitlist,priority,electric_only,IL|elec,1,345000,1,requested (waitlist),179,5.187385806,0.2640449438,42,0,0,1,1,0
+1709930,IL,waitlist,priority,electric_only,IL|elec,1,8825000,25,requested (waitlist),329836,12.70635084,0.1999023274,11,0,0,0,1,1
+1713320,IL,waitlist,priority,electric_only,IL|elec,1,8625000,25,requested (waitlist),4729,8.461469043,0.366064876,21,1,0,0,1,0
+1717280,IL,waitlist,priority,electric_only,IL|elec,1,8625000,25,requested (waitlist),5840,8.672486076,0.1756140609,21,1,0,0,0,0
+1718600,IL,waitlist,priority,electric_only,IL|elec,1,345000,1,requested (waitlist),879,6.778784898,0.3135135135,21,1,0,0,0,0
+1733210,IL,waitlist,priority,electric_only,IL|elec,1,2985000,9,requested (waitlist),1703,7.440146681,0.2793572311,31,0,1,0,0,0
+1735460,IL,waitlist,priority,electric_only,IL|elec,1,2760000,8,requested (waitlist),1290,7.162397497,0.338770389,21,1,0,0,0,0
+1736640,IL,waitlist,priority,electric_only,IL|elec,1,690000,2,requested (waitlist),316,5.755742214,0.1285714286,42,0,0,1,0,0
+1736810,IL,waitlist,priority,electric_only,IL|elec,1,2070000,6,requested (waitlist),3292,8.099250562,0.1904907041,21,1,0,0,0,0
+1739090,IL,waitlist,priority,electric_only,IL|elec,1,345000,1,requested (waitlist),1006,6.913737351,0.1118421053,43,0,0,1,1,0
+1741520,IL,waitlist,priority,electric_only,IL|elec,1,1725000,5,requested (waitlist),979,6.886531643,0.2212267402,21,1,0,0,0,0
+1742990,IL,waitlist,priority,electric_only,IL|elec,1,1380000,4,requested (waitlist),276,5.620400866,0.2584856397,42,0,0,1,1,0
+1801170,IN,waitlist,priority,electric_only,IN|elec,0,345000,1,requested (waitlist),239,5.476463552,0.2536764706,32,0,1,0,0,0
+1802880,IN,waitlist,priority,other_mixed_or_cng,IN|other_mixed_or_cng,0,795000,5,requested (waitlist),3378,8.125039097,0.4152147663,21,1,0,0,0,0
+1804770,IN,waitlist,priority,electric_only,IN|elec,0,8625000,25,requested (waitlist),22115,10.00401139,0.2577551734,11,0,0,0,1,0
+1812090,IN,waitlist,priority,electric_only,IN|elec,0,5520000,16,requested (waitlist),13940,9.542517684,0.2387622565,13,0,0,0,0,0
+1812810,IN,waitlist,priority,other_mixed_or_cng,IN|other_mixed_or_cng,0,760000,4,requested (waitlist),16343,9.70155495,0.1822414797,11,0,0,0,0,0
+1903090,IA,waitlist,priority,electric_only,IA|elec,1,345000,1,requested (waitlist),264,5.575949103,0.1384615385,43,0,0,1,0,0
+1909570,IA,waitlist,priority,electric_only,IA|elec,1,1400000,4,requested (waitlist),424,6.049733455,0.1425178147,43,0,0,1,0,0
+1921210,IA,waitlist,priority,propane_only,IA|propane_only,0,35000,1,requested (waitlist),580,6.363028104,0.1160714286,43,0,0,1,0,0
+2003570,KS,waitlist,priority,electric_only,KS|elec,1,365000,1,requested (waitlist),172,5.147494477,0.1395348837,43,0,0,1,1,0
+2003960,KS,waitlist,priority,electric_only,KS|elec,1,690000,2,requested (waitlist),597,6.391917113,0.09662921348,43,0,0,1,0,0
+2010950,KS,waitlist,priority,other_mixed_or_cng,KS|other_mixed_or_cng,0,1040000,5,requested (waitlist),321,5.771441123,0.1614035088,43,0,0,1,1,0
+2100480,KY,waitlist,priority,electric_only,KY|elec,1,690000,2,requested (waitlist),1094,6.997595983,0.1808118081,32,0,1,0,0,0
+2101380,KY,waitlist,priority,propane_only,KY|propane_only,0,70000,2,requested (waitlist),1418,7.257002707,0.2395013123,33,0,1,0,1,0
+2103870,KY,waitlist,priority,electric_only,KY|elec,1,690000,2,requested (waitlist),2673,7.890956716,0.2065404475,32,0,1,0,1,0
+2104080,KY,waitlist,priority,electric_only,KY|elec,1,690000,2,requested (waitlist),973,6.880384082,0.3190751445,43,0,0,1,1,0
+2105100,KY,waitlist,priority,electric_only,KY|elec,1,7285000,21,requested (waitlist),3258,8.088868789,0.2625360231,41,0,0,1,0,0
+2105550,KY,waitlist,priority,electric_only,KY|elec,1,975000,3,requested (waitlist),1919,7.559559496,0.227254014,42,0,0,1,1,0
+2200150,LA,waitlist,priority,propane_only,LA|propane_only,0,700000,20,requested (waitlist),5039,8.524962929,0.2841361025,32,0,1,0,1,0
+2200240,LA,waitlist,priority,electric_only,LA|elec,0,345000,1,requested (waitlist),1855,7.525639975,0.4161951909,32,0,1,0,0,0
+2200570,LA,waitlist,priority,other_mixed_or_cng,LA|other_mixed_or_cng,0,2140000,8,requested (waitlist),776,6.65415252,0.4464438732,33,0,1,0,0,0
+2200840,LA,waitlist,priority,electric_only,LA|elec,0,8725000,25,requested (waitlist),46896,10.75568766,0.2524118602,21,1,0,0,0,0
+2201560,LA,waitlist,priority,electric_only,LA|elec,0,1725000,5,requested (waitlist),12143,9.404508151,0.2925562608,31,0,1,0,0,0
+2202010,LA,waitlist,priority,propane_only,LA|propane_only,0,35000,1,requested (waitlist),1942,7.571473649,0.2603406326,42,0,0,1,0,0
+2306160,ME,waitlist,priority,electric_only,ME|elec,1,690000,2,requested (waitlist),392,5.97126184,0.1297297297,43,0,0,1,1,0
+2307320,ME,waitlist,priority,electric_only,ME|elec,1,2070000,6,requested (waitlist),5182,8.552946361,0.2161096508,13,0,0,0,1,0
+2312960,ME,waitlist,priority,electric_only,ME|elec,1,690000,2,requested (waitlist),109,4.691347882,0.088,43,0,0,1,1,0
+2314777,ME,waitlist,priority,electric_only,ME|elec,1,345000,1,requested (waitlist),933,6.838405201,,43,0,0,1,1,0
+2314806,ME,waitlist,priority,electric_only,ME|elec,1,690000,2,requested (waitlist),339,5.826000107,0.1724137931,43,0,0,1,1,0
+2500043,MA,waitlist,priority,electric_only,MA|elec,1,1725000,5,requested (waitlist),413,6.023447593,0.08288770053,41,0,0,1,1,0
+2502790,MA,waitlist,priority,electric_only,MA|elec,1,8645000,25,requested (waitlist),46169,10.74006386,0.209242356,11,0,0,0,1,1
+2503660,MA,waitlist,priority,electric_only,MA|elec,1,2070000,6,requested (waitlist),6796,8.824089483,0.1838848534,21,1,0,0,0,0
+2511130,MA,waitlist,priority,electric_only,MA|elec,1,8625000,25,requested (waitlist),23799,10.07739884,0.2914830034,12,0,0,0,1,0
+2513230,MA,waitlist,priority,electric_only,MA|elec,1,1725000,5,requested (waitlist),23735,10.07470603,0.1903624834,12,0,0,0,0,0
+2604350,MI,waitlist,priority,electric_only,MI|elec,1,345000,1,requested (waitlist),58,4.060443011,0.1129032258,43,0,0,1,0,0
+2612810,MI,waitlist,priority,electric_only,MI|elec,1,1380000,4,requested (waitlist),687,6.532334292,0.235915493,41,0,0,1,0,0
+2614460,MI,waitlist,priority,electric_only,MI|elec,1,1035000,3,requested (waitlist),2235,7.711996507,0.2663438257,12,0,0,0,1,0
+2614790,MI,waitlist,priority,electric_only,MI|elec,1,690000,2,requested (waitlist),485,6.184148891,0.1570247934,43,0,0,1,0,0
+2616020,MI,waitlist,priority,electric_only,MI|elec,1,345000,1,requested (waitlist),674,6.513230111,0.1293929712,43,0,0,1,0,0
+2619170,MI,waitlist,priority,electric_only,MI|elec,1,690000,2,requested (waitlist),601,6.398594935,0.1525423729,43,0,0,1,0,0
+2626970,MI,waitlist,priority,electric_only,MI|elec,1,345000,1,requested (waitlist),1159,7.055312843,0.2452830189,41,0,0,1,0,0
+2629220,MI,waitlist,priority,electric_only,MI|elec,1,345000,1,requested (waitlist),329,5.796057751,0.1734693878,43,0,0,1,0,0
+2629460,MI,waitlist,priority,electric_only,MI|elec,1,1725000,5,requested (waitlist),2059,7.629975707,0.2244050913,21,1,0,0,1,0
+2700008,MN,waitlist,priority,propane_only,MN|propane_only,0,140000,4,requested (waitlist),2014,7.607878073,0.08496993988,42,0,0,1,1,0
+2703570,MN,waitlist,priority,propane_only,MN|propane_only,0,35000,1,requested (waitlist),935,6.840546529,0.123182207,43,0,0,1,1,0
+2791450,MN,waitlist,priority,electric_only,MN|elec,1,1725000,5,requested (waitlist),904,6.80682936,0.1448863636,43,0,0,1,1,0
+2800191,MS,waitlist,priority,electric_only,MS|elec,1,8745000,25,requested (waitlist),2732,7.912789221,0.3167701863,33,0,1,0,0,0
+2803060,MS,waitlist,priority,electric_only,MS|elec,1,3450000,10,requested (waitlist),3091,8.036249942,0.2470799641,33,0,1,0,0,0
+2904980,MO,waitlist,priority,electric_only,MO|elec,1,690000,2,requested (waitlist),212,5.356586275,0.1333333333,42,0,0,1,1,0
+2912240,MO,waitlist,priority,electric_only,MO|elec,1,690000,2,requested (waitlist),1269,7.145984468,0.2553846154,32,0,1,0,0,0
+2913800,MO,waitlist,priority,electric_only,MO|elec,1,730000,2,requested (waitlist),642,6.464588304,0.6028938907,33,0,1,0,0,0
+2919380,MO,waitlist,priority,electric_only,MO|elec,1,345000,1,requested (waitlist),331,5.802118375,0.1593406593,43,0,0,1,1,0
+2926670,MO,waitlist,priority,electric_only,MO|elec,1,4855000,15,requested (waitlist),5327,8.580543507,0.3008423586,21,1,0,0,1,0
+2927540,MO,waitlist,priority,electric_only,MO|elec,1,690000,2,requested (waitlist),719,6.577861358,0.1568848758,42,0,0,1,0,0
+3010080,MT,waitlist,priority,propane_only,MT|propane_only,0,55000,1,requested (waitlist),475,6.163314804,0.2523719165,43,0,0,1,0,0
+3011550,MT,waitlist,priority,electric_only,MT|elec,1,690000,2,requested (waitlist),63,4.143134726,0.1458333333,43,0,0,1,0,0
+3013560,MT,waitlist,priority,electric_only,MT|elec,1,690000,2,requested (waitlist),1208,7.096721378,0.1882951654,33,0,1,0,1,1
+3014760,MT,waitlist,priority,electric_only,MT|elec,1,710000,2,requested (waitlist),78,4.356708827,0.2777777778,43,0,0,1,0,0
+3026730,MT,waitlist,priority,electric_only,MT|elec,1,345000,1,requested (waitlist),210,5.347107531,0.1228070175,43,0,0,1,1,0
+3100024,NE,waitlist,priority,electric_only,NE|elec,1,345000,1,requested (waitlist),347,5.84932478,0.03846153846,43,0,0,1,1,0
+3100067,NE,waitlist,priority,electric_only,NE|elec,1,730000,2,requested (waitlist),145,4.976733742,0.1268656716,43,0,0,1,1,0
+3119560,NE,waitlist,priority,electric_only,NE|elec,1,345000,1,requested (waitlist),617,6.424869024,0.3010989011,42,0,0,1,0,0
+3403930,NJ,waitlist,priority,electric_only,NJ|elec,1,1035000,3,requested (waitlist),3448,8.145549632,0.1615079365,21,1,0,0,0,1
+3413140,NJ,waitlist,priority,electric_only,NJ|elec,1,2070000,6,requested (waitlist),9891,9.199380532,0.1906038704,21,1,0,0,0,0
+3502520,NM,waitlist,priority,electric_only,NM|elec,1,2435000,7,requested (waitlist),2406,7.785720897,0.2572509458,33,0,1,0,0,0
+3600003,NY,waitlist,priority,electric_only,NY|elec,1,345000,1,requested (waitlist),512,6.238324625,0.1660649819,43,0,0,1,1,0
+3600006,NY,waitlist,priority,electric_only,NY|elec,1,690000,2,requested (waitlist),470,6.152732695,0.198757764,42,0,0,1,0,0
+3600017,NY,waitlist,priority,electric_only,NY|elec,1,710000,2,requested (waitlist),528,6.269096284,0.193220339,42,0,0,1,1,0
+3602460,NY,waitlist,priority,electric_only,NY|elec,1,7590000,22,requested (waitlist),8243,9.017119634,0.2318654041,13,0,0,0,1,0
+3603060,NY,waitlist,priority,electric_only,NY|elec,1,345000,1,requested (waitlist),291,5.673323267,0.08970099668,43,0,0,1,0,0
+3603480,NY,waitlist,priority,electric_only,NY|elec,1,8625000,25,requested (waitlist),3943,8.279697134,0.1847542152,32,0,1,0,0,0
+3604870,NY,waitlist,priority,electric_only,NY|elec,1,6740000,20,requested (waitlist),4969,8.510973892,0.395252838,13,0,0,0,1,0
+3605820,NY,waitlist,priority,electric_only,NY|elec,1,345000,1,requested (waitlist),772,6.64898455,0.2651331719,42,0,0,1,0,0
+3607080,NY,waitlist,priority,electric_only,NY|elec,1,690000,2,requested (waitlist),544,6.298949247,0.1473880597,43,0,0,1,0,0
+3607710,NY,waitlist,priority,electric_only,NY|elec,1,345000,1,requested (waitlist),253,5.533389489,0.1666666667,43,0,0,1,0,0
+3609420,NY,waitlist,priority,electric_only,NY|elec,1,4485000,13,requested (waitlist),2060,7.630461262,0.249867374,32,0,1,0,1,0
+3612360,NY,waitlist,priority,electric_only,NY|elec,1,690000,2,requested (waitlist),1475,7.296413269,0.169451074,32,0,1,0,0,0
+3615630,NY,waitlist,priority,electric_only,NY|elec,1,690000,2,requested (waitlist),4546,8.422003004,0.2788299663,32,0,1,0,0,0
+3618030,NY,waitlist,priority,electric_only,NY|elec,1,7270000,22,requested (waitlist),884,6.784457063,0.1726862302,32,0,1,0,0,0
+3620820,NY,waitlist,priority,electric_only,NY|elec,1,1325000,5,requested (waitlist),7142,8.873748128,0.2801897642,21,1,0,0,1,0
+3620850,NY,waitlist,priority,electric_only,NY|elec,1,1725000,5,requested (waitlist),3322,8.10832229,0.09920634921,41,0,0,1,1,0
+3623790,NY,waitlist,priority,electric_only,NY|elec,1,2520000,8,requested (waitlist),367,5.905361848,0.1995249406,42,0,0,1,0,0
+3624900,NY,waitlist,priority,electric_only,NY|elec,1,345000,1,requested (waitlist),5335,8.582044164,0.2078181818,31,0,1,0,1,0
+3624930,NY,waitlist,priority,electric_only,NY|elec,1,1725000,5,requested (waitlist),455,6.120297419,0.1765536723,42,0,0,1,1,0
+3628590,NY,waitlist,priority,electric_only,NY|elec,1,9125000,25,requested (waitlist),18791,9.841133311,0.3976167315,12,0,0,0,0,0
+3628710,NY,waitlist,priority,electric_only,NY|elec,1,1035000,3,requested (waitlist),924,6.828712072,0.1383442266,42,0,0,1,0,0
+3630120,NY,waitlist,priority,electric_only,NY|elec,1,8625000,25,requested (waitlist),3938,8.278428259,0.2447977554,13,0,0,0,0,0
+3631920,NY,waitlist,priority,electric_only,NY|elec,1,8280000,24,requested (waitlist),24451,10.10442639,0.1480110362,21,1,0,0,0,0
+3904434,OH,waitlist,priority,propane_only,OH|propane_only,0,35000,1,requested (waitlist),1389,7.236339343,0.2216569767,23,1,0,0,0,0
+3904499,OH,waitlist,priority,electric_only,OH|elec,1,1035000,3,requested (waitlist),4691,8.453401058,0.5146848138,13,0,0,0,1,0
+3904523,OH,waitlist,priority,electric_only,OH|elec,1,345000,1,requested (waitlist),783,6.663132696,0.2133027523,23,1,0,0,1,0
+3904730,OH,waitlist,priority,electric_only,OH|elec,1,690000,2,requested (waitlist),1527,7.331060305,0.1780160858,41,0,0,1,0,0
+4006180,OK,waitlist,priority,electric_only,OK|elec,1,690000,2,requested (waitlist),847,6.741700695,0.1482799526,32,0,1,0,1,0
+4012720,OK,waitlist,priority,electric_only,OK|elec,1,345000,1,requested (waitlist),2825,7.946263644,0.1035391566,21,1,0,0,0,0
+4013920,OK,waitlist,priority,electric_only,OK|elec,1,345000,1,requested (waitlist),690,6.536691598,0.2335664336,41,0,0,1,1,0
+4015990,OK,waitlist,priority,electric_only,OK|elec,1,690000,2,requested (waitlist),783,6.663132696,0.2799013564,43,0,0,1,1,0
+4016590,OK,waitlist,priority,propane_only,OK|propane_only,0,175000,5,requested (waitlist),1224,7.109879463,0.1878402904,42,0,0,1,1,0
+4017250,OK,waitlist,priority,electric_only,OK|elec,1,6350000,18,requested (waitlist),13714,9.526172488,0.2161218874,13,0,0,0,1,0
+4021840,OK,waitlist,priority,electric_only,OK|elec,1,3105000,9,requested (waitlist),,,0.1465378422,,,,,0,0
+4023610,OK,waitlist,priority,electric_only,OK|elec,1,1380000,4,requested (waitlist),640,6.461468176,0.203125,43,0,0,1,0,0
+4027840,OK,waitlist,priority,propane_only,OK|propane_only,0,175000,5,requested (waitlist),269,5.59471138,0.2557377049,43,0,0,1,0,0
+4030270,OK,waitlist,priority,electric_only,OK|elec,1,690000,2,requested (waitlist),242,5.488937726,0.2619047619,43,0,0,1,1,0
+4033090,OK,waitlist,priority,propane_only,OK|propane_only,0,70000,2,requested (waitlist),418,6.035481433,0.1957295374,42,0,0,1,0,0
+4107020,OR,waitlist,priority,propane_only,OR|propane_only,0,670000,18,requested (waitlist),6968,8.849083519,0.1637010676,41,0,0,1,1,0
+4107080,OR,waitlist,priority,propane_only,OR|propane_only,0,190000,5,requested (waitlist),2687,7.896180609,0.1999479302,33,0,1,0,1,0
+4108820,OR,waitlist,priority,electric_only,OR|elec,1,6900000,20,requested (waitlist),4086,8.315321775,0.1748734468,33,0,1,0,0,0
+4108940,OR,waitlist,priority,electric_only,OR|elec,1,690000,2,requested (waitlist),266,5.583496309,0.2704402516,43,0,0,1,1,0
+4113350,OR,waitlist,priority,electric_only,OR|elec,1,690000,2,requested (waitlist),853,6.748759547,0.1284482759,41,0,0,1,0,0
+4216620,PA,waitlist,priority,electric_only,PA|elec,1,1725000,5,requested (waitlist),3010,8.009695358,0.3289149199,31,0,1,0,0,0
+4218450,PA,waitlist,priority,electric_only,PA|elec,1,7590000,22,requested (waitlist),1778,7.483244416,0.2228637413,41,0,0,1,0,0
+4400900,RI,waitlist,priority,electric_only,RI|elec,0,8565000,25,requested (waitlist),21656,9.983037831,0.2422405877,12,0,0,0,1,1
+4501500,SC,waitlist,priority,electric_only,SC|elec,1,1380000,4,requested (waitlist),7792,8.960852845,0.1978817681,31,0,1,0,0,0
+4501860,SC,waitlist,priority,electric_only,SC|elec,1,1380000,4,requested (waitlist),9223,9.129455643,0.272464309,23,1,0,0,1,0
+4503460,SC,waitlist,priority,electric_only,SC|elec,1,690000,2,requested (waitlist),2394,7.780720886,0.2189447445,41,0,0,1,1,0
+4600028,SD,waitlist,priority,electric_only,SD|elec,0,345000,1,requested (waitlist),354,5.869296913,0.07641921397,43,0,0,1,1,0
+4701500,TN,waitlist,priority,electric_only,TN|elec,1,345000,1,requested (waitlist),2943,7.987184748,0.2108655617,32,0,1,0,1,0
+4702550,TN,waitlist,priority,propane_only,TN|propane_only,0,105000,3,requested (waitlist),4079,8.313607139,0.2133484163,41,0,0,1,1,0
+4703750,TN,waitlist,priority,propane_only,TN|propane_only,0,35000,1,requested (waitlist),2049,7.625107148,0.2288098375,41,0,0,1,1,0
+4811680,TX,waitlist,priority,electric_only,TX|elec,1,5175000,15,requested (waitlist),38448,10.55706196,0.3605025347,12,0,0,0,0,0
+4818720,TX,waitlist,priority,electric_only,TX|elec,1,2070000,6,requested (waitlist),1650,7.408530567,0.2106847254,42,0,0,1,0,0
+4823490,TX,waitlist,priority,electric_only,TX|elec,1,690000,2,requested (waitlist),886,6.786716951,0.1908763505,31,0,1,0,0,0
+4834470,TX,waitlist,priority,electric_only,TX|elec,1,2435000,7,requested (waitlist),2042,7.621684999,0.2575820523,33,0,1,0,0,0
+4841790,TX,waitlist,priority,electric_only,TX|elec,1,345000,1,requested (waitlist),203,5.313205979,0.1065989848,43,0,0,1,1,0
+5102670,VA,waitlist,priority,electric_only,VA|elec,1,690000,2,requested (waitlist),27478,10.22114096,0.2574914996,12,0,0,0,1,0
+5103060,VA,waitlist,priority,electric_only,VA|elec,1,1725000,5,requested (waitlist),1914,7.556950572,0.2401998463,33,0,1,0,1,0
+5103300,VA,waitlist,priority,electric_only,VA|elec,1,8625000,25,requested (waitlist),13685,9.524055621,0.2175621698,12,0,0,0,1,0
+5103420,VA,waitlist,priority,electric_only,VA|elec,1,1725000,5,requested (waitlist),3456,8.14786713,0.1904889844,42,0,0,1,1,0
+5300328,WA,waitlist,priority,electric_only,WA|elec,1,650000,2,requested (waitlist),84,4.430816799,,22,1,0,0,0,0
+5304110,WA,waitlist,priority,electric_only,WA|elec,1,1380000,4,requested (waitlist),563,6.333279628,0.1030595813,31,0,1,0,1,0
+5304410,WA,waitlist,priority,electric_only,WA|elec,1,345000,1,requested (waitlist),201,5.303304908,0.09556313993,43,0,0,1,0,0
+5305610,WA,waitlist,priority,electric_only,WA|elec,1,690000,2,requested (waitlist),1010,6.91770561,0.2169146437,32,0,1,0,0,0
+5308130,WA,waitlist,priority,electric_only,WA|elec,1,3450000,10,requested (waitlist),2523,7.833203949,0.2067005684,21,1,0,0,0,0
+5400300,WV,waitlist,priority,electric_only,WV|elec,1,365000,1,requested (waitlist),5594,8.629449874,0.2459640573,23,1,0,0,1,0
+5400330,WV,waitlist,priority,electric_only,WV|elec,1,365000,1,requested (waitlist),800,6.684611728,0.1886120996,33,0,1,0,1,0
+5400630,WV,waitlist,priority,electric_only,WV|elec,1,2110000,6,requested (waitlist),2469,7.811568489,0.1690533015,41,0,0,1,1,0
+5500058,WI,waitlist,priority,propane_only,WI|propane_only,0,35000,1,requested (waitlist),685,6.529418838,0.1395045632,43,0,0,1,1,0
+5500510,WI,waitlist,priority,propane_only,WI|propane_only,0,70000,2,requested (waitlist),1890,7.544332108,0.1468064824,33,0,1,0,0,0
+5503150,WI,waitlist,priority,propane_only,WI|propane_only,0,315000,9,requested (waitlist),864,6.761572769,0.1444444444,43,0,0,1,1,0
+5503810,WI,waitlist,priority,propane_only,WI|propane_only,0,70000,2,requested (waitlist),324,5.780743516,0.1372093023,43,0,0,1,0,0
+5504920,WI,waitlist,priority,propane_only,WI|propane_only,0,245000,7,requested (waitlist),1571,7.359467638,0.04002052335,41,0,0,1,0,0
+5508760,WI,waitlist,priority,electric_only,WI|elec,1,345000,1,requested (waitlist),818,6.706862337,0.1374172185,42,0,0,1,0,0
+5511880,WI,waitlist,priority,propane_only,WI|propane_only,0,35000,1,requested (waitlist),253,5.533389489,0.071875,43,0,0,1,0,0
+5513530,WI,waitlist,priority,propane_only,WI|propane_only,0,700000,20,requested (waitlist),1979,7.590346946,0.07775211701,31,0,1,0,0,0
+5515390,WI,waitlist,priority,propane_only,WI|propane_only,0,35000,1,requested (waitlist),367,5.905361848,0.1225961538,43,0,0,1,1,0
+5900187,MI,waitlist,priority,electric_only,MI|elec,1,345000,1,requested (waitlist),164,5.099866428,,43,0,0,1,0,0
+0100213,AL,selected,selfcert_only,not_determined,AL|not_determined,0,400000,2,awarded (printed in release),,,,21,1,0,0,0,0
+0101800,AL,selected,selfcert_only,not_determined,AL|not_determined,0,8625000,25,awarded (printed in release),23939,10.08326421,0.1674666667,12,0,0,0,0,0
+0401870,AZ,selected,selfcert_only,not_determined,AZ|not_determined,0,640000,3,awarded (printed in release),43923,10.69019338,0.07870745333,11,0,0,0,0,0
+0602074,CA,selected,selfcert_only,not_determined,CA|not_determined,0,650000,2,awarded (printed in release),358,5.880532986,,21,1,0,0,0,0
+0612330,CA,selected,selfcert_only,not_determined,CA|not_determined,0,5520000,16,awarded (printed in release),62229,11.03857641,0.1352969829,21,1,0,0,0,1
+0633840,CA,selected,selfcert_only,not_determined,CA|not_determined,0,2440000,8,awarded (printed in release),39711,10.58938351,0.1866829452,11,0,0,0,1,1
+0800020,CO,selected,selfcert_only,not_determined,CO|not_determined,0,2070000,6,awarded (printed in release),19614,9.883998876,,21,1,0,0,0,1
+0800278,CO,selected,selfcert_only,not_determined,CO|not_determined,0,3450000,10,awarded (printed in release),,,,22,1,0,0,0,0
+0805370,CO,selected,selfcert_only,not_determined,CO|not_determined,0,145000,5,awarded (printed in release),32384,10.38541975,0.06111739568,23,1,0,0,1,0
+1600360,ID,selected,selfcert_only,not_determined,ID|not_determined,0,2760000,8,awarded (printed in release),23270,10.05492026,0.07605711995,12,0,0,0,0,0
+1800171,IN,selected,selfcert_only,not_determined,IN|not_determined,0,2455000,7,awarded (printed in release),412,6.021023349,,13,0,0,0,0,0
+2200186,LA,selected,selfcert_only,not_determined,LA|not_determined,0,4140000,,awarded (printed in release),474,6.161207322,,11,0,0,0,1,0
+2200246,LA,selected,selfcert_only,not_determined,LA|not_determined,0,1400000,,awarded (printed in release),822,6.711740395,,11,0,0,0,0,0
+2200248,LA,selected,selfcert_only,not_determined,LA|not_determined,0,1035000,,awarded (printed in release),696,6.54534966,,11,0,0,0,0,0
+2400060,MD,selected,selfcert_only,not_determined,MD|not_determined,0,1320000,6,awarded (printed in release),83163,11.32855782,0.06003164591,21,1,0,0,0,0
+2400120,MD,selected,selfcert_only,not_determined,MD|not_determined,0,8625000,25,awarded (printed in release),111136,11.61850996,0.09928092888,21,1,0,0,1,0
+2400510,MD,selected,selfcert_only,not_determined,MD|not_determined,0,5215000,15,awarded (printed in release),128770,11.76578315,0.13567319,21,1,0,0,1,1
+2500085,MA,selected,selfcert_only,not_determined,MA|not_determined,0,290000,2,awarded (printed in release),965,6.872128101,,21,1,0,0,0,0
+2500554,MA,selected,selfcert_only,not_determined,MA|not_determined,0,1380000,4,awarded (printed in release),1654,7.410951876,,21,1,0,0,1,0
+2503310,MA,selected,selfcert_only,not_determined,MA|not_determined,0,3490000,10,awarded (printed in release),654,6.483107351,,22,1,0,0,0,0
+2600173,MI,selected,selfcert_only,not_determined,MI|not_determined,0,1035000,3,awarded (printed in release),487,6.188264123,,12,0,0,0,0,0
+2680620,MI,selected,selfcert_only,not_determined,MI|not_determined,0,3080000,15,awarded (printed in release),3437,8.142354277,,12,0,0,0,0,0
+2731800,MN,selected,selfcert_only,not_determined,MN|not_determined,0,8685000,25,awarded (printed in release),17617,9.776619624,0.06909413854,12,0,0,0,0,0
+2900017,MO,selected,selfcert_only,not_determined,MO|not_determined,0,1380000,4,awarded (printed in release),1246,7.127693699,,11,0,0,0,0,0
+3000655,MT,selected,selfcert_only,not_determined,MT|not_determined,0,1035000,3,awarded (printed in release),1739,7.461065514,,33,0,1,0,0,0
+3399908,NH,selected,selfcert_only,not_determined,NH|not_determined,0,1035000,3,awarded (printed in release),,,,31,0,1,0,0,0
+3399910,NH,selected,selfcert_only,not_determined,NH|not_determined,0,8665000,25,awarded (printed in release),,,,22,1,0,0,0,0
+3399927,NH,selected,selfcert_only,not_determined,NH|not_determined,0,2760000,8,awarded (printed in release),,,,22,1,0,0,0,0
+3399942,NH,selected,selfcert_only,not_determined,NH|not_determined,0,6830000,22,awarded (printed in release),,,,13,0,0,0,0,0
+3402440,NJ,selected,selfcert_only,not_determined,NJ|not_determined,0,1615000,10,awarded (printed in release),,,,21,1,0,0,0,0
+3600077,NY,selected,selfcert_only,not_determined,NY|not_determined,0,6305000,21,awarded (printed in release),56893,10.94892759,,11,0,0,0,0,0
+3600078,NY,selected,selfcert_only,not_determined,NY|not_determined,0,6225000,21,awarded (printed in release),19316,9.868689047,,11,0,0,0,0,0
+3600079,NY,selected,selfcert_only,not_determined,NY|not_determined,0,6225000,21,awarded (printed in release),11524,9.352187096,,11,0,0,0,0,0
+3600084,NY,selected,selfcert_only,not_determined,NY|not_determined,0,8625000,25,awarded (printed in release),16211,9.693445303,,11,0,0,0,1,0
+3600121,NY,selected,selfcert_only,not_determined,NY|not_determined,0,6625000,25,awarded (printed in release),8012,8.988695697,,11,0,0,0,0,0
+3600122,NY,selected,selfcert_only,not_determined,NY|not_determined,0,8625000,25,awarded (printed in release),34608,10.45184015,,11,0,0,0,0,0
+3621000,NY,selected,selfcert_only,not_determined,NY|not_determined,0,290000,2,awarded (printed in release),6015,8.702011628,,21,1,0,0,0,0
+3680540,NY,selected,selfcert_only,not_determined,NY|not_determined,0,145000,1,awarded (printed in release),0,,,21,1,0,0,0,0
+3700053,NC,selected,selfcert_only,not_determined,NC|not_determined,0,400000,2,awarded (printed in release),512,6.238324625,,41,0,0,1,0,0
+3700123,NC,selected,selfcert_only,not_determined,NC|not_determined,0,1725000,5,awarded (printed in release),1340,7.200424893,,32,0,1,0,0,0
+3700126,NC,selected,selfcert_only,not_determined,NC|not_determined,0,345000,1,awarded (printed in release),507,6.228511004,,12,0,0,0,0,0
+3700346,NC,selected,selfcert_only,not_determined,NC|not_determined,0,400000,2,awarded (printed in release),218,5.384495063,,42,0,0,1,0,0
+3700375,NC,selected,selfcert_only,not_determined,NC|not_determined,0,1035000,3,awarded (printed in release),609,6.411818268,,42,0,0,1,0,0
+3700404,NC,selected,selfcert_only,not_determined,NC|not_determined,0,345000,1,awarded (printed in release),434,6.073044534,,21,1,0,0,0,0
+3700407,NC,selected,selfcert_only,not_determined,NC|not_determined,0,365000,1,awarded (printed in release),380,5.940171253,,12,0,0,0,1,0
+3700424,NC,selected,selfcert_only,not_determined,NC|not_determined,0,690000,2,awarded (printed in release),119,4.779123493,,11,0,0,0,0,0
+3700472,NC,selected,selfcert_only,not_determined,NC|not_determined,0,420000,2,awarded (printed in release),226,5.420534999,,21,1,0,0,1,1
+3702970,NC,selected,selfcert_only,not_determined,NC|not_determined,0,8625000,25,awarded (printed in release),143244,11.87230475,0.1626970634,11,0,0,0,1,1
+3900396,OH,selected,selfcert_only,not_determined,OH|not_determined,0,1035000,3,awarded (printed in release),477,6.167516491,,11,0,0,0,1,1
+3901396,OH,selected,selfcert_only,not_determined,OH|not_determined,0,1035000,3,awarded (printed in release),308,5.730099783,,11,0,0,0,1,0
+4400039,RI,selected,selfcert_only,not_determined,RI|not_determined,0,690000,2,awarded (printed in release),112,4.718498871,,12,0,0,0,0,0
+4501440,SC,selected,selfcert_only,not_determined,SC|not_determined,0,1725000,8,awarded (printed in release),49331,10.80630797,0.160988644,12,0,0,0,0,0
+4900360,UT,selected,selfcert_only,not_determined,UT|not_determined,0,400000,2,awarded (printed in release),62544,11.04362559,0.07886507421,21,1,0,0,1,0
+5000396,VT,selected,selfcert_only,not_determined,VT|not_determined,0,1200000,6,awarded (printed in release),4212,8.345692873,,42,0,0,1,0,1
+5000447,VT,selected,selfcert_only,not_determined,VT|not_determined,0,345000,1,awarded (printed in release),197,5.283203729,,42,0,0,1,0,0
+5001830,VT,selected,selfcert_only,not_determined,VT|not_determined,0,1035000,3,awarded (printed in release),411,6.018593214,,42,0,0,1,1,0
+5007170,VT,selected,selfcert_only,not_determined,VT|not_determined,0,345000,1,awarded (printed in release),19,2.944438979,,42,0,0,1,1,0
+5007470,VT,selected,selfcert_only,not_determined,VT|not_determined,0,800000,4,awarded (printed in release),2717,7.907283609,0.05292841649,13,0,0,0,1,1
+5008310,VT,selected,selfcert_only,not_determined,VT|not_determined,0,600000,3,awarded (printed in release),191,5.252273428,,42,0,0,1,0,0
+5101890,VA,selected,selfcert_only,not_determined,VA|not_determined,0,3450000,10,awarded (printed in release),49991,10.81959827,0.1205289001,21,1,0,0,1,0
+5102250,VA,selected,selfcert_only,not_determined,VA|not_determined,0,3975000,25,awarded (printed in release),81131,11.30382041,0.02872717735,21,1,0,0,1,1
+5304230,WA,selected,selfcert_only,not_determined,WA|not_determined,0,690000,2,awarded (printed in release),30730,10.33299466,0.03235485168,21,1,0,0,1,0
+5307710,WA,selected,selfcert_only,not_determined,WA|not_determined,0,7825000,25,awarded (printed in release),51443,10.84822968,0.07176808873,11,0,0,0,0,0
+5308250,WA,selected,selfcert_only,not_determined,WA|not_determined,0,9125000,25,awarded (printed in release),28311,10.2510057,0.1611137225,12,0,0,0,0,0
+5500082,WI,selected,selfcert_only,not_determined,WI|not_determined,0,345000,1,awarded (printed in release),203,5.313205979,,11,0,0,0,0,0
+0601330,CA,waitlist,selfcert_only,electric_only,CA|elec,0,4485000,13,requested (waitlist),,,,12,0,0,0,0,1
+0601398,CA,waitlist,selfcert_only,electric_only,CA|elec,0,1725000,5,requested (waitlist),,,,11,0,0,0,0,0
+0602136,CA,waitlist,selfcert_only,electric_only,CA|elec,0,690000,2,requested (waitlist),1789,7.489412084,,11,0,0,0,0,0
+0622500,CA,waitlist,selfcert_only,electric_only,CA|elec,0,6825000,25,requested (waitlist),67292,11.11679664,0.1676406683,11,0,0,0,0,0
+0628050,CA,waitlist,selfcert_only,electric_only,CA|elec,0,7025000,25,requested (waitlist),34428,10.44662547,0.1595132003,11,0,0,0,1,1
+0633150,CA,waitlist,selfcert_only,electric_only,CA|elec,0,6705000,25,requested (waitlist),39626,10.58724075,0.1202911699,11,0,0,0,0,1
+0634320,CA,waitlist,selfcert_only,electric_only,CA|elec,0,9125000,25,requested (waitlist),95233,11.4640818,0.1189450045,11,0,0,0,1,1
+0634410,CA,waitlist,selfcert_only,electric_only,CA|elec,0,8645000,25,requested (waitlist),49204,10.8037302,0.09358485772,11,0,0,0,1,1
+0691001,CA,waitlist,selfcert_only,electric_only,CA|elec,0,4830000,14,requested (waitlist),22,3.091042453,,41,0,0,1,0,0
+0800237,CO,waitlist,selfcert_only,propane_only,CO|propane_only,0,465000,11,requested (waitlist),,,,21,1,0,0,0,0
+0804800,CO,waitlist,selfcert_only,electric_only,CO|elec,0,690000,2,requested (waitlist),76904,11.25031317,0.06055825827,21,1,0,0,1,0
+1301290,GA,waitlist,selfcert_only,propane_only,GA|propane_only,0,625000,25,requested (waitlist),106970,11.5803037,0.09474806586,21,1,0,0,1,0
+1302550,GA,waitlist,selfcert_only,electric_only,GA|elec,0,8625000,25,requested (waitlist),179581,12.09838164,0.1304916066,21,1,0,0,1,0
+1302820,GA,waitlist,selfcert_only,propane_only,GA|propane_only,0,425000,17,requested (waitlist),42792,10.66410645,0.1227399391,21,1,0,0,1,0
+2200211,LA,waitlist,selfcert_only,electric_only,LA|elec,0,1380000,4,requested (waitlist),777,6.65544035,,11,0,0,0,0,0
+2200281,LA,waitlist,selfcert_only,electric_only,LA|elec,0,3105000,9,requested (waitlist),529,6.270988432,,11,0,0,0,0,0
+2400390,MD,waitlist,selfcert_only,electric_only,MD|elec,0,2070000,6,requested (waitlist),37920,10.54323396,0.06443444007,22,1,0,0,0,0
+2400480,MD,waitlist,selfcert_only,electric_only,MD|elec,0,8625000,25,requested (waitlist),158231,11.97181127,0.06932710606,21,1,0,0,1,1
+3400715,NJ,waitlist,selfcert_only,electric_only,NJ|elec,0,365000,1,requested (waitlist),1208,7.096721378,,21,1,0,0,0,0
+3600081,NY,waitlist,selfcert_only,electric_only,NY|elec,0,6245000,21,requested (waitlist),9784,9.188503677,,11,0,0,0,0,0
+3600083,NY,waitlist,selfcert_only,electric_only,NY|elec,0,6285000,21,requested (waitlist),18394,9.819779803,,11,0,0,0,0,0
+3600085,NY,waitlist,selfcert_only,electric_only,NY|elec,0,8625000,25,requested (waitlist),24528,10.1075706,,11,0,0,0,0,0
+3600086,NY,waitlist,selfcert_only,electric_only,NY|elec,0,6625000,25,requested (waitlist),28607,10.26140672,,11,0,0,0,1,0
+3600087,NY,waitlist,selfcert_only,electric_only,NY|elec,0,8625000,25,requested (waitlist),46525,10.74774508,,11,0,0,0,0,0
+3600088,NY,waitlist,selfcert_only,electric_only,NY|elec,0,6625000,25,requested (waitlist),33849,10.42966474,,11,0,0,0,0,0
+3600090,NY,waitlist,selfcert_only,electric_only,NY|elec,0,8625000,25,requested (waitlist),18447,9.822657035,,11,0,0,0,0,0
+3600091,NY,waitlist,selfcert_only,electric_only,NY|elec,0,6245000,21,requested (waitlist),19887,9.897821531,,11,0,0,0,0,0
+3600092,NY,waitlist,selfcert_only,electric_only,NY|elec,0,6225000,21,requested (waitlist),28165,10.24583535,,11,0,0,0,0,0
+3600094,NY,waitlist,selfcert_only,electric_only,NY|elec,0,6205000,21,requested (waitlist),6091,8.714567551,,11,0,0,0,0,0
+3600095,NY,waitlist,selfcert_only,electric_only,NY|elec,0,5980000,20,requested (waitlist),18836,9.843525211,,11,0,0,0,0,0
+3600097,NY,waitlist,selfcert_only,electric_only,NY|elec,0,5900000,20,requested (waitlist),10086,9.218903603,,11,0,0,0,0,0
+3600098,NY,waitlist,selfcert_only,electric_only,NY|elec,0,8625000,25,requested (waitlist),51878,10.85665009,,11,0,0,0,0,0
+3600099,NY,waitlist,selfcert_only,electric_only,NY|elec,0,8625000,25,requested (waitlist),29600,10.29552964,,11,0,0,0,0,0
+3600103,NY,waitlist,selfcert_only,electric_only,NY|elec,0,8625000,25,requested (waitlist),60749,11.0145059,,11,0,0,0,1,0
+3600119,NY,waitlist,selfcert_only,electric_only,NY|elec,0,6285000,21,requested (waitlist),15762,9.665357259,,11,0,0,0,0,0
+3600120,NY,waitlist,selfcert_only,electric_only,NY|elec,0,6625000,25,requested (waitlist),20068,9.906881786,,11,0,0,0,0,0
+3600123,NY,waitlist,selfcert_only,electric_only,NY|elec,0,6625000,25,requested (waitlist),41220,10.62667885,,11,0,0,0,1,0
+3600135,NY,waitlist,selfcert_only,electric_only,NY|elec,0,5880000,20,requested (waitlist),0,,,11,0,0,0,0,0
+3600151,NY,waitlist,selfcert_only,electric_only,NY|elec,0,5960000,20,requested (waitlist),47493,10.76833761,,11,0,0,0,0,0
+3600152,NY,waitlist,selfcert_only,electric_only,NY|elec,0,6040000,20,requested (waitlist),33455,10.41795653,,11,0,0,0,0,0
+3680720,NY,waitlist,selfcert_only,electric_only,NY|elec,0,1485000,5,requested (waitlist),0,,,21,1,0,0,0,0
+3700385,NC,waitlist,selfcert_only,electric_only,NC|elec,0,690000,2,requested (waitlist),352,5.863631176,,11,0,0,0,0,0
+3700450,NC,waitlist,selfcert_only,electric_only,NC|elec,0,1380000,4,requested (waitlist),22079,10.00238221,0.165901618,21,1,0,0,1,0
+3702370,NC,waitlist,selfcert_only,electric_only,NC|elec,0,345000,1,requested (waitlist),37823,10.54067266,0.1251934652,41,0,0,1,1,1
+3900123,OH,waitlist,selfcert_only,other_mixed_or_cng,OH|other_mixed_or_cng,0,755000,3,requested (waitlist),372,5.918893854,,31,0,1,0,1,0
+4101920,OR,waitlist,selfcert_only,electric_only,OR|elec,0,8845000,25,requested (waitlist),39253,10.57778315,0.06030550775,13,0,0,0,1,1
+4110040,OR,waitlist,selfcert_only,electric_only,OR|elec,0,8625000,25,requested (waitlist),45171,10.71821057,0.07792557006,11,0,0,0,1,1
+4200853,PA,waitlist,selfcert_only,electric_only,PA|elec,0,690000,2,requested (waitlist),419,6.03787092,,21,1,0,0,0,0
+4701590,TN,waitlist,selfcert_only,electric_only,TN|elec,0,7265000,21,requested (waitlist),45176,10.71832125,0.161556089,12,0,0,0,0,0
+4703030,TN,waitlist,selfcert_only,other_mixed_or_cng,TN|other_mixed_or_cng,0,2000000,20,requested (waitlist),37680,10.53688473,0.1518183973,12,0,0,0,1,0
+5000431,VT,waitlist,selfcert_only,electric_only,VT|elec,0,5195000,15,requested (waitlist),2422,7.792348924,,32,0,1,0,0,0
+5101260,VA,waitlist,selfcert_only,electric_only,VA|elec,0,8625000,25,requested (waitlist),178479,12.09222623,0.06203180176,21,1,0,0,1,1
+5308700,WA,waitlist,selfcert_only,electric_only,WA|elec,0,6790000,22,requested (waitlist),28676,10.26381581,0.108123094,12,0,0,0,0,0
+5508520,WI,waitlist,selfcert_only,electric_only,WI|elec,0,8665000,25,requested (waitlist),25497,10.14631608,0.1060104587,11,0,0,0,1,0
+0100202,AL,selected,standard,electric_only,AL|elec,0,600000,3,awarded (printed in release),2338,7.757051142,0.1096364686,41,0,0,1,1,0
+0404290,AZ,selected,standard,electric_only,AZ|elec,0,1000000,5,awarded (printed in release),7551,8.929435284,0.1725549038,11,0,0,0,1,0
+0404440,AZ,selected,standard,unknown,AZ|unknown,0,420000,2,awarded (printed in release),5685,8.645586406,0.1531127314,22,1,0,0,1,0
+0404500,AZ,selected,standard,electric_only,AZ|elec,0,600000,3,awarded (printed in release),5802,8.665957965,0.1157248601,11,0,0,0,1,0
+0406030,AZ,selected,standard,unknown,AZ|unknown,0,145000,1,awarded (printed in release),74,4.304065093,0.2352941176,42,0,0,1,0,0
+0506090,AR,selected,standard,unknown,AR|unknown,0,1220000,,awarded (printed in release),2603,7.864419905,0.08396656535,41,0,0,1,1,0
+0511880,AR,selected,standard,unknown,AR|unknown,0,820000,,awarded (printed in release),817,6.705639095,0.1649616368,42,0,0,1,1,0
+0600153,CA,selected,standard,unknown,CA|unknown,0,2090000,11,awarded (printed in release),15262,9.633121358,0.1572595392,21,1,0,0,1,0
+0601414,CA,selected,standard,unknown,CA|unknown,0,5080000,25,awarded (printed in release),12849,9.461021266,0.08360694184,13,0,0,0,0,0
+0601770,CA,selected,standard,unknown,CA|unknown,0,1135000,7,awarded (printed in release),8706,9.071767722,0.0726518839,21,1,0,0,1,0
+0602970,CA,selected,standard,electric_only,CA|elec,0,200000,1,awarded (printed in release),8669,9.067508723,0.09562872233,13,0,0,0,0,1
+0603300,CA,selected,standard,electric_only,CA|elec,0,1400000,7,awarded (printed in release),4341,8.375860015,0.07473508087,23,1,0,0,0,0
+0606780,CA,selected,standard,electric_only,CA|elec,0,1400000,7,awarded (printed in release),2803,7.938445551,0.03647116806,31,0,1,0,0,0
+0608070,CA,selected,standard,electric_only,CA|elec,0,600000,3,awarded (printed in release),4077,8.313116703,0.1105980651,21,1,0,0,1,1
+0608160,CA,selected,standard,electric_only,CA|elec,0,1000000,5,awarded (printed in release),23566,10.06756027,0.1152275596,21,1,0,0,0,0
+0614700,CA,selected,standard,electric_only,CA|elec,0,400000,2,awarded (printed in release),3063,8.027150107,0.138961039,11,0,0,0,0,0
+0614790,CA,selected,standard,unknown,CA|unknown,0,660000,3,awarded (printed in release),3297,8.100768243,0.1109631602,31,0,1,0,0,0
+0614820,CA,selected,standard,unknown,CA|unknown,0,420000,2,awarded (printed in release),2204,7.69802917,0.08768115942,31,0,1,0,0,0
+0628320,CA,selected,standard,electric_only,CA|elec,0,200000,1,awarded (printed in release),1855,7.525639975,0.05333333333,13,0,0,0,0,0
+0628470,CA,selected,standard,electric_only,CA|elec,0,1200000,6,awarded (printed in release),18909,9.847393278,0.1945767527,12,0,0,0,1,0
+0628650,CA,selected,standard,unknown,CA|unknown,0,4505000,25,awarded (printed in release),25178,10.13372588,0.08005834906,12,0,0,0,1,1
+0629790,CA,selected,standard,unknown,CA|unknown,0,2295000,15,awarded (printed in release),192,5.257495372,0.1538461538,41,0,0,1,0,0
+0632610,CA,selected,standard,electric_only,CA|elec,0,400000,2,awarded (printed in release),2907,7.974876901,0.1288870704,31,0,1,0,1,0
+0633600,CA,selected,standard,unknown,CA|unknown,0,440000,2,awarded (printed in release),11468,9.347315827,0.05990823305,12,0,0,0,0,0
+0633860,CA,selected,standard,unknown,CA|unknown,0,1530000,10,awarded (printed in release),24390,10.10192849,0.05320164707,21,1,0,0,0,0
+0633930,CA,selected,standard,unknown,CA|unknown,0,1505000,10,awarded (printed in release),8287,9.022443301,0.1881313131,12,0,0,0,1,1
+0634380,CA,selected,standard,electric_only,CA|elec,0,800000,4,awarded (printed in release),12704,9.449672183,0.03607720112,11,0,0,0,0,0
+0634980,CA,selected,standard,unknown,CA|unknown,0,950000,5,awarded (printed in release),9093,9.115260166,0.04221057646,12,0,0,0,0,0
+0636805,CA,selected,standard,electric_only,CA|elec,0,800000,4,awarded (printed in release),1269,7.145984468,0.09548521017,42,0,0,1,1,0
+0636840,CA,selected,standard,unknown,CA|unknown,0,1980000,10,awarded (printed in release),15711,9.662116383,0.08352603829,22,1,0,0,1,0
+0640980,CA,selected,standard,electric_only,CA|elec,0,2000000,10,awarded (printed in release),15359,9.6394569,0.1179478535,12,0,0,0,1,1
+0641280,CA,selected,standard,electric_only,CA|elec,0,2200000,11,awarded (printed in release),13311,9.49634604,0.1064701972,21,1,0,0,0,0
+0642480,CA,selected,standard,electric_only,CA|elec,0,3400000,17,awarded (printed in release),10808,9.28804188,0.09945694337,21,1,0,0,1,0
+0642930,CA,selected,standard,electric_only,CA|elec,0,200000,1,awarded (printed in release),1557,7.350516172,0.09048991354,31,0,1,0,0,1
+0802400,CO,selected,standard,unknown,CO|unknown,0,50000,2,awarded (printed in release),1311,7.178545484,0.08678500986,33,0,1,0,0,0
+0900420,CT,selected,standard,electric_only,CT|elec,0,5000000,25,awarded (printed in release),2617,7.869783903,0.07079119572,21,1,0,0,0,0
+0901260,CT,selected,standard,electric_only,CT|elec,0,400000,2,awarded (printed in release),6297,8.747828608,0.1745949449,13,0,0,0,0,0
+0901530,CT,selected,standard,electric_only,CT|elec,0,2000000,10,awarded (printed in release),9297,9.137447046,0.04742712532,21,1,0,0,0,0
+0903810,CT,selected,standard,unknown,CT|unknown,0,1055000,7,awarded (printed in release),4549,8.422662708,0.02763229185,21,1,0,0,0,0
+0904920,CT,selected,standard,electric_only,CT|elec,0,4400000,22,awarded (printed in release),9098,9.115809888,0.06266111442,21,1,0,0,0,0
+1301860,GA,selected,standard,electric_only,GA|elec,0,5000000,25,awarded (printed in release),25890,10.16161207,0.1440968577,21,1,0,0,1,0
+1302610,GA,selected,standard,unknown,GA|unknown,0,625000,25,awarded (printed in release),27105,10.20747349,0.1710658202,41,0,0,1,1,0
+1303990,GA,selected,standard,unknown,GA|unknown,0,100000,4,awarded (printed in release),2179,7.686621335,0.1993156544,42,0,0,1,0,0
+1601500,ID,selected,standard,electric_only,ID|elec,0,400000,2,awarded (printed in release),257,5.549076085,0.1897810219,42,0,0,1,1,0
+1700105,IL,selected,standard,unknown,IL|unknown,0,420000,2,awarded (printed in release),369,5.910796644,0.1229946524,42,0,0,1,0,0
+1704710,IL,selected,standard,electric_only,IL|elec,0,5000000,25,awarded (printed in release),11195,9.323222529,0.1011980058,21,1,0,0,1,0
+1713530,IL,selected,standard,electric_only,IL|elec,0,400000,2,awarded (printed in release),7365,8.904494329,0.04376724354,21,1,0,0,0,1
+1715450,IL,selected,standard,unknown,IL|unknown,0,1040000,5,awarded (printed in release),711,6.56667243,0.1359832636,21,1,0,0,0,0
+1718240,IL,selected,standard,electric_only,IL|elec,0,800000,4,awarded (printed in release),6286,8.746080217,0.1278669725,21,1,0,0,0,0
+1719080,IL,selected,standard,unknown,IL|unknown,0,565000,3,awarded (printed in release),3298,8.101071503,0.03430079156,21,1,0,0,1,0
+1719960,IL,selected,standard,electric_only,IL|elec,0,600000,3,awarded (printed in release),871,6.769641977,0.05982905983,42,0,0,1,1,0
+1724390,IL,selected,standard,electric_only,IL|elec,0,200000,1,awarded (printed in release),1910,7.554858521,0.0916988417,23,1,0,0,1,0
+1727710,IL,selected,standard,electric_only,IL|elec,0,1000000,5,awarded (printed in release),16245,9.695540448,0.0358675133,12,0,0,0,1,0
+1728620,IL,selected,standard,unknown,IL|unknown,0,1060000,5,awarded (printed in release),12593,9.440896383,0.07490326147,22,1,0,0,0,0
+1730420,IL,selected,standard,electric_only,IL|elec,0,5000000,25,awarded (printed in release),11177,9.321613374,0.1012462328,21,1,0,0,0,0
+1733870,IL,selected,standard,unknown,IL|unknown,0,2020200,10,awarded (printed in release),1517,7.324489979,0.07613868117,21,1,0,0,1,1
+1739390,IL,selected,standard,unknown,IL|unknown,0,565000,3,awarded (printed in release),925,6.829793738,0.03434739941,41,0,0,1,0,0
+1739870,IL,selected,standard,unknown,IL|unknown,0,840000,4,awarded (printed in release),1772,7.479864131,0.1654910472,21,1,0,0,0,0
+1739960,IL,selected,standard,unknown,IL|unknown,0,3060000,15,awarded (printed in release),4283,8.362408978,0.1913856156,13,0,0,0,0,0
+1740290,IL,selected,standard,electric_only,IL|elec,0,400000,2,awarded (printed in release),319,5.765191103,0.1344086022,42,0,0,1,1,0
+1741040,IL,selected,standard,electric_only,IL|elec,0,400000,2,awarded (printed in release),870,6.768493212,0.04414784394,21,1,0,0,0,0
+1742060,IL,selected,standard,unknown,IL|unknown,0,620000,3,awarded (printed in release),528,6.269096284,0.09856630824,32,0,1,0,0,0
+1743890,IL,selected,standard,electric_only,IL|elec,0,400000,2,awarded (printed in release),2564,7.849323818,0.1387739752,21,1,0,0,0,0
+1800008,IN,selected,standard,electric_only,IN|elec,0,600000,3,awarded (printed in release),794,6.677083461,0.1483198146,42,0,0,1,1,0
+1802460,IN,selected,standard,electric_only,IN|elec,0,400000,2,awarded (printed in release),2504,7.825644732,0.172979798,32,0,1,0,1,0
+1803930,IN,selected,standard,unknown,IN|unknown,0,1260000,6,awarded (printed in release),6364,8.758412389,0.1118721461,13,0,0,0,0,0
+1803940,IN,selected,standard,unknown,IN|unknown,0,25000,1,awarded (printed in release),10320,9.241839039,0.1027845705,21,1,0,0,0,0
+1812720,IN,selected,standard,electric_only,IN|elec,0,400000,2,awarded (printed in release),10901,9.296609807,0.1253131038,11,0,0,0,0,0
+1900022,IA,selected,standard,electric_only,IA|elec,0,400000,2,awarded (printed in release),1040,6.946975992,0.07879295893,42,0,0,1,1,0
+1903220,IA,selected,standard,electric_only,IA|elec,0,400000,2,awarded (printed in release),613,6.418364936,0.07289719626,42,0,0,1,1,0
+1903270,IA,selected,standard,unknown,IA|unknown,0,620000,3,awarded (printed in release),1153,7.05012252,0.1345365053,33,0,1,0,1,0
+1918960,IA,selected,standard,unknown,IA|unknown,0,620000,3,awarded (printed in release),340,5.828945618,0.1151315789,42,0,0,1,1,0
+1927600,IA,selected,standard,unknown,IA|unknown,0,50000,2,awarded (printed in release),830,6.721425701,0.07482185273,42,0,0,1,0,0
+1927990,IA,selected,standard,unknown,IA|unknown,0,820000,4,awarded (printed in release),719,6.577861358,0.05579399142,42,0,0,1,0,0
+2005800,KS,selected,standard,unknown,KS|unknown,0,275000,4,awarded (printed in release),432,6.068425588,0.06687898089,41,0,0,1,0,0
+2100540,KY,selected,standard,unknown,KY|unknown,0,140000,4,awarded (printed in release),2725,7.910223707,0.1729472432,32,0,1,0,1,0
+2300008,ME,selected,standard,electric_only,ME|elec,0,200000,1,awarded (printed in release),75,4.317488114,0.06802721088,42,0,0,1,1,0
+2303150,ME,selected,standard,electric_only,ME|elec,0,1000000,5,awarded (printed in release),2350,7.762170607,0.1411353033,22,1,0,0,1,0
+2303640,ME,selected,standard,electric_only,ME|elec,0,200000,1,awarded (printed in release),93,4.532599493,0.1568627451,42,0,0,1,1,0
+2303780,ME,selected,standard,unknown,ME|unknown,0,70000,2,awarded (printed in release),2397,7.781973234,0.08172531215,31,0,1,0,1,0
+2303930,ME,selected,standard,electric_only,ME|elec,0,600000,3,awarded (printed in release),1485,7.303170051,0.031783402,22,1,0,0,0,0
+2307140,ME,selected,standard,electric_only,ME|elec,0,400000,2,awarded (printed in release),948,6.854354502,0.0585898709,23,1,0,0,0,0
+2310380,ME,selected,standard,electric_only,ME|elec,0,400000,2,awarded (printed in release),2713,7.905810313,0.07372942019,22,1,0,0,1,0
+2310770,ME,selected,standard,electric_only,ME|elec,0,400000,2,awarded (printed in release),3253,8.087332926,0.1460843373,32,0,1,0,0,0
+2311130,ME,selected,standard,unknown,ME|unknown,0,1220000,6,awarded (printed in release),722,6.582025139,0.08819714656,33,0,1,0,1,1
+2314100,ME,selected,standard,electric_only,ME|elec,0,1000000,5,awarded (printed in release),1622,7.391415235,0.03182461103,22,1,0,0,1,0
+2314240,ME,selected,standard,electric_only,ME|elec,0,400000,2,awarded (printed in release),2102,7.650644551,0.02194211018,22,1,0,0,0,0
+2314768,ME,selected,standard,electric_only,ME|elec,0,200000,1,awarded (printed in release),2415,7.789454566,0.07452276065,31,0,1,0,0,0
+2400270,MD,selected,standard,electric_only,MD|elec,0,1200000,6,awarded (printed in release),26875,10.19895177,0.07987112091,22,1,0,0,1,0
+2501710,MA,selected,standard,electric_only,MA|elec,0,200000,1,awarded (printed in release),5186,8.553717966,0.02667757774,21,1,0,0,1,0
+2501890,MA,selected,standard,electric_only,MA|elec,0,600000,3,awarded (printed in release),1053,6.959398512,0.1033938437,21,1,0,0,1,1
+2501950,MA,selected,standard,electric_only,MA|elec,0,5000000,25,awarded (printed in release),5456,8.6044712,0.02641002686,21,1,0,0,0,1
+2501980,MA,selected,standard,electric_only,MA|elec,0,200000,1,awarded (printed in release),5866,8.67692825,0.03211163416,21,1,0,0,1,1
+2502640,MA,selected,standard,unknown,MA|unknown,0,1455000,8,awarded (printed in release),4636,8.441607204,0.07160354249,21,1,0,0,1,1
+2505280,MA,selected,standard,electric_only,MA|elec,0,1200000,6,awarded (printed in release),2833,7.9490915,0.125,21,1,0,0,0,0
+2506090,MA,selected,standard,electric_only,MA|elec,0,600000,3,awarded (printed in release),3864,8.259458195,0.01717147627,21,1,0,0,1,0
+2506480,MA,selected,standard,electric_only,MA|elec,0,5000000,25,awarded (printed in release),1628,7.395107547,0.04739109622,21,1,0,0,0,0
+2507260,MA,selected,standard,electric_only,MA|elec,0,200000,1,awarded (printed in release),2601,7.863651265,0.03323505763,21,1,0,0,0,0
+2508580,MA,selected,standard,electric_only,MA|elec,0,3000000,15,awarded (printed in release),2150,7.673223121,0.05191256831,21,1,0,0,0,0
+2510380,MA,selected,standard,electric_only,MA|elec,0,2600000,13,awarded (printed in release),3665,8.206583614,0.1449106449,21,1,0,0,0,0
+2602520,MI,selected,standard,unknown,MI|unknown,0,1040000,5,awarded (printed in release),3701,8.216358332,0.077,21,1,0,0,0,0
+2602790,MI,selected,standard,electric_only,MI|elec,0,600000,3,awarded (printed in release),5462,8.605570302,0.05693499921,21,1,0,0,1,0
+2602820,MI,selected,standard,electric_only,MI|elec,0,800000,4,awarded (printed in release),17070,9.745077816,0.06652058225,12,0,0,0,0,1
+2609570,MI,selected,standard,electric_only,MI|elec,0,400000,2,awarded (printed in release),14735,9.597980895,0.0677146312,21,1,0,0,0,0
+2620340,MI,selected,standard,electric_only,MI|elec,0,800000,4,awarded (printed in release),9325,9.140454245,0.130638599,21,1,0,0,1,0
+2622200,MI,selected,standard,electric_only,MI|elec,0,1200000,6,awarded (printed in release),2065,7.632885505,0.15,33,0,1,0,0,0
+2625980,MI,selected,standard,electric_only,MI|elec,0,200000,1,awarded (printed in release),7087,8.866017399,0.03571428571,21,1,0,0,0,0
+2629910,MI,selected,standard,unknown,MI|unknown,0,50000,2,awarded (printed in release),2852,7.955775782,0.1084548105,21,1,0,0,1,0
+2630660,MI,selected,standard,electric_only,MI|elec,0,600000,3,awarded (printed in release),4914,8.499843553,0.02864303616,21,1,0,0,1,0
+2632310,MI,selected,standard,unknown,MI|unknown,0,220000,1,awarded (printed in release),4973,8.511778559,0.1338929696,13,0,0,0,0,0
+2633030,MI,selected,standard,electric_only,MI|elec,0,800000,4,awarded (printed in release),1186,7.07834158,0.08916478555,42,0,0,1,0,0
+2633840,MI,selected,standard,electric_only,MI|elec,0,400000,2,awarded (printed in release),2371,7.771067086,0.1694352159,31,0,1,0,1,1
+2633870,MI,selected,standard,electric_only,MI|elec,0,200000,1,awarded (printed in release),8908,9.094705028,0.08559684049,33,0,1,0,1,0
+2633900,MI,selected,standard,electric_only,MI|elec,0,2000000,10,awarded (printed in release),2471,7.812378206,0.114005285,21,1,0,0,0,0
+2634260,MI,selected,standard,electric_only,MI|elec,0,400000,2,awarded (printed in release),12527,9.435641594,0.03614782843,13,0,0,0,1,0
+2634620,MI,selected,standard,electric_only,MI|elec,0,200000,1,awarded (printed in release),93,4.532599493,0.1237458194,42,0,0,1,0,0
+2636485,MI,selected,standard,electric_only,MI|elec,0,400000,2,awarded (printed in release),5584,8.627660644,0.140861244,21,1,0,0,0,0
+2705790,MN,selected,standard,electric_only,MN|elec,0,800000,4,awarded (printed in release),10347,9.244451902,0.09575988566,13,0,0,0,0,0
+2709330,MN,selected,standard,unknown,MN|unknown,0,50000,2,awarded (printed in release),559,6.326149473,0.02823529412,42,0,0,1,0,0
+2709750,MN,selected,standard,unknown,MN|unknown,0,75000,3,awarded (printed in release),1007,6.914730893,0.09677419355,33,0,1,0,0,0
+2711250,MN,selected,standard,electric_only,MN|elec,0,400000,2,awarded (printed in release),8473,9.044639916,0.02587968218,13,0,0,0,0,0
+2720670,MN,selected,standard,unknown,MN|unknown,0,75000,3,awarded (printed in release),1673,7.422373701,0.09373549884,32,0,1,0,0,0
+2732390,MN,selected,standard,electric_only,MN|elec,0,1600000,8,awarded (printed in release),29245,10.2834639,0.04435607219,21,1,0,0,1,0
+2732880,MN,selected,standard,unknown,MN|unknown,0,300000,12,awarded (printed in release),4364,8.381144347,0.06024096386,22,1,0,0,0,0
+2733480,MN,selected,standard,unknown,MN|unknown,0,50000,2,awarded (printed in release),762,6.635946556,0.02033898305,41,0,0,1,0,0
+2733780,MN,selected,standard,unknown,MN|unknown,0,175000,7,awarded (printed in release),4581,8.429672594,0.08150248051,21,1,0,0,0,0
+2744190,MN,selected,standard,unknown,MN|unknown,0,25000,1,awarded (printed in release),378,5.934894196,0.09646302251,42,0,0,1,0,0
+2902910,MO,selected,standard,electric_only,MO|elec,0,200000,1,awarded (printed in release),2588,7.858640656,0.08028698326,21,1,0,0,1,0
+2916830,MO,selected,standard,electric_only,MO|elec,0,1200000,6,awarded (printed in release),1879,7.538494999,0.09587217044,32,0,1,0,1,0
+2917850,MO,selected,standard,electric_only,MO|elec,0,200000,1,awarded (printed in release),1234,7.118016204,0.2112321878,32,0,1,0,0,0
+2921960,MO,selected,standard,electric_only,MO|elec,0,200000,1,awarded (printed in release),500,6.214608098,0.08968609865,42,0,0,1,1,0
+3001860,MT,selected,standard,unknown,MT|unknown,0,620000,3,awarded (printed in release),148,4.997212274,0.1875,42,0,0,1,0,0
+3002070,MT,selected,standard,electric_only,MT|elec,0,200000,1,awarded (printed in release),205,5.323009979,0.05392156863,42,0,0,1,0,0
+3004560,MT,selected,standard,electric_only,MT|elec,0,2000000,10,awarded (printed in release),4711,8.457655479,0.06487232574,33,0,1,0,0,0
+3016880,MT,selected,standard,electric_only,MT|elec,0,400000,2,awarded (printed in release),848,6.742880636,0.1248699272,33,0,1,0,0,0
+3017190,MT,selected,standard,electric_only,MT|elec,0,200000,1,awarded (printed in release),213,5.361292166,0.1497005988,42,0,0,1,1,0
+3303600,NH,selected,standard,electric_only,NH|elec,0,600000,3,awarded (printed in release),497,6.208590026,0.02489626556,41,0,0,1,0,0
+3303930,NH,selected,standard,electric_only,NH|elec,0,3200000,16,awarded (printed in release),3046,8.021584533,0.05094293412,22,1,0,0,0,0
+3305580,NH,selected,standard,electric_only,NH|elec,0,5000000,25,awarded (printed in release),1419,7.257707677,0.06394316163,22,1,0,0,0,0
+3400769,NJ,selected,standard,electric_only,NJ|elec,0,800000,4,awarded (printed in release),834,6.726233402,0.04871060172,41,0,0,1,1,0
+3402220,NJ,selected,standard,unknown,NJ|unknown,0,5180000,25,awarded (printed in release),8409,9.03705784,0.09774610797,21,1,0,0,1,0
+3403300,NJ,selected,standard,unknown,NJ|unknown,0,640000,3,awarded (printed in release),10490,9.258177701,0.1955953418,21,1,0,0,0,1
+3403870,NJ,selected,standard,electric_only,NJ|elec,0,400000,2,awarded (printed in release),1639,7.401841579,0.02970852018,21,1,0,0,1,0
+3406390,NJ,selected,standard,unknown,NJ|unknown,0,745000,4,awarded (printed in release),2708,7.903965634,0.01870378425,21,1,0,0,0,0
+3407740,NJ,selected,standard,electric_only,NJ|elec,0,1000000,5,awarded (printed in release),7535,8.927314111,0.1086750924,21,1,0,0,1,0
+3413710,NJ,selected,standard,electric_only,NJ|elec,0,200000,1,awarded (printed in release),1450,7.279318835,0.03176542456,41,0,0,1,1,0
+3415900,NJ,selected,standard,electric_only,NJ|elec,0,800000,4,awarded (printed in release),3895,8.267448958,0.03257191201,21,1,0,0,0,0
+3416230,NJ,selected,standard,electric_only,NJ|elec,0,600000,10,awarded (printed in release),14651,9.592263872,0.1148168673,21,1,0,0,1,0
+3600002,NY,selected,standard,electric_only,NY|elec,0,200000,1,awarded (printed in release),995,6.902742737,0.09302325581,41,0,0,1,0,0
+3600009,NY,selected,standard,electric_only,NY|elec,0,400000,2,awarded (printed in release),1529,7.332369206,0.09796186719,42,0,0,1,0,0
+3603270,NY,selected,standard,unknown,NY|unknown,0,145000,1,awarded (printed in release),7869,8.970686269,0.05908197479,41,0,0,1,0,0
+3604530,NY,selected,standard,electric_only,NY|elec,0,400000,2,awarded (printed in release),630,6.445719819,0.08146067416,41,0,0,1,1,0
+3604710,NY,selected,standard,electric_only,NY|elec,0,1200000,6,awarded (printed in release),4181,8.338305731,0.03461918892,21,1,0,0,1,1
+3606300,NY,selected,standard,electric_only,NY|elec,0,200000,1,awarded (printed in release),905,6.807934944,0.1686859273,32,0,1,0,1,0
+3608100,NY,selected,standard,electric_only,NY|elec,0,200000,1,awarded (printed in release),399,5.988961417,0.1114649682,42,0,0,1,0,0
+3608160,NY,selected,standard,electric_only,NY|elec,0,2000000,10,awarded (printed in release),5335,8.582044164,0.03583735355,21,1,0,0,0,0
+3608280,NY,selected,standard,electric_only,NY|elec,0,200000,1,awarded (printed in release),481,6.17586727,0.1485587583,42,0,0,1,0,0
+3609030,NY,selected,standard,unknown,NY|unknown,0,145000,5,awarded (printed in release),1809,7.500529485,0.1337153773,21,1,0,0,0,0
+3610890,NY,selected,standard,electric_only,NY|elec,0,200000,1,awarded (printed in release),5522,8.616495392,0.0779768177,21,1,0,0,0,0
+3612990,NY,selected,standard,electric_only,NY|elec,0,400000,2,awarded (printed in release),1596,7.375255778,0.0864608076,41,0,0,1,0,0
+3614010,NY,selected,standard,electric_only,NY|elec,0,2000000,10,awarded (printed in release),7816,8.963928194,0.1561637788,21,1,0,0,0,0
+3615180,NY,selected,standard,electric_only,NY|elec,0,3400000,17,awarded (printed in release),3518,8.165647925,0.1034755134,41,0,0,1,0,0
+3615570,NY,selected,standard,electric_only,NY|elec,0,800000,4,awarded (printed in release),4990,8.515191189,0.1005212211,13,0,0,0,1,1
+3615810,NY,selected,standard,unknown,NY|unknown,0,2020000,10,awarded (printed in release),3182,8.065265209,0.04509663565,21,1,0,0,0,0
+3616260,NY,selected,standard,unknown,NY|unknown,0,690000,4,awarded (printed in release),2803,7.938445551,0.03098060345,21,1,0,0,0,0
+3616410,NY,selected,standard,electric_only,NY|elec,0,200000,1,awarded (printed in release),830,6.721425701,0.1288343558,41,0,0,1,0,0
+3619170,NY,selected,standard,electric_only,NY|elec,0,200000,1,awarded (printed in release),2006,7.603897969,0.141439206,42,0,0,1,1,0
+3619830,NY,selected,standard,electric_only,NY|elec,0,200000,1,awarded (printed in release),705,6.558197803,0.1838487973,42,0,0,1,1,0
+3624030,NY,selected,standard,electric_only,NY|elec,0,800000,4,awarded (printed in release),3082,8.033334016,0.09192284509,23,1,0,0,1,0
+3625950,NY,selected,standard,electric_only,NY|elec,0,800000,4,awarded (printed in release),4642,8.442900587,0.01881838074,21,1,0,0,0,0
+3626370,NY,selected,standard,electric_only,NY|elec,0,1200000,6,awarded (printed in release),2544,7.841492924,0.02580428954,21,1,0,0,1,0
+3627780,NY,selected,standard,electric_only,NY|elec,0,400000,2,awarded (printed in release),3605,8.19007705,0.1059720457,21,1,0,0,1,0
+3628500,NY,selected,standard,electric_only,NY|elec,0,1600000,8,awarded (printed in release),3381,8.125926803,0.1489127443,21,1,0,0,1,0
+3628650,NY,selected,standard,unknown,NY|unknown,0,1020000,5,awarded (printed in release),2586,7.857867559,0.08468025299,21,1,0,0,1,1
+3629250,NY,selected,standard,electric_only,NY|elec,0,200000,1,awarded (printed in release),781,6.66057515,0.105664488,42,0,0,1,1,0
+3630960,NY,selected,standard,unknown,NY|unknown,0,2020000,10,awarded (printed in release),4989,8.514990768,0.1205244579,21,1,0,0,0,0
+3700530,NC,selected,standard,electric_only,NC|elec,0,400000,2,awarded (printed in release),33562,10.42114975,0.08764886926,12,0,0,0,1,1
+3702560,NC,selected,standard,unknown,NC|unknown,0,3450000,10,awarded (printed in release),9241,9.131405384,0.2099699262,41,0,0,1,0,0
+3800044,ND,selected,standard,unknown,ND|unknown,0,20000,1,awarded (printed in release),688,6.533788838,0.02753872633,42,0,0,1,0,0
+3904450,OH,selected,standard,unknown,OH|unknown,0,25000,1,awarded (printed in release),4287,8.363342467,0.05714888233,21,1,0,0,0,0
+3904467,OH,selected,standard,unknown,OH|unknown,0,,19,awarded (printed in release),5776,8.661466681,0.1531225906,21,1,0,0,0,0
+3904558,OH,selected,standard,electric_only,OH|elec,0,400000,16,awarded (printed in release),5372,8.588955558,0.0337758688,21,1,0,0,0,0
+3904561,OH,selected,standard,electric_only,OH|elec,0,200000,1,awarded (printed in release),2382,7.77569575,0.04962779156,21,1,0,0,0,0
+3904705,OH,selected,standard,unknown,OH|unknown,0,50000,2,awarded (printed in release),1136,7.035268599,0.07644305772,42,0,0,1,0,0
+3904938,OH,selected,standard,unknown,OH|unknown,0,25000,1,awarded (printed in release),482,6.177944114,0.0235042735,42,0,0,1,0,0
+3905001,OH,selected,standard,unknown,OH|unknown,0,,5,awarded (printed in release),4033,8.302265795,0.0755732335,21,1,0,0,0,0
+3905032,OH,selected,standard,unknown,OH|unknown,0,45000,1,awarded (printed in release),1093,6.996681488,0.03899926416,42,0,0,1,1,0
+3910001,OH,selected,standard,unknown,OH|unknown,0,25000,1,awarded (printed in release),1021,6.928537818,0.06639839034,32,0,1,0,0,0
+3910003,OH,selected,standard,unknown,OH|unknown,0,85000,2,awarded (printed in release),3234,8.08147504,0.1552543985,32,0,1,0,0,0
+4005490,OK,selected,standard,unknown,OK|unknown,0,125000,,awarded (printed in release),19527,9.879553402,0.09490695397,21,1,0,0,0,0
+4008850,OK,selected,standard,electric_only,OK|elec,0,600000,,awarded (printed in release),3438,8.142645186,0.1402528668,21,1,0,0,0,0
+4014520,OK,selected,standard,unknown,OK|unknown,0,1420000,,awarded (printed in release),1964,7.582738489,0.1489841986,32,0,1,0,0,0
+4027390,OK,selected,standard,unknown,OK|unknown,0,95000,,awarded (printed in release),1288,7.160845907,0.07574468085,42,0,0,1,0,0
+4101560,OR,selected,standard,electric_only,OR|elec,0,200000,1,awarded (printed in release),2429,7.795234929,0.1320100819,22,1,0,0,0,0
+4103420,OR,selected,standard,electric_only,OR|elec,0,200000,1,awarded (printed in release),1038,6.945051064,0.05832147937,41,0,0,1,1,0
+4104740,OR,selected,standard,unknown,OR|unknown,0,100000,4,awarded (printed in release),16498,9.71099444,0.120836157,12,0,0,0,1,0
+4106000,OR,selected,standard,unknown,OR|unknown,0,2020000,10,awarded (printed in release),11461,9.346705246,0.09737302977,21,1,0,0,0,1
+4106510,OR,selected,standard,electric_only,OR|elec,0,400000,2,awarded (printed in release),3888,8.265650166,0.1011741194,33,0,1,0,1,0
+4107200,OR,selected,standard,unknown,OR|unknown,0,2020000,10,awarded (printed in release),2146,7.671360923,0.1387681159,33,0,1,0,0,0
+4108010,OR,selected,standard,electric_only,OR|elec,0,2000000,10,awarded (printed in release),6450,8.77183541,0.1052253804,32,0,1,0,0,0
+4108520,OR,selected,standard,electric_only,OR|elec,0,2800000,14,awarded (printed in release),2254,7.720461695,0.1292335116,32,0,1,0,0,0
+4108880,OR,selected,standard,unknown,OR|unknown,0,910000,5,awarded (printed in release),1674,7.422971251,0.1213408876,41,0,0,1,0,0
+4112600,OR,selected,standard,electric_only,OR|elec,0,1600000,8,awarded (printed in release),1367,7.220373837,0.1503401361,32,0,1,0,0,0
+4202850,PA,selected,standard,electric_only,PA|elec,0,600000,3,awarded (printed in release),4550,8.422882512,0.03157230057,21,1,0,0,0,1
+4203510,PA,selected,standard,electric_only,PA|elec,0,2000000,10,awarded (printed in release),3894,8.267192186,0.04520719967,21,1,0,0,0,0
+4203570,PA,selected,standard,electric_only,PA|elec,0,2000000,10,awarded (printed in release),13034,9.475316607,0.136299435,13,0,0,0,1,1
+4212840,PA,selected,standard,unknown,PA|unknown,0,75000,3,awarded (printed in release),3405,8.133000219,0.1152656008,21,1,0,0,0,0
+4213020,PA,selected,standard,electric_only,PA|elec,0,1000000,5,awarded (printed in release),1622,7.391415235,0.1013484124,41,0,0,1,0,0
+4213290,PA,selected,standard,unknown,PA|unknown,0,25000,1,awarded (printed in release),792,6.674561392,0.1630434783,32,0,1,0,0,0
+4215170,PA,selected,standard,electric_only,PA|elec,0,1000000,5,awarded (printed in release),1893,7.545918151,0.1216674746,21,1,0,0,0,0
+4215830,PA,selected,standard,electric_only,PA|elec,0,1200000,6,awarded (printed in release),3995,8.292798858,0.05401912639,21,1,0,0,0,0
+4217790,PA,selected,standard,electric_only,PA|elec,0,3000000,15,awarded (printed in release),939,6.844815479,0.1269614836,42,0,0,1,1,0
+4218840,PA,selected,standard,unknown,PA|unknown,0,125000,5,awarded (printed in release),9662,9.175955945,0.04353021509,21,1,0,0,1,0
+4219350,PA,selected,standard,unknown,PA|unknown,0,,25,awarded (printed in release),3556,8.176391597,0.05400864138,21,1,0,0,1,0
+4220550,PA,selected,standard,electric_only,PA|elec,0,1000000,5,awarded (printed in release),4068,8.310906757,0.0291640994,21,1,0,0,1,0
+4220580,PA,selected,standard,electric_only,PA|elec,0,1400000,7,awarded (printed in release),3443,8.144098463,0.02728799328,21,1,0,0,1,0
+4224210,PA,selected,standard,electric_only,PA|elec,0,1000000,5,awarded (printed in release),3897,8.267962305,0.02086049544,21,1,0,0,1,1
+4224650,PA,selected,standard,electric_only,PA|elec,0,2000000,10,awarded (printed in release),2370,7.770645234,0.1057934509,41,0,0,1,0,0
+4400510,RI,selected,standard,unknown,RI|unknown,0,910000,5,awarded (printed in release),444,6.095824562,0.05685131195,21,1,0,0,0,0
+4400570,RI,selected,standard,electric_only,RI|elec,0,2000000,10,awarded (printed in release),3252,8.087025471,0.08041355543,21,1,0,0,0,0
+4401170,RI,selected,standard,unknown,RI|unknown,0,1165000,6,awarded (printed in release),2378,7.774015077,0.1199275362,22,1,0,0,1,1
+4700570,TN,selected,standard,unknown,TN|unknown,0,375000,8,awarded (printed in release),5786,8.663196486,0.1120231038,41,0,0,1,1,0
+4702700,TN,selected,standard,unknown,TN|unknown,0,880000,4,awarded (printed in release),5604,8.631235907,0.1016915814,21,1,0,0,0,0
+4703270,TN,selected,standard,electric_only,TN|elec,0,400000,2,awarded (printed in release),3120,8.045588281,0.1731932506,41,0,0,1,1,0
+4813230,TX,selected,standard,unknown,TX|unknown,0,1945000,,awarded (printed in release),7120,8.870663004,0.1530875576,21,1,0,0,0,0
+4818750,TX,selected,standard,electric_only,TX|elec,0,400000,,awarded (printed in release),397,5.983936281,0.1136363636,42,0,0,1,0,0
+4827690,TX,selected,standard,electric_only,TX|elec,0,2200000,,awarded (printed in release),3233,8.081165778,0.1407426642,22,1,0,0,0,0
+4835850,TX,selected,standard,electric_only,TX|elec,0,2200000,,awarded (printed in release),6767,8.819813136,0.09707241911,22,1,0,0,0,0
+4838580,TX,selected,standard,unknown,TX|unknown,0,1950000,,awarded (printed in release),2242,7.715123604,0.07958921694,42,0,0,1,0,0
+4845000,TX,selected,standard,electric_only,TX|elec,0,400000,,awarded (printed in release),568,6.342121419,0.09436834094,42,0,0,1,0,0
+4900750,UT,selected,standard,electric_only,UT|elec,0,400000,2,awarded (printed in release),4743,8.464425126,0.04419017558,32,0,1,0,1,0
+5100120,VA,selected,standard,electric_only,VA|elec,0,400000,2,awarded (printed in release),15674,9.659758568,0.1245388485,12,0,0,0,1,1
+5100270,VA,selected,standard,unknown,VA|unknown,0,1020000,5,awarded (printed in release),27027,10.20459165,0.06180129375,12,0,0,0,0,1
+5100300,VA,selected,standard,electric_only,VA|elec,0,400000,2,awarded (printed in release),9929,9.203215047,0.09798110761,41,0,0,1,0,1
+5100780,VA,selected,standard,unknown,VA|unknown,0,420000,2,awarded (printed in release),4255,8.355850041,0.1481405383,13,0,0,0,0,0
+5101050,VA,selected,standard,electric_only,VA|elec,0,800000,4,awarded (printed in release),8366,9.031931152,0.1066447908,32,0,1,0,1,1
+5101290,VA,selected,standard,electric_only,VA|elec,0,400000,2,awarded (printed in release),2492,7.82084088,0.02208544533,21,1,0,0,1,1
+5101860,VA,selected,standard,electric_only,VA|elec,0,600000,3,awarded (printed in release),6658,8.803574418,0.1569942972,13,0,0,0,1,1
+5102360,VA,selected,standard,electric_only,VA|elec,0,1200000,6,awarded (printed in release),7157,8.875846178,0.1302905665,21,1,0,0,1,1
+5301470,WA,selected,standard,electric_only,WA|elec,0,400000,2,awarded (printed in release),1570,7.358830898,0.1172520661,23,1,0,0,0,0
+5303750,WA,selected,standard,unknown,WA|unknown,0,1035000,6,awarded (printed in release),19590,9.882774511,0.03291436839,21,1,0,0,1,0
+5304380,WA,selected,standard,electric_only,WA|elec,0,200000,1,awarded (printed in release),583,6.368187186,0.0763546798,42,0,0,1,0,0
+5305400,WA,selected,standard,unknown,WA|unknown,0,100000,4,awarded (printed in release),6661,8.804024902,0.1043971631,13,0,0,0,0,0
+5305940,WA,selected,standard,unknown,WA|unknown,0,75000,3,awarded (printed in release),5707,8.649448771,0.0785174776,32,0,1,0,0,1
+5306690,WA,selected,standard,unknown,WA|unknown,0,250000,10,awarded (printed in release),8769,9.078978054,0.03929836397,21,1,0,0,1,0
+5307740,WA,selected,standard,unknown,WA|unknown,0,50000,2,awarded (printed in release),4437,8.397733751,0.09613752122,23,1,0,0,0,0
+5308020,WA,selected,standard,unknown,WA|unknown,0,275000,11,awarded (printed in release),9332,9.141204633,0.04034045571,22,1,0,0,1,1
+5308550,WA,selected,standard,electric_only,WA|elec,0,200000,1,awarded (printed in release),1944,7.572502985,0.06089258699,31,0,1,0,0,0
+5310050,WA,selected,standard,electric_only,WA|elec,0,2800000,14,awarded (printed in release),2363,7.767687277,0.08490962589,32,0,1,0,1,0
+5500600,WI,selected,standard,electric_only,WI|elec,0,200000,1,awarded (printed in release),813,6.70073111,0.09155766944,42,0,0,1,1,0
+5501590,WI,selected,standard,unknown,WI|unknown,0,50000,2,awarded (printed in release),716,6.573680167,0.1023017903,42,0,0,1,1,0
+5501770,WI,selected,standard,electric_only,WI|elec,0,200000,1,awarded (printed in release),7727,8.952475968,0.02051893037,21,1,0,0,0,0
+5505880,WI,selected,standard,electric_only,WI|elec,0,200000,1,awarded (printed in release),323,5.777652323,0.06984126984,42,0,0,1,0,0
+5506960,WI,selected,standard,unknown,WI|unknown,0,25000,1,awarded (printed in release),407,6.008813185,0.09316770186,42,0,0,1,1,0
+5507770,WI,selected,standard,electric_only,WI|elec,0,400000,2,awarded (printed in release),971,6.878326468,0.115270936,32,0,1,0,1,0
+5508730,WI,selected,standard,unknown,WI|unknown,0,420000,2,awarded (printed in release),448,6.104793232,0.1774744027,42,0,0,1,1,0
+5508880,WI,selected,standard,electric_only,WI|elec,0,800000,4,awarded (printed in release),1045,6.951772164,0.04527081649,32,0,1,0,0,0
+5509510,WI,selected,standard,electric_only,WI|elec,0,200000,1,awarded (printed in release),7252,8.889032572,0.04236796286,21,1,0,0,1,0
+5509990,WI,selected,standard,electric_only,WI|elec,0,200000,1,awarded (printed in release),2384,7.776535028,0.03751857355,31,0,1,0,0,0
+5511100,WI,selected,standard,electric_only,WI|elec,0,200000,1,awarded (printed in release),4159,8.33302994,0.03881278539,31,0,1,0,0,0
+5511220,WI,selected,standard,electric_only,WI|elec,0,200000,1,awarded (printed in release),803,6.688354714,0.1312559018,42,0,0,1,0,0
+5511850,WI,selected,standard,unknown,WI|unknown,0,25000,1,awarded (printed in release),1524,7.329093736,0.1396508728,32,0,1,0,0,0
+5513650,WI,selected,standard,unknown,WI|unknown,0,100000,4,awarded (printed in release),9583,9.167745974,0.1093891517,13,0,0,0,0,0
+0619260,CA,waitlist,standard,electric_only,CA|elec,0,1000000,5,requested (waitlist),18618,9.831884134,0.1422401911,21,1,0,0,1,1
+0625800,CA,waitlist,standard,electric_only,CA|elec,0,5000000,25,requested (waitlist),31609,10.36119717,0.1625903978,21,1,0,0,0,1
+1730450,IL,waitlist,standard,propane_only,IL|propane_only,0,45000,1,requested (waitlist),12121,9.402694764,0.06566172713,13,0,0,0,1,0
+1802550,IN,waitlist,standard,propane_only,IN|propane_only,0,120000,4,requested (waitlist),2557,7.846589975,0.05747126437,21,1,0,0,0,0
+1804590,IN,waitlist,standard,propane_only,IN|propane_only,0,70000,2,requested (waitlist),4039,8.303752416,0.1463414634,21,1,0,0,0,0
+1812240,IN,waitlist,standard,propane_only,IN|propane_only,0,250000,10,requested (waitlist),2878,7.964850887,0.08429715302,31,0,1,0,1,0
+1903390,IA,waitlist,standard,propane_only,IA|propane_only,0,25000,1,requested (waitlist),1103,7.005789019,0.1362653208,32,0,1,0,0,0
+2100120,KY,waitlist,standard,propane_only,KY|propane_only,0,95000,3,requested (waitlist),3730,8.224163513,0.1131267322,32,0,1,0,0,0
+2102010,KY,waitlist,standard,propane_only,KY|propane_only,0,140000,4,requested (waitlist),6146,8.723556743,0.1574254667,32,0,1,0,0,0
+2314779,ME,waitlist,standard,propane_only,ME|propane_only,0,25000,1,requested (waitlist),2792,7.934513464,0.08136142626,41,0,0,1,1,0
+2711040,MN,waitlist,standard,propane_only,MN|propane_only,0,140000,4,requested (waitlist),8487,9.04629086,0.1072253382,13,0,0,0,0,0
+2718780,MN,waitlist,standard,propane_only,MN|propane_only,0,135000,3,requested (waitlist),8640,9.064157862,0.08990200256,13,0,0,0,0,0
+2913650,MO,waitlist,standard,propane_only,MO|propane_only,0,120000,4,requested (waitlist),3506,8.162231065,0.1786790902,33,0,1,0,0,0
+3407440,NJ,waitlist,standard,propane_only,NJ|propane_only,0,45000,1,requested (waitlist),1418,7.257002707,0.05612520237,21,1,0,0,0,0
+3602370,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),1067,6.972606251,0.2136325852,42,0,0,1,0,0
+3603870,NY,waitlist,standard,electric_only,NY|elec,0,200000,1,requested (waitlist),5414,8.59674347,0.08253358925,21,1,0,0,1,0
+3604140,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),2647,7.881182202,0.08152173913,21,1,0,0,0,0
+3604200,NY,waitlist,standard,electric_only,NY|elec,0,200000,1,requested (waitlist),851,6.746412129,0.1549295775,42,0,0,1,1,0
+3604757,NY,waitlist,standard,electric_only,NY|elec,0,200000,1,requested (waitlist),362,5.891644212,0.1675531915,42,0,0,1,1,0
+3605460,NY,waitlist,standard,electric_only,NY|elec,0,2200000,11,requested (waitlist),3416,8.136225555,0.06797752809,21,1,0,0,0,0
+3605940,NY,waitlist,standard,electric_only,NY|elec,0,200000,1,requested (waitlist),3072,8.030084094,0.03180854287,21,1,0,0,1,0
+3606160,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),1078,6.982862751,0.1617250674,42,0,0,1,0,0
+3606660,NY,waitlist,standard,electric_only,NY|elec,0,1200000,6,requested (waitlist),841,6.73459166,0.15625,42,0,0,1,0,0
+3608460,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),2018,7.609862201,0.1679939325,32,0,1,0,0,0
+3608580,NY,waitlist,standard,electric_only,NY|elec,0,290000,2,requested (waitlist),1544,7.342131731,0.02387720296,21,1,0,0,1,1
+3609090,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),2555,7.845807503,0.1094664372,21,1,0,0,0,0
+3609210,NY,waitlist,standard,electric_only,NY|elec,0,2000000,10,requested (waitlist),1356,7.212294469,0.1326315789,41,0,0,1,0,0
+3609630,NY,waitlist,standard,electric_only,NY|elec,0,1200000,6,requested (waitlist),4087,8.315566484,0.05117565698,21,1,0,0,0,0
+3611280,NY,waitlist,standard,electric_only,NY|elec,0,440000,2,requested (waitlist),454,6.118097198,0.1174004193,42,0,0,1,1,0
+3611460,NY,waitlist,standard,electric_only,NY|elec,0,1200000,6,requested (waitlist),1960,7.580699752,0.04437400951,21,1,0,0,0,0
+3612330,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),2917,7.97831097,0.07647598654,23,1,0,0,0,0
+3612900,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),917,6.821107472,0.08854166667,31,0,1,0,0,0
+3613350,NY,waitlist,standard,electric_only,NY|elec,0,5000000,25,requested (waitlist),3395,8.13005904,0.04455071734,21,1,0,0,0,0
+3614460,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),4308,8.368229038,0.07452851625,21,1,0,0,1,0
+3614700,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),2070,7.635303886,0.110139165,31,0,1,0,1,0
+3615900,NY,waitlist,standard,electric_only,NY|elec,0,1000000,5,requested (waitlist),2274,7.729295674,0.2957182873,22,1,0,0,1,0
+3618600,NY,waitlist,standard,electric_only,NY|elec,0,725000,5,requested (waitlist),2211,7.701200181,0.1509433962,13,0,0,0,0,0
+3620340,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),7858,8.9692874,0.05720661325,21,1,0,0,0,0
+3621210,NY,waitlist,standard,electric_only,NY|elec,0,200000,1,requested (waitlist),8108,9.000606508,0.1106991525,21,1,0,0,1,0
+3621810,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),834,6.726233402,0.1492693111,41,0,0,1,0,0
+3621900,NY,waitlist,standard,electric_only,NY|elec,0,800000,4,requested (waitlist),4808,8.478036476,0.04370907804,21,1,0,0,0,0
+3622530,NY,waitlist,standard,electric_only,NY|elec,0,400000,2,requested (waitlist),1117,7.018401799,0.06412966878,41,0,0,1,1,0
+3622710,NY,waitlist,standard,electric_only,NY|elec,0,4600000,23,requested (waitlist),4546,8.422003004,0.05433866891,21,1,0,0,1,1
+3624240,NY,waitlist,standard,electric_only,NY|elec,0,1200000,6,requested (waitlist),1666,7.418180823,0.05520169851,31,0,1,0,0,0
+3625980,NY,waitlist,standard,electric_only,NY|elec,0,890000,5,requested (waitlist),1811,7.501634458,0.06443679292,21,1,0,0,0,0
+3626310,NY,waitlist,standard,electric_only,NY|elec,0,1000000,5,requested (waitlist),2321,7.749753406,0.07798833819,21,1,0,0,0,0
+3627210,NY,waitlist,standard,electric_only,NY|elec,0,345000,2,requested (waitlist),4822,8.480944059,0.07934362934,21,1,0,0,0,0
+3629240,NY,waitlist,standard,electric_only,NY|elec,0,200000,1,requested (waitlist),757,6.629363253,0.1701149425,42,0,0,1,0,0
+3904387,OH,waitlist,standard,propane_only,OH|propane_only,0,100000,4,requested (waitlist),5484,8.609590041,0.06359393232,21,1,0,0,1,0
+3904504,OH,waitlist,standard,propane_only,OH|propane_only,0,300000,12,requested (waitlist),14610,9.589461505,0.1018142571,21,1,0,0,1,0
+3904520,OH,waitlist,standard,propane_only,OH|propane_only,0,100000,4,requested (waitlist),1377,7.227662499,0.1578044597,32,0,1,0,0,0
+3904662,OH,waitlist,standard,propane_only,OH|propane_only,0,25000,1,requested (waitlist),797,6.680854679,0.1160409556,42,0,0,1,1,0
+3904708,OH,waitlist,standard,propane_only,OH|propane_only,0,50000,2,requested (waitlist),1141,7.03966035,0.1069518717,31,0,1,0,0,0
+3904709,OH,waitlist,standard,propane_only,OH|propane_only,0,50000,2,requested (waitlist),1167,7.062191632,0.1152542373,21,1,0,0,0,0
+3904761,OH,waitlist,standard,propane_only,OH|propane_only,0,25000,1,requested (waitlist),717,6.575075841,0.1811680572,42,0,0,1,0,0
+3905056,OH,waitlist,standard,propane_only,OH|propane_only,0,50000,2,requested (waitlist),1356,7.212294469,0.0788555478,41,0,0,1,0,0
+4100023,OR,waitlist,standard,propane_only,OR|propane_only,0,370000,10,requested (waitlist),19044,9.85450737,0.07264239794,12,0,0,0,1,1
+4101980,OR,waitlist,standard,propane_only,OR|propane_only,0,75000,3,requested (waitlist),17421,9.765431654,0.07276911276,13,0,0,0,1,1
+4108830,OR,waitlist,standard,propane_only,OR|propane_only,0,270000,6,requested (waitlist),16653,9.720345659,0.07152846118,21,1,0,0,1,0
+4110350,OR,waitlist,standard,propane_only,OR|propane_only,0,100000,4,requested (waitlist),7067,8.863191341,0.09219698673,32,0,1,0,0,0
+4204020,PA,waitlist,standard,propane_only,PA|propane_only,0,25000,1,requested (waitlist),2476,7.814399634,0.1886363636,33,0,1,0,1,0
+4211670,PA,waitlist,standard,propane_only,PA|propane_only,0,125000,5,requested (waitlist),6567,8.789812386,0.02731119374,21,1,0,0,0,0
+4217280,PA,waitlist,standard,propane_only,PA|propane_only,0,125000,5,requested (waitlist),12783,9.455871442,0.04384850025,21,1,0,0,1,0
+4808090,TX,waitlist,standard,propane_only,TX|propane_only,0,120000,4,requested (waitlist),28085,10.2429909,0.09482715866,21,1,0,0,0,0
+5101830,VA,waitlist,standard,propane_only,VA|propane_only,0,100000,4,requested (waitlist),16863,9.732877152,0.04752683413,21,1,0,0,1,0
+5500420,WI,waitlist,standard,propane_only,WI|propane_only,0,100000,4,requested (waitlist),1264,7.142036575,0.08999081726,32,0,1,0,1,0
+5508640,WI,waitlist,standard,propane_only,WI|propane_only,0,50000,2,requested (waitlist),1302,7.171656823,0.07663125948,42,0,0,1,0,0
+5516500,WI,waitlist,standard,propane_only,WI|propane_only,0,50000,2,requested (waitlist),816,6.704414355,0.07058823529,42,0,0,1,1,0

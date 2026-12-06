@@ -1,0 +1,634 @@
+{
+ "plan": "results/revival/R82_LOTTERY_2023_ESTIMATION_PLAN.md, 'Amendment after review' (ten changes)",
+ "run_date": "2026-12-06",
+ "stage": "B (outcomes)",
+ "seed": 20261206,
+ "draws": 2000,
+ "data": {
+  "last_recorded_quarter": "2025 Q4",
+  "bus_rows_with_federal_id": 13569,
+  "buses_counted_in_1a_in_sample_districts": 331,
+  "of_which_undated_(counted_as_in_last_quarter,_r64e_rule)": 37,
+  "award_table_2023_rows": 416,
+  "award_table_status_counts_2023_all_rows": {
+   "Project Complete": 225,
+   "Funds Awarded": 142,
+   "Selected": 45,
+   "Tentatively Selected": 4
+  }
+ },
+ "sample_priority_group": {
+  "selected": 109,
+  "waitlisted": 145,
+  "strata": 32,
+  "not_in_wri_district_sheet_by_arm": {
+   "selected": 0,
+   "waitlist": 1
+  }
+ },
+ "definitions": {
+  "1a": "electric bus recorded as Delivered or Operating in the adoption data (WRI v10) with delivery / first-operating quarter (r64e dating) 2024 Q2 or later; a delivered/operating bus with no recorded date is counted as dated in the last recorded quarter (r64e rule)",
+  "1b": "1a, or a Funding Year 2023 project in the agency award table with status 'Project Complete' and at least one electric bus",
+  "buses_1a": "number of such buses per district",
+  "buses_1b": "per district max(1a buses, electric buses on the district's Project Complete 2023-round project) (r69 convention)",
+  "process_funded_or_complete": "1b, or a 2023-round project with status 'Funds Awarded' and at least one electric bus",
+  "process_any_project": "any Funding Year 2023 row for the district in the award table, any status",
+  "process_absent_from_table": "no Funding Year 2023 row for the district (selected arm only reported)",
+  "estimator": "OLS of the outcome on selection + stratum fixed effects + log enrolment, poverty rate, locale (suburb, town, rural), applied in 2022, a bus delivered or operating by 2023 Q4; complete cases on these covariates; HC1 standard errors; randomisation p permutes selection within stratum (2000 draws, seed 20261206) on the same regression, two-sided, p = (1 + #{|perm| >= |obs|}) / (draws + 1)"
+ },
+ "priority_group": {
+  "readings": {
+   "1a": {
+    "levels_all_priority_analysis_sample": {
+     "selected": {
+      "districts": 109,
+      "count": 7,
+      "share": 0.0642
+     },
+     "waitlist": {
+      "districts": 145,
+      "count": 5,
+      "share": 0.0345
+     }
+    },
+    "difference_main": {
+     "difference": 0.0399,
+     "se_robust_HC1": 0.0368,
+     "p_robust": 0.2776,
+     "randomisation_p": 0.1614,
+     "n": 249,
+     "n_selected": 108,
+     "n_waitlisted": 141,
+     "dropped_for_missing_covariate": 5,
+     "strata_in_model": 32,
+     "permutations_used": 2000
+    },
+    "buses_per_district_levels": {
+     "selected": {
+      "districts": 109,
+      "buses": 71,
+      "mean_buses_per_district": 0.6514
+     },
+     "waitlist": {
+      "districts": 145,
+      "buses": 86,
+      "mean_buses_per_district": 0.5931
+     }
+    },
+    "buses_per_district_difference_main": {
+     "difference": 0.1902,
+     "se_robust_HC1": 0.5737,
+     "p_robust": 0.7402,
+     "randomisation_p": 0.7731,
+     "n": 249,
+     "n_selected": 108,
+     "n_waitlisted": 141,
+     "dropped_for_missing_covariate": 5,
+     "strata_in_model": 32,
+     "permutations_used": 2000
+    },
+    "sensitivities": {
+     "without_NY_and_CA": {
+      "difference": 0.0422,
+      "se_robust_HC1": 0.0381,
+      "p_robust": 0.2673,
+      "randomisation_p": 0.1729,
+      "n": 201,
+      "n_selected": 93,
+      "n_waitlisted": 108,
+      "dropped_for_missing_covariate": 5,
+      "strata_in_model": 30,
+      "permutations_used": 2000
+     },
+     "without_covariates": {
+      "difference": 0.0354,
+      "se_robust_HC1": 0.0344,
+      "p_robust": 0.3041,
+      "randomisation_p": 0.3243,
+      "n": 254,
+      "n_selected": 109,
+      "n_waitlisted": 145,
+      "dropped_for_missing_covariate": 0,
+      "strata_in_model": 32,
+      "permutations_used": 2000
+     },
+     "clustered_by_applicant": "not computed: applicant is not recorded comparably in the two arms (the waitlist's applicant field is truncated text fragments such as 'Inc', 'District'; release rows print vendor and district in inconsistent order by state)"
+    }
+   },
+   "1b": {
+    "levels_all_priority_analysis_sample": {
+     "selected": {
+      "districts": 109,
+      "count": 40,
+      "share": 0.367
+     },
+     "waitlist": {
+      "districts": 145,
+      "count": 8,
+      "share": 0.0552
+     }
+    },
+    "difference_main": {
+     "difference": 0.3099,
+     "se_robust_HC1": 0.0506,
+     "p_robust": 0.0,
+     "randomisation_p": 0.0005,
+     "n": 249,
+     "n_selected": 108,
+     "n_waitlisted": 141,
+     "dropped_for_missing_covariate": 5,
+     "strata_in_model": 32,
+     "permutations_used": 2000
+    },
+    "buses_per_district_levels": {
+     "selected": {
+      "districts": 109,
+      "buses": 217,
+      "mean_buses_per_district": 1.9908
+     },
+     "waitlist": {
+      "districts": 145,
+      "buses": 90,
+      "mean_buses_per_district": 0.6207
+     }
+    },
+    "buses_per_district_difference_main": {
+     "difference": 1.5082,
+     "se_robust_HC1": 0.6203,
+     "p_robust": 0.015,
+     "randomisation_p": 0.008,
+     "n": 249,
+     "n_selected": 108,
+     "n_waitlisted": 141,
+     "dropped_for_missing_covariate": 5,
+     "strata_in_model": 32,
+     "permutations_used": 2000
+    },
+    "sensitivities": {
+     "without_NY_and_CA": {
+      "difference": 0.2986,
+      "se_robust_HC1": 0.0539,
+      "p_robust": 0.0,
+      "randomisation_p": 0.0005,
+      "n": 201,
+      "n_selected": 93,
+      "n_waitlisted": 108,
+      "dropped_for_missing_covariate": 5,
+      "strata_in_model": 30,
+      "permutations_used": 2000
+     },
+     "without_covariates": {
+      "difference": 0.3222,
+      "se_robust_HC1": 0.0504,
+      "p_robust": 0.0,
+      "randomisation_p": 0.0005,
+      "n": 254,
+      "n_selected": 109,
+      "n_waitlisted": 145,
+      "dropped_for_missing_covariate": 0,
+      "strata_in_model": 32,
+      "permutations_used": 2000
+     },
+     "clustered_by_applicant": "not computed: applicant is not recorded comparably in the two arms (the waitlist's applicant field is truncated text fragments such as 'Inc', 'District'; release rows print vendor and district in inconsistent order by state)"
+    }
+   }
+  },
+  "process_measures": {
+   "funded_or_complete": {
+    "levels": {
+     "selected": {
+      "districts": 109,
+      "count": 62,
+      "share": 0.5688
+     },
+     "waitlist": {
+      "districts": 145,
+      "count": 10,
+      "share": 0.069
+     }
+    }
+   },
+   "any_project_in_table_2023_rows": {
+    "levels": {
+     "selected": {
+      "districts": 109,
+      "count": 84,
+      "share": 0.7706
+     },
+     "waitlist": {
+      "districts": 145,
+      "count": 8,
+      "share": 0.0552
+     }
+    }
+   },
+   "absent_from_table_2023_rows_(selected_arm_only)": {
+    "selected": {
+     "districts": 109,
+     "count": 25,
+     "share": 0.2294
+    }
+   }
+  },
+  "status_2023_by_arm": {
+   "selected": {
+    "Project Complete": 37,
+    "not_in_table": 25,
+    "Funds Awarded": 24,
+    "Selected": 22,
+    "Tentatively Selected": 1
+   },
+   "waitlist": {
+    "not_in_table": 137,
+    "Funds Awarded": 4,
+    "Project Complete": 4
+   }
+  }
+ },
+ "other_groups_levels_only": {
+  "standard": {
+   "all_districts_after_exclusions": {
+    "districts": {
+     "selected": 263,
+     "waitlist": 68
+    },
+    "1a": {
+     "selected": {
+      "districts": 263,
+      "count": 11,
+      "share": 0.0418
+     },
+     "waitlist": {
+      "districts": 68,
+      "count": 1,
+      "share": 0.0147
+     }
+    },
+    "1b": {
+     "selected": {
+      "districts": 263,
+      "count": 62,
+      "share": 0.2357
+     },
+     "waitlist": {
+      "districts": 68,
+      "count": 1,
+      "share": 0.0147
+     }
+    },
+    "funded_or_complete": {
+     "selected": {
+      "districts": 263,
+      "count": 112,
+      "share": 0.4259
+     },
+     "waitlist": {
+      "districts": 68,
+      "count": 1,
+      "share": 0.0147
+     }
+    },
+    "any_project_in_table_2023_rows": {
+     "selected": {
+      "districts": 263,
+      "count": 155,
+      "share": 0.5894
+     },
+     "waitlist": {
+      "districts": 68,
+      "count": 13,
+      "share": 0.1912
+     }
+    },
+    "absent_from_table_selected_arm_only": {
+     "count": 108,
+     "of": 263,
+     "share": 0.4106
+    },
+    "buses_1a": {
+     "selected": {
+      "districts": 263,
+      "buses": 44,
+      "mean_buses_per_district": 0.1673
+     },
+     "waitlist": {
+      "districts": 68,
+      "buses": 1,
+      "mean_buses_per_district": 0.0147
+     }
+    },
+    "buses_1b": {
+     "selected": {
+      "districts": 263,
+      "buses": 218,
+      "mean_buses_per_district": 0.8289
+     },
+     "waitlist": {
+      "districts": 68,
+      "buses": 1,
+      "mean_buses_per_district": 0.0147
+     }
+    }
+   },
+   "electric_only_type_known": {
+    "districts": {
+     "selected": 163,
+     "waitlist": 36
+    },
+    "1a": {
+     "selected": {
+      "districts": 163,
+      "count": 8,
+      "share": 0.0491
+     },
+     "waitlist": {
+      "districts": 36,
+      "count": 1,
+      "share": 0.0278
+     }
+    },
+    "1b": {
+     "selected": {
+      "districts": 163,
+      "count": 44,
+      "share": 0.2699
+     },
+     "waitlist": {
+      "districts": 36,
+      "count": 1,
+      "share": 0.0278
+     }
+    },
+    "funded_or_complete": {
+     "selected": {
+      "districts": 163,
+      "count": 82,
+      "share": 0.5031
+     },
+     "waitlist": {
+      "districts": 36,
+      "count": 1,
+      "share": 0.0278
+     }
+    },
+    "any_project_in_table_2023_rows": {
+     "selected": {
+      "districts": 163,
+      "count": 88,
+      "share": 0.5399
+     },
+     "waitlist": {
+      "districts": 36,
+      "count": 0,
+      "share": 0.0
+     }
+    },
+    "absent_from_table_selected_arm_only": {
+     "count": 75,
+     "of": 163,
+     "share": 0.4601
+    },
+    "buses_1a": {
+     "selected": {
+      "districts": 163,
+      "buses": 40,
+      "mean_buses_per_district": 0.2454
+     },
+     "waitlist": {
+      "districts": 36,
+      "buses": 1,
+      "mean_buses_per_district": 0.0278
+     }
+    },
+    "buses_1b": {
+     "selected": {
+      "districts": 163,
+      "buses": 143,
+      "mean_buses_per_district": 0.8773
+     },
+     "waitlist": {
+      "districts": 36,
+      "buses": 1,
+      "mean_buses_per_district": 0.0278
+     }
+    }
+   }
+  },
+  "selfcert_only": {
+   "all_districts_after_exclusions": {
+    "districts": {
+     "selected": 65,
+     "waitlist": 54
+    },
+    "1a": {
+     "selected": {
+      "districts": 65,
+      "count": 3,
+      "share": 0.0462
+     },
+     "waitlist": {
+      "districts": 54,
+      "count": 4,
+      "share": 0.0741
+     }
+    },
+    "1b": {
+     "selected": {
+      "districts": 65,
+      "count": 21,
+      "share": 0.3231
+     },
+     "waitlist": {
+      "districts": 54,
+      "count": 4,
+      "share": 0.0741
+     }
+    },
+    "funded_or_complete": {
+     "selected": {
+      "districts": 65,
+      "count": 51,
+      "share": 0.7846
+     },
+     "waitlist": {
+      "districts": 54,
+      "count": 5,
+      "share": 0.0926
+     }
+    },
+    "any_project_in_table_2023_rows": {
+     "selected": {
+      "districts": 65,
+      "count": 53,
+      "share": 0.8154
+     },
+     "waitlist": {
+      "districts": 54,
+      "count": 3,
+      "share": 0.0556
+     }
+    },
+    "absent_from_table_selected_arm_only": {
+     "count": 12,
+     "of": 65,
+     "share": 0.1846
+    },
+    "buses_1a": {
+     "selected": {
+      "districts": 65,
+      "buses": 12,
+      "mean_buses_per_district": 0.1846
+     },
+     "waitlist": {
+      "districts": 54,
+      "buses": 108,
+      "mean_buses_per_district": 2.0
+     }
+    },
+    "buses_1b": {
+     "selected": {
+      "districts": 65,
+      "buses": 73,
+      "mean_buses_per_district": 1.1231
+     },
+     "waitlist": {
+      "districts": 54,
+      "buses": 108,
+      "mean_buses_per_district": 2.0
+     }
+    }
+   }
+  },
+  "note": "levels by arm only: no differences, tests or interpretation. The standard-group strata with both arms are two states; the third group's selected application type is not determined."
+ },
+ "point_9_overlap_with_2022": {
+  "source_of_889": "regenerated with the r69 code path (r68.prepare_ids with the five r69 overrides, r66.frame, r66.sample_for 'list'); 889 non-selected and 369 selected 2022 districts, as asserted in r69 (the 889 IDs are not stored in r69_main_table.json)",
+  "2022_comparison_group": 889,
+  "of_which_selected_in_2023_(announced_matched_rows)": 93,
+  "by_2023_group": {
+   "priority": 68,
+   "standard": 23,
+   "selfcert_only": 2
+  },
+  "of_which_on_2023_waitlist": 87,
+  "of_the_889_that_hold_a_2022-round_award_in_the_agency_table_or_crosswalk_(excluded_from_2023_sample)": 12,
+  "of_the_selected_in_2023_that_are_in_the_priority_analysis_sample": 54,
+  "note": "19 announced rows are unmatched, so a 2022 comparison district among them cannot be counted"
+ },
+ "point_10_waitlisted_selected_later": {
+  "by_group_all_districts_after_exclusions": {
+   "priority": {
+    "waitlisted_districts": 188,
+    "hold_a_2023_round_project_in_award_table": 18,
+    "share": 0.0957,
+    "by_status": {
+     "Project Complete": 12,
+     "Funds Awarded": 4,
+     "Tentatively Selected": 1,
+     "Selected": 1
+    }
+   },
+   "standard": {
+    "waitlisted_districts": 68,
+    "hold_a_2023_round_project_in_award_table": 13,
+    "share": 0.1912,
+    "by_status": {
+     "Project Complete": 12,
+     "Tentatively Selected": 1
+    }
+   },
+   "selfcert_only": {
+    "waitlisted_districts": 54,
+    "hold_a_2023_round_project_in_award_table": 3,
+    "share": 0.0556,
+    "by_status": {
+     "Project Complete": 2,
+     "Funds Awarded": 1
+    }
+   }
+  },
+  "priority_group_analysis_sample": {
+   "waitlisted_districts": 145,
+   "hold_a_2023_round_project_in_award_table": 8,
+   "share": 0.0552,
+   "by_status": {
+    "Funds Awarded": 4,
+    "Project Complete": 4
+   }
+  },
+  "waitlisted_electric_only_by_group_after_exclusions": {
+   "priority": {
+    "waitlisted_districts": 157,
+    "hold_a_2023_round_project_in_award_table": 9,
+    "share": 0.0573,
+    "by_status": {
+     "Funds Awarded": 4,
+     "Project Complete": 4,
+     "Selected": 1
+    }
+   },
+   "standard": {
+    "waitlisted_districts": 36,
+    "hold_a_2023_round_project_in_award_table": 0,
+    "share": 0.0,
+    "by_status": {}
+   },
+   "selfcert_only": {
+    "waitlisted_districts": 49,
+    "hold_a_2023_round_project_in_award_table": 1,
+    "share": 0.0204,
+    "by_status": {
+     "Funds Awarded": 1
+    }
+   }
+  }
+ },
+ "verification": {
+  "frozen_sample": {
+   "sha256_of_file_now": "754dd2029e6dd2a96b7d5452c97be7d0548d02c23f0873919671076e4aa2b7fc",
+   "sha256_in_.sha256_file": "754dd2029e6dd2a96b7d5452c97be7d0548d02c23f0873919671076e4aa2b7fc",
+   "sha256_recorded_in_stage_a_json": "754dd2029e6dd2a96b7d5452c97be7d0548d02c23f0873919671076e4aa2b7fc",
+   "sha256_from_first_run_before_this_run": "754dd2029e6dd2a96b7d5452c97be7d0548d02c23f0873919671076e4aa2b7fc",
+   "all_equal": true,
+   "stage_b_priority_sample_ids_equal_frozen_file": true
+  },
+  "hand_check_one_stratum": {
+   "stratum": "NY|elec",
+   "by_hand_(python_loops_over_raw_rows)": {
+    "selected": {
+     "n": 6,
+     "1a": 1,
+     "1b": 3
+    },
+    "waitlist": {
+     "n": 23,
+     "1a": 0,
+     "1b": 1
+    }
+   },
+   "pipeline": {
+    "selected": {
+     "n": 6,
+     "1a": 1,
+     "1b": 3
+    },
+    "waitlist": {
+     "n": 23,
+     "1a": 0,
+     "1b": 1
+    }
+   },
+   "equal": true
+  },
+  "wrong_stratum_label_raises": {
+   "raised": true,
+   "message": "stratum label 'XX|elec' does not match state/application type of district 0100750",
+   "valid_labels_pass": true
+  }
+ },
+ "decisions_and_not_computed": [
+  "Sensitivity 'clustering by applicant where the applicant is known' was not computed (see priority_group.readings.*.sensitivities).",
+  "Complete-case on the seven covariates for adjusted estimates; 'without covariates' uses all districts in the priority sample.",
+  "Process measure 'funded or complete' defined as 1b or a 2023-round 'Funds Awarded' project with at least one electric bus; 'any project' = any 2023-round row, any status."
+ ]
+}

@@ -126,3 +126,51 @@ agency.
     some waitlisted districts were selected later and stay in the comparison arm, which pulls the estimate toward
     zero; four states have no release and seven jurisdictions have no waitlisted district; 19 announced rows are
     unmatched; nine award-table districts are in neither list.
+
+## Result (`results/revival/r82_stage_a.json`, `r82_lottery_2023.json`; analysis sample frozen with checksum 754dd202…; 2026-12-06; independent re-creation pending)
+**Stage A, before any outcome.**
+* Priority group after exclusions: 153 selected, 188 waitlisted. 23 selected and 18 waitlisted were dropped for
+  holding a 2022 award. 38 selected districts have an application type that cannot be read from the release and are
+  left out. Analysis sample in strata with both arms: **109 selected, 145 waitlisted, 32 states.**
+* Balance at the draw: no covariate differs (p from 0.19 to 0.62); joint randomisation p = 0.48.
+* Precision: half-width 13.2 points at shares of one half, against a limit of 15. Passed; stage B ran.
+
+**Stage B, priority group (intention to treat; stratum effects, covariates, robust standard errors).**
+| Reading | Selected | Waitlisted | Difference (SE) | Randomisation p |
+|---|---|---|---|---|
+| 1a adoption data, delivered since the draw | 7 of 109 (6.4%) | 5 of 145 (3.4%) | +4.0 points (3.7) | 0.16 |
+| 1b adoption data or agency close-out | 40 of 109 (36.7%) | 8 of 145 (5.5%) | **+31.0 points (5.1)** | 0.0005 |
+| Buses per district, 1b | 1.99 | 0.62 | +1.51 (0.62) | 0.008 |
+Without New York and California: +29.9 (5.4) on 1b. Without covariates: +32.2 (5.0).
+Process measures: funded or closed out, 62 of 109 (56.9%) against 10 of 145 (6.9%); any 2023 project in the table,
+84 of 109 (77.1%) against 8 of 145 (5.5%); **absent from the table, 25 of 109 selected (22.9%).**
+
+**Other groups, levels only (no lottery contrast is claimed).** Standard rate: closed out or recorded delivered,
+62 of 263 selected (23.6%) against 1 of 68 waitlisted; absent from the table, 108 of 263 (41.1%). Self-certified:
+21 of 65 (32.3%) against 4 of 54; absent 12 of 65.
+
+**Overlap and crossover.** 93 districts of the 2022 comparison group were selected in 2023 (54 are in this sample).
+8 of the 145 waitlisted districts in the sample hold a 2023 project (selected later); they stay in the comparison
+arm.
+
+**Not computed:** the sensitivity clustering by applicant (the applicant cannot be identified comparably in both
+arms).
+
+**Reading (mine; to be checked by re-creation).**
+* **The second round goes the same way as the first, and more weakly.** Winning raised the share of priority
+  districts with a closed-out or recorded electric bus by 31 points (SE 5), against 74 to 76 in 2022. Without the
+  award, almost nothing arrived in either round (3 to 6% of waitlisted districts here; 8% of the 2022 comparison
+  group after three years).
+* **The two readings split, as expected.** On the adoption data alone the difference is 4 points and not
+  distinguishable from zero. That is the reporting lag already documented for later-round buses, not an absence of
+  buses: the agency lists 40 selected districts as closed out where the adoption data show 7 delivered.
+* **Take-up was much weaker in 2023.** After about two and a half years, 37% of selected priority districts are
+  closed out and 57% funded or closed out, where the 2022 winners had 78% delivered within a year and a half.
+  23% of selected priority districts and 41% of standard-rate districts are no longer in the table, against 11% in
+  2022. The 2023 round ran through the 2025 disruption of the programme; this analysis cannot separate that from the
+  lower rates paid.
+* **What may not be said:** anything about the effect of the lower subsidy rate; a pooled estimate; that 31 and 76
+  measure the same thing at the same horizon.
+* Caveats fixed in advance and now applying: selected applications were screened after the draw and waitlisted
+  ones were not; later selections stay in the comparison arm; 38 selected priority districts were left out for
+  unknown application type; four states have no release.

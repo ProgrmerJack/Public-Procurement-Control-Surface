@@ -1,0 +1,1167 @@
+{
+ "plan": "results/revival/R82_LOTTERY_2023_ESTIMATION_PLAN.md, 'Amendment after review' (ten changes)",
+ "run_date": "2026-12-06",
+ "stage": "A (no outcome of any kind)",
+ "seed": 20261206,
+ "draws": 2000,
+ "programme_guide_funding_table": {
+  "file": "fy23_program_guide_P101HJVJ.pdf",
+  "table": "Table 4: Maximum Funding Amount per Replacement School Bus (printed page 16 of 33; PDF page 17; the table is an image, read from the rendered page)",
+  "caption_found_in_text_layer_of_pdf_page_17": true,
+  "values_read_from_image": {
+   "priority_(buses_serving_districts_that_meet_one_or_more_prioritization_criteria)": {
+    "ZE_class_7+": 345000,
+    "ZE_class_3-6": 265000,
+    "CNG_class_7+": 45000,
+    "CNG_class_3-6": 30000,
+    "propane_class_7+": 35000,
+    "propane_class_3-6": 30000
+   },
+   "standard_(districts_that_are_not_prioritized)": {
+    "ZE_class_7+": 200000,
+    "ZE_class_3-6": 145000,
+    "CNG_class_7+": 30000,
+    "CNG_class_3-6": 20000,
+    "propane_class_7+": 25000,
+    "propane_class_3-6": 20000
+   }
+  },
+  "note": "ZE figures include bus plus charging infrastructure; the table notes separate additions of up to 20,000 per bus for ADA wheelchair lifts and for shipping to non-contiguous states and territories. The brief's 'propane 35,000/25,000' are the class 7+ propane rates; class 3-6 propane is 30,000 (priority) / 20,000 (standard)."
+ },
+ "inputs_and_group_rule": {
+  "file": "fy23-csb-rebates-prioritized-detailed-list-2023-09.xlsx",
+  "sheets": [
+   "Instructions & Information",
+   "Prioritized Districts",
+   "Self-Certifiable Districts"
+  ],
+  "prioritized_sheet": {
+   "name": "Prioritized Districts",
+   "header_row_0based": 3,
+   "rows": 5572,
+   "id_field": "NCES ID (all present, unique; non-7-digit codes listed in non_7_digit_ids)",
+   "columns": [
+    "NCES ID",
+    "District Name",
+    "City",
+    "State",
+    "Region",
+    "Is the district prioritized as high-need?",
+    "Is the district prioritized as rural?",
+    "Does the district receive basic support payments for children who reside on Indian land?",
+    "Is the district Bureau-funded?"
+   ]
+  },
+  "self_certifiable_sheet": {
+   "name": "Self-Certifiable Districts",
+   "header_row_0based": 3,
+   "rows": 6287,
+   "id_field": "NCES ID (all present, unique)",
+   "columns": [
+    "NCES ID",
+    "District Name",
+    "City",
+    "State",
+    "Region",
+    "Is the district in SAIPE?",
+    "Is the district large enough to self-certify?"
+   ]
+  },
+  "non_7_digit_ids": {
+   "prioritized": [
+    "ALASKA1",
+    "BIE0001",
+    "BIE0002",
+    "BIE0003",
+    "BIE0004"
+   ],
+   "self_certifiable": []
+  },
+  "ids_on_both_sheets": 0,
+  "group_rule": "priority = NCES ID on 'Prioritized Districts'; standard = on neither sheet; selfcert_only = on 'Self-Certifiable Districts' and not on 'Prioritized Districts'"
+ },
+ "selected_rows": {
+  "announced_rows": 533,
+  "unmatched_rows_(left_out)": 19,
+  "matched_rows": 514,
+  "distinct_matched_ids": 513,
+  "matched_rows_by_group_(before_any_other_exclusion)": {
+   "priority": 177,
+   "standard": 271,
+   "selfcert_only": 66
+  },
+  "duplicate_id_rows_collapsed": [
+   {
+    "id": "2803630",
+    "rows": [
+     {
+      "row": "334",
+      "state": "MS",
+      "district_name_as_printed": "Navistar, Inc.",
+      "second_name_as_printed": "Picayune School District",
+      "dollars": "345000",
+      "buses": "1",
+      "district_state": "MS"
+     },
+     {
+      "row": "364",
+      "state": "KY",
+      "district_name_as_printed": "Central States Bus Sales, Inc.",
+      "second_name_as_printed": "Picayune School District",
+      "dollars": "345000",
+      "buses": "1",
+      "district_state": "MS"
+     }
+    ],
+    "kept_row": 334,
+    "rule": "kept the row whose release state equals the district's own state"
+   }
+  ],
+  "districts_after_collapse": 513,
+  "release_state_differs_from_district_state_after_collapse": 1,
+  "priority_list_flag_in_r81b_csv_agrees_with_recomputed_(rows)": true
+ },
+ "waitlist_rows": {
+  "rows": 338,
+  "by_group_(Sept_2023_lists)": {
+   "priority": 209,
+   "standard": 69,
+   "selfcert_only": 60
+  },
+  "waitlist_own_priority_flag_yes_(not_used)": 267
+ },
+ "states_without_release": {
+  "release_files": 51,
+  "states_with_release": [
+   "AL",
+   "AR",
+   "AS",
+   "AZ",
+   "CA",
+   "CO",
+   "CT",
+   "DC",
+   "DE",
+   "GA",
+   "IA",
+   "ID",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "MT",
+   "NC",
+   "ND",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "OR",
+   "PA",
+   "PR",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "UT",
+   "VA",
+   "VT",
+   "WA",
+   "WI",
+   "WV",
+   "WY"
+  ],
+  "states_and_DC_and_PR_without_release_file": [
+   "AK",
+   "FL",
+   "HI",
+   "NV"
+  ],
+  "waitlisted_districts_in_these_states": 5,
+  "selected_districts_in_these_states": 0,
+  "waitlist_states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "CO",
+   "CT",
+   "FL",
+   "GA",
+   "IA",
+   "ID",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "MT",
+   "NC",
+   "NE",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "OR",
+   "PA",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "VA",
+   "VT",
+   "WA",
+   "WI",
+   "WV"
+  ],
+  "states_with_release_and_no_waitlisted_district": [
+   "AS",
+   "DC",
+   "DE",
+   "ND",
+   "NH",
+   "PR",
+   "UT",
+   "WY"
+  ]
+ },
+ "round_2022_holders": {
+  "crosswalk_rows": 391,
+  "crosswalk_exact_ids": 385,
+  "FY2022_award_table_rows": 366,
+  "FY2022_award_table_distinct_ids": 366,
+  "FY2022_non_7_digit_ids": [
+   "A999999"
+  ],
+  "union": 410,
+  "crosswalk_exact_not_in_award_table_2022": 44,
+  "award_table_2022_not_in_crosswalk_exact": 25,
+  "crosswalk_rows_without_exact_ID": [
+   {
+    "row_id": 26,
+    "state": "CA",
+    "name": "Lakeside Union Elementary",
+    "match_quality": "ambiguous",
+    "candidates": [
+     "0620760",
+     "0620790"
+    ],
+    "candidates_in_FY2022_award_table": [
+     "0620790"
+    ],
+    "candidates_in_this_sample": []
+   },
+   {
+    "row_id": 31,
+    "state": "CA",
+    "name": "Morongo School",
+    "match_quality": "unmatched",
+    "candidates": [],
+    "candidates_in_FY2022_award_table": [],
+    "candidates_in_this_sample": []
+   },
+   {
+    "row_id": 139,
+    "state": "ME",
+    "name": "Pleasant Point",
+    "match_quality": "ambiguous",
+    "candidates": [
+     "2300003",
+     "2300069"
+    ],
+    "candidates_in_FY2022_award_table": [
+     "2300069"
+    ],
+    "candidates_in_this_sample": []
+   },
+   {
+    "row_id": 205,
+    "state": "MS",
+    "name": "CHICKASAW CO SCHOOL DIST",
+    "match_quality": "ambiguous",
+    "candidates": [
+     "2800200",
+     "2800960"
+    ],
+    "candidates_in_FY2022_award_table": [
+     "2800960"
+    ],
+    "candidates_in_this_sample": []
+   },
+   {
+    "row_id": 263,
+    "state": "OH",
+    "name": "Eastern Local School District",
+    "match_quality": "ambiguous",
+    "candidates": [
+     "3904603",
+     "3904912"
+    ],
+    "candidates_in_FY2022_award_table": [
+     "3904912"
+    ],
+    "candidates_in_this_sample": []
+   },
+   {
+    "row_id": 273,
+    "state": "OK",
+    "name": "GROVE",
+    "match_quality": "ambiguous",
+    "candidates": [
+     "4013500",
+     "4013530"
+    ],
+    "candidates_in_FY2022_award_table": [
+     "4013530"
+    ],
+    "candidates_in_this_sample": []
+   }
+  ]
+ },
+ "applied_2022_covariate": {
+  "2022_waitlist_ids": 1546,
+  "crosswalk_exact_ids": 385,
+  "union": 1931
+ },
+ "pre_draw_delivered": {
+  "rule": "electric bus with status Delivered or Operating and its delivery quarter (Delivered) or earlier of delivery / first-operating quarter (Operating) <= 2023 Q4 (r64e dating); undated buses not counted",
+  "bus_rows_read_(columns_LEA_ID,status,quarter_delivered,quarter_first_operating_only)": 14155
+ },
+ "divides_exactly_rule": {
+  "reading": "printed total dollars is an exact integer multiple of the group's large-bus electric rate (345,000 priority; 200,000 standard)",
+  "by_group": {
+   "priority": {
+    "electric_rate_used_(programme_guide_Table_4,_ZE_class_7+)": 345000,
+    "qualifying_amounts_are_k_x_rate_for_k_=_1..25_(25_buses_max_per_application)": [
+     345000,
+     690000,
+     1035000,
+     1380000,
+     1725000,
+     2070000,
+     2415000,
+     2760000,
+     3105000,
+     3450000,
+     3795000,
+     4140000,
+     4485000,
+     4830000,
+     5175000,
+     5520000,
+     5865000,
+     6210000,
+     6555000,
+     6900000,
+     7245000,
+     7590000,
+     7935000,
+     8280000,
+     8625000
+    ],
+    "observed_qualifying_amounts_and_counts": {
+     "345000": 24,
+     "690000": 30,
+     "1035000": 13,
+     "1380000": 15,
+     "1725000": 15,
+     "2070000": 6,
+     "2415000": 2,
+     "2760000": 3,
+     "3450000": 4,
+     "4140000": 1,
+     "4830000": 1,
+     "5175000": 2,
+     "6210000": 1,
+     "6900000": 2,
+     "7245000": 1,
+     "7590000": 1,
+     "7935000": 1,
+     "8625000": 6,
+     "8625000000": 1
+    },
+    "observed_amounts_not_qualifying_(type_unknown)_and_counts": {
+     "35000": 2,
+     "90000": 1,
+     "125000": 1,
+     "175000": 1,
+     "210000": 1,
+     "245000": 1,
+     "265000": 2,
+     "280000": 1,
+     "315000": 1,
+     "365000": 4,
+     "530000": 1,
+     "710000": 2,
+     "730000": 3,
+     "795000": 1,
+     "1055000": 1,
+     "1400000": 1,
+     "1420000": 1,
+     "1745000": 1,
+     "1765000": 2,
+     "1930000": 1,
+     "2620000": 1,
+     "2690000": 1,
+     "3490000": 1,
+     "4165000": 1,
+     "6625000": 2,
+     "7370000": 1,
+     "7465000": 1,
+     "7630000": 1,
+     "7975000": 1,
+     "8685000": 1,
+     "8705000": 2,
+     "8725000": 1,
+     "8965000": 1,
+     "8985000": 1
+    },
+    "n_electric_only": 129,
+    "n_unknown": 47,
+    "diagnostic_qualifying_rows_where_amount/rate_differs_from_printed_buses": 15,
+    "diagnostic_unknown_rows_whose_amount_is_a_multiple_of_the_smaller_electric_rate_(not_applied)": 6
+   },
+   "standard": {
+    "electric_rate_used_(programme_guide_Table_4,_ZE_class_7+)": 200000,
+    "qualifying_amounts_are_k_x_rate_for_k_=_1..25_(25_buses_max_per_application)": [
+     200000,
+     400000,
+     600000,
+     800000,
+     1000000,
+     1200000,
+     1400000,
+     1600000,
+     1800000,
+     2000000,
+     2200000,
+     2400000,
+     2600000,
+     2800000,
+     3000000,
+     3200000,
+     3400000,
+     3600000,
+     3800000,
+     4000000,
+     4200000,
+     4400000,
+     4600000,
+     4800000,
+     5000000
+    ],
+    "observed_qualifying_amounts_and_counts": {
+     "200000": 42,
+     "400000": 39,
+     "600000": 16,
+     "800000": 14,
+     "1000000": 10,
+     "1200000": 9,
+     "1400000": 3,
+     "1600000": 3,
+     "2000000": 11,
+     "2200000": 3,
+     "2600000": 1,
+     "2800000": 2,
+     "3000000": 2,
+     "3200000": 1,
+     "3400000": 2,
+     "4400000": 1,
+     "5000000": 7
+    },
+    "observed_amounts_not_qualifying_(type_unknown)_and_counts": {
+     "20000": 1,
+     "25000": 10,
+     "45000": 1,
+     "50000": 8,
+     "70000": 1,
+     "75000": 4,
+     "85000": 1,
+     "95000": 1,
+     "100000": 4,
+     "125000": 2,
+     "140000": 1,
+     "145000": 3,
+     "175000": 1,
+     "220000": 1,
+     "250000": 1,
+     "275000": 2,
+     "300000": 1,
+     "375000": 1,
+     "420000": 7,
+     "440000": 1,
+     "565000": 2,
+     "620000": 4,
+     "625000": 1,
+     "640000": 1,
+     "660000": 1,
+     "690000": 1,
+     "745000": 1,
+     "820000": 2,
+     "840000": 1,
+     "880000": 1,
+     "910000": 2,
+     "950000": 1,
+     "1020000": 2,
+     "1035000": 1,
+     "1040000": 2,
+     "1055000": 1,
+     "1060000": 1,
+     "1135000": 1,
+     "1165000": 1,
+     "1220000": 2,
+     "1260000": 1,
+     "1420000": 1,
+     "1455000": 1,
+     "1505000": 1,
+     "1530000": 1,
+     "1945000": 1,
+     "1950000": 1,
+     "1980000": 1,
+     "2020000": 4,
+     "2020200": 1,
+     "2090000": 1,
+     "2295000": 1,
+     "3060000": 1,
+     "3450000": 1,
+     "4235000": 1,
+     "4505000": 1,
+     "5080000": 1,
+     "5180000": 1
+    },
+    "n_electric_only": 166,
+    "n_unknown": 105,
+    "diagnostic_qualifying_rows_where_amount/rate_differs_from_printed_buses": 7,
+    "diagnostic_unknown_rows_whose_amount_is_a_multiple_of_the_smaller_electric_rate_(not_applied)": 3
+   },
+   "selfcert_only": {
+    "rule": "no electric rate is stated for this group in the amendment; application type of selected districts left 'not_determined' (not chosen)",
+    "n_selected_after_collapse": 66,
+    "diagnostic_amount_divides_by_345000_or_200000_(not_applied)": 41,
+    "observed_amounts_and_counts": {
+     "145000": 2,
+     "290000": 2,
+     "345000": 5,
+     "365000": 1,
+     "400000": 4,
+     "420000": 1,
+     "600000": 1,
+     "640000": 1,
+     "650000": 1,
+     "690000": 3,
+     "800000": 1,
+     "1035000": 8,
+     "1200000": 1,
+     "1320000": 1,
+     "1380000": 2,
+     "1400000": 1,
+     "1615000": 1,
+     "1725000": 2,
+     "2070000": 1,
+     "2440000": 1,
+     "2455000": 1,
+     "2760000": 2,
+     "3080000": 1,
+     "3450000": 3,
+     "3490000": 1,
+     "3975000": 1,
+     "4140000": 1,
+     "5215000": 1,
+     "5520000": 1,
+     "6225000": 2,
+     "6305000": 1,
+     "6625000": 1,
+     "6830000": 1,
+     "7825000": 1,
+     "8625000": 5,
+     "8665000": 1,
+     "8685000": 1,
+     "9125000": 1
+    }
+   }
+  }
+ },
+ "covariate_build": {
+  "source": "r54.load_covariates(): CCD 2021-22 enrolment, EDGE locale, SAIPE 2020 poverty rate",
+  "meta": {
+   "ccd_enrol_rows": 18852,
+   "edge_locale_rows": 19713,
+   "saipe2020_rows": 13163,
+   "ccd_directory_rows": 19713
+  }
+ },
+ "funnel_by_group": {
+  "0_matched_selected_rows_before_collapse_and_waitlist_rows": {
+   "priority": {
+    "selected_rows": 177,
+    "waitlist": 209
+   },
+   "standard": {
+    "selected_rows": 271,
+    "waitlist": 69
+   },
+   "selfcert_only": {
+    "selected_rows": 66,
+    "waitlist": 60
+   }
+  },
+  "1_after_collapsing_duplicate_ID_rows": {
+   "priority": {
+    "selected": 176,
+    "waitlist": 209,
+    "selected_by_type": {
+     "electric_only": 129,
+     "unknown": 47
+    },
+    "waitlist_by_type": {
+     "electric_only": 176,
+     "propane_only": 27,
+     "other_mixed_or_cng": 6
+    }
+   },
+   "standard": {
+    "selected": 271,
+    "waitlist": 69,
+    "selected_by_type": {
+     "electric_only": 166,
+     "unknown": 105
+    },
+    "waitlist_by_type": {
+     "electric_only": 36,
+     "propane_only": 33
+    }
+   },
+   "selfcert_only": {
+    "selected": 66,
+    "waitlist": 60,
+    "selected_by_type": {
+     "not_determined": 66
+    },
+    "waitlist_by_type": {
+     "electric_only": 55,
+     "propane_only": 3,
+     "other_mixed_or_cng": 2
+    }
+   }
+  },
+  "2_after_removing_states_with_no_release": {
+   "priority": {
+    "selected": 176,
+    "waitlist": 206,
+    "selected_by_type": {
+     "electric_only": 129,
+     "unknown": 47
+    },
+    "waitlist_by_type": {
+     "electric_only": 173,
+     "propane_only": 27,
+     "other_mixed_or_cng": 6
+    }
+   },
+   "standard": {
+    "selected": 271,
+    "waitlist": 68,
+    "selected_by_type": {
+     "electric_only": 166,
+     "unknown": 105
+    },
+    "waitlist_by_type": {
+     "electric_only": 36,
+     "propane_only": 32
+    }
+   },
+   "selfcert_only": {
+    "selected": 66,
+    "waitlist": 59,
+    "selected_by_type": {
+     "not_determined": 66
+    },
+    "waitlist_by_type": {
+     "electric_only": 54,
+     "propane_only": 3,
+     "other_mixed_or_cng": 2
+    }
+   }
+  },
+  "3_after_removing_2022_round_award_holders_(post_exclusion_sample)": {
+   "priority": {
+    "selected": 153,
+    "waitlist": 188,
+    "selected_by_type": {
+     "electric_only": 115,
+     "unknown": 38
+    },
+    "waitlist_by_type": {
+     "electric_only": 157,
+     "propane_only": 26,
+     "other_mixed_or_cng": 5
+    }
+   },
+   "standard": {
+    "selected": 263,
+    "waitlist": 68,
+    "selected_by_type": {
+     "electric_only": 163,
+     "unknown": 100
+    },
+    "waitlist_by_type": {
+     "electric_only": 36,
+     "propane_only": 32
+    }
+   },
+   "selfcert_only": {
+    "selected": 65,
+    "waitlist": 54,
+    "selected_by_type": {
+     "not_determined": 65
+    },
+    "waitlist_by_type": {
+     "electric_only": 49,
+     "propane_only": 3,
+     "other_mixed_or_cng": 2
+    }
+   }
+  },
+  "2022_holders_removed_by_group_and_arm": {
+   "priority": {
+    "selected": 23,
+    "waitlist": 18
+   },
+   "standard": {
+    "selected": 8,
+    "waitlist": 0
+   },
+   "selfcert_only": {
+    "selected": 1,
+    "waitlist": 5
+   }
+  },
+  "no_release_states_removed_by_group_and_arm": {
+   "priority": {
+    "selected": 0,
+    "waitlist": 3
+   },
+   "standard": {
+    "selected": 0,
+    "waitlist": 1
+   },
+   "selfcert_only": {
+    "selected": 0,
+    "waitlist": 1
+   }
+  },
+  "4_electric_only_(type_known)_before_dropping_strata": {
+   "priority": {
+    "selected": 115,
+    "waitlist": 157
+   },
+   "standard": {
+    "selected": 163,
+    "waitlist": 36
+   },
+   "selfcert_only": {
+    "selected": 0,
+    "waitlist": 49
+   }
+  },
+  "5_electric_only_in_strata_with_both_arms": {
+   "priority": {
+    "selected": 109,
+    "waitlist": 145,
+    "strata": 32,
+    "states": 32
+   },
+   "standard": {
+    "selected": 37,
+    "waitlist": 36,
+    "strata": 2,
+    "states": 2
+   },
+   "selfcert_only": {
+    "selected": 0,
+    "waitlist": 0,
+    "strata": 0,
+    "states": 0
+   }
+  },
+  "type_unknown_selected_left_out_(after_all_exclusions)": {
+   "priority": 38,
+   "standard": 100
+  },
+  "type_unknown_selected_left_out_(before_2022_exclusion,_after_collapse)": {
+   "priority": 47,
+   "standard": 105
+  },
+  "selfcert_only_selected_type_not_determined_(after_all_exclusions)": 65,
+  "waitlisted_propane_only_(reported_separately)_after_all_exclusions": {
+   "priority": 26,
+   "standard": 32,
+   "selfcert_only": 3
+  },
+  "waitlisted_other_mixed_or_cng_after_all_exclusions": {
+   "priority": 5,
+   "standard": 0,
+   "selfcert_only": 2
+  }
+ },
+ "priority_group_analysis_sample": {
+  "selected": 109,
+  "waitlisted": 145,
+  "strata": 32,
+  "states": 32,
+  "largest_strata": [
+   {
+    "stratum": "NY|elec",
+    "n": 29,
+    "selected": 6,
+    "waitlisted": 23
+   },
+   {
+    "stratum": "CA|elec",
+    "n": 19,
+    "selected": 9,
+    "waitlisted": 10
+   },
+   {
+    "stratum": "IL|elec",
+    "n": 19,
+    "selected": 7,
+    "waitlisted": 12
+   },
+   {
+    "stratum": "MI|elec",
+    "n": 15,
+    "selected": 5,
+    "waitlisted": 10
+   },
+   {
+    "stratum": "MO|elec",
+    "n": 15,
+    "selected": 9,
+    "waitlisted": 6
+   },
+   {
+    "stratum": "OK|elec",
+    "n": 13,
+    "selected": 5,
+    "waitlisted": 8
+   },
+   {
+    "stratum": "TX|elec",
+    "n": 12,
+    "selected": 7,
+    "waitlisted": 5
+   },
+   {
+    "stratum": "KY|elec",
+    "n": 9,
+    "selected": 4,
+    "waitlisted": 5
+   },
+   {
+    "stratum": "OH|elec",
+    "n": 8,
+    "selected": 5,
+    "waitlisted": 3
+   },
+   {
+    "stratum": "AL|elec",
+    "n": 8,
+    "selected": 6,
+    "waitlisted": 2
+   }
+  ],
+  "all_strata": {
+   "NY|elec": [
+    6,
+    23
+   ],
+   "CA|elec": [
+    9,
+    10
+   ],
+   "IL|elec": [
+    7,
+    12
+   ],
+   "MI|elec": [
+    5,
+    10
+   ],
+   "MO|elec": [
+    9,
+    6
+   ],
+   "OK|elec": [
+    5,
+    8
+   ],
+   "TX|elec": [
+    7,
+    5
+   ],
+   "KY|elec": [
+    4,
+    5
+   ],
+   "OH|elec": [
+    5,
+    3
+   ],
+   "AL|elec": [
+    6,
+    2
+   ],
+   "VA|elec": [
+    4,
+    4
+   ],
+   "SC|elec": [
+    5,
+    3
+   ],
+   "OR|elec": [
+    4,
+    3
+   ],
+   "WA|elec": [
+    2,
+    5
+   ],
+   "MA|elec": [
+    2,
+    5
+   ],
+   "AZ|elec": [
+    1,
+    6
+   ],
+   "MT|elec": [
+    2,
+    4
+   ],
+   "ME|elec": [
+    1,
+    5
+   ],
+   "WI|elec": [
+    4,
+    1
+   ],
+   "TN|elec": [
+    4,
+    1
+   ],
+   "PA|elec": [
+    3,
+    2
+   ],
+   "NE|elec": [
+    1,
+    3
+   ],
+   "MS|elec": [
+    2,
+    2
+   ],
+   "GA|elec": [
+    2,
+    2
+   ],
+   "WV|elec": [
+    1,
+    3
+   ],
+   "MN|elec": [
+    2,
+    1
+   ],
+   "CT|elec": [
+    1,
+    2
+   ],
+   "IA|elec": [
+    1,
+    2
+   ],
+   "AR|elec": [
+    1,
+    2
+   ],
+   "KS|elec": [
+    1,
+    2
+   ],
+   "NJ|elec": [
+    1,
+    2
+   ],
+   "NM|elec": [
+    1,
+    1
+   ]
+  }
+ },
+ "balance_and_precision_priority_group": {
+  "precision": {
+   "sample": {
+    "selected": 109,
+    "waitlisted": 145,
+    "strata": 32,
+    "states": 32
+   },
+   "formula": "SE(b) = sqrt(sigma^2 / sum_s n_s p_s (1 - p_s)) with sigma^2 = 0.5 * 0.5 = 0.25 (binary outcome, share 0.5 in both arms, so residual variance 0.25) and p_s = share selected in stratum s; sum_s n_s p_s (1 - p_s) = sum_s n_sel,s * n_non,s / n_s = variance of the within-stratum selection indicator summed over the sample; half-width = 1.96 * SE",
+   "sum_over_strata_n_p_(1-p)": 54.7109,
+   "se_design": 0.0676,
+   "half_width_design_points": 13.249,
+   "simulation": {
+    "draws": 2000,
+    "seed": 20261206,
+    "outcome": "independent Bernoulli(0.5), coefficient on selection with stratum fixed effects (Frisch-Waugh)",
+    "sd_of_coefficient": 0.06709,
+    "half_width_points_(1.96_x_sd)": 13.15
+   }
+  },
+  "balance": {
+   "covariates": [
+    "log_enrol",
+    "pov_rate",
+    "loc_suburb",
+    "loc_town",
+    "loc_rural",
+    "applied_2022",
+    "delivered_by_2023q4",
+    "buses"
+   ],
+   "N_complete_cases": 237,
+   "selected": 96,
+   "waitlisted": 141,
+   "dropped_for_missing_covariate": 17,
+   "missing_by_covariate": {
+    "log_enrol": 2,
+    "pov_rate": 4,
+    "loc_suburb": 1,
+    "loc_town": 1,
+    "loc_rural": 1,
+    "applied_2022": 0,
+    "delivered_by_2023q4": 0,
+    "buses": 13
+   },
+   "buses_basis": "awarded buses (printed in the release) for selected districts; requested buses (waitlist) for waitlisted districts",
+   "locale_note": "locale dummies suburb, town, rural (city omitted)",
+   "by_covariate": {
+    "log_enrol": {
+     "mean_selected": 7.3559,
+     "mean_waitlisted": 7.4256,
+     "difference_stratum_FE": -0.1955,
+     "se_robust_HC1": 0.1928,
+     "p_robust": 0.3105
+    },
+    "pov_rate": {
+     "mean_selected": 0.2228,
+     "mean_waitlisted": 0.2119,
+     "difference_stratum_FE": 0.0053,
+     "se_robust_HC1": 0.0106,
+     "p_robust": 0.6195
+    },
+    "loc_suburb": {
+     "mean_selected": 0.1354,
+     "mean_waitlisted": 0.1844,
+     "difference_stratum_FE": -0.0476,
+     "se_robust_HC1": 0.0498,
+     "p_robust": 0.3392
+    },
+    "loc_town": {
+     "mean_selected": 0.1875,
+     "mean_waitlisted": 0.2057,
+     "difference_stratum_FE": -0.0567,
+     "se_robust_HC1": 0.0565,
+     "p_robust": 0.3152
+    },
+    "loc_rural": {
+     "mean_selected": 0.5417,
+     "mean_waitlisted": 0.461,
+     "difference_stratum_FE": 0.0878,
+     "se_robust_HC1": 0.068,
+     "p_robust": 0.1967
+    },
+    "applied_2022": {
+     "mean_selected": 0.5521,
+     "mean_waitlisted": 0.4681,
+     "difference_stratum_FE": 0.0446,
+     "se_robust_HC1": 0.0734,
+     "p_robust": 0.5437
+    },
+    "delivered_by_2023q4": {
+     "mean_selected": 0.0938,
+     "mean_waitlisted": 0.0426,
+     "difference_stratum_FE": 0.0458,
+     "se_robust_HC1": 0.0347,
+     "p_robust": 0.1871
+    },
+    "buses": {
+     "mean_selected": 5.4479,
+     "mean_waitlisted": 6.8369,
+     "difference_stratum_FE": -1.1452,
+     "se_robust_HC1": 0.9604,
+     "p_robust": 0.2331
+    }
+   },
+   "joint_test": {
+    "statistic": "F for the covariates in selection ~ covariates + stratum fixed effects (linear probability)",
+    "F": 0.9482,
+    "k": 8,
+    "n": 237,
+    "strata": 32,
+    "randomisation_p": 0.4818,
+    "draws": 2000,
+    "seed": 20261206,
+    "permutation": "selection permuted within stratum"
+   }
+  }
+ },
+ "gate": {
+  "half_width_design_points": 13.249,
+  "half_width_simulation_points": 13.15,
+  "threshold_points": 15.0,
+  "min_districts_per_arm": 60,
+  "priority_selected": 109,
+  "priority_waitlisted": 145,
+  "passes": true,
+  "stage_B_runs": true
+ },
+ "analysis_sample_file": {
+  "path": "results/revival/r82_analysis_sample_2023.csv",
+  "rows": 791,
+  "sha256": "754dd2029e6dd2a96b7d5452c97be7d0548d02c23f0873919671076e4aa2b7fc",
+  "contents": "every district after the three exclusions, all three groups; column in_priority_group_contrast = 1 marks the priority-group analysis sample; no outcome columns"
+ },
+ "decisions_and_deviations": [
+  "Self-certifiable-only group: the amendment names no electric rate for this group, so application type of its selected districts is 'not_determined' (diagnostic count of amounts dividing by 345,000 or 200,000 is in divides_exactly_rule).",
+  "'Divides exactly into the electric rate' read as: the printed total is an exact integer multiple of the large-bus (class 7+) electric rate of the group (345,000 priority; 200,000 standard); smaller-bus electric rates are not used.",
+  "One district (Picayune School District, 2803630) appears in two release rows (MS and KY, both 345,000 for 1 bus); collapsed to one unit, keeping the row whose release state equals the district's state (MS).",
+  "Non-electric-only waitlisted applicants and all type-unknown selected districts are outside the strata (no selected district of non-electric type can be identified).",
+  "Selected-district state = release state; waitlisted-district state = waitlist state."
+ ]
+}
