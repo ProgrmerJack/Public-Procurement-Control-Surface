@@ -57,3 +57,50 @@ is stated and the sentence's wording is changed from "partner countries' declara
 Goods without their own product code cannot be tested and will be undercounted; registers begin in 2009 and 2012
 for two of the sources, so earlier bans enter only through treaty records; enforcement dates may differ from legal
 dates; smuggling that neither side declares is invisible to trade statistics.
+
+## Amendment after review by a second analyst (2026-12-06, before any download). This section governs where it differs from the text above.
+**The reviewer's judgement, recorded as given:** run Stage A, which is cheap; Stage B is probably not worth running
+unless the number of independent bans survives, because the ledger is likely to be clustered in a few treaties
+and selected by which members notify, and because countries tend to ban what is already declining.
+
+**What the review found wrong.** Bar A could be cleared by three treaty rosters alone, whose members share one date
+and are not independent events; "codes given by the register" would pass with whole chapters; the value threshold
+could be met by other goods sharing a broad code; bar B2 could pass when the design could detect nothing; bar B3
+could not fail; the 1998–2020 window ignored that two registers start in 2009 and 2012; the second half of the
+sentence and both "bit more often" clauses had no gate at all; and a reconciled trade dataset cannot isolate the
+partner's declaration, which removes the independence the sentence claims.
+
+**Sentence (replaces).** "Of N testable national import or export bans on environmentally harmful goods, in M
+countries, between 2010 and 2020, trade in the banned goods fell by X% relative to matched goods and countries
+without a ban." Reappearance under other codes or through third countries, and what predicts whether a ban bites,
+are removed from the sentence until each has a gate of its own.
+
+**Stage A definitions (replace).**
+* **Unit:** one record per country, instrument, direction and date. The European Union is one actor. A treaty is
+  one instrument: its parties are counted, but no single instrument may supply more than 25% of the bans counted
+  toward the bar.
+* **Prohibition:** the register's measure-type field states a ban or prohibition for the listed code, with no
+  discretionary licence. Bans conditional on age or content are flagged "partial", counted separately and not
+  counted toward the bar.
+* **Product code:** only a six-digit code supplied by the register itself counts. Chapters, four-digit headings
+  and codes assigned by us or taken from another paper do not; such bans are counted separately as "no usable
+  code".
+* **Grounds:** the register's own stated objective or justification field; the accepted values are listed in the
+  output before counting. Bans whose stated grounds are not environmental or health are excluded and counted.
+* **Date:** the register's entry-into-force field. Records without one are excluded and counted. Notification,
+  ratification and phase-out end dates are not substitutes.
+* **Window:** entry into force from 2010 to 2020. Counts are also given by source and by year.
+* **Duplicates:** matched on country, direction, instrument and six-digit code.
+* **Domain:** assigned from the instrument and the product chapter by a table written into the output before
+  counting; "other" does not count toward the domain bar.
+
+**Bar A (replaces).** At least 300 bans meeting all the definitions above, from at least 60 actors, with at least 4
+domains holding 30 or more, no instrument above 25% of the total, and **at least 8 different years each holding 15
+or more bans** (so that the evidence does not rest on one or two treaty dates). If any clause fails, the gate
+stops and no trade data are downloaded.
+
+**Stage B is not specified here.** If Bar A is met, the Stage B specification is written then and reviewed before
+any trade file is opened. It will use the log change in three-year mean trade for the country and product against
+controls matched on pre-ban trend as well as level, a permutation of ban status for precision with a pass level
+tied to the fall a working ban should produce, a declared positive control (China's 2018 ban on plastic scrap),
+and a plain statement of whether the trade values are one side's declaration or reconciled.
