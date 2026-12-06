@@ -75,3 +75,34 @@ and no claim is made from them.
 A law that binds no one may be given force by regulations outside the sample ("number delegated" is recorded for
 this reason); amendments after the main text are not read in the pilot; whether a law is still in force is taken
 from the index, not verified; the layer "above existing practice" used for procurement is not attempted.
+
+## Step 1 result: prior work (`research_notes/Climate law bindingness pilot/prior_work.md`; 2026-12-06)
+**Verdict of the search: partly taken; what is left is broad and can carry a headline alone.** The pilot proceeds.
+* Exists, at small scale or at the wrong grain:
+  * framework laws only: 43 of 46 coded by the database's own institute on four accountability elements (about a
+    quarter carry penalties or orders, about half any corrective action, 5 have judicial oversight; the authors
+    call the coding "largely subjective"); about 34 scored by the World Bank on 12 elements;
+  * a classifier for quantified, dated targets over 24,583 mentions in 201 governments' documents, which does not
+    code who is bound, who is responsible or any consequence, and does not separate laws from policies;
+  * a 73,625-policy dataset with a "binding force" field set by the document's legal form, not by its content;
+  * law-firm surveys for 37–39 jurisdictions; 18 EU laws annotated at passage level.
+* Not found: any reading of each law's text for obligation, number, deadline, responsible body and consequence
+  across the whole body of climate laws; the emissions covered by laws with a binding number; a test of whether
+  counting laws overstates binding content.
+* Numbers a result will be set against: over 1,500 laws in the database; 75 framework laws in 69 countries, over
+  30 with legally binding emission targets (October 2025); net zero in law in 27–31 jurisdictions; "direct climate
+  laws in 56 countries covering 53% of emissions" (IPCC, 2020); about 40% of database entries are acts of
+  parliament and 60% executive instruments (the 2020 emissions study).
+* **Rivals, and this is the main risk:** the institute and the document project already run a target classifier
+  over all documents, announced further classifiers in 2022 and published a binding-target count in October 2025.
+  They could produce a version of this at any time.
+* Pitfalls to carry into the full design: numbers that sit in delegated regulations; amendments and versions;
+  executive instruments against acts; targets binding only procedurally (a 2026 study of Nordic laws); the
+  database's inclusion rule ("demonstrably motivated by climate change concerns", with exceptions).
+* Validation sets identified: the 43 framework-law codes (a table in a PDF), the World Bank scores (PDF), the
+  18 annotated EU laws (open), the open target passages.
+* Search limits: about 60 index and web queries; several publisher pages and the institute's own site returned
+  cookie or bot pages; conference programmes barely searched.
+* Retrieval note for the pilot: the database's own site answered a plain request with a cookie banner only. The
+  coder may keep cookies as a browser does, and may use the document project's own page or file store for the
+  same document; nothing beyond that.
